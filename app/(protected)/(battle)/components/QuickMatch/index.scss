@@ -8,8 +8,6 @@
   min-height: 100dvh;
   padding: calc(12px + var(--safe-top)) calc(16px + var(--safe-right)) calc(12px + var(--safe-bottom))
     calc(16px + var(--safe-left));
-  background: var(--page-background);
-  background-attachment: fixed;
   color: var(--color-text);
   text-align: center;
 

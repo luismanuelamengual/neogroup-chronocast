@@ -15,8 +15,6 @@
   padding: calc(6px + var(--safe-top)) calc(10px + var(--safe-right)) calc(6px + var(--safe-bottom))
     calc(10px + var(--safe-left));
   overflow: hidden;
-  background: var(--page-background);
-  background-attachment: fixed;
   color: var(--color-text);
 
   @media (min-height: 560px) {

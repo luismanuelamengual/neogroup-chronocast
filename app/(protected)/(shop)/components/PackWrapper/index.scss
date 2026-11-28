@@ -9,8 +9,27 @@
   display: flex;
   flex-direction: column;
   width: 150px;
-  filter: drop-shadow(0 4px 0 var(--color-outline)) drop-shadow(0 12px 14px rgba(43, 35, 80, 0.28));
   transition: transform 0.18s ease;
+
+  // A soft shadow under the pack: a gradient, painted under it (a second, blurred drop shadow would be
+  // redrawn by a phone for every pack).
+  &::before {
+    position: absolute;
+    right: 4%;
+    bottom: -14px;
+    left: 4%;
+    height: 28px;
+    background: radial-gradient(closest-side, rgba(43, 35, 80, 0.3), transparent);
+    content: '';
+    pointer-events: none;
+  }
+
+  // The pack itself, with a hard outline below that follows the crimped edges (no blur: cheap).
+  &__foil {
+    display: flex;
+    flex-direction: column;
+    filter: drop-shadow(0 4px 0 var(--color-outline));
+  }
 
   // The sealed edges: a saw-toothed strip with fine vertical ridges.
   &__crimp {

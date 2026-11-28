@@ -164,9 +164,22 @@ body {
   overscroll-behavior-y: none;
 }
 
+// Its own stacking context: the background layer (::before, z-index -1) is painted over the body's
+// own background color (MUI's CssBaseline sets one) and under all of its content.
 body {
+  isolation: isolate;
+}
+
+// The page background is painted once, on a layer fixed behind everything, and the screens are
+// transparent over it: a `background-attachment: fixed` makes a phone repaint the whole picture on
+// every frame of a scroll (and every screen painting it again doubled the work).
+body::before {
+  position: fixed;
+  inset: 0;
+  z-index: -1;
   background: var(--page-background);
-  background-attachment: fixed;
+  content: '';
+  pointer-events: none;
 }
 
 a {

@@ -7,8 +7,6 @@
   min-height: 100dvh;
   padding: calc(10px + var(--safe-top)) calc(14px + var(--safe-right)) calc(14px + var(--safe-bottom))
     calc(14px + var(--safe-left));
-  background: var(--page-background);
-  background-attachment: fixed;
   color: var(--color-text);
 
   &.faction-bronze {
