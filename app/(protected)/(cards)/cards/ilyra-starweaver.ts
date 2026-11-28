@@ -13,7 +13,7 @@ export default defineCard({
   rarity: 'common',
   element: 'arcane',
   cost: 0,
-  health: 60,
+  health: 48,
   spellPower: 1,
   ability: {
     name: 'Starfall',

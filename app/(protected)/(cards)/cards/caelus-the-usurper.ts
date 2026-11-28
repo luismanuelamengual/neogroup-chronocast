@@ -13,7 +13,7 @@ export default defineCard({
   rarity: 'epic',
   element: 'light',
   cost: 0,
-  health: 53,
+  health: 41,
   ability: {
     name: 'Tribute',
     text: 'The rival loses 1 Chronos capacity and you gain it.',

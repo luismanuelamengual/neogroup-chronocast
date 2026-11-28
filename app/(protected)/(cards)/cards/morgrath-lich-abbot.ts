@@ -13,7 +13,7 @@ export default defineCard({
   rarity: 'legendary',
   element: 'shadow',
   cost: 0,
-  health: 65,
+  health: 53,
   ability: {
     name: 'Unholy Rising',
     text: 'The last ally of yours that was defeated returns to play.',

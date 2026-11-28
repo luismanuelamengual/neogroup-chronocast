@@ -13,7 +13,7 @@ export default defineCard({
   rarity: 'uncommon',
   element: 'shadow',
   cost: 0,
-  health: 63,
+  health: 51,
   ability: {
     name: 'Ghost Protocol',
     text: 'Your hero and your allies gain stealth (the rival can not attack them nor target them) until the end of this phase; attacking does not break it.',

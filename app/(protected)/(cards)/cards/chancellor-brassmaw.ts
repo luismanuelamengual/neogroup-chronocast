@@ -16,7 +16,7 @@ export default defineCard({
   rarity: 'uncommon',
   element: 'sonic',
   cost: 0,
-  health: 65,
+  health: 53,
   ability: {
     name: 'Forced Contract',
     text: 'Take control of an enemy ally until the end of the next phase; then it goes back to its owner.',

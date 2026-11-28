@@ -13,7 +13,7 @@ export default defineCard({
   rarity: 'epic',
   element: 'lightning',
   cost: 0,
-  health: 61,
+  health: 49,
   ability: {
     name: 'Interference',
     text: 'At the end of this phase, the rival discards 2 random cards.',

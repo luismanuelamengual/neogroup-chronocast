@@ -13,7 +13,7 @@ export default defineCard({
   rarity: 'legendary',
   element: 'shadow',
   cost: 0,
-  health: 55,
+  health: 43,
   ability: {
     name: 'Unmaking Frost',
     text: 'A spell: freeze every enemy ally.',

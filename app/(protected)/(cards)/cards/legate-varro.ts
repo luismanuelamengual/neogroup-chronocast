@@ -12,7 +12,7 @@ export default defineCard({
   restriction: { heroes: ['legate-varro'] },
   rarity: 'common',
   cost: 0,
-  health: 65,
+  health: 53,
   ability: {
     name: 'Testudo',
     text: 'Until the end of this phase, your allies take 2 less damage and you deal 2 more damage to the enemy hero and allies.',

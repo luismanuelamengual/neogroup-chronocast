@@ -13,7 +13,7 @@ export default defineCard({
   rarity: 'common',
   element: 'wind',
   cost: 0,
-  health: 60,
+  health: 48,
   ability: {
     name: 'Scout Shot',
     text: 'Deal 6 wind damage to an enemy slot and draw a card; an ally hit becomes your Prey.',

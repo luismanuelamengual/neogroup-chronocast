@@ -12,7 +12,7 @@ export default defineCard({
   restriction: { heroes: ['ada-copperwick'] },
   rarity: 'legendary',
   cost: 0,
-  health: 58,
+  health: 46,
   ability: {
     name: 'Blueprint',
     text: 'Put an artifact of your choice from your deck into play without paying its cost, then shuffle your deck.',

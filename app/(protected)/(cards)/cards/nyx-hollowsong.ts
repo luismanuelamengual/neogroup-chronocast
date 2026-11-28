@@ -12,7 +12,7 @@ export default defineCard({
   restriction: { heroes: ['nyx-hollowsong'] },
   rarity: 'epic',
   cost: 0,
-  health: 55,
+  health: 43,
   ability: {
     name: 'Total Weakening',
     text: 'Every enemy ally gets -2 attack.',

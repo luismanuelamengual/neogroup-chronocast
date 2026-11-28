@@ -137,7 +137,7 @@ Cada acción tiene una **velocidad** (`instant`, `fast`, `normal`, `slow`). Dent
 
 ### 2.6 Combate
 
-- **Escala de números**: la del catálogo de Shadow Era (`docs/data.json`) multiplicada por 2. Con héroes de 50 a 65 de vida, los aliados pegan entre 0 y 18 y tienen entre 3 y 18 de vida (un aliado de costo 4 ronda 5/10); una habilidad de costo 2 hace unos 6 de daño. Las partidas simuladas duran de 10 a 14 fases.
+- **Escala de números**: la del catálogo de Shadow Era (`docs/data.json`) multiplicada por 2. Con héroes de 38 a 53 de vida, los aliados pegan entre 0 y 18 y tienen entre 3 y 18 de vida (un aliado de costo 4 ronda 5/10); una habilidad de costo 2 hace unos 6 de daño. Las partidas simuladas duran unas 9 fases (de 8 a 11).
 - **Ataque de un aliado**: hace su ataque como daño al objetivo. Los aliados atacados **no contraatacan**, salvo los que tienen _Represalia_: si los golpea un ataque cuerpo a cuerpo (de un aliado sin _A distancia_ o del arma del héroe), devuelven el golpe con su ataque. Al héroe se lo ataca sin respuesta.
 - **Armadura** (carta adjunta), con dos números como en Shadow Era: **reducción** (el escudo, abajo a la izquierda) y **durabilidad** (el cuadrado, abajo a la derecha). Cada golpe al héroe pierde tanto daño como la reducción (armadura 3 y golpe de 7: el héroe recibe 4) y le quita 1 de durabilidad a la armadura, aunque el golpe sea menor que la reducción. Al llegar a 0 de durabilidad se descarta. El veneno, las quemaduras y la sombra la ignoran y no la gastan; el ácido le quita 1 de durabilidad más.
 - Hay cartas que **gastan** la durabilidad del arma o la armadura rival (o las destruyen) y cartas que **reparan** las propias (+durabilidad).

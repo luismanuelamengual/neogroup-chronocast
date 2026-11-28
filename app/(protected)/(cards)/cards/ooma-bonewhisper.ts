@@ -12,7 +12,7 @@ export default defineCard({
   restriction: { heroes: ['ooma-bonewhisper'] },
   rarity: 'uncommon',
   cost: 0,
-  health: 53,
+  health: 41,
   ability: {
     name: 'Ancestral Growth',
     text: 'An ally of yours gains +5 attack and +6 health.',
