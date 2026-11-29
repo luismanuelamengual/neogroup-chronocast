@@ -1,6 +1,6 @@
 {
   "name": "neogroup-chronocast",
-  "version": "1.0.4",
+  "version": "1.0.5",
   "private": true,
   "scripts": {
     "predev": "tsx scripts/cards-index.ts",
