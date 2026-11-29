@@ -15,7 +15,7 @@ export default async function MenuPage() {
   const user = await User.find(Number(session!.user.id))
 
   // First visit: the player chooses the starter hero before anything else.
-  if (user && !user.starterHeroId) {
+  if (user && !user.starterChosen) {
     redirect('/welcome')
   }
 

@@ -15,7 +15,7 @@ export default async function CampaignsPage() {
   const userId = Number((await auth())!.user.id)
   const user = await User.find(userId)
 
-  if (!user?.starterHeroId) {
+  if (!user?.starterChosen) {
     redirect('/welcome')
   }
 

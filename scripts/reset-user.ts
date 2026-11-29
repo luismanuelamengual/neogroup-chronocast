@@ -49,7 +49,7 @@ async function run(): Promise<void> {
       xp: 0,
       level: 1,
       rating: 1200,
-      starterHeroId: null,
+      starterChosen: false,
       packsWithoutLegendary: 0,
       lastWinAt: null,
       pvpMatches: 0,

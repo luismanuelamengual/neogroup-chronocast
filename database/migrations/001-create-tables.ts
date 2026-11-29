@@ -60,8 +60,8 @@ export default {
         // Total experience earned and the level it gives (kept in sync by grantXp).
         table.integer('xp').default(0)
         table.integer('level').default(1)
-        // The hero chosen on the first visit (null: not chosen yet).
-        table.integer('starterHeroId').nullable()
+        // Whether the player already chose the starter hero of the first visit (and got its pack).
+        table.boolean('starterChosen').default(false)
         // The pity counter of the packs.
         table.integer('packsWithoutLegendary').default(0)
         // The first win of the day pays extra (epoch ms).
@@ -76,8 +76,6 @@ export default {
         table.bigInteger('quickPrizesDay').nullable()
         table.integer('quickPrizes').default(0)
         table.timestamp('createdAt').useCurrent()
-
-        table.foreign('starterHeroId').references('id').on('cards')
       })
 
       await Schema.createIfNotExists('email_verification_tokens', (table) => {

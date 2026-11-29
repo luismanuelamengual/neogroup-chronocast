@@ -55,12 +55,9 @@ export class User extends BaseEntity {
   @Column({ cast: 'number' })
   level!: number
 
-  /**
-   * The numeric id (`cards` table) of the starter hero chosen on the first
-   * visit (null: not chosen yet, the player goes to /welcome).
-   */
-  @Column({ cast: 'number' })
-  starterHeroId!: number | null
+  /** Whether the player chose the starter hero of the first visit (false: the player goes to /welcome). */
+  @Column({ cast: 'boolean' })
+  starterChosen!: boolean
 
   /** Packs opened in a row without a legendary card (the guarantee of the shop). */
   @Column({ cast: 'number' })

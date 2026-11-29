@@ -14,7 +14,7 @@ export default async function WelcomePage() {
   const session = await auth()
   const user = await User.find(Number(session!.user.id))
 
-  if (user?.starterHeroId) {
+  if (user?.starterChosen) {
     redirect('/menu')
   }
 

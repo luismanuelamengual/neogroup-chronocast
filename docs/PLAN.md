@@ -834,7 +834,7 @@ Sin React ni base de datos, determinístico, con tests:
 | ------------------- | ------------------------------------------------------------------------------------------ |
 | `cards`             | `id`, `key` (el id de la carta en el código)                                               |
 | `card_backs`        | `id`, `key` (el id del dorso en `data/cardBacks.ts`)                                       |
-| `users`             | Como Crisol, más `rating`, `gold`, `xp`, `level`, `starterHeroId`, `packsWithoutLegendary` |
+| `users`             | Como Crisol, más `rating`, `gold`, `xp`, `level`, `starterChosen`, `packsWithoutLegendary` |
 | (auth)              | `email_verification_tokens`, `password_reset_tokens` (como Crisol)                         |
 | `user_cards`        | `userId`, `cardId`, `quantity`                                                             |
 | `decks`             | `id`, `userId`, `name`, `heroId`, `updatedAt`                                              |
@@ -844,7 +844,7 @@ Sin React ni base de datos, determinístico, con tests:
 
 Sin historial de rating (solo el actual en `users.rating`), sin registro de aperturas de sobres (la garantía usa el contador `users.packsWithoutLegendary`) y sin libro de movimientos de oro (ver 19).
 
-Las cartas, héroes y campañas viven en el código. La tabla `cards` solo le da a cada carta un id numérico, que `syncCards` agrega en cada migración para las cartas nuevas (nunca cambia uno ya dado); `cardId`, `heroId`, `starterHeroId` y `heroA`/`heroB` son ese id, con foreign key a `cards`. Igual con los dorsos: `card_backs`, referenciada por `decks.cardBackId` y `user_card_backs.backId`.
+Las cartas, héroes y campañas viven en el código. La tabla `cards` solo le da a cada carta un id numérico, que `syncCards` agrega en cada migración para las cartas nuevas (nunca cambia uno ya dado); `cardId`, `heroId` y `heroA`/`heroB` son ese id, con foreign key a `cards`. Igual con los dorsos: `card_backs`, referenciada por `decks.cardBackId` y `user_card_backs.backId`.
 
 ---
 

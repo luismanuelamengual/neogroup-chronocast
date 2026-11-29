@@ -39,7 +39,7 @@ describe('the starter', () => {
     expect(deck.heroId).toBe(VARRO)
     expect(deck.cards).toEqual(countCards(starterDeck(VARRO).cards))
     expect((await listDecks(ana))[0]).toMatchObject({ size: 40, playable: true, name: 'Legate Varro' })
-    expect((await User.find(ana))!.starterHeroId).toBe((await getCardIds()).id(VARRO))
+    expect((await User.find(ana))!.starterChosen).toBe(true)
   })
 
   it('can only be chosen once, and only among the starter heroes', async () => {

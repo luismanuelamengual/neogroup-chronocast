@@ -13,7 +13,7 @@ export async function generateMetadata(): Promise<Metadata> {
 export default async function PlayPage() {
   const user = await User.find(Number((await auth())!.user.id))
 
-  if (!user?.starterHeroId) {
+  if (!user?.starterChosen) {
     redirect('/welcome')
   }
 

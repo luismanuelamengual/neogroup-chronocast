@@ -17,7 +17,7 @@ export default async function ShopPage({ searchParams }: { searchParams: Promise
   const { tab } = await searchParams
 
   // Before choosing the starter hero there is nothing to play with: first the welcome.
-  if (!(await User.find(userId))?.starterHeroId) {
+  if (!(await User.find(userId))?.starterChosen) {
     redirect('/welcome')
   }
 

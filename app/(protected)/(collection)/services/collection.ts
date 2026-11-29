@@ -70,7 +70,7 @@ export async function chooseStarter(userId: number, heroId: string): Promise<{ d
     throw new ApiException('errors.notAuthenticated', 401)
   }
 
-  if (user.starterHeroId) {
+  if (user.starterChosen) {
     throw new ApiException('errors.starterAlreadyChosen')
   }
 
@@ -91,9 +91,7 @@ export async function chooseStarter(userId: number, heroId: string): Promise<{ d
     await DB.table('deck_cards').insert(
       Object.entries(countCards(deck.cards)).map(([cardId, count]) => ({ deckId, cardId: ids.id(cardId), count }))
     )
-    await DB.table('users')
-      .where('id', userId)
-      .update({ starterHeroId: ids.id(heroId), activeDeckId: deckId })
+    await DB.table('users').where('id', userId).update({ starterChosen: true, activeDeckId: deckId })
   })
 
   return { deckId, cards: [heroId, ...deck.cards] }
