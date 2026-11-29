@@ -2,6 +2,7 @@
 
 import './index.scss'
 import classNames from 'classnames'
+import LogButton from '@/app/(protected)/(battle)/components/BattleLog/LogButton'
 import { MatchState } from '@/app/(protected)/(engine)/models/MatchState'
 import { PlayerId } from '@/app/(protected)/(engine)/models/PlayerId'
 import LevelGainView from '@/app/(protected)/(progression)/components/LevelGainView'
@@ -80,6 +81,7 @@ export default function BattleEnd({
           <GameButton color={menuOnly ? 'primary' : 'secondary'} href="/menu">
             {t('battle.end.menu')}
           </GameButton>
+          {!menuOnly && <LogButton />}
         </div>
       </div>
     </div>

@@ -23,6 +23,7 @@
     "test:watch": "vitest",
     "cards:index": "tsx scripts/cards-index.ts",
     "duel": "tsx scripts/duel.ts",
+    "replay": "tsx scripts/replay.ts",
     "campaign": "tsx scripts/campaign.ts",
     "economy": "tsx scripts/economy.ts",
     "art": "tsx scripts/art/process.ts",

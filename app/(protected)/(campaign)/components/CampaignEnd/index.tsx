@@ -3,6 +3,7 @@
 import './index.scss'
 import classNames from 'classnames'
 import { useCallback, useEffect, useRef, useState } from 'react'
+import LogButton from '@/app/(protected)/(battle)/components/BattleLog/LogButton'
 import { useBattleStore } from '@/app/(protected)/(battle)/stores/battle'
 import { useCampaign } from '@/app/(protected)/(campaign)/hooks/useCampaign'
 import { BattleReward, BattleTicket } from '@/app/(protected)/(campaign)/models/CampaignDto'
@@ -124,6 +125,7 @@ export default function CampaignEnd({ state, ticket, heroId, onProgress, onNext,
           <GameButton color="secondary" onClick={onMap} disabled={status === 'verifying'}>
             {t('campaign.end.map')}
           </GameButton>
+          <LogButton />
         </div>
       </div>
     </div>

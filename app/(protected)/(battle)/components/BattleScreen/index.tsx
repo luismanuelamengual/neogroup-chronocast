@@ -10,6 +10,7 @@ import { useMusic } from '@/app/(protected)/(art)/hooks/useMusic'
 import { playSfx } from '@/app/(protected)/(art)/utils/sound'
 import AttackArrows from '@/app/(protected)/(battle)/components/AttackArrows'
 import BattleEnd from '@/app/(protected)/(battle)/components/BattleEnd'
+import BattleLog from '@/app/(protected)/(battle)/components/BattleLog'
 import BoardSlot, { SlotHighlight } from '@/app/(protected)/(battle)/components/BoardSlot'
 import CardStack, { STACK_DEPTH, type StackCard } from '@/app/(protected)/(battle)/components/CardStack'
 import DeckPickOverlay from '@/app/(protected)/(battle)/components/DeckPickOverlay'
@@ -1333,6 +1334,9 @@ export default function BattleScreen({
             <button type="button" className={fast ? 'active' : ''} onClick={store.toggleFast}>
               {t('battle.fast')}
             </button>
+            <button type="button" onClick={() => store.setLogOpen(true)}>
+              📜 {t('battle.log')}
+            </button>
             {online ? (
               <button
                 type="button"
@@ -1520,6 +1524,7 @@ export default function BattleScreen({
         />
       )}
       {tutorial && <TutorialCoach mode={mode} phase={state.phase} />}
+      {store.logOpen && <BattleLog onClose={() => store.setLogOpen(false)} />}
     </div>
   )
 }
@@ -1527,7 +1532,8 @@ export default function BattleScreen({
 /** An ally on the board: its whole card, with its live attack and health, keywords and state. */
 function UnitCard({ unit, width, phase }: { unit: Unit; width: number; phase: number }) {
   const attack = unit.attack + unit.tempAttack + (unit.veil?.attack ?? 0)
-  const keywords = unit.keywords.filter((keyword) => KEYWORD_ICONS[keyword])
+  // A shield that already blocked a hit is gone, though the keyword stays on the card.
+  const keywords = unit.keywords.filter((keyword) => KEYWORD_ICONS[keyword] && (keyword !== 'shield' || unit.shield))
   const frozen = (unit.frozenUntilPhase ?? 0) >= phase
   const stunned = unit.stunnedUntilPhase >= phase && !frozen
   const fresh = unit.enteredPhase === phase && !unit.keywords.includes('charge')

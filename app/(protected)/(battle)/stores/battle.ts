@@ -1,6 +1,7 @@
 import { create } from 'zustand'
 import { FRAME_MS, PHASE_END_MS } from '@/app/(protected)/(battle)/data/timing'
 import { Selection } from '@/app/(protected)/(battle)/models/Selection'
+import { PhaseLog } from '@/app/(protected)/(battle)/utils/matchLog'
 import { createPracticeMatch } from '@/app/(protected)/(battle)/utils/practice'
 import { padTimeline, projectPlan } from '@/app/(protected)/(battle)/utils/projection'
 import type { BattleRecord } from '@/app/(protected)/(campaign)/utils/playCampaign'
@@ -10,6 +11,7 @@ import { planTimeline } from '@/app/(protected)/(engine)/ai/planTimeline'
 import { ACTIONS_PER_PHASE, PLANNING_SECONDS } from '@/app/(protected)/(engine)/data/rules'
 import { DeckList } from '@/app/(protected)/(engine)/models/DeckList'
 import { FailReason, MatchEvent } from '@/app/(protected)/(engine)/models/MatchEvent'
+import { PhaseRecord } from '@/app/(protected)/(engine)/models/MatchRecord'
 import { MatchState } from '@/app/(protected)/(engine)/models/MatchState'
 import { PlannedAction, Timeline } from '@/app/(protected)/(engine)/models/PlannedAction'
 import { opponentOf, PlayerId } from '@/app/(protected)/(engine)/models/PlayerId'
@@ -66,6 +68,13 @@ interface BattleStore {
   frame: { key: number; events: MatchEvent[] }
   /** The actions that failed in the phase being resolved, by side and step. */
   failures: Record<PlayerId, (FailReason | null)[]>
+  /** The written log: the events of each phase resolved on this screen. */
+  log: PhaseLog[]
+  /** To export the match: the state of phase 1 (null online: the hidden cards are never known) and both timelines of each phase resolved. */
+  opening: MatchState | null
+  phases: PhaseRecord[]
+  /** The log panel is open (from the board or from the end of the match). */
+  logOpen: boolean
   fast: boolean
   /** Changes on each new match or exit, so a resolution still playing knows it must stop. */
   run: number
@@ -95,6 +104,7 @@ interface BattleStore {
   /** Online: gives up the match. */
   surrender: () => Promise<void>
   toggleFast: () => void
+  setLogOpen: (open: boolean) => void
   leave: () => void
 }
 
@@ -215,6 +225,10 @@ export const useBattleStore = create<BattleStore>()((set, get) => {
     step: null,
     frame: { key: 0, events: [] },
     failures: noFailures(),
+    log: [],
+    opening: null,
+    phases: [],
+    logOpen: false,
     fast: false,
     run: 0,
     online: null,
@@ -251,6 +265,10 @@ export const useBattleStore = create<BattleStore>()((set, get) => {
         step: null,
         frame: { key: 0, events: [] },
         failures: noFailures(),
+        log: [],
+        opening: null,
+        phases: [],
+        logOpen: false,
         run: store.run + 1
       }))
     },
@@ -281,6 +299,10 @@ export const useBattleStore = create<BattleStore>()((set, get) => {
         step: null,
         frame: { key: 0, events: [] },
         failures: noFailures(),
+        log: [],
+        opening: null,
+        phases: [],
+        logOpen: false,
         run: store.run + 1
       }))
       get().applyView(view)
@@ -327,7 +349,9 @@ export const useBattleStore = create<BattleStore>()((set, get) => {
         state: start,
         view: start,
         rivalTimeline: resolution.timelines[rival],
-        version: incoming.version
+        version: incoming.version,
+        log: [...store.log, { phase: resolution.phase, before: start, events: resolution.events }],
+        phases: [...store.phases, { phase: resolution.phase, timelines: resolution.timelines }]
       })
 
       void playFrames(resolution.frames, run).then((done) => {
@@ -365,8 +389,11 @@ export const useBattleStore = create<BattleStore>()((set, get) => {
         return
       }
 
+      const opening = mulligan(state, me, cardUids)
+
       set((store) => ({
-        state: mulligan(state, me, cardUids),
+        state: opening,
+        opening,
         record: { ...store.record, mulligan: [...cardUids] }
       }))
       beginPlanning()
@@ -462,7 +489,15 @@ export const useBattleStore = create<BattleStore>()((set, get) => {
         return
       }
 
-      set({ state: result.state, view: null })
+      set((store) => ({
+        state: result.state,
+        view: null,
+        log: [...store.log, { phase: state.phase, before: state, events: result.events }],
+        phases: [
+          ...store.phases,
+          { phase: state.phase, timelines: { [ME]: mine, [RIVAL]: rivalTimeline } as Record<PlayerId, Timeline> }
+        ]
+      }))
 
       if (result.state.status === 'finished') {
         set({ mode: 'finished', step: null })
@@ -481,9 +516,19 @@ export const useBattleStore = create<BattleStore>()((set, get) => {
 
     toggleFast: () => set((store) => ({ fast: !store.fast })),
 
+    setLogOpen: (logOpen) => set({ logOpen }),
+
     leave: () => {
       clearTimeout(rivalTimer)
-      set((store) => ({ mode: 'idle', state: null, view: null, online: null, pendingView: null, run: store.run + 1 }))
+      set((store) => ({
+        mode: 'idle',
+        state: null,
+        view: null,
+        online: null,
+        pendingView: null,
+        logOpen: false,
+        run: store.run + 1
+      }))
     }
   }
 })
