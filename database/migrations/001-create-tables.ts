@@ -6,10 +6,10 @@ import { DB, Schema } from '@neogroup/neorm'
  * The DDL is engine-agnostic (neorm's `Schema` builder compiles it to
  * PostgreSQL in production and to SQLite in tests):
  *
- *   - cards → the id of each card of the catalog (see below)
+ *   - cards / card_backs → the id of each card and of each card back of the catalog (see below)
  *   - users / email_verification_tokens / password_reset_tokens → authentication
  *   - user_cards / decks / deck_cards → the collection and the saved decks
- *   - user_card_backs → the card backs bought in the shop (`default` is everyone's and is not stored)
+ *   - user_card_backs → the card backs bought in the shop (`default` is everyone's and is not bought)
  *   - matches → online (PvP) rooms and matches (the ones against the CPU are not stored)
  *   - campaign_progress → how far each player got in each hero's campaign
  *
@@ -18,13 +18,14 @@ import { DB, Schema } from '@neogroup/neorm'
  * the experience and the level it gives (the level opens the rarities of the
  * shop).
  *
- * The card catalog (every file of cards/) lives in the code; `cards` only
- * gives each card a numeric id, and the other tables reference cards by that
- * id (a foreign key), never by the card's key. The rows are not inserted here:
- * `syncCards` (app/(protected)/(cards)/services/cardIds.ts) adds the cards of
- * the catalog that are missing after every `yarn db:migrate` (and the app does
- * it too the first time it reads the ids). An id, once given, never changes
- * and is never reused: a card that leaves the catalog keeps its row.
+ * The card catalog (every file of cards/) and the card backs
+ * (data/cardBacks.ts) live in the code; `cards` and `card_backs` only give
+ * each one a numeric id, and the other tables reference them by that id (a
+ * foreign key), never by their key. The rows are not inserted here:
+ * `syncCards` (app/(protected)/(cards)/services/cardIds.ts) adds the ones of
+ * the catalogs that are missing after every `yarn db:migrate` (and the app
+ * does it too the first time it reads the ids). An id, once given, never
+ * changes and is never reused: a card that leaves the catalog keeps its row.
  */
 export default {
   name: '001-create-tables',
@@ -35,6 +36,12 @@ export default {
       await Schema.createIfNotExists('cards', (table) => {
         table.increments('id')
         table.string('key', 80).unique()
+      })
+
+      // `key` is the back's id in the code (data/cardBacks.ts, e.g. 'default', 'neon').
+      await Schema.createIfNotExists('card_backs', (table) => {
+        table.increments('id')
+        table.string('key', 40).unique()
       })
 
       await Schema.createIfNotExists('users', (table) => {
@@ -112,13 +119,14 @@ export default {
         table.string('name', 60)
         table.integer('heroId')
         // The back its cards show face down (app/(protected)/(cards)/data/cardBacks.ts).
-        table.string('cardBack', 40).default('default')
+        table.integer('cardBackId')
         table.timestamp('createdAt').useCurrent()
         table.timestamp('updatedAt').useCurrent()
 
         table.index('userId')
         table.foreign('userId').references('id').on('users').cascadeOnDelete()
         table.foreign('heroId').references('id').on('cards')
+        table.foreign('cardBackId').references('id').on('card_backs')
       })
 
       await Schema.createIfNotExists('deck_cards', (table) => {
@@ -136,11 +144,12 @@ export default {
       await Schema.createIfNotExists('user_card_backs', (table) => {
         table.increments('id')
         table.integer('userId')
-        table.string('backId', 40)
+        table.integer('backId')
         table.timestamp('createdAt').useCurrent()
 
         table.unique(['userId', 'backId'])
         table.foreign('userId').references('id').on('users').cascadeOnDelete()
+        table.foreign('backId').references('id').on('card_backs')
       })
 
       // The players and a copy of their decks, the engine state (JSON), the

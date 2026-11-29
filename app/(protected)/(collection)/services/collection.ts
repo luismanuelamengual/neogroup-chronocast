@@ -1,7 +1,8 @@
 import '@/app/(protected)/(cards)/utils/catalog'
 import { DB } from '@neogroup/neorm'
+import { DEFAULT_CARD_BACK } from '@/app/(protected)/(cards)/data/cardBacks'
 import { STARTER_HERO_IDS, starterDeck } from '@/app/(protected)/(cards)/data/starters'
-import { getCardIds } from '@/app/(protected)/(cards)/services/cardIds'
+import { getCardBackIds, getCardIds } from '@/app/(protected)/(cards)/services/cardIds'
 import { Collection } from '@/app/(protected)/(collection)/models/Collection'
 import { countCards } from '@/app/(protected)/(collection)/utils/deckProblems'
 import { getCard, hasCard } from '@/app/(protected)/(engine)/utils/registry'
@@ -74,12 +75,17 @@ export async function chooseStarter(userId: number, heroId: string): Promise<{ d
   }
 
   const deck = starterDeck(heroId)
-  const ids = await getCardIds()
+  const [ids, backIds] = await Promise.all([getCardIds(), getCardBackIds()])
   let deckId = 0
 
   await DB.transaction(async () => {
     await addCards(userId, { [heroId]: 1, ...countCards(deck.cards) })
-    await DB.table('decks').insert({ userId, name: getCard(heroId).name, heroId: ids.id(heroId) })
+    await DB.table('decks').insert({
+      userId,
+      name: getCard(heroId).name,
+      heroId: ids.id(heroId),
+      cardBackId: backIds.id(DEFAULT_CARD_BACK)
+    })
 
     deckId = await lastDeckId(userId)
     await DB.table('deck_cards').insert(

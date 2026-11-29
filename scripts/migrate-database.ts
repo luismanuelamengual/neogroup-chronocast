@@ -8,8 +8,9 @@
  * `migrations` table.
  *
  * The database itself is created first when it does not exist (PostgreSQL).
- * Afterwards every card of the catalog that has no row in `cards` gets its id
- * (syncCards), so a new card file reaches the database with the next deploy.
+ * Afterwards every card (and card back) of the catalog that has no row in
+ * `cards` (`card_backs`) gets its id (syncCards), so a new card file reaches
+ * the database with the next deploy.
  *
  * Usage: yarn db:migrate
  */
@@ -92,7 +93,7 @@ async function run(): Promise<void> {
 
   const added = await syncCards()
 
-  console.log(added > 0 ? `Cards: ${added} new card(s) got an id.` : 'Cards: every card already has its id.')
+  console.log(`Ids given: ${added.cards} new card(s), ${added.cardBacks} new card back(s).`)
 }
 
 run()

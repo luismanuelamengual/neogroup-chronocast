@@ -13,6 +13,7 @@ const TABLES = [
   'password_reset_tokens',
   'email_verification_tokens',
   'users',
+  'card_backs',
   'cards'
 ]
 

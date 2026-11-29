@@ -1,7 +1,7 @@
 import '@/app/(protected)/(cards)/utils/catalog'
 import { DB } from '@neogroup/neorm'
 import { DEFAULT_CARD_BACK, findCardBack } from '@/app/(protected)/(cards)/data/cardBacks'
-import { CardIds, getCardIds } from '@/app/(protected)/(cards)/services/cardIds'
+import { CardIds, getCardBackIds, getCardIds } from '@/app/(protected)/(cards)/services/cardIds'
 import { Collection } from '@/app/(protected)/(collection)/models/Collection'
 import { ActiveDeck, DeckDto, DeckInput, DeckSummary } from '@/app/(protected)/(collection)/models/DeckDto'
 import { getCollection, lastDeckId } from '@/app/(protected)/(collection)/services/collection'
@@ -36,7 +36,7 @@ async function loadDecks(userId: number, deckId?: number): Promise<DeckDto[]> {
     return []
   }
 
-  const ids = await getCardIds()
+  const [ids, backIds] = await Promise.all([getCardIds(), getCardBackIds()])
   const cardRows = await DB.table('deck_cards')
     .whereIn(
       'deckId',
@@ -59,7 +59,7 @@ async function loadDecks(userId: number, deckId?: number): Promise<DeckDto[]> {
       }
     }
 
-    const back = String(column(row, 'cardBack') ?? '')
+    const back = backIds.key(column(row, 'cardBackId')) ?? ''
 
     await dropUnusableCards(ids, id, heroId, cards)
     decks.push({
@@ -254,7 +254,8 @@ export async function saveDeck(userId: number, input: DeckInput): Promise<DeckDt
     throw new ApiException(ownership[0].code === 'heroNotOwned' ? 'errors.heroNotOwned' : 'errors.cardsNotOwned')
   }
 
-  const ids = await getCardIds()
+  const [ids, backIds] = await Promise.all([getCardIds(), getCardBackIds()])
+  const cardBackId = backIds.id(cardBack)
   let deckId = input.id
 
   await DB.transaction(async () => {
@@ -262,10 +263,10 @@ export async function saveDeck(userId: number, input: DeckInput): Promise<DeckDt
       await getDeck(userId, deckId)
       await DB.table('decks')
         .where('id', deckId)
-        .update({ name, heroId: ids.id(input.heroId), cardBack, updatedAt: new Date() })
+        .update({ name, heroId: ids.id(input.heroId), cardBackId, updatedAt: new Date() })
       await DB.table('deck_cards').where('deckId', deckId).delete()
     } else {
-      await DB.table('decks').insert({ userId, name, heroId: ids.id(input.heroId), cardBack })
+      await DB.table('decks').insert({ userId, name, heroId: ids.id(input.heroId), cardBackId })
 
       deckId = await lastDeckId(userId)
     }
