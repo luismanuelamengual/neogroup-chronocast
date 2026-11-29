@@ -16,15 +16,35 @@ async function closeExpiredRooms(now: number): Promise<void> {
   await DB.table('matches').where('status', 'waiting').where('expiresAt', '<', now).update({ status: 'closed' })
 }
 
-/** The match a player is in right now (waiting for a rival or playing), if any. */
+/**
+ * The match a player is in right now, if any: a match being played comes
+ * first, before a room still waiting for a rival (two searches at once may
+ * leave a second waiting room behind the one a rival took).
+ */
 export async function activeMatchId(userId: number, now: number = Date.now()): Promise<number | null> {
   await closeExpiredRooms(now)
 
-  const rows = await DB.table('matches').whereIn('status', ['waiting', 'playing']).whereIn('playerA', [userId]).get()
+  const rows = await DB.table('matches').whereIn('status', ['waiting', 'playing']).where('playerA', userId).get()
   const joined = await DB.table('matches').where('status', 'playing').where('playerB', userId).get()
-  const ids = [...rows, ...joined].map((row) => Number(row.id))
+  const all = [...rows, ...joined]
+  const playing = all.filter((row) => String(row.status) === 'playing').map((row) => Number(row.id))
+  const ids = playing.length > 0 ? playing : all.map((row) => Number(row.id))
 
   return ids.length > 0 ? Math.max(...ids) : null
+}
+
+/**
+ * Closes the waiting rooms of a player but `keep` (or all of them): requests
+ * that ran at once may have opened more than one.
+ */
+export async function closeOtherRooms(userId: number, keep: number | null = null): Promise<void> {
+  const rows = (await DB.table('matches').where('status', 'waiting').where('playerA', userId).get()).map(parseMatch)
+
+  for (const room of rows) {
+    if (room.id !== keep) {
+      await saveMatch(room, { status: 'closed' })
+    }
+  }
 }
 
 async function ensureFree(userId: number, now: number): Promise<void> {
@@ -140,6 +160,9 @@ export async function joinRoom(
   if (!saved) {
     throw new ApiException('errors.roomTaken')
   }
+
+  // The host now plays here: any other room it left waiting closes, so nobody else sits there.
+  await closeOtherRooms(room.playerA)
 
   return { id: room.id }
 }

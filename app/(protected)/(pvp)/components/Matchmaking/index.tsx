@@ -18,6 +18,14 @@ import GameButton from '@/app/components/GameButton'
 import { useNotifications } from '@/app/hooks/useNotifications'
 import { useI18n } from '@/app/i18n/I18nProvider'
 
+/**
+ * The cancel of a search that left the screen waits a moment: React mounts a
+ * screen twice in development (and a fast remount is the same visit), so a
+ * search that comes right back keeps its room instead of racing its own cancel.
+ */
+let pendingCancel: ReturnType<typeof setTimeout> | undefined
+const CANCEL_DELAY_MS = 300
+
 interface MatchmakingProps {
   /** The deck it plays with (null: the player has no decks). */
   deck: ActiveDeck | null
@@ -42,6 +50,8 @@ export default function Matchmaking({ deck, rating }: MatchmakingProps) {
   const [range, setRange] = useState<number>(PRESTIGE_WINDOW.start)
   const [leaving, setLeaving] = useState(false)
   const done = useRef(false)
+  // Shared by the remounts of the screen: only one search request is out at a time.
+  const busy = useRef(false)
   const league = leagueOf(rating)
   const left = Math.max(0, Math.ceil((deadline - now) / 1000))
 
@@ -50,9 +60,9 @@ export default function Matchmaking({ deck, rating }: MatchmakingProps) {
       return
     }
 
+    clearTimeout(pendingCancel)
     done.current = false
 
-    let busy = false
     let first = true
 
     const finish = (status: SearchStatus, timedOut: boolean) => {
@@ -80,11 +90,11 @@ export default function Matchmaking({ deck, rating }: MatchmakingProps) {
       )
 
     const poll = async () => {
-      if (busy || done.current) {
+      if (busy.current || done.current) {
         return
       }
 
-      busy = true
+      busy.current = true
 
       try {
         const status = await pvp.searchMatch(first)
@@ -109,7 +119,7 @@ export default function Matchmaking({ deck, rating }: MatchmakingProps) {
         }
       } finally {
         first = false
-        busy = false
+        busy.current = false
       }
     }
 
@@ -136,7 +146,7 @@ export default function Matchmaking({ deck, rating }: MatchmakingProps) {
 
       if (!done.current) {
         done.current = true
-        void pvp.cancelSearch().catch(() => undefined)
+        pendingCancel = setTimeout(() => void pvp.cancelSearch().catch(() => undefined), CANCEL_DELAY_MS)
       }
     }
     // One search per visit.

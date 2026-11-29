@@ -48,6 +48,21 @@ export function revealedCards(
   return revealed
 }
 
+/**
+ * Who counts as away in PvP: only a player whose clock ran out without sending
+ * a timeline. Pressing "Ready" with nothing programmed (just waiting) is a
+ * move like any other, not an abandon (docs/PLAN.md, section 2.7).
+ */
+function markAbsent(before: MatchState, after: MatchState, absent: Record<PlayerId, boolean>): MatchState {
+  const players = { ...after.players }
+
+  for (const player of ['a', 'b'] as PlayerId[]) {
+    players[player] = { ...players[player], idlePhases: absent[player] ? before.players[player].idlePhases + 1 : 0 }
+  }
+
+  return { ...after, players }
+}
+
 /** Status of a match whose engine state just finished: without a winner because both left, it was abandoned. */
 export function finishedStatus(state: MatchState): MatchStatus {
   return state.result?.winner == null && state.result?.reason === 'abandon' ? 'abandoned' : 'finished'
@@ -92,7 +107,7 @@ export function advance(match: MatchProgress, now: number): MatchProgress | null
 
   const timelines = { a: match.planA ?? emptyTimeline(), b: match.planB ?? emptyTimeline() }
   const resolved = resolvePhase(state, timelines, { frames: true })
-  const next = checkAbandon(resolved.state)
+  const next = checkAbandon(markAbsent(state, resolved.state, { a: match.planA == null, b: match.planB == null }))
   const over = next.status === 'finished'
 
   return {

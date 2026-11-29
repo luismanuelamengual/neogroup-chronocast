@@ -148,6 +148,42 @@ describe('rooms', () => {
 
     expect(await cancelSearch(ana.id, T0 + 1500)).toEqual(found)
   })
+
+  it('two searches of the same player at once still pair both players in the same match', async () => {
+    // Two requests of Ana at the same moment (React mounts the screen twice in development).
+    await Promise.all([searchMatch(ana.id, ana.deckId, T0), searchMatch(ana.id, ana.deckId, T0)])
+
+    const found = await searchMatch(bob.id, bob.deckId, T0 + 1000)
+
+    expect(found).toMatchObject({ status: 'found' })
+    expect(await searchMatch(ana.id, ana.deckId, T0 + 2000)).toEqual(found)
+    expect(await activeMatchId(ana.id, T0 + 2000)).toBe((found as { id: number }).id)
+    expect(await DB.table('matches').where('status', 'waiting').get()).toHaveLength(0)
+  })
+
+  it('a room left behind by a double search never hides the match being played', async () => {
+    const room = {
+      mode: 'pvp',
+      visibility: 'public',
+      status: 'waiting',
+      playerA: ana.id,
+      heroA: 'x',
+      deckA: '{}',
+      version: 0,
+      expiresAt: T0 + SEARCH_TIMEOUT_MS
+    }
+
+    // A double search left two rooms of Ana: Bob takes the first one.
+    await DB.table('matches').insert(room)
+    await DB.table('matches').insert(room)
+
+    const ids = (await DB.table('matches').where('playerA', ana.id).get()).map((row) => Number(row.id))
+    const first = Math.min(...ids)
+
+    await DB.table('matches').where('id', first).update({ status: 'playing', playerB: bob.id })
+
+    expect(await activeMatchId(ana.id, T0 + 1000)).toBe(first)
+  })
 })
 
 describe('a match', () => {
@@ -269,6 +305,25 @@ describe('a match', () => {
     expect(view.state!.result).toEqual({ winner: 'a', reason: 'abandon' })
     expect(view.reward).toMatchObject({ gold: 160, firstWin: true, xp: 100, level: { level: 2, gold: 1000 } })
     expect((await getMatchState(bob.id, matchId, null, now))!.reward).toMatchObject({ gold: 0 })
+  })
+
+  it('pressing "Ready" with nothing programmed is not an abandon', async () => {
+    await start()
+
+    let now = T0
+
+    for (let phase = 1; phase <= 4; phase++) {
+      await submitPlan(ana.id, matchId, phase, [{ kind: 'wait' }], now)
+      await submitPlan(bob.id, matchId, phase, [{ kind: 'wait' }], now)
+      now = (await findMatch(matchId))!.phaseDeadline! - 1
+    }
+
+    const view = (await getMatchState(ana.id, matchId, null, now))!
+
+    expect(view.status).toBe('playing')
+    expect(view.state!.phase).toBe(5)
+    expect(view.state!.players.a.idlePhases).toBe(0)
+    expect(view.state!.players.b.idlePhases).toBe(0)
   })
 
   it('a surrender ends the match and pays the public rewards once', async () => {

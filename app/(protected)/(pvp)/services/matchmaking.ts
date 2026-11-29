@@ -2,7 +2,7 @@ import { DB } from '@neogroup/neorm'
 import { PRESTIGE_WINDOW, SEARCH_TIMEOUT_MS } from '@/app/(protected)/(pvp)/data/pvp'
 import { SearchStatus } from '@/app/(protected)/(pvp)/models/MatchView'
 import { findMatch, MatchRow, parseMatch, saveMatch } from '@/app/(protected)/(pvp)/services/matchRows'
-import { activeMatchId, createRoom, joinRoom } from '@/app/(protected)/(pvp)/services/rooms'
+import { activeMatchId, closeOtherRooms, createRoom, joinRoom } from '@/app/(protected)/(pvp)/services/rooms'
 import { ApiException } from '@/app/models/ApiException'
 
 /** How far apart in Prestige two players may be after searching this long (it widens with the time). */
@@ -21,11 +21,11 @@ async function ratingsOf(ids: number[]): Promise<Map<number, number>> {
   return new Map(users.map((user) => [Number(user.id), Number(user.rating ?? 1200)]))
 }
 
-/** The waiting room of a player (its search ticket), if it has one. */
+/** The waiting room of a player (its search ticket), if it has one: the oldest, when there are several. */
 async function searchOf(userId: number): Promise<MatchRow | null> {
-  const row = await DB.table('matches').where('status', 'waiting').where('playerA', userId).first()
+  const rows = (await DB.table('matches').where('status', 'waiting').where('playerA', userId).get()).map(parseMatch)
 
-  return row ? parseMatch(row) : null
+  return rows.length > 0 ? rows.reduce((oldest, room) => (room.id < oldest.id ? room : oldest)) : null
 }
 
 /**
@@ -46,8 +46,30 @@ export async function searchMatch(userId: number, deckId: number, now: number = 
   }
 
   if (!mine) {
-    await createRoom(userId, 'public', deckId, now, SEARCH_TIMEOUT_MS)
-    mine = (await searchOf(userId))!
+    try {
+      await createRoom(userId, 'public', deckId, now, SEARCH_TIMEOUT_MS)
+    } catch (error) {
+      // Another search of this player (a second tab, a repeated request) got there first.
+      if (!(error instanceof ApiException) || error.messageKey !== 'errors.alreadyInMatch') {
+        throw error
+      }
+
+      return statusOf(userId, now)
+    }
+  }
+
+  // Two searches at once may have opened two rooms: the player keeps only the oldest one.
+  const ticket = await searchOf(userId)
+
+  if (!ticket) {
+    return statusOf(userId, now)
+  }
+
+  await closeOtherRooms(userId, ticket.id)
+  mine = (await findMatch(ticket.id))!
+
+  if (mine.status !== 'waiting') {
+    return statusOf(userId, now)
   }
 
   const ticketId = mine.id
@@ -71,12 +93,22 @@ export async function searchMatch(userId: number, deckId: number, now: number = 
     try {
       return { status: 'found', ...(await joinRoom(userId, { matchId: room.id }, deckId, now)) }
     } catch (error) {
-      if (!(error instanceof ApiException) || error.messageKey !== 'errors.roomTaken') {
+      const key = error instanceof ApiException ? error.messageKey : null
+
+      if (key !== 'errors.roomTaken' && key !== 'errors.alreadyInMatch') {
         throw error
       }
 
+      // A rival sat at this player's other room meanwhile: that match is the one.
+      if (key === 'errors.alreadyInMatch') {
+        return statusOf(userId, now)
+      }
+
       // Somebody else took that seat: back to waiting, with the same deadline.
-      await saveMatch({ ...mine, version: mine.version + 1 }, { status: 'waiting' })
+      if (!(await saveMatch({ ...mine, version: mine.version + 1 }, { status: 'waiting' }))) {
+        return statusOf(userId, now)
+      }
+
       mine = (await findMatch(mine.id))!
     }
   }
@@ -109,17 +141,8 @@ async function statusOf(userId: number, now: number): Promise<SearchStatus> {
  * If a rival took its seat just before, the match is already on: it says so.
  */
 export async function cancelSearch(userId: number, now: number = Date.now()): Promise<SearchStatus> {
-  for (let attempt = 0; attempt < 3; attempt++) {
-    const mine = await searchOf(userId)
-
-    if (!mine) {
-      break
-    }
-
-    if (await saveMatch(mine, { status: 'closed' })) {
-      return { status: 'timeout' }
-    }
-  }
+  // Every waiting room of the player closes (there may be more than one after searches at once).
+  await closeOtherRooms(userId)
 
   const status = await statusOf(userId, now)
 
