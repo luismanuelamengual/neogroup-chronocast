@@ -64,6 +64,23 @@
     background-position: 50% 22%;
     background-size: cover;
     transition: transform 0.4s ease;
+
+    &.fade-in {
+      animation: menu-section-art-in 0.35s ease-out both;
+    }
+  }
+
+  // While the art loads: the frame's gradient, darkened, with a light sweeping across.
+  &.is-loading::before {
+    position: absolute;
+    inset: 5px;
+    border-radius: 13px;
+    background:
+      linear-gradient(105deg, transparent 30%, rgba(255, 255, 255, 0.22) 50%, transparent 70%) -150% 0 / 200% 100%
+        no-repeat,
+      rgba(24, 14, 52, 0.35);
+    animation: menu-section-shimmer 1.2s ease-in-out infinite;
+    content: '';
   }
 
   .fallback {
@@ -171,6 +188,33 @@
 
     .text {
       font-size: 0.72rem;
+    }
+  }
+}
+
+@keyframes menu-section-art-in {
+  from {
+    opacity: 0;
+  }
+
+  to {
+    opacity: 1;
+  }
+}
+
+@keyframes menu-section-shimmer {
+  to {
+    background-position:
+      250% 0,
+      0 0;
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .menu-section.menu-section {
+    .art.fade-in,
+    &.is-loading::before {
+      animation: none;
     }
   }
 }
