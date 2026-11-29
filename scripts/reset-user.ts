@@ -53,7 +53,10 @@ async function run(): Promise<void> {
       packsWithoutLegendary: 0,
       lastWinAt: null,
       pvpMatches: 0,
-      activeDeckId: null
+      activeDeckId: null,
+      quickTicketId: null,
+      quickPrizesDay: null,
+      quickPrizes: 0
     })
   })
 

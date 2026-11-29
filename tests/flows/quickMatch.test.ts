@@ -67,7 +67,7 @@ describe('quick matches against the CPU', () => {
     expect(await activeMatchId(userId, T0)).toBeNull()
 
     const { record, state } = play(dealt)
-    const reward = await finishQuickMatch(userId, dealt.matchId, record, T0)
+    const reward = await finishQuickMatch(userId, dealt.ticket, record, T0)
 
     expect(reward).toMatchObject({
       ratingDelta: 0,
@@ -80,19 +80,19 @@ describe('quick matches against the CPU', () => {
     expect(await gold(userId)).toBe(before + reward.gold)
 
     // The same claim again pays nothing.
-    await expect(finishQuickMatch(userId, dealt.matchId, record, T0)).rejects.toMatchObject({
+    await expect(finishQuickMatch(userId, dealt.ticket, record, T0)).rejects.toMatchObject({
       messageKey: 'errors.invalidTicket'
     })
     expect(await gold(userId)).toBe(before + reward.gold)
   })
 
-  it('a rematch faces the same rival with a new seed, and closes the earlier unclaimed match', async () => {
+  it('a rematch faces the same rival with a new seed, and voids the earlier unclaimed match', async () => {
     const first = await startQuickMatch(userId, deckId, null, T0)
-    const rematch = await startQuickMatch(userId, deckId, first.matchId, T0)
+    const rematch = await startQuickMatch(userId, deckId, first.ticket, T0)
 
     expect(rematch.rival).toEqual(first.rival)
-    expect(rematch.matchId).not.toBe(first.matchId)
-    await expect(finishQuickMatch(userId, first.matchId, play(first).record, T0)).rejects.toMatchObject({
+    expect(rematch.ticket).not.toBe(first.ticket)
+    await expect(finishQuickMatch(userId, first.ticket, play(first).record, T0)).rejects.toMatchObject({
       messageKey: 'errors.invalidTicket'
     })
   })
@@ -102,19 +102,19 @@ describe('quick matches against the CPU', () => {
     const { record } = play(dealt)
     const short = { mulligan: [], timelines: record.timelines.slice(0, 1) }
 
-    await expect(finishQuickMatch(userId, dealt.matchId, short, T0)).rejects.toMatchObject({
+    await expect(finishQuickMatch(userId, dealt.ticket, short, T0)).rejects.toMatchObject({
       messageKey: 'errors.battleNotVerified'
     })
-    await expect(finishQuickMatch(userId, dealt.matchId, { timelines: 'nope' }, T0)).rejects.toMatchObject({
+    await expect(finishQuickMatch(userId, dealt.ticket, { timelines: 'nope' }, T0)).rejects.toMatchObject({
       messageKey: 'errors.invalidRecord'
     })
-    await expect(finishQuickMatch(userId + 1, dealt.matchId, record, T0)).rejects.toMatchObject({
+    await expect(finishQuickMatch(userId + 1, dealt.ticket, record, T0)).rejects.toMatchObject({
       messageKey: 'errors.invalidTicket'
     })
-    await expect(finishQuickMatch(userId, 9999, record, T0)).rejects.toMatchObject({
+    await expect(finishQuickMatch(userId, 'not-a-ticket', record, T0)).rejects.toMatchObject({
       messageKey: 'errors.invalidTicket'
     })
-    await expect(finishQuickMatch(userId, dealt.matchId, record, T0 + QUICK_MATCH_TTL_MS + 1)).rejects.toMatchObject({
+    await expect(finishQuickMatch(userId, dealt.ticket, record, T0 + QUICK_MATCH_TTL_MS + 1)).rejects.toMatchObject({
       messageKey: 'errors.ticketExpired'
     })
   })
@@ -126,7 +126,7 @@ describe('quick matches against the CPU', () => {
     for (let i = 0; i < QUICK_MATCH_GOLD.prizesPerDay + 1; i++) {
       const dealt = await startQuickMatch(userId, deckId, null, T0)
       const played = play(dealt)
-      const reward = await finishQuickMatch(userId, dealt.matchId, played.record, T0 + i)
+      const reward = await finishQuickMatch(userId, dealt.ticket, played.record, T0 + i)
 
       expect(reward.capped).toBe(i >= QUICK_MATCH_GOLD.prizesPerDay)
       expect(reward.xp).toBe(reward.capped ? 0 : quickMatchXp(played.state.result!))
@@ -139,6 +139,20 @@ describe('quick matches against the CPU', () => {
     // A new day pays again.
     const dealt = await startQuickMatch(userId, deckId, null, T0 + 86_400_000)
 
-    expect((await finishQuickMatch(userId, dealt.matchId, play(dealt).record, T0 + 86_400_000)).capped).toBe(false)
+    expect((await finishQuickMatch(userId, dealt.ticket, play(dealt).record, T0 + 86_400_000)).capped).toBe(false)
+  })
+  it('stores nothing in matches, and refuses a ticket changed by the player', async () => {
+    const dealt = await startQuickMatch(userId, deckId, null, T0)
+    const { record } = play(dealt)
+    const [payload, signature] = dealt.ticket.split('.')
+    const data = JSON.parse(Buffer.from(payload, 'base64url').toString('utf-8')) as { seed: number }
+    const forged = `${Buffer.from(JSON.stringify({ ...data, seed: data.seed + 1 })).toString('base64url')}.${signature}`
+
+    expect(await DB.table('matches').get()).toHaveLength(0)
+    await expect(finishQuickMatch(userId, forged, record, T0)).rejects.toMatchObject({
+      messageKey: 'errors.invalidTicket'
+    })
+    expect((await finishQuickMatch(userId, dealt.ticket, record, T0)).gold).toBeGreaterThan(0)
+    expect(await DB.table('matches').get()).toHaveLength(0)
   })
 })

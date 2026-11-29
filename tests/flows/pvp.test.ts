@@ -7,7 +7,7 @@ import { DEADLINE_GRACE_MS, MULLIGAN_SECONDS, ROOM_TTL_MS, SEARCH_TIMEOUT_MS } f
 import { MatchView } from '@/app/(protected)/(pvp)/models/MatchView'
 import { forfeitMatch, getMatchState, submitMulligan, submitPlan, tick } from '@/app/(protected)/(pvp)/services/matches'
 import { cancelSearch, prestigeWindow, searchMatch } from '@/app/(protected)/(pvp)/services/matchmaking'
-import { findMatch } from '@/app/(protected)/(pvp)/services/matchRows'
+import { findMatch, MATCH_RETENTION_MS, purgeOldMatches } from '@/app/(protected)/(pvp)/services/matchRows'
 import { activeMatchId, createRoom, joinRoom } from '@/app/(protected)/(pvp)/services/rooms'
 import { HIDDEN_CARD } from '@/app/(protected)/(pvp)/utils/redact'
 import { createUser, resetDatabase } from '@/tests/setup/database'
@@ -161,9 +161,29 @@ describe('rooms', () => {
     expect(await DB.table('matches').where('status', 'waiting').get()).toHaveLength(0)
   })
 
+  it('deletes the matches that ended and the rooms that closed more than a day ago', async () => {
+    const base = { visibility: 'public', playerA: ana.id, heroA: 'x', deckA: '{}', version: 0 }
+    const ended = T0 - MATCH_RETENTION_MS
+
+    await DB.table('matches').insert({ ...base, status: 'finished', finishedAt: ended - 1, expiresAt: ended - 1 })
+    await DB.table('matches').insert({ ...base, status: 'abandoned', finishedAt: ended - 1, expiresAt: ended - 1 })
+    await DB.table('matches').insert({ ...base, status: 'closed', expiresAt: ended - 1 })
+    await DB.table('matches').insert({ ...base, status: 'finished', finishedAt: ended + 1, expiresAt: ended - 1 })
+    await DB.table('matches').insert({ ...base, status: 'closed', expiresAt: ended + 1 })
+    await DB.table('matches').insert({ ...base, status: 'playing', expiresAt: ended - 1 })
+    await DB.table('matches').insert({ ...base, status: 'waiting', expiresAt: ended - 1 })
+
+    expect(await purgeOldMatches(T0)).toBe(3)
+    expect((await DB.table('matches').get()).map((row) => String(row.status)).sort()).toEqual([
+      'closed',
+      'finished',
+      'playing',
+      'waiting'
+    ])
+  })
+
   it('a room left behind by a double search never hides the match being played', async () => {
     const room = {
-      mode: 'pvp',
       visibility: 'public',
       status: 'waiting',
       playerA: ana.id,

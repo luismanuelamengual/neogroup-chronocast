@@ -8,12 +8,12 @@ import { useRequests } from '@/app/hooks/useRequests'
 export function useQuickMatch() {
   const executeRequest = useRequests()
   const startMatch = useCallback(
-    (rematchOf: number | null = null) => executeRequest<QuickMatchTicket>('/startQuickMatch', { rematchOf }),
+    (rematchOf: string | null = null) => executeRequest<QuickMatchTicket>('/startQuickMatch', { rematchOf }),
     [executeRequest]
   )
   const finishMatch = useCallback(
-    (matchId: number, record: BattleRecord) =>
-      executeRequest<QuickMatchReward>('/finishQuickMatch', { matchId, record }, false),
+    (ticket: string, record: BattleRecord) =>
+      executeRequest<QuickMatchReward>('/finishQuickMatch', { ticket, record }, false),
     [executeRequest]
   )
 

@@ -152,16 +152,16 @@ Starters (`(cards)/data/starters.ts`): Legate Varro (Bronze, guerrero), Ilyra St
 
 ## Base de datos
 
-| Tabla                       | Contenido                                                                                                         |
-| --------------------------- | ----------------------------------------------------------------------------------------------------------------- |
-| `users`                     | Cuenta del jugador, más `rating` (Prestigio, arranca en 1200), `gold`, `pvpMatches`, `lastWinAt` y `activeDeckId` |
-| `email_verification_tokens` | Tokens de verificación de email                                                                                   |
-| `password_reset_tokens`     | Tokens de recupero de contraseña                                                                                  |
-| `user_cards`                | Copias de cada carta que tiene cada jugador (héroes incluidos)                                                    |
-| `decks` / `deck_cards`      | Mazos guardados: héroe, nombre y copias de cada carta                                                             |
-| `shop_unlocks`              | Rarezas desbloqueadas para comprar cartas sueltas                                                                 |
-| `matches`                   | Partidas PvP: sala, jugadores, mazos, estado del motor, planes, plazos, resultado y premios                       |
-| `campaign_progress`         | Combates ganados en la campaña de cada héroe (`stage`, de 0 a 10) y cuándo se completó                            |
+| Tabla                       | Contenido                                                                                                                                                                                                                                                                                       |
+| --------------------------- | ----------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- |
+| `users`                     | Cuenta del jugador, más `rating` (Prestigio, arranca en 1200), `gold`, `pvpMatches`, `lastWinAt` y `activeDeckId`                                                                                                                                                                               |
+| `email_verification_tokens` | Tokens de verificación de email                                                                                                                                                                                                                                                                 |
+| `password_reset_tokens`     | Tokens de recupero de contraseña                                                                                                                                                                                                                                                                |
+| `user_cards`                | Copias de cada carta que tiene cada jugador (héroes incluidos)                                                                                                                                                                                                                                  |
+| `decks` / `deck_cards`      | Mazos guardados: héroe, nombre y copias de cada carta                                                                                                                                                                                                                                           |
+| `shop_unlocks`              | Rarezas desbloqueadas para comprar cartas sueltas                                                                                                                                                                                                                                               |
+| `matches`                   | Partidas PvP en línea: sala, jugadores, mazos, estado del motor, planes, plazos, resultado y premios. Las terminadas o cerradas hace más de 24 h se borran una vez por día (Vercel Cron, `vercel.json` → `/api/cron/purgeMatches`, con `CRON_SECRET`); las partidas contra la CPU no se guardan |
+| `campaign_progress`         | Combates ganados en la campaña de cada héroe (`stage`, de 0 a 10) y cuándo se completó                                                                                                                                                                                                          |
 
 El catálogo de cartas no se guarda en la base: vive en el código y las tablas lo referencian por id.
 

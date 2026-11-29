@@ -50,7 +50,7 @@ export default function QuickMatch({ deck: active }: QuickMatchProps) {
 
   /** Asks the server for a match (the same rival again with `rematchOf`) and starts it. */
   const deal = useCallback(
-    async (rematchOf: number | null = null) => {
+    async (rematchOf: string | null = null) => {
       setDealing(true)
       setFailed(false)
 
@@ -87,11 +87,11 @@ export default function QuickMatch({ deck: active }: QuickMatchProps) {
         onChangeHeroes={() => router.push('/play')}
         renderEnd={(state) => (
           <QuickMatchEnd
-            key={ticket.matchId}
+            key={ticket.ticket}
             state={state}
             ticket={ticket}
             busy={dealing}
-            onRematch={() => void deal(ticket.matchId)}
+            onRematch={() => void deal(ticket.ticket)}
             onNewRival={() => void deal()}
           />
         )}
@@ -165,7 +165,7 @@ function QuickMatchEnd({ state, ticket, busy, onRematch, onNewRival }: QuickMatc
 
     sent.current = true
     api
-      .finishMatch(ticket.matchId, record)
+      .finishMatch(ticket.ticket, record)
       .then((result) => {
         setReward(result)
         setStatus('idle')

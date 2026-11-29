@@ -7,6 +7,7 @@ import { createPracticeMatch } from '@/app/(protected)/(battle)/utils/practice'
 import { randomRival } from '@/app/(protected)/(battle)/utils/randomDeck'
 import { replayBattle } from '@/app/(protected)/(battle)/utils/replayBattle'
 import { readRecord } from '@/app/(protected)/(campaign)/utils/readRecord'
+import { readSignedData, signData } from '@/app/(protected)/(campaign)/utils/ticket'
 import { getCollection } from '@/app/(protected)/(collection)/services/collection'
 import { getDeck, toDeckList } from '@/app/(protected)/(collection)/services/decks'
 import { deckProblems } from '@/app/(protected)/(collection)/utils/deckProblems'
@@ -22,12 +23,24 @@ import { ApiException } from '@/app/models/ApiException'
 import { column } from '@/app/utils/rows'
 
 /**
- * Quick matches are rows of `matches` with mode 'quick' and visibility 'cpu':
- * status 'quick' while dealt and unclaimed, 'finished' once paid and 'closed'
- * when a newer one replaced it. Neither status counts as being in a PvP match.
+ * Quick matches are not stored (`matches` is only for online ones): the
+ * server hands out a signed ticket with the seed and both decks, as in the
+ * campaign, and only keeps in `users` the id of the last ticket it dealt
+ * (`quickTicketId`, null once claimed, so a newer match voids an older one and
+ * each one pays once) and the prizes of the day (`quickPrizesDay`, `quickPrizes`).
  */
-const MODE = 'quick'
-const OPEN = 'quick'
+const SCOPE = 'quick'
+
+/** What a quick match ticket carries, signed by the server. */
+interface QuickTicketData {
+  userId: number
+  /** Matches the player's `quickTicketId` while it is the last one dealt and unclaimed. */
+  id: number
+  seed: number
+  deck: DeckList
+  rival: DeckList
+  issuedAt: number
+}
 
 /** The gold a quick match pays the player ("a") for its result. */
 export function quickMatchGold(result: MatchResult): number {
@@ -43,19 +56,6 @@ export function quickMatchXp(result: MatchResult): number {
   return result.winner == null ? QUICK_MATCH_XP.draw : result.winner === 'a' ? QUICK_MATCH_XP.win : QUICK_MATCH_XP.loss
 }
 
-/** Quick matches that paid gold to the player today (UTC). */
-async function prizesToday(userId: number, now: number): Promise<number> {
-  const rows = await DB.table('matches')
-    .where('mode', MODE)
-    .where('status', 'finished')
-    .where('playerA', userId)
-    .where('finishedAt', '>=', dayStart(now))
-    .get()
-
-  return rows.filter((row) => Number((JSON.parse(String(row.rewards ?? '{}')) as { gold?: number }).gold ?? 0) > 0)
-    .length
-}
-
 /** The player's level, from its XP (as the shop reads it). */
 async function playerLevel(userId: number): Promise<number> {
   return levelForXp(Number((await DB.table('users').where('id', userId).first())?.xp ?? 0))
@@ -65,14 +65,14 @@ async function playerLevel(userId: number): Promise<number> {
  * Deals a quick match: the server picks the seed and the computer's random
  * hero and deck, limited to the heroes and rarities the player's level opened
  * in the shop (the same rival again for a rematch of one of the player's
- * quick matches) and keeps them with a copy of the player's deck, so the
- * result can only be claimed for the match it dealt. Any earlier unclaimed
- * quick match of the player is closed.
+ * tickets) and signs them with a copy of the player's deck, so the result can
+ * only be claimed for the match it dealt. Any earlier unclaimed quick match of
+ * the player can no longer be claimed.
  */
 export async function startQuickMatch(
   userId: number,
   deckId: number,
-  rematchOf: number | null = null,
+  rematchOf: string | null = null,
   now: number = Date.now()
 ): Promise<QuickMatchTicket> {
   const deck = toDeckList(await getDeck(userId, deckId))
@@ -81,37 +81,18 @@ export async function startQuickMatch(
     throw new ApiException('errors.deckNotPlayable')
   }
 
-  const previous =
-    rematchOf != null && Number.isInteger(rematchOf)
-      ? await DB.table('matches').where('id', rematchOf).where('mode', MODE).where('playerA', userId).first()
-      : null
-  const rival: DeckList = previous
-    ? (JSON.parse(String(column(previous, 'deckB'))) as DeckList)
-    : randomRival(deck.heroId, randomInt(2 ** 31), await playerLevel(userId))
+  // A rematch reads the rival of one of the player's own tickets (even an expired or claimed one).
+  const previous = typeof rematchOf === 'string' ? readSignedData<QuickTicketData>(SCOPE, rematchOf) : null
+  const rival: DeckList =
+    previous && previous.userId === userId
+      ? previous.rival
+      : randomRival(deck.heroId, randomInt(2 ** 31), await playerLevel(userId))
   const seed = randomInt(2 ** 31)
+  const id = randomInt(1, 2 ** 31)
 
-  await DB.table('matches')
-    .where('mode', MODE)
-    .where('status', OPEN)
-    .where('playerA', userId)
-    .update({ status: 'closed' })
-  await DB.table('matches').insert({
-    mode: MODE,
-    visibility: 'cpu',
-    status: OPEN,
-    playerA: userId,
-    heroA: deck.heroId,
-    heroB: rival.heroId,
-    deckA: JSON.stringify(deck),
-    deckB: JSON.stringify(rival),
-    seed,
-    version: 0,
-    expiresAt: now + QUICK_MATCH_TTL_MS
-  })
+  await DB.table('users').where('id', userId).update({ quickTicketId: id })
 
-  const rows = await DB.table('matches').where('mode', MODE).where('status', OPEN).where('playerA', userId).get()
-
-  return { matchId: Math.max(...rows.map((row) => Number(row.id))), seed, deck, rival }
+  return { ticket: signData(SCOPE, { userId, id, seed, deck, rival, issuedAt: now }), seed, deck, rival }
 }
 
 /**
@@ -123,26 +104,22 @@ export async function startQuickMatch(
  */
 export async function finishQuickMatch(
   userId: number,
-  matchId: unknown,
+  ticket: unknown,
   rawRecord: unknown,
   now: number = Date.now()
 ): Promise<QuickMatchReward> {
-  const id = Number(matchId)
-  const row = Number.isInteger(id)
-    ? await DB.table('matches').where('id', id).where('mode', MODE).where('playerA', userId).first()
-    : null
+  const data = readSignedData<QuickTicketData>(SCOPE, ticket)
 
-  if (!row || String(row.status) !== OPEN) {
+  if (!data || data.userId !== userId) {
     throw new ApiException('errors.invalidTicket')
   }
 
-  if (now > Number(column(row, 'expiresAt') ?? 0)) {
+  if (now - data.issuedAt > QUICK_MATCH_TTL_MS) {
     throw new ApiException('errors.ticketExpired')
   }
 
-  const deck = JSON.parse(String(column(row, 'deckA'))) as DeckList
-  const rival = JSON.parse(String(column(row, 'deckB'))) as DeckList
-  const initial = createPracticeMatch(deck, rival, Number(row.seed))
+  const { deck, rival } = data
+  const initial = createPracticeMatch(deck, rival, data.seed)
   const final = replayBattle(initial, readRecord(rawRecord), QUICK_MATCH_AI_LEVEL)
 
   if (!final?.result) {
@@ -161,21 +138,23 @@ export async function finishQuickMatch(
   }
 
   await DB.transaction(async () => {
-    reward.capped = (await prizesToday(userId, now)) >= QUICK_MATCH_GOLD.prizesPerDay
+    const user = await DB.table('users').where('id', userId).first()
+    const today = dayStart(now)
+    const prizes =
+      Number(column(user ?? {}, 'quickPrizesDay') ?? 0) === today ? Number(column(user ?? {}, 'quickPrizes') ?? 0) : 0
+
+    reward.capped = prizes >= QUICK_MATCH_GOLD.prizesPerDay
     reward.gold = reward.capped ? 0 : quickMatchGold(result)
     reward.xp = reward.capped ? 0 : quickMatchXp(result)
 
-    // Only one claim of the same match closes it (two at once: the second pays nothing).
-    const changed = await DB.table('matches')
-      .where('id', id)
-      .where('status', OPEN)
+    // Only the last ticket dealt pays, and only once (two claims at once: the second pays nothing).
+    const changed = await DB.table('users')
+      .where('id', userId)
+      .where('quickTicketId', data.id)
       .update({
-        status: 'finished',
-        state: JSON.stringify(final),
-        result: JSON.stringify(result),
-        rewards: JSON.stringify({ gold: reward.gold, xp: reward.xp }),
-        winnerId: result.winner === 'a' ? userId : null,
-        finishedAt: now
+        quickTicketId: null,
+        quickPrizesDay: today,
+        quickPrizes: prizes + (reward.gold > 0 ? 1 : 0)
       })
 
     if (!changed) {

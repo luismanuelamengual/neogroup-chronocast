@@ -9,7 +9,7 @@ import { DB, Schema } from '@neogroup/neorm'
  *   - users / email_verification_tokens / password_reset_tokens → authentication
  *   - user_cards / decks / deck_cards → the collection and the saved decks
  *   - user_card_backs → the card backs bought in the shop (`default` is everyone's and is not stored)
- *   - matches → PvP rooms and matches
+ *   - matches → online (PvP) rooms and matches (the ones against the CPU are not stored)
  *   - campaign_progress → how far each player got in each hero's campaign
  *
  * `users.rating` is the Prestige (Elo-like rating of public PvP matches),
@@ -49,6 +49,11 @@ export default {
         table.integer('pvpMatches').default(0)
         // The deck every game mode plays with. Null: the most recently edited playable deck.
         table.integer('activeDeckId').nullable()
+        // Quick matches against the CPU are not stored: the id of the last ticket dealt (null once
+        // claimed) and the prizes paid on `quickPrizesDay` (the start of that UTC day, epoch ms).
+        table.integer('quickTicketId').nullable()
+        table.bigInteger('quickPrizesDay').nullable()
+        table.integer('quickPrizes').default(0)
         table.timestamp('createdAt').useCurrent()
       })
 
@@ -125,7 +130,6 @@ export default {
       // the logic compares are epoch milliseconds.
       await Schema.createIfNotExists('matches', (table) => {
         table.increments('id')
-        table.string('mode', 20).default('pvp')
         table.string('visibility', 10)
         table.string('code', 6).nullable()
         table.string('status', 12)

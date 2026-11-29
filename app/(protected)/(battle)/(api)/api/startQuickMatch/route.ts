@@ -3,11 +3,11 @@ import { playableActiveDeckId } from '@/app/(protected)/(collection)/services/de
 import { withAuth } from '@/app/utils/api-server'
 
 /**
- * POST /api/startQuickMatch — `{ rematchOf? }`, with the active deck → the seed, both decks and the id of a
- * quick match dealt by the server (`rematchOf`: one of the player's quick matches, to face the same rival).
+ * POST /api/startQuickMatch — `{ rematchOf? }`, with the active deck → the seed, both decks and the signed
+ * ticket of a quick match dealt by the server (`rematchOf`: the ticket of an earlier one, to face the same rival).
  */
 export const POST = withAuth(async (request, _context, userId) => {
-  const { rematchOf } = ((await request.json().catch(() => ({}))) ?? {}) as { rematchOf?: number | null }
+  const { rematchOf } = ((await request.json().catch(() => ({}))) ?? {}) as { rematchOf?: string | null }
 
-  return startQuickMatch(userId, await playableActiveDeckId(userId), rematchOf == null ? null : Number(rematchOf))
+  return startQuickMatch(userId, await playableActiveDeckId(userId), typeof rematchOf === 'string' ? rematchOf : null)
 })

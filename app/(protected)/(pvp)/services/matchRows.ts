@@ -22,6 +22,26 @@ export interface MatchRow extends MatchProgress {
   rewards: Record<PlayerId, PlayerReward> | null
 }
 
+/** Matches that ended (or rooms that closed) are kept this long, then deleted. */
+export const MATCH_RETENTION_MS = 24 * 60 * 60 * 1000
+
+/**
+ * Deletes the matches that ended and the rooms that closed more than
+ * `MATCH_RETENTION_MS` ago, so the table does not grow forever (once a day,
+ * from Vercel Cron: /api/cron/purgeMatches). What still reads ended rows (the
+ * daily caps of prizes) only looks at today's. How many rows went.
+ */
+export async function purgeOldMatches(now: number = Date.now()): Promise<number> {
+  const cutoff = now - MATCH_RETENTION_MS
+  const ended = await DB.table('matches')
+    .whereIn('status', ['finished', 'abandoned'])
+    .where('finishedAt', '<', cutoff)
+    .delete()
+  const closed = await DB.table('matches').where('status', 'closed').where('expiresAt', '<', cutoff).delete()
+
+  return Number(ended ?? 0) + Number(closed ?? 0)
+}
+
 const json = <T>(value: unknown): T | null => (value == null || value === '' ? null : (JSON.parse(String(value)) as T))
 const num = (value: unknown): number | null => (value == null ? null : Number(value))
 

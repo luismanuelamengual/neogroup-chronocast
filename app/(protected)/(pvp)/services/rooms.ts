@@ -94,7 +94,6 @@ export async function createRoom(
   const code = visibility === 'private' ? await newCode() : null
 
   await DB.table('matches').insert({
-    mode: 'pvp',
     visibility,
     code,
     status: 'waiting',

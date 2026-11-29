@@ -26,8 +26,28 @@ function secret(): string {
   return value
 }
 
-function sign(payload: string): string {
-  return createHmac('sha256', `campaign:${secret()}`).update(payload).digest('base64url')
+function sign(scope: string, payload: string): string {
+  return createHmac('sha256', `${scope}:${secret()}`).update(payload).digest('base64url')
+}
+
+/** Signs `data` for one use (`scope`): whoever holds the result can read it, but not change it. */
+export function signData(scope: string, data: unknown): string {
+  const payload = Buffer.from(JSON.stringify(data)).toString('base64url')
+
+  return `${payload}.${sign(scope, payload)}`
+}
+
+/** The data `signData` signed for `scope`, or null when the ticket is not genuine. */
+export function readSignedData<T>(scope: string, ticket: unknown): T | null {
+  const [payload, signature] = typeof ticket === 'string' ? ticket.split('.') : []
+  const expected = payload ? Buffer.from(sign(scope, payload)) : null
+  const given = Buffer.from(signature ?? '')
+
+  if (!expected || expected.length !== given.length || !timingSafeEqual(expected, given)) {
+    return null
+  }
+
+  return JSON.parse(Buffer.from(payload, 'base64url').toString('utf-8')) as T
 }
 
 /**
@@ -36,24 +56,14 @@ function sign(payload: string): string {
  * the server dealt, and nothing needs to be stored until it is won.
  */
 export function issueTicket(data: TicketData): string {
-  const payload = Buffer.from(JSON.stringify(data)).toString('base64url')
-
-  return `${payload}.${sign(payload)}`
+  return signData('campaign', data)
 }
 
 /** The data of a ticket, if it is genuine, belongs to the player and has not expired. */
 export function readTicket(ticket: unknown, userId: number, now: number = Date.now()): TicketData {
-  const [payload, signature] = typeof ticket === 'string' ? ticket.split('.') : []
-  const expected = payload ? Buffer.from(sign(payload)) : null
-  const given = Buffer.from(signature ?? '')
+  const data = readSignedData<TicketData>('campaign', ticket)
 
-  if (!expected || expected.length !== given.length || !timingSafeEqual(expected, given)) {
-    throw new ApiException('errors.invalidTicket')
-  }
-
-  const data = JSON.parse(Buffer.from(payload, 'base64url').toString('utf-8')) as TicketData
-
-  if (data.userId !== userId) {
+  if (!data || data.userId !== userId) {
     throw new ApiException('errors.invalidTicket')
   }
 
