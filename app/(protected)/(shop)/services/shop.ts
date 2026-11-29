@@ -1,5 +1,6 @@
 import '@/app/(protected)/(cards)/utils/catalog'
 import { DB } from '@neogroup/neorm'
+import { getCardIds } from '@/app/(protected)/(cards)/services/cardIds'
 import { addCards, getCollection } from '@/app/(protected)/(collection)/services/collection'
 import { getActiveDeck } from '@/app/(protected)/(collection)/services/decks'
 import { Rarity } from '@/app/(protected)/(engine)/models/Rarity'
@@ -132,6 +133,7 @@ export async function buyCardBack(userId: number, backId: string): Promise<ShopS
 async function sell(userId: number, cards: Record<string, number>): Promise<number> {
   const collection = await getCollection(userId)
   const deckUsage = await getDeckUsage(userId)
+  const ids = await getCardIds()
   let gold = 0
 
   for (const [cardId, count] of Object.entries(cards)) {
@@ -150,7 +152,7 @@ async function sell(userId: number, cards: Record<string, number>): Promise<numb
     gold += sellPrice(getCard(cardId)) * count
     await DB.table('user_cards')
       .where('userId', userId)
-      .where('cardId', cardId)
+      .where('cardId', ids.id(cardId))
       .update({ quantity: collection[cardId] - count })
   }
 

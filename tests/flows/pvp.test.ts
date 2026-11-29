@@ -162,7 +162,7 @@ describe('rooms', () => {
   })
 
   it('deletes the matches that ended and the rooms that closed more than a day ago', async () => {
-    const base = { visibility: 'public', playerA: ana.id, heroA: 'x', deckA: '{}', version: 0 }
+    const base = { visibility: 'public', playerA: ana.id, heroA: 1, deckA: '{}', version: 0 }
     const ended = T0 - MATCH_RETENTION_MS
 
     await DB.table('matches').insert({ ...base, status: 'finished', finishedAt: ended - 1, expiresAt: ended - 1 })
@@ -187,7 +187,7 @@ describe('rooms', () => {
       visibility: 'public',
       status: 'waiting',
       playerA: ana.id,
-      heroA: 'x',
+      heroA: 1,
       deckA: '{}',
       version: 0,
       expiresAt: T0 + SEARCH_TIMEOUT_MS

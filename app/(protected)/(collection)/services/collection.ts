@@ -1,6 +1,7 @@
 import '@/app/(protected)/(cards)/utils/catalog'
 import { DB } from '@neogroup/neorm'
 import { STARTER_HERO_IDS, starterDeck } from '@/app/(protected)/(cards)/data/starters'
+import { getCardIds } from '@/app/(protected)/(cards)/services/cardIds'
 import { Collection } from '@/app/(protected)/(collection)/models/Collection'
 import { countCards } from '@/app/(protected)/(collection)/utils/deckProblems'
 import { getCard, hasCard } from '@/app/(protected)/(engine)/utils/registry'
@@ -17,14 +18,15 @@ export async function lastDeckId(userId: number): Promise<number> {
 
 /** The cards a player owns. */
 export async function getCollection(userId: number): Promise<Collection> {
-  const rows = await DB.table('user_cards').where('userId', userId).get()
+  const [rows, ids] = await Promise.all([DB.table('user_cards').where('userId', userId).get(), getCardIds()])
   const collection: Collection = {}
 
   for (const row of rows) {
     const quantity = Number(column(row, 'quantity'))
+    const key = ids.key(column(row, 'cardId'))
 
-    if (quantity > 0 && hasCard(String(column(row, 'cardId')))) {
-      collection[String(column(row, 'cardId'))] = quantity
+    if (quantity > 0 && key && hasCard(key)) {
+      collection[key] = quantity
     }
   }
 
@@ -33,7 +35,7 @@ export async function getCollection(userId: number): Promise<Collection> {
 
 /** Adds copies of cards to a player's collection (packs, rewards, the starter). */
 export async function addCards(userId: number, cards: Record<string, number>): Promise<void> {
-  const current = await getCollection(userId)
+  const [current, ids] = await Promise.all([getCollection(userId), getCardIds()])
 
   for (const [cardId, count] of Object.entries(cards)) {
     if (count <= 0) {
@@ -43,10 +45,10 @@ export async function addCards(userId: number, cards: Record<string, number>): P
     if (current[cardId] != null) {
       await DB.table('user_cards')
         .where('userId', userId)
-        .where('cardId', cardId)
+        .where('cardId', ids.id(cardId))
         .update({ quantity: current[cardId] + count })
     } else {
-      await DB.table('user_cards').insert({ userId, cardId, quantity: count })
+      await DB.table('user_cards').insert({ userId, cardId: ids.id(cardId), quantity: count })
     }
   }
 }
@@ -72,17 +74,20 @@ export async function chooseStarter(userId: number, heroId: string): Promise<{ d
   }
 
   const deck = starterDeck(heroId)
+  const ids = await getCardIds()
   let deckId = 0
 
   await DB.transaction(async () => {
     await addCards(userId, { [heroId]: 1, ...countCards(deck.cards) })
-    await DB.table('decks').insert({ userId, name: getCard(heroId).name, heroId })
+    await DB.table('decks').insert({ userId, name: getCard(heroId).name, heroId: ids.id(heroId) })
 
     deckId = await lastDeckId(userId)
     await DB.table('deck_cards').insert(
-      Object.entries(countCards(deck.cards)).map(([cardId, count]) => ({ deckId, cardId, count }))
+      Object.entries(countCards(deck.cards)).map(([cardId, count]) => ({ deckId, cardId: ids.id(cardId), count }))
     )
-    await DB.table('users').where('id', userId).update({ starterHeroId: heroId, activeDeckId: deckId })
+    await DB.table('users')
+      .where('id', userId)
+      .update({ starterHeroId: ids.id(heroId), activeDeckId: deckId })
   })
 
   return { deckId, cards: [heroId, ...deck.cards] }

@@ -1,5 +1,6 @@
 /* eslint-disable */
 import { DB } from '@neogroup/neorm'
+import { clearCardIds, syncCards } from '@/app/(protected)/(cards)/services/cardIds'
 import createTables from '@/database/migrations/001-create-tables'
 
 const TABLES = [
@@ -11,16 +12,19 @@ const TABLES = [
   'user_cards',
   'password_reset_tokens',
   'email_verification_tokens',
-  'users'
+  'users',
+  'cards'
 ]
 
-/** Drops every table and re-applies the real migrations. */
+/** Drops every table, re-applies the real migrations and gives the cards their ids (as `yarn db:migrate`). */
 export async function resetDatabase(): Promise<void> {
   for (const table of TABLES) {
     await DB.execute(`DROP TABLE IF EXISTS "${table}"`)
   }
 
   await createTables.up()
+  clearCardIds()
+  await syncCards()
 }
 
 /** Inserts a verified user and returns its id. */

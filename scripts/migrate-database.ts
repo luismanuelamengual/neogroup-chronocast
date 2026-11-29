@@ -8,6 +8,8 @@
  * `migrations` table.
  *
  * The database itself is created first when it does not exist (PostgreSQL).
+ * Afterwards every card of the catalog that has no row in `cards` gets its id
+ * (syncCards), so a new card file reaches the database with the next deploy.
  *
  * Usage: yarn db:migrate
  */
@@ -19,6 +21,7 @@ config({ path: '.env.local' })
 config({ path: '.env' })
 
 import { DB } from '@neogroup/neorm'
+import { syncCards } from '@/app/(protected)/(cards)/services/cardIds'
 import { ensureDatabaseExists } from './utils/ensure-database'
 
 interface Migration {
@@ -86,6 +89,10 @@ async function run(): Promise<void> {
   }
 
   console.log(executed > 0 ? `Done. ${executed} migration(s) applied.` : 'Database is up to date.')
+
+  const added = await syncCards()
+
+  console.log(added > 0 ? `Cards: ${added} new card(s) got an id.` : 'Cards: every card already has its id.')
 }
 
 run()

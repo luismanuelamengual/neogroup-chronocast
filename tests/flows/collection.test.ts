@@ -2,6 +2,7 @@ import { DB } from '@neogroup/neorm'
 import { beforeEach, describe, expect, it } from 'vitest'
 import { deleteAccount } from '@/app/(protected)/(account)/services/accounts'
 import { starterDeck } from '@/app/(protected)/(cards)/data/starters'
+import { getCardIds } from '@/app/(protected)/(cards)/services/cardIds'
 import { addCards, chooseStarter, getCollection } from '@/app/(protected)/(collection)/services/collection'
 import {
   deleteDeck,
@@ -38,7 +39,7 @@ describe('the starter', () => {
     expect(deck.heroId).toBe(VARRO)
     expect(deck.cards).toEqual(countCards(starterDeck(VARRO).cards))
     expect((await listDecks(ana))[0]).toMatchObject({ size: 40, playable: true, name: 'Legate Varro' })
-    expect((await User.find(ana))!.starterHeroId).toBe(VARRO)
+    expect((await User.find(ana))!.starterHeroId).toBe((await getCardIds()).id(VARRO))
   })
 
   it('can only be chosen once, and only among the starter heroes', async () => {
@@ -131,15 +132,15 @@ describe('decks', () => {
   it('takes out of a saved deck the cards its hero can no longer use, and keeps them in the collection', async () => {
     // A card that moved to another faction (docs/FACTIONS.md) and was in the deck from before.
     await addCards(ana, { 'flickering-mantle': 2 })
-    await DB.table('deck_cards').insert({ deckId: starterId, cardId: 'flickering-mantle', count: 2 })
+    const mantle = (await getCardIds()).id('flickering-mantle')
+
+    await DB.table('deck_cards').insert({ deckId: starterId, cardId: mantle, count: 2 })
 
     const deck = await getDeck(ana, starterId)
 
     expect(deck.cards['flickering-mantle']).toBeUndefined()
     expect(deck.cards).toEqual(countCards(starterDeck(VARRO).cards))
-    expect(
-      (await DB.table('deck_cards').where('deckId', starterId).where('cardId', 'flickering-mantle').get()).length
-    ).toBe(0)
+    expect((await DB.table('deck_cards').where('deckId', starterId).where('cardId', mantle).get()).length).toBe(0)
     expect((await getCollection(ana))['flickering-mantle']).toBe(2)
     expect((await listDecks(ana))[0]).toMatchObject({ size: 40, playable: true })
   })

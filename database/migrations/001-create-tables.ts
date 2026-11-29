@@ -6,6 +6,7 @@ import { DB, Schema } from '@neogroup/neorm'
  * The DDL is engine-agnostic (neorm's `Schema` builder compiles it to
  * PostgreSQL in production and to SQLite in tests):
  *
+ *   - cards → the id of each card of the catalog (see below)
  *   - users / email_verification_tokens / password_reset_tokens → authentication
  *   - user_cards / decks / deck_cards → the collection and the saved decks
  *   - user_card_backs → the card backs bought in the shop (`default` is everyone's and is not stored)
@@ -15,14 +16,27 @@ import { DB, Schema } from '@neogroup/neorm'
  * `users.rating` is the Prestige (Elo-like rating of public PvP matches),
  * `users.gold` the gold to spend in the shop and `users.xp` / `users.level`
  * the experience and the level it gives (the level opens the rarities of the
- * shop). The card catalog is not stored: it lives in the code and the tables
- * reference cards by id.
+ * shop).
+ *
+ * The card catalog (every file of cards/) lives in the code; `cards` only
+ * gives each card a numeric id, and the other tables reference cards by that
+ * id (a foreign key), never by the card's key. The rows are not inserted here:
+ * `syncCards` (app/(protected)/(cards)/services/cardIds.ts) adds the cards of
+ * the catalog that are missing after every `yarn db:migrate` (and the app does
+ * it too the first time it reads the ids). An id, once given, never changes
+ * and is never reused: a card that leaves the catalog keeps its row.
  */
 export default {
   name: '001-create-tables',
 
   async up(): Promise<void> {
     await DB.transaction(async () => {
+      // `key` is the card's id in the code (the name of its file, e.g. 'legate-varro').
+      await Schema.createIfNotExists('cards', (table) => {
+        table.increments('id')
+        table.string('key', 80).unique()
+      })
+
       await Schema.createIfNotExists('users', (table) => {
         table.increments('id')
         table.string('email', 255).unique()
@@ -40,7 +54,7 @@ export default {
         table.integer('xp').default(0)
         table.integer('level').default(1)
         // The hero chosen on the first visit (null: not chosen yet).
-        table.string('starterHeroId', 80).nullable()
+        table.integer('starterHeroId').nullable()
         // The pity counter of the packs.
         table.integer('packsWithoutLegendary').default(0)
         // The first win of the day pays extra (epoch ms).
@@ -55,6 +69,8 @@ export default {
         table.bigInteger('quickPrizesDay').nullable()
         table.integer('quickPrizes').default(0)
         table.timestamp('createdAt').useCurrent()
+
+        table.foreign('starterHeroId').references('id').on('cards')
       })
 
       await Schema.createIfNotExists('email_verification_tokens', (table) => {
@@ -81,11 +97,12 @@ export default {
       await Schema.createIfNotExists('user_cards', (table) => {
         table.increments('id')
         table.integer('userId')
-        table.string('cardId', 80)
+        table.integer('cardId')
         table.integer('quantity').default(0)
 
         table.unique(['userId', 'cardId'])
         table.foreign('userId').references('id').on('users').cascadeOnDelete()
+        table.foreign('cardId').references('id').on('cards')
       })
 
       // The saved decks: a hero and the count of each card.
@@ -93,7 +110,7 @@ export default {
         table.increments('id')
         table.integer('userId')
         table.string('name', 60)
-        table.string('heroId', 80)
+        table.integer('heroId')
         // The back its cards show face down (app/(protected)/(cards)/data/cardBacks.ts).
         table.string('cardBack', 40).default('default')
         table.timestamp('createdAt').useCurrent()
@@ -101,16 +118,18 @@ export default {
 
         table.index('userId')
         table.foreign('userId').references('id').on('users').cascadeOnDelete()
+        table.foreign('heroId').references('id').on('cards')
       })
 
       await Schema.createIfNotExists('deck_cards', (table) => {
         table.increments('id')
         table.integer('deckId')
-        table.string('cardId', 80)
+        table.integer('cardId')
         table.integer('count')
 
         table.unique(['deckId', 'cardId'])
         table.foreign('deckId').references('id').on('decks').cascadeOnDelete()
+        table.foreign('cardId').references('id').on('cards')
       })
 
       // The card backs each player bought in the shop (data/cardBacks.ts).
@@ -135,8 +154,8 @@ export default {
         table.string('status', 12)
         table.integer('playerA')
         table.integer('playerB').nullable()
-        table.string('heroA', 80)
-        table.string('heroB', 80).nullable()
+        table.integer('heroA')
+        table.integer('heroB').nullable()
         table.text('deckA')
         table.text('deckB').nullable()
         table.integer('seed').nullable()
@@ -156,6 +175,8 @@ export default {
         table.index('status')
         table.index('code')
         table.foreign('playerA').references('id').on('users').cascadeOnDelete()
+        table.foreign('heroA').references('id').on('cards')
+        table.foreign('heroB').references('id').on('cards')
       })
 
       // `stage` is the last battle won (0 to 10); `completedAt` (epoch ms) is
@@ -163,12 +184,13 @@ export default {
       await Schema.createIfNotExists('campaign_progress', (table) => {
         table.increments('id')
         table.integer('userId')
-        table.string('heroId', 60)
+        table.integer('heroId')
         table.integer('stage').default(0)
         table.bigInteger('completedAt').nullable()
 
         table.unique(['userId', 'heroId'])
         table.foreign('userId').references('id').on('users').cascadeOnDelete()
+        table.foreign('heroId').references('id').on('cards')
       })
     })
   }

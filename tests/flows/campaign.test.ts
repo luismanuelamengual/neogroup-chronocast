@@ -5,6 +5,7 @@ import { BattleTicket } from '@/app/(protected)/(campaign)/models/CampaignDto'
 import { finishBattle, listCampaigns, startBattle } from '@/app/(protected)/(campaign)/services/campaigns'
 import { BattleRecord, createCampaignMatch } from '@/app/(protected)/(campaign)/utils/playCampaign'
 import { TICKET_TTL_MS } from '@/app/(protected)/(campaign)/utils/ticket'
+import { getCardIds } from '@/app/(protected)/(cards)/services/cardIds'
 import { chooseStarter, getCollection } from '@/app/(protected)/(collection)/services/collection'
 import { chooseTimeline } from '@/app/(protected)/(engine)/ai/chooseTimeline'
 import { mulligan } from '@/app/(protected)/(engine)/utils/createMatch'
@@ -49,7 +50,7 @@ async function gold(userId: number): Promise<number> {
 }
 
 async function setProgress(userId: number, stage: number): Promise<void> {
-  await DB.table('campaign_progress').insert({ userId, heroId: HERO, stage })
+  await DB.table('campaign_progress').insert({ userId, heroId: (await getCardIds()).id(HERO), stage })
 }
 
 describe('campaigns', () => {

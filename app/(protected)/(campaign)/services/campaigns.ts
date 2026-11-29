@@ -7,6 +7,7 @@ import { BattleReward, BattleTicket, CampaignSummary } from '@/app/(protected)/(
 import { PLAYER, replayCampaign } from '@/app/(protected)/(campaign)/utils/playCampaign'
 import { readRecord } from '@/app/(protected)/(campaign)/utils/readRecord'
 import { issueTicket, readTicket } from '@/app/(protected)/(campaign)/utils/ticket'
+import { getCardIds } from '@/app/(protected)/(cards)/services/cardIds'
 import { addCards, getCollection } from '@/app/(protected)/(collection)/services/collection'
 import { getDeck, toDeckList } from '@/app/(protected)/(collection)/services/decks'
 import { deckProblems } from '@/app/(protected)/(collection)/utils/deckProblems'
@@ -20,9 +21,15 @@ import { column } from '@/app/utils/rows'
 
 /** Battles won by a player in each campaign it started. */
 export async function getProgress(userId: number): Promise<Record<string, number>> {
-  const rows = await DB.table('campaign_progress').where('userId', userId).get()
+  const [rows, ids] = await Promise.all([DB.table('campaign_progress').where('userId', userId).get(), getCardIds()])
 
-  return Object.fromEntries(rows.map((row) => [String(column(row, 'heroId')), Number(row.stage ?? 0)]))
+  return Object.fromEntries(
+    rows.flatMap((row) => {
+      const heroId = ids.key(column(row, 'heroId'))
+
+      return heroId ? [[heroId, Number(row.stage ?? 0)]] : []
+    })
+  )
 }
 
 /** Every campaign, with whether the player can play it and how far it got. */
@@ -126,9 +133,10 @@ export async function finishBattle(
     xp: 0,
     level: null
   }
+  const heroId = (await getCardIds()).id(campaign.heroId)
 
   await DB.transaction(async () => {
-    const row = await DB.table('campaign_progress').where('userId', userId).where('heroId', campaign.heroId).first()
+    const row = await DB.table('campaign_progress').where('userId', userId).where('heroId', heroId).first()
     const won = Number(row?.stage ?? 0)
 
     reward.progress = won
@@ -150,7 +158,7 @@ export async function finishBattle(
     } else {
       await DB.table('campaign_progress').insert({
         userId,
-        heroId: campaign.heroId,
+        heroId,
         stage: stage.number,
         completedAt: stage.boss ? now : null
       })

@@ -832,6 +832,7 @@ Sin React ni base de datos, determinístico, con tests:
 
 | Tabla               | Contenido                                                                                  |
 | ------------------- | ------------------------------------------------------------------------------------------ |
+| `cards`             | `id`, `key` (el id de la carta en el código)                                               |
 | `users`             | Como Crisol, más `rating`, `gold`, `xp`, `level`, `starterHeroId`, `packsWithoutLegendary` |
 | (auth)              | `email_verification_tokens`, `password_reset_tokens` (como Crisol)                         |
 | `user_cards`        | `userId`, `cardId`, `quantity`                                                             |
@@ -842,7 +843,7 @@ Sin React ni base de datos, determinístico, con tests:
 
 Sin historial de rating (solo el actual en `users.rating`), sin registro de aperturas de sobres (la garantía usa el contador `users.packsWithoutLegendary`) y sin libro de movimientos de oro (ver 19).
 
-Las cartas, héroes y campañas **no** van en la base: viven en el código y se referencian por id (como el mundo y los catálogos en Crisol).
+Las cartas, héroes y campañas viven en el código. La tabla `cards` solo le da a cada carta un id numérico, que `syncCards` agrega en cada migración para las cartas nuevas (nunca cambia uno ya dado); `cardId`, `heroId`, `starterHeroId` y `heroA`/`heroB` son ese id, con foreign key a `cards`.
 
 ---
 

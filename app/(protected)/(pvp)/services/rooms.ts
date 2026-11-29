@@ -1,6 +1,7 @@
 import '@/app/(protected)/(cards)/utils/catalog'
 import { DB } from '@neogroup/neorm'
 import { randomInt } from 'crypto'
+import { getCardIds } from '@/app/(protected)/(cards)/services/cardIds'
 import { getCollection } from '@/app/(protected)/(collection)/services/collection'
 import { getDeck, toDeckList } from '@/app/(protected)/(collection)/services/decks'
 import { deckProblems } from '@/app/(protected)/(collection)/utils/deckProblems'
@@ -98,7 +99,7 @@ export async function createRoom(
     code,
     status: 'waiting',
     playerA: userId,
-    heroA: deck.heroId,
+    heroA: (await getCardIds()).id(deck.heroId),
     deckA: JSON.stringify(deck),
     version: 0,
     expiresAt: now + ttl
@@ -149,7 +150,7 @@ export async function joinRoom(
   const saved = await saveMatch(room, {
     status: 'playing',
     playerB: userId,
-    heroB: deck.heroId,
+    heroB: (await getCardIds()).id(deck.heroId),
     deckB: JSON.stringify(deck),
     seed,
     state: JSON.stringify(state),

@@ -1,6 +1,7 @@
 import '@/app/(protected)/(cards)/utils/catalog'
 import { DB } from '@neogroup/neorm'
 import { DEFAULT_CARD_BACK, findCardBack } from '@/app/(protected)/(cards)/data/cardBacks'
+import { CardIds, getCardIds } from '@/app/(protected)/(cards)/services/cardIds'
 import { Collection } from '@/app/(protected)/(collection)/models/Collection'
 import { ActiveDeck, DeckDto, DeckInput, DeckSummary } from '@/app/(protected)/(collection)/models/DeckDto'
 import { getCollection, lastDeckId } from '@/app/(protected)/(collection)/services/collection'
@@ -35,6 +36,7 @@ async function loadDecks(userId: number, deckId?: number): Promise<DeckDto[]> {
     return []
   }
 
+  const ids = await getCardIds()
   const cardRows = await DB.table('deck_cards')
     .whereIn(
       'deckId',
@@ -45,16 +47,21 @@ async function loadDecks(userId: number, deckId?: number): Promise<DeckDto[]> {
 
   for (const row of rows) {
     const id = Number(row.id)
-    const heroId = String(column(row, 'heroId'))
+    // An id without a key (a row of `cards` the catalog no longer has) reads as '': an unknown card.
+    const heroId = ids.key(column(row, 'heroId')) ?? ''
     const cards: Record<string, number> = {}
 
     for (const card of cardRows.filter((candidate) => Number(column(candidate, 'deckId')) === id)) {
-      cards[String(column(card, 'cardId'))] = Number(column(card, 'count'))
+      const key = ids.key(column(card, 'cardId'))
+
+      if (key) {
+        cards[key] = Number(column(card, 'count'))
+      }
     }
 
     const back = String(column(row, 'cardBack') ?? '')
 
-    await dropUnusableCards(id, heroId, cards)
+    await dropUnusableCards(ids, id, heroId, cards)
     decks.push({
       id,
       name: String(row.name),
@@ -74,7 +81,12 @@ async function loadDecks(userId: number, deckId?: number): Promise<DeckDto[]> {
  * the database, and stay in the collection. Unknown cards and a deck whose
  * hero is unknown are left alone.
  */
-async function dropUnusableCards(deckId: number, heroId: string, cards: Record<string, number>): Promise<void> {
+async function dropUnusableCards(
+  ids: CardIds,
+  deckId: number,
+  heroId: string,
+  cards: Record<string, number>
+): Promise<void> {
   if (!hasCard(heroId) || getCard(heroId).type !== 'hero') {
     return
   }
@@ -90,7 +102,13 @@ async function dropUnusableCards(deckId: number, heroId: string, cards: Record<s
     delete cards[cardId]
   }
 
-  await DB.table('deck_cards').where('deckId', deckId).whereIn('cardId', unusable).delete()
+  await DB.table('deck_cards')
+    .where('deckId', deckId)
+    .whereIn(
+      'cardId',
+      unusable.map((cardId) => ids.id(cardId))
+    )
+    .delete()
 }
 
 export function toDeckList(deck: Pick<DeckDto, 'heroId' | 'cards'> & { cardBack?: string }): DeckList {
@@ -236,6 +254,7 @@ export async function saveDeck(userId: number, input: DeckInput): Promise<DeckDt
     throw new ApiException(ownership[0].code === 'heroNotOwned' ? 'errors.heroNotOwned' : 'errors.cardsNotOwned')
   }
 
+  const ids = await getCardIds()
   let deckId = input.id
 
   await DB.transaction(async () => {
@@ -243,15 +262,15 @@ export async function saveDeck(userId: number, input: DeckInput): Promise<DeckDt
       await getDeck(userId, deckId)
       await DB.table('decks')
         .where('id', deckId)
-        .update({ name, heroId: input.heroId, cardBack, updatedAt: new Date() })
+        .update({ name, heroId: ids.id(input.heroId), cardBack, updatedAt: new Date() })
       await DB.table('deck_cards').where('deckId', deckId).delete()
     } else {
-      await DB.table('decks').insert({ userId, name, heroId: input.heroId, cardBack })
+      await DB.table('decks').insert({ userId, name, heroId: ids.id(input.heroId), cardBack })
 
       deckId = await lastDeckId(userId)
     }
 
-    const rows = Object.entries(cards).map(([cardId, count]) => ({ deckId, cardId, count }))
+    const rows = Object.entries(cards).map(([cardId, count]) => ({ deckId, cardId: ids.id(cardId), count }))
 
     if (rows.length > 0) {
       await DB.table('deck_cards').insert(rows)

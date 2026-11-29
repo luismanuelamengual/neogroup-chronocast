@@ -15,6 +15,7 @@ config({ path: '.env' })
 import { DB } from '@neogroup/neorm'
 import { execSync } from 'child_process'
 import * as readline from 'readline'
+import { ensureDatabaseExists } from './utils/ensure-database'
 
 const IS_SQLITE = (process.env.DB_DRIVER ?? 'postgres') === 'sqlite'
 
@@ -81,6 +82,8 @@ async function run(): Promise<void> {
     return
   }
 
+  // A fresh server has no database yet: create it, so there is nothing to drop and the migrations make it.
+  await ensureDatabaseExists()
   await dropAllTables()
   console.log('\nRunning migrations...')
   execSync('yarn run db:migrate', { stdio: 'inherit' })

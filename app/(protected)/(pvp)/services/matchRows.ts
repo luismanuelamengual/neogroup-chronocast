@@ -46,6 +46,9 @@ const json = <T>(value: unknown): T | null => (value == null || value === '' ? n
 const num = (value: unknown): number | null => (value == null ? null : Number(value))
 
 export function parseMatch(row: Record<string, unknown>): MatchRow {
+  const deckA = json<DeckList>(column(row, 'deckA'))!
+  const deckB = json<DeckList>(column(row, 'deckB'))
+
   return {
     id: Number(row.id),
     visibility: String(row.visibility) as MatchVisibility,
@@ -53,10 +56,8 @@ export function parseMatch(row: Record<string, unknown>): MatchRow {
     status: String(row.status) as MatchStatus,
     playerA: Number(column(row, 'playerA')),
     playerB: num(column(row, 'playerB')),
-    heroA: String(column(row, 'heroA')),
-    heroB: (column(row, 'heroB') as string | null) ?? null,
-    deckA: json<DeckList>(column(row, 'deckA'))!,
-    deckB: json<DeckList>(column(row, 'deckB')),
+    deckA,
+    deckB,
     state: json(column(row, 'state')),
     planA: json(column(row, 'planA')),
     planB: json(column(row, 'planB')),
@@ -64,7 +65,10 @@ export function parseMatch(row: Record<string, unknown>): MatchRow {
     version: Number(row.version),
     phaseDeadline: num(column(row, 'phaseDeadline')),
     expiresAt: num(column(row, 'expiresAt')),
-    rewards: json(column(row, 'rewards'))
+    rewards: json(column(row, 'rewards')),
+    // The columns hold the numeric ids of the heroes (the foreign keys); the copies of the decks, their keys.
+    heroA: deckA.heroId,
+    heroB: deckB?.heroId ?? null
   }
 }
 
