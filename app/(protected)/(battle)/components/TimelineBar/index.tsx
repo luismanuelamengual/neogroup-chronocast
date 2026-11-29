@@ -188,6 +188,10 @@ interface TimelineBarProps {
   actionsLeft?: number | null
   onRemove: (index: number) => void
   onReady: () => void
+  /** How many plain attacks at the enemy hero the quick-attack button would add (0 turns it off). */
+  autoAttacks?: number
+  /** Programs those attacks (hidden when not given). */
+  onAutoAttack?: () => void
 }
 
 /**
@@ -212,7 +216,9 @@ export default function TimelineBar({
   untimed = false,
   actionsLeft = null,
   onRemove,
-  onReady
+  onReady,
+  autoAttacks = 0,
+  onAutoAttack
 }: TimelineBarProps) {
   const t = useT()
 
@@ -267,6 +273,19 @@ export default function TimelineBar({
             </span>
             {t('battle.actionsLeft', { count: actionsLeft })}
           </span>
+        )}
+        {onAutoAttack && (
+          <button
+            type="button"
+            className="timeline-bar__auto"
+            disabled={!planning || autoAttacks === 0}
+            onClick={onAutoAttack}
+            title={t('battle.autoAttack')}
+            aria-label={t('battle.autoAttack')}
+          >
+            ⚔️👑
+            {planning && autoAttacks > 0 && <span className="timeline-bar__auto-count">{autoAttacks}</span>}
+          </button>
         )}
         <button
           type="button"

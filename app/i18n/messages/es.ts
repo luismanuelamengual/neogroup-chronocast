@@ -579,6 +579,7 @@ export const es = {
     location: 'Ubicación',
     emptySlot: 'Slot {slot}',
     ready: 'Listo',
+    autoAttack: 'Atacar al héroe enemigo con todo (sin habilidades)',
     rivalThinking: 'Programando...',
     rivalReady: '¡Listo!',
     fast: '×2',

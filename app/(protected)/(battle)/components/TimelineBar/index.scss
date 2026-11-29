@@ -88,6 +88,53 @@
     }
   }
 
+  // Quick attack: every ally that can, then the hero with its weapon, at the enemy hero.
+  &__auto {
+    position: relative;
+    display: grid;
+    place-items: center;
+    flex: none;
+    min-width: 44px;
+    height: 34px;
+    padding: 0 6px;
+    border: 2px solid var(--color-outline);
+    border-radius: 999px;
+    background: white;
+    box-shadow: 0 2px 0 rgba(43, 35, 80, 0.25);
+    cursor: pointer;
+    font-size: 13px;
+    letter-spacing: -3px;
+    line-height: 1;
+
+    &:active:not(:disabled) {
+      transform: translateY(2px);
+      box-shadow: none;
+    }
+
+    &:disabled {
+      opacity: 0.4;
+      cursor: default;
+    }
+  }
+
+  &__auto-count {
+    position: absolute;
+    top: -7px;
+    right: -6px;
+    min-width: 17px;
+    height: 17px;
+    padding: 0 3px;
+    border: 1.5px solid var(--color-outline);
+    border-radius: 999px;
+    background: var(--color-lavender);
+    color: var(--color-outline);
+    font-family: var(--font-display);
+    font-size: 10px;
+    letter-spacing: 0;
+    line-height: 13px;
+    text-align: center;
+  }
+
   &__ready {
     padding: 4px 14px;
     border: 3px solid var(--color-outline);

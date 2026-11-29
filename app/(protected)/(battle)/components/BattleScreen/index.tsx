@@ -19,6 +19,7 @@ import TimelineBar from '@/app/(protected)/(battle)/components/TimelineBar'
 import TutorialCoach, { TUTORIAL_DONE_KEY } from '@/app/(protected)/(battle)/components/TutorialCoach'
 import { Selection } from '@/app/(protected)/(battle)/models/Selection'
 import { useBattleStore } from '@/app/(protected)/(battle)/stores/battle'
+import { autoAttackActions } from '@/app/(protected)/(battle)/utils/autoAttack'
 import { playMoment } from '@/app/(protected)/(battle)/utils/battleSounds'
 import { attackLines, heavyHeroHit, refKey, slotEffects } from '@/app/(protected)/(battle)/utils/effects'
 import { KEYWORD_ICONS } from '@/app/(protected)/(battle)/utils/icons'
@@ -36,7 +37,7 @@ import {
   summonRefs
 } from '@/app/(protected)/(battle)/utils/targets'
 import CardSpotlight, { SpotlightAction, SpotlightCard } from '@/app/(protected)/(cards)/components/CardSpotlight'
-import { ACTIONS_PER_PHASE, ALLY_SLOTS, SUPPORT_SLOTS } from '@/app/(protected)/(engine)/data/rules'
+import { ALLY_SLOTS, SUPPORT_SLOTS } from '@/app/(protected)/(engine)/data/rules'
 import { ActiveAbility } from '@/app/(protected)/(engine)/models/CardDefinition'
 import {
   Afflictions,
@@ -173,6 +174,11 @@ export default function BattleScreen({
   const projection = useMemo(
     () => (state && programming ? projectPlan(state, me, timeline) : null),
     [state, programming, timeline, me]
+  )
+  /** The plain attacks at the enemy hero the quick-attack button would add. */
+  const autoAttacks = useMemo(
+    () => (state && planning ? autoAttackActions(state, me, timeline) : []),
+    [state, planning, timeline, me]
   )
   const effects = useMemo(() => slotEffects(frame.events, t), [frame, t])
   const winner = mode === 'finished' ? (state?.result?.winner ?? null) : undefined
@@ -1286,7 +1292,6 @@ export default function BattleScreen({
       {counters(player)}
     </div>
   )
-  const left = ACTIONS_PER_PHASE - timeline.length
   const vars = {
     '--ally-w': `${metrics.ally}px`,
     '--support-w': `${metrics.support}px`,
@@ -1380,7 +1385,6 @@ export default function BattleScreen({
             rivalLabel={online ? store.rivalName : t('battle.cpu')}
             planning={planning}
             waiting={programming && store.submitted}
-            actionsLeft={planning ? left : null}
             step={store.step}
             failures={failures}
             deadline={store.deadline}
@@ -1388,6 +1392,15 @@ export default function BattleScreen({
             onRemove={(index) => {
               playSfx('remove')
               store.unprogram(index)
+            }}
+            autoAttacks={autoAttacks.length}
+            onAutoAttack={() => {
+              store.select(null)
+              setSpot(null)
+
+              const added = autoAttacks.filter((action) => store.program(action) == null).length
+
+              playSfx(added > 0 ? 'place' : 'fail')
             }}
             onReady={() => {
               playSfx('ready')

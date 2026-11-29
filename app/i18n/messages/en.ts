@@ -574,6 +574,7 @@ export const en: Messages = {
     location: 'Location',
     emptySlot: 'Slot {slot}',
     ready: 'Ready',
+    autoAttack: 'Attack the enemy hero with everything (no abilities)',
     rivalThinking: 'Programming...',
     rivalReady: 'Ready!',
     fast: '×2',
