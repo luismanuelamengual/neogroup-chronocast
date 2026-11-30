@@ -6,7 +6,7 @@ export default defineCard({
   type: 'ally',
   name: 'Bounty Hunter of Borrowed Hours',
   text: 'When it enters: draw a card if the enemy has more allies than you.',
-  flavor: 'She collects debts in minutes and seconds.',
+  flavor: 'He collects debts in minutes and seconds.',
   faction: 'neutral',
   restriction: {},
   rarity: 'uncommon',

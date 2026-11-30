@@ -6,7 +6,7 @@ export default defineCard({
   type: 'ally',
   name: 'Infiltrator of the Silent Trail',
   text: 'When it dies: the enemy hero loses 2 energy.',
-  flavor: 'Not a leaf moves when she passes.',
+  flavor: 'Not a leaf moves when he passes.',
   faction: 'neutral',
   restriction: { sides: ['eclipse'] },
   rarity: 'uncommon',

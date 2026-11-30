@@ -6,7 +6,7 @@ export default defineCard({
   type: 'ally',
   name: 'Precise Clockmaker',
   text: 'When it enters: you gain 1 Chronos this phase for each artifact of yours.',
-  flavor: 'She is never late. She does not allow it.',
+  flavor: 'He is never late. He does not allow it.',
   faction: 'clockwork',
   restriction: { factions: ['clockwork'], sides: ['dawn'] },
   rarity: 'rare',

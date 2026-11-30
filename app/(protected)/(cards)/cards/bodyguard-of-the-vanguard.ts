@@ -6,7 +6,7 @@ export default defineCard({
   type: 'ally',
   name: 'Bodyguard of the Vanguard',
   text: 'When another Enforcer of yours enters: it gains Guardian.',
-  flavor: 'Every blow aimed at you hits him first.',
+  flavor: 'Every blow aimed at you hits her first.',
   faction: 'neutral',
   restriction: { sides: ['dawn'] },
   rarity: 'rare',

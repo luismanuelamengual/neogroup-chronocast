@@ -6,7 +6,7 @@ export default defineCard({
   type: 'ally',
   name: 'Rift-Touched Squire',
   text: 'When it dies: the enemy discards a random card.',
-  flavor: 'He serves a knight from another century.',
+  flavor: 'She serves a knight from another century.',
   faction: 'neutral',
   restriction: {},
   rarity: 'common',

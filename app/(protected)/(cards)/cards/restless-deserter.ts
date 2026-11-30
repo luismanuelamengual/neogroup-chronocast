@@ -6,7 +6,7 @@ export default defineCard({
   type: 'ally',
   name: 'Restless Deserter',
   text: 'When it enters: your hero gains 1 energy.',
-  flavor: 'He left the war. The war did not leave him.',
+  flavor: 'She left the war. The war did not leave her.',
   faction: 'neutral',
   restriction: {},
   rarity: 'rare',

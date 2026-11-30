@@ -6,7 +6,7 @@ export default defineCard({
   type: 'ally',
   name: 'Pale Voidcaller',
   text: 'When it enters: Consume 3; if you do, it gains +4 attack and +4 health.',
-  flavor: 'When she speaks, the dark answers.',
+  flavor: 'When he speaks, the dark answers.',
   faction: 'void',
   restriction: { factions: ['void'] },
   rarity: 'common',

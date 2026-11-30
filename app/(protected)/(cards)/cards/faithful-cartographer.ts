@@ -6,7 +6,7 @@ export default defineCard({
   type: 'ally',
   name: 'Faithful Cartographer',
   text: 'When it enters: draw the first artifact of your deck and the first item.',
-  flavor: 'She maps the roads that do not exist yet.',
+  flavor: 'He maps the roads that do not exist yet.',
   faction: 'neutral',
   restriction: {},
   rarity: 'common',

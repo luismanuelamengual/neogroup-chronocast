@@ -6,7 +6,7 @@ export default defineCard({
   type: 'ally',
   name: 'Machinist of the Foundry',
   text: 'When it enters: your other Inventors gain Shield.',
-  flavor: 'If it ticks, she can fix it.',
+  flavor: 'If it ticks, he can fix it.',
   faction: 'clockwork',
   restriction: { factions: ['clockwork'], sides: ['dawn'] },
   rarity: 'common',

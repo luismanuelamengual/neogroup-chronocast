@@ -5,7 +5,7 @@ export default defineCard({
   type: 'ally',
   name: 'Clever Fortune Teller',
   text: '',
-  flavor: 'She saw you coming. She charged extra.',
+  flavor: 'He saw you coming. He charged extra.',
   faction: 'neutral',
   restriction: {},
   rarity: 'common',

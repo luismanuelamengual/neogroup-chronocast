@@ -6,7 +6,7 @@ export default defineCard({
   type: 'ally',
   name: 'Furious Chrononaut',
   text: 'When it dies: your hero gains 2 energy.',
-  flavor: 'He has been angry since the Bronze Age.',
+  flavor: 'She has been angry since the Bronze Age.',
   faction: 'neutral',
   restriction: { sides: ['eclipse'] },
   rarity: 'uncommon',

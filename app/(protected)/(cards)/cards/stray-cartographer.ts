@@ -6,7 +6,7 @@ export default defineCard({
   type: 'ally',
   name: 'Stray Cartographer',
   text: 'When it enters: draw the first item of your deck.',
-  flavor: 'Her maps are wrong, but they are wrong beautifully.',
+  flavor: 'His maps are wrong, but they are wrong beautifully.',
   faction: 'neutral',
   restriction: {},
   rarity: 'rare',

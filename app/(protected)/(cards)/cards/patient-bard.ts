@@ -6,7 +6,7 @@ export default defineCard({
   type: 'ally',
   name: 'Patient Bard',
   text: 'When it enters: draw the first attachment of your deck.',
-  flavor: 'He waits for the perfect moment to sing.',
+  flavor: 'She waits for the perfect moment to sing.',
   faction: 'neutral',
   restriction: {},
   rarity: 'uncommon',

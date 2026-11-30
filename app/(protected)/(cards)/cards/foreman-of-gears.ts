@@ -6,7 +6,7 @@ export default defineCard({
   type: 'ally',
   name: 'Foreman of Gears',
   text: 'When it enters: the enemy weapon loses 1 durability.',
-  flavor: 'The machines work harder when he shouts.',
+  flavor: 'The machines work harder when she shouts.',
   faction: 'clockwork',
   restriction: { factions: ['clockwork'], sides: ['dawn'] },
   rarity: 'uncommon',

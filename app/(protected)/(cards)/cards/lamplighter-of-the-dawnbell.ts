@@ -6,7 +6,7 @@ export default defineCard({
   type: 'ally',
   name: 'Lamplighter of the Dawnbell',
   text: 'When it enters: your other allies heal 5.',
-  flavor: 'Every dawn starts with her small flame.',
+  flavor: 'Every dawn starts with his small flame.',
   faction: 'neutral',
   restriction: { sides: ['dawn'] },
   rarity: 'common',

@@ -6,7 +6,7 @@ export default defineCard({
   type: 'ally',
   name: 'Temple Keeper of the Sun Temple',
   text: 'Every damage the allies next to it take is 2 lower.',
-  flavor: 'The sun rises when she says so.',
+  flavor: 'The sun rises when he says so.',
   faction: 'bronze',
   restriction: { factions: ['bronze'] },
   rarity: 'common',

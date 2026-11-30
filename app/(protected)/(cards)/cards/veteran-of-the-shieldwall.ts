@@ -6,7 +6,7 @@ export default defineCard({
   type: 'ally',
   name: 'Veteran of the Shieldwall',
   text: 'When it attacks: it heals 3.',
-  flavor: 'He has held the line since before you were born.',
+  flavor: 'She has held the line since before you were born.',
   faction: 'neutral',
   restriction: { sides: ['dawn'] },
   rarity: 'common',

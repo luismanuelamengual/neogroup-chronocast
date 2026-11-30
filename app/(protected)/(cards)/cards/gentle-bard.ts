@@ -6,7 +6,7 @@ export default defineCard({
   type: 'ally',
   name: 'Gentle Bard',
   text: 'At the end of each phase: your allies heal 2.',
-  flavor: 'His songs mend what swords cannot.',
+  flavor: 'Her songs mend what swords cannot.',
   faction: 'neutral',
   restriction: { sides: ['dawn'] },
   rarity: 'common',

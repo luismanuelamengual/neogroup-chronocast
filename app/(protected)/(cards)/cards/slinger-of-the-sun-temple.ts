@@ -6,7 +6,7 @@ export default defineCard({
   type: 'ally',
   name: 'Slinger of the Sun Temple',
   text: 'When it enters: summon a Hoplite Conscript.',
-  flavor: 'She never misses under the sun.',
+  flavor: 'He never misses under the sun.',
   faction: 'bronze',
   restriction: { factions: ['bronze'], sides: ['dawn'] },
   rarity: 'common',

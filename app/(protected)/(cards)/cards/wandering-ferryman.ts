@@ -6,7 +6,7 @@ export default defineCard({
   type: 'ally',
   name: 'Wandering Ferryman',
   text: 'When it dies: put a copy of it in your hand.',
-  flavor: 'He rows across rivers of time.',
+  flavor: 'She rows across rivers of time.',
   faction: 'neutral',
   restriction: {},
   rarity: 'common',

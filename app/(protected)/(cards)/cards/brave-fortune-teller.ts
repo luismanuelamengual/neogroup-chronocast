@@ -6,7 +6,7 @@ export default defineCard({
   type: 'ally',
   name: 'Brave Fortune Teller',
   text: 'After it takes damage: your allies heal 2.',
-  flavor: 'She read her own death and laughed at it.',
+  flavor: 'He read his own death and laughed at it.',
   faction: 'neutral',
   restriction: { sides: ['dawn'] },
   rarity: 'rare',

@@ -6,7 +6,7 @@ export default defineCard({
   type: 'ally',
   name: 'Relentless Hitman',
   text: 'When it dies: your other Enforcers gain +2 attack.',
-  flavor: 'He never misses a deadline.',
+  flavor: 'She never misses a deadline.',
   faction: 'neutral',
   restriction: { sides: ['eclipse'] },
   rarity: 'common',

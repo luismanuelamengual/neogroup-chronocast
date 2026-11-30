@@ -6,7 +6,7 @@ export default defineCard({
   type: 'ally',
   name: 'Weary Merchant',
   text: 'When it dies: draw a card.',
-  flavor: 'He has sold everything except his rest.',
+  flavor: 'She has sold everything except her rest.',
   faction: 'neutral',
   restriction: {},
   rarity: 'uncommon',
