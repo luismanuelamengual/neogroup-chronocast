@@ -1,11 +1,11 @@
 import { defineCard } from '@/app/(protected)/(cards)/utils/defineCard'
-import { healHero, summonCard } from '@/app/(protected)/(engine)/effects'
+import { repairGear, summonCard } from '@/app/(protected)/(engine)/effects'
 
 export default defineCard({
   id: 'gadgeteer-of-steam',
   type: 'ally',
   name: 'Gadgeteer of Steam',
-  text: 'When it enters: your hero heals 6. When it dies: summon a Cog Drone.',
+  text: 'When it enters: your weapon and your armor gain +2 durability. When it dies: summon a Cog Drone.',
   faction: 'clockwork',
   restriction: { factions: ['clockwork'], sides: ['dawn'] },
   rarity: 'epic',
@@ -16,7 +16,7 @@ export default defineCard({
   attack: 4,
   health: 12,
   onEnter(ctx) {
-    healHero(ctx, 6)
+    repairGear(ctx, ctx.owner, 2)
   },
   onDeath(ctx) {
     summonCard(ctx, ctx.owner, 'cog-drone')

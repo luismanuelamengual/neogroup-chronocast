@@ -1,11 +1,11 @@
 import { defineCard } from '@/app/(protected)/(cards)/utils/defineCard'
-import { healHero, isTribe } from '@/app/(protected)/(engine)/effects'
+import { grantKeyword, isTribe } from '@/app/(protected)/(engine)/effects'
 
 export default defineCard({
   id: 'dryad-of-the-archmage',
   type: 'ally',
   name: 'Dryad of the Archmage',
-  text: 'When another Fae of yours enters: your hero heals 2.',
+  text: 'When another Fae of yours enters: it gains Shield.',
   faction: 'arcane',
   restriction: { factions: ['arcane'] },
   rarity: 'rare',
@@ -19,10 +19,10 @@ export default defineCard({
   health: 13,
   onAllyEnter(ctx, ally) {
     if (isTribe(ally, 'fae')) {
-      healHero(ctx, 2)
+      grantKeyword(ctx, ally, 'shield')
     }
   },
-  ai: { value: 6, tags: ['heal'] },
+  ai: { value: 6, tags: ['defense', 'tribe'] },
   art: {
     subject:
       'Dryad of the Archmage: a dryad with dappled grey coat and gold mane and moth wings, turning its head toward the viewer, teal accents, medieval magic order style'

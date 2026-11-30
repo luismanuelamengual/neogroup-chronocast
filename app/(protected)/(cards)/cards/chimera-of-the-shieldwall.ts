@@ -1,11 +1,11 @@
 import { defineCard } from '@/app/(protected)/(cards)/utils/defineCard'
-import { healHero } from '@/app/(protected)/(engine)/effects'
+import { buffAllies } from '@/app/(protected)/(engine)/effects'
 
 export default defineCard({
   id: 'chimera-of-the-shieldwall',
   type: 'ally',
   name: 'Chimera of the Shieldwall',
-  text: 'When it dies: your hero heals 8.',
+  text: 'When it dies: your allies gain +3 health.',
   faction: 'neutral',
   restriction: { sides: ['dawn'] },
   rarity: 'uncommon',
@@ -18,9 +18,9 @@ export default defineCard({
   attack: 6,
   health: 15,
   onDeath(ctx) {
-    healHero(ctx, 8)
+    buffAllies(ctx, ctx.owner, 0, 3)
   },
-  ai: { value: 7, tags: ['defense'] },
+  ai: { value: 7, tags: ['defense', 'buff'] },
   art: {
     subject:
       'Chimera of the Shieldwall: a chimera with a golden hide and laurel leaves tangled in it, pawing the ground, magenta accents, warrior style'

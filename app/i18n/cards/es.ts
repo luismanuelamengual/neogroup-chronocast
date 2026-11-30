@@ -10,11 +10,11 @@ export const CARDS_ES: Record<string, CardTranslation> = {
   },
   'acolyte-of-spirits': {
     name: 'Acólito de los Espíritus',
-    text: 'Al entrar: tu héroe se cura 2 por cada aliado en tu pila (hasta 12).'
+    text: 'Al entrar: tus otros aliados ganan +1 de vida por cada aliado en tu pila (hasta +6).'
   },
   'acolyte-of-the-senate': {
     name: 'Acólito del Senado',
-    text: 'Al entrar: gana +1 de ataque y +1 de vida por cada otro Oráculo tuyo. Al empezar cada fase: tu héroe se cura 2.'
+    text: 'Al entrar: gana +1 de ataque y +1 de vida por cada otro Oráculo tuyo. Al empezar cada fase: tus otros Oráculos se curan 2.'
   },
   'ada-copperwick': {
     name: 'Ada Copperwick',
@@ -50,7 +50,7 @@ export const CARDS_ES: Record<string, CardTranslation> = {
   },
   'airship-of-brass': {
     name: 'Dirigible de Latón',
-    text: 'Al entrar: si tenés otra Aeronave, robá una carta. Al empezar cada fase: tu héroe se cura 2.'
+    text: 'Al entrar: si tenés otra Aeronave, robá una carta. Al empezar cada fase: tus otras Aeronaves se curan 2.'
   },
   'alchemist-of-the-clocktower': {
     name: 'Alquimista de la Torre del Reloj',
@@ -123,7 +123,7 @@ export const CARDS_ES: Record<string, CardTranslation> = {
   },
   'armored-fortune-teller': {
     name: 'Adivina Acorazada',
-    text: 'Después de recibir daño: tu héroe se cura 2.',
+    text: 'Después de recibir daño: hacé 1 de daño a un aliado enemigo al azar.',
     flavor: 'Leyó el futuro y se compró una armadura.'
   },
   'armored-fury': {
@@ -212,7 +212,7 @@ export const CARDS_ES: Record<string, CardTranslation> = {
   },
   'balloon-scout-of-the-foundry': {
     name: 'Globo Explorador de la Fundición',
-    text: 'Al entrar: tu héroe se cura 7. Su habilidad se paga con energía (⚡).',
+    text: 'Al entrar: hacé 5 de daño a un aliado enemigo al azar. Su habilidad se paga con energía (⚡).',
     ability: { name: 'Golpe', text: 'Hacé 8 de daño a un slot enemigo.' }
   },
   'banshee-of-grace': { name: 'Banshee de la Gracia', text: 'Al morir: tus aliados se curan 6.' },
@@ -331,7 +331,10 @@ export const CARDS_ES: Record<string, CardTranslation> = {
     text: 'Hacé 4 de daño de fuego a un slot enemigo y quemalo (2).',
     flavor: 'Primero el fuego, preguntas nunca.'
   },
-  'blessed-deserter': { name: 'Desertor Bendito', text: 'Al empezar cada fase: tu héroe se cura 2.' },
+  'blessed-deserter': {
+    name: 'Desertor Bendito',
+    text: 'Al empezar cada fase: los aliados a su lado ganan +1 de vida.'
+  },
   'blessed-halo': {
     name: 'Halo Bendito',
     text: 'Al equiparlo: tu héroe se cura 2 por cada aliado tuyo.',
@@ -376,7 +379,7 @@ export const CARDS_ES: Record<string, CardTranslation> = {
     text: 'Al entrar: tu héroe recibe 4 de daño de sombra y gana +4 de ataque.',
     flavor: 'Cobra por cicatriz.'
   },
-  'bloodsworn-cutthroat': { name: 'Degollador Juramentado', text: 'Cuando mata a un aliado: tu héroe se cura 4.' },
+  'bloodsworn-cutthroat': { name: 'Degollador Juramentado', text: 'Cuando mata a un aliado: gana +2 de ataque.' },
   'bodyguard-of-the-vanguard': {
     name: 'Guardaespaldas de la Vanguardia',
     text: 'Cuando entra otro Sicario tuyo: gana Protector.',
@@ -414,7 +417,7 @@ export const CARDS_ES: Record<string, CardTranslation> = {
   },
   'bone-knight-of-dying-stars': {
     name: 'Caballero de Hueso de las Estrellas Moribundas',
-    text: 'Cuando entra otro No-muerto tuyo: tu héroe se cura 2.'
+    text: 'Cuando entra otro No-muerto tuyo: hacé 2 de daño de sombra a un aliado enemigo al azar.'
   },
   'bone-knight-of-the-void': {
     name: 'Caballero de Hueso del Vacío',
@@ -457,7 +460,7 @@ export const CARDS_ES: Record<string, CardTranslation> = {
   },
   'bounty-hunter-of-the-rift': {
     name: 'Cazarrecompensas de la Grieta',
-    text: 'Al entrar: tu héroe se cura 5. Su habilidad se paga con energía (⚡).',
+    text: 'Al entrar: hacé 3 de daño de tiempo al héroe enemigo. Su habilidad se paga con energía (⚡).',
     ability: { name: 'Golpe', text: 'Hacé 5 de daño de tiempo a un slot enemigo.' }
   },
   'bounty-hunter-of-the-silent-trail': {
@@ -494,7 +497,7 @@ export const CARDS_ES: Record<string, CardTranslation> = {
   },
   'brassmaws-gadgeteer': {
     name: 'Artilugista de Bocabronce',
-    text: 'Cuando entra otro Inventor tuyo: tu héroe se cura 2. Al morir: invocá un Dron de Engranajes.'
+    text: 'Cuando entra otro Inventor tuyo: gana +1 de ataque y +1 de vida. Al morir: invocá un Dron de Engranajes.'
   },
   'brave-fortune-teller': {
     name: 'Adivina Valiente',
@@ -523,7 +526,7 @@ export const CARDS_ES: Record<string, CardTranslation> = {
   },
   'brother-ossian': {
     name: 'Hermano Osián',
-    text: 'Al terminar cada fase: hacé 2 de daño de sombra a un aliado enemigo al azar y tu héroe se cura 2.',
+    text: 'Al terminar cada fase: hacé 3 de daño de sombra a un aliado enemigo al azar.',
     flavor: 'Siguió rezando después de morir. Por costumbre.'
   },
   'caelus-the-usurper': {
@@ -539,7 +542,7 @@ export const CARDS_ES: Record<string, CardTranslation> = {
   },
   'caeluss-chimera': {
     name: 'Quimera de Caelus',
-    text: 'Cuando entra otro Coloso tuyo: gana +2 de ataque y +2 de vida. Al atacar: tu héroe se cura 2.'
+    text: 'Cuando entra otro Coloso tuyo: gana +2 de ataque y +2 de vida. Al atacar: gana +2 de vida.'
   },
   'camouflaged-brontosaur': {
     name: 'Brontosaurio Camuflado',
@@ -589,10 +592,10 @@ export const CARDS_ES: Record<string, CardTranslation> = {
     name: 'Jefa de Mecánicos',
     text: 'Al entrar: tus artefactos con usos ganan 1 uso.'
   },
-  'chimera-of-the-shieldwall': { name: 'Quimera del Muro de Escudos', text: 'Al morir: tu héroe se cura 8.' },
+  'chimera-of-the-shieldwall': { name: 'Quimera del Muro de Escudos', text: 'Al morir: tus aliados ganan +3 de vida.' },
   'chimera-of-the-sun-temple': {
     name: 'Quimera del Templo del Sol',
-    text: 'Al morir: tus otros aliados ganan +1 de ataque. Al empezar cada fase: tu héroe se cura 2.'
+    text: 'Al morir: tus otros aliados ganan +1 de ataque y +2 de vida.'
   },
   'chrome-medic': { name: 'Médica de Cromo', text: 'Al entrar: tus aliados Mejorados ganan Represalia.' },
   'chrome-skeleton': {
@@ -946,7 +949,7 @@ export const CARDS_ES: Record<string, CardTranslation> = {
     name: 'Dron del Flujo de Datos',
     text: 'Al morir: tus Cíborgs ganan +1 de ataque y +1 de vida. Al atacar: hacé 1 de daño de sónico al héroe enemigo.'
   },
-  'dryad-of-the-archmage': { name: 'Dríade del Archimago', text: 'Cuando entra otra Hada tuya: tu héroe se cura 2.' },
+  'dryad-of-the-archmage': { name: 'Dríade del Archimago', text: 'Cuando entra otra Hada tuya: gana Escudo.' },
   'dusk-raider': {
     name: 'Saqueador del Ocaso',
     text: 'Al entrar: el rival descarta una carta al azar, y vos también.'
@@ -1042,7 +1045,10 @@ export const CARDS_ES: Record<string, CardTranslation> = {
     text: 'Al morir: hacé 4 de daño al aliado que lo mató.',
     flavor: 'Su honor tiene contraseña.'
   },
-  'encrypted-thug': { name: 'Matón Encriptado', text: 'Cuando entra otro Sicario tuyo: tu héroe se cura 2.' },
+  'encrypted-thug': {
+    name: 'Matón Encriptado',
+    text: 'Cuando entra otro Sicario tuyo: hacé 2 de daño a un aliado enemigo al azar.'
+  },
   'endless-plan': {
     name: 'Plan Interminable',
     text: 'Robá una carta. Si tu pila tiene 10 cartas o más, robá otra.',
@@ -1320,7 +1326,7 @@ export const CARDS_ES: Record<string, CardTranslation> = {
   },
   'gadgeteer-of-steam': {
     name: 'Artilugista de Vapor',
-    text: 'Al entrar: tu héroe se cura 6. Al morir: invocá un Dron de Engranajes.'
+    text: 'Al entrar: tu arma y tu armadura ganan +2 de durabilidad. Al morir: invocá un Dron de Engranajes.'
   },
   'gathering-of-flame': {
     name: 'Reunión de Llamas',
@@ -1350,7 +1356,7 @@ export const CARDS_ES: Record<string, CardTranslation> = {
   'gentle-banner': { name: 'Estandarte Gentil', text: 'Cuando entra un Oráculo tuyo: gana +1 de ataque y +2 de vida.' },
   'gentle-bard': {
     name: 'Bardo Gentil',
-    text: 'Al terminar cada fase: tu héroe se cura 2.',
+    text: 'Al terminar cada fase: tus aliados se curan 2.',
     flavor: 'Sus canciones curan lo que las espadas no.'
   },
   'gentle-return': { name: 'Regreso Gentil', text: 'Tu héroe se cura 1 por cada carta de tu pila (hasta 10). Lenta.' },
@@ -1394,7 +1400,7 @@ export const CARDS_ES: Record<string, CardTranslation> = {
   },
   'gorraks-cave-bear': {
     name: 'Oso Cavernario de Gorrak',
-    text: 'Cuando entra otra Fiera tuya: tu héroe se cura 2. Al empezar cada fase: gana +1 de ataque y +1 de vida.'
+    text: 'Cuando entra otra Fiera tuya: gana +1 de ataque y +1 de vida. Al empezar cada fase: gana +1 de ataque y +1 de vida.'
   },
   'gorraks-recurve-bow': {
     name: 'Arco Recurvo de Gorrak',
@@ -1464,7 +1470,10 @@ export const CARDS_ES: Record<string, CardTranslation> = {
     name: 'Desertor Consagrado',
     text: 'Al entrar: tus otros aliados se curan 3 y ganan Represalia.'
   },
-  'hallowed-dream-reader': { name: 'Lectora de Sueños Consagrada', text: 'Al entrar: tu héroe se cura 7.' },
+  'hallowed-dream-reader': {
+    name: 'Lectora de Sueños Consagrada',
+    text: 'Al entrar: tus otros Oráculos ganan +1 de ataque y +2 de vida.'
+  },
   'hallowed-revenant': {
     name: 'Aparecido Consagrado',
     text: 'Al entrar: hacé 1 de daño de sombra al héroe enemigo por cada No-muerto tuyo.'
@@ -1780,7 +1789,7 @@ export const CARDS_ES: Record<string, CardTranslation> = {
   },
   'lamplighter-of-the-crossroads': {
     name: 'Farolera de la Encrucijada',
-    text: 'Al morir: invocá una Chispa de la Grieta. Al entrar: tu héroe se cura 4.'
+    text: 'Al morir: invocá una Chispa de la Grieta. Al entrar: los aliados a su lado ganan +2 de vida.'
   },
   'lamplighter-of-the-dawnbell': {
     name: 'Farolera de la Campana del Alba',
@@ -1900,7 +1909,7 @@ export const CARDS_ES: Record<string, CardTranslation> = {
   'lich-apprentice': { name: 'Aprendiz de Liche', text: 'Al entrar: si tu pila tiene 10 cartas o más, robá 2 cartas.' },
   'lightbringer-squire': {
     name: 'Escudero Portaluz',
-    text: 'Al entrar: hacé 2 de daño de luz al héroe enemigo y tu héroe se cura 2.'
+    text: 'Al entrar: hacé 2 de daño de luz al héroe enemigo y 2 a un aliado enemigo al azar.'
   },
   'lonely-howl': {
     name: 'Aullido Solitario',
@@ -2055,7 +2064,7 @@ export const CARDS_ES: Record<string, CardTranslation> = {
   },
   'mercenary-of-the-wanderer': {
     name: 'Mercenario del Errante',
-    text: 'Al empezar cada fase: tu héroe se cura 1 por cada Errante tuyo.'
+    text: 'Al empezar cada fase: tus otros Errantes se curan 2.'
   },
   'midnight-bargain': {
     name: 'Trato de Medianoche',
@@ -2130,7 +2139,7 @@ export const CARDS_ES: Record<string, CardTranslation> = {
   },
   'moonlit-battlemage': {
     name: 'Mago de Batalla Lunar',
-    text: 'Cuando entra otro Hechicero tuyo: tu héroe se cura 2.'
+    text: 'Cuando entra otro Hechicero tuyo: gana +1 de ataque.'
   },
   'moonlit-wisp': {
     name: 'Fuego Fatuo Lunar',
@@ -2153,7 +2162,10 @@ export const CARDS_ES: Record<string, CardTranslation> = {
     name: 'Sátiro de Morgrath',
     text: 'Al entrar: gana +1 de ataque y +1 de vida por cada otra Hada tuya. Al morir: hacé 6 de daño de sombra a un aliado enemigo al azar.'
   },
-  'morning-star-pilgrim': { name: 'Peregrina del Lucero', text: 'Al morir: tu héroe se cura 6 y robás una carta.' },
+  'morning-star-pilgrim': {
+    name: 'Peregrina del Lucero',
+    text: 'Al morir: robá una carta y tus aliados ganan +1 de vida.'
+  },
   'nameless-saddle': {
     name: 'Montura Sin Nombre',
     text: 'Se adjunta a un aliado tuyo: gana +2 de ataque y +3 de vida. Cuando ese aliado ataca: gana +1 de ataque.'
@@ -2270,7 +2282,10 @@ export const CARDS_ES: Record<string, CardTranslation> = {
     text: 'Sacrificá un aliado tuyo: robá tantas cartas como su costo (hasta 3).',
     flavor: 'Los dioses comen. Las páginas pasan.'
   },
-  'oiled-clockmaker': { name: 'Relojero Aceitado', text: 'Cuando entra otro Inventor tuyo: tu héroe se cura 2.' },
+  'oiled-clockmaker': {
+    name: 'Relojero Aceitado',
+    text: 'Cuando entra otro Inventor tuyo: tu armadura gana +1 de durabilidad.'
+  },
   'oiled-monolith': {
     name: 'Monolito Aceitado',
     text: 'Cuando entra un Autómata tuyo: gana +1 de ataque y +2 de vida.'
@@ -2302,7 +2317,7 @@ export const CARDS_ES: Record<string, CardTranslation> = {
   },
   'omnigears-gyrocopter': {
     name: 'Girocóptero de Omnigear',
-    text: 'Al entrar: tus otras Aeronaves ganan +2 de ataque y +2 de vida. Al empezar cada fase: tu héroe se cura 2.'
+    text: 'Al entrar: tus otras Aeronaves ganan +2 de ataque y +2 de vida. Al morir: robá una carta.'
   },
   'omnigears-hammer': {
     name: 'Martillo de Omnigear',
@@ -2442,7 +2457,7 @@ export const CARDS_ES: Record<string, CardTranslation> = {
   'phalanx-of-steel': { name: 'Falange de Acero', text: 'Al entrar: si tenés otro Legionario, robá una carta.' },
   'phalanx-of-the-legion': {
     name: 'Falange de la Legión',
-    text: 'Al entrar: tu héroe se cura 3 por cada Legionario tuyo.',
+    text: 'Al entrar: tus otros Legionarios ganan +1 de ataque y +2 de vida.',
     flavor: 'La columna de la legión, el muro del enemigo.'
   },
   'phalanx-of-the-warlord': {
@@ -2462,7 +2477,7 @@ export const CARDS_ES: Record<string, CardTranslation> = {
   },
   'pilgrim-of-dawn': {
     name: 'Peregrina del Alba',
-    text: 'Al entrar: tu héroe pierde su veneno y su quemadura y se cura 4.'
+    text: 'Al entrar: tu héroe pierde su veneno y su quemadura, y tus aliados se curan 3.'
   },
   'pilgrim-of-dusk': {
     name: 'Peregrina del Ocaso',
@@ -2551,7 +2566,7 @@ export const CARDS_ES: Record<string, CardTranslation> = {
   },
   'prophet-of-the-labyrinth': {
     name: 'Profeta del Laberinto',
-    text: 'Al empezar cada fase: tu héroe se cura 2. Su habilidad se paga con energía (⚡).',
+    text: 'Al empezar cada fase: tu héroe gana 1 de energía. Su habilidad se paga con energía (⚡).',
     ability: { name: 'Inspirar', text: 'Un aliado tuyo gana +1 de ataque y +2 de vida.' }
   },
   'prototype-zero': {
@@ -2561,7 +2576,7 @@ export const CARDS_ES: Record<string, CardTranslation> = {
   },
   'proud-gorgon': {
     name: 'Gorgona Orgullosa',
-    text: 'Al entrar: invocá un Conscripto Hoplita. Al atacar: tu héroe se cura 2.'
+    text: 'Al entrar: invocá un Conscripto Hoplita. Al atacar: hacé 2 de daño a un aliado enemigo al azar.'
   },
   'pulse-blaster': {
     name: 'Bláster de Pulso',
@@ -3263,7 +3278,7 @@ export const CARDS_ES: Record<string, CardTranslation> = {
   },
   'standard-bearer-of-the-laurel': {
     name: 'Abanderado del Laurel',
-    text: 'Al entrar: tu héroe se cura 7. Al empezar cada fase: tu héroe se cura 2.'
+    text: 'Al entrar: tus otros Legionarios ganan Escudo.'
   },
   'stardust-drill': {
     name: 'Taladro de Polvo Estelar',
@@ -3422,7 +3437,7 @@ export const CARDS_ES: Record<string, CardTranslation> = {
   'tar-soaked-ankylosaur': { name: 'Anquilosaurio Empapado de Brea', text: 'Al entrar: tus otros Saurios se curan 4.' },
   'tar-soaked-pterodon': {
     name: 'Pterodonte Empapado de Brea',
-    text: 'Cuando entra otro Saurio tuyo: tu héroe se cura 2. Al atacar: tu héroe se cura 3.'
+    text: 'Cuando entra otro Saurio tuyo: gana +1 de ataque y +1 de vida. Al atacar: quema a su objetivo (2).'
   },
   'tar-soaked-sabertooth': {
     name: 'Dientes de Sable Empapado de Brea',
@@ -3474,7 +3489,7 @@ export const CARDS_ES: Record<string, CardTranslation> = {
   },
   'the-dawn-angel': {
     name: 'El Ángel del Alba',
-    text: 'Al entrar: tu héroe se cura 8 y un aliado al azar de tu pila de descarte vuelve al juego.'
+    text: 'Al entrar: un aliado al azar de tu pila de descarte vuelve al juego.'
   },
   'the-dying-star': {
     name: 'La Estrella Moribunda',
@@ -3485,7 +3500,10 @@ export const CARDS_ES: Record<string, CardTranslation> = {
     name: 'Ladrón del Ocaso',
     text: 'Cuando ataca al héroe enemigo: el rival descarta una carta al azar.'
   },
-  'thunderhead-of-dawn': { name: 'Nubarrón del Alba', text: 'Al entrar: tu héroe se cura 4 y gana 1 de energía.' },
+  'thunderhead-of-dawn': {
+    name: 'Nubarrón del Alba',
+    text: 'Al entrar: hacé 4 de daño de rayo a un aliado enemigo al azar y tu héroe gana 1 de energía.'
+  },
   'thunderhead-of-dusk': {
     name: 'Nubarrón del Ocaso',
     text: 'Al entrar: tu héroe recibe 3 de daño de sombra y robás 2 cartas.'
@@ -3541,7 +3559,7 @@ export const CARDS_ES: Record<string, CardTranslation> = {
   },
   'timeless-wanderer': {
     name: 'Vagabundo Atemporal',
-    text: 'Al empezar cada fase: tu héroe se cura 2. Su habilidad se paga con energía (⚡).',
+    text: 'Al empezar cada fase: se cura 3. Su habilidad se paga con energía (⚡).',
     ability: { name: 'Aturdir', text: 'Aturdí a un aliado enemigo.' }
   },
   'tin-scout': {
@@ -3623,7 +3641,7 @@ export const CARDS_ES: Record<string, CardTranslation> = {
   },
   'tracking-woolly-rhino': {
     name: 'Rinoceronte Lanudo Rastreador',
-    text: 'Cuando entra otra Fiera tuya: tu héroe se cura 2.',
+    text: 'Cuando entra otra Fiera tuya: gana +1 de ataque.',
     flavor: 'Sigue el rastro con el olfato y lo termina embistiendo.'
   },
   'triceratops-of-the-herd': {
@@ -3802,11 +3820,11 @@ export const CARDS_ES: Record<string, CardTranslation> = {
   },
   'virus-of-the-silent-trail': {
     name: 'Virus del Rastro Silencioso',
-    text: 'Cuando entra otro Hacker tuyo: tu héroe se cura 2.'
+    text: 'Cuando entra otro Hacker tuyo: el héroe enemigo pierde 1 de energía.'
   },
   'void-high-priest': {
     name: 'Sumo Sacerdote del Vacío',
-    text: 'Cuando muere un aliado enemigo con una maldición: tu héroe se cura 4.'
+    text: 'Cuando muere un aliado enemigo con una maldición: gana +2 de ataque y +2 de vida.'
   },
   'volatile-fortune-teller': {
     name: 'Adivina Volátil',
@@ -3819,7 +3837,7 @@ export const CARDS_ES: Record<string, CardTranslation> = {
   'volatile-runecarver': { name: 'Tallarrunas Volátil', text: 'Al entrar: si tenés otro Hechicero, robá una carta.' },
   'vorhals-flagellant': {
     name: 'Flagelante de Vorhal',
-    text: 'Cuando entra otro Cultista tuyo: tu héroe se cura 2. Al morir: invocá un Esqueleto Alzado.'
+    text: 'Cuando entra otro Cultista tuyo: hacé 2 de daño de sombra al héroe enemigo. Al morir: invocá un Esqueleto Alzado.'
   },
   'vorhals-spike': {
     name: 'Púa de Vorhal',
@@ -3831,10 +3849,13 @@ export const CARDS_ES: Record<string, CardTranslation> = {
     text: 'Al morir: poné una copia de él en tu mano.',
     flavor: 'Rema por ríos de tiempo.'
   },
-  'wandering-gust': { name: 'Ráfaga Errante', text: 'Al entrar: tu héroe se cura 5. Al morir: robá una carta.' },
+  'wandering-gust': {
+    name: 'Ráfaga Errante',
+    text: 'Al entrar: aturdí a un aliado enemigo al azar. Al morir: robá una carta.'
+  },
   'wandering-mist': {
     name: 'Neblina Errante',
-    text: 'Cuando entra otro Elemental tuyo: gana +1 de ataque y +1 de vida. Al empezar cada fase: tu héroe se cura 2.'
+    text: 'Cuando entra otro Elemental tuyo: gana +1 de ataque y +1 de vida.'
   },
   'wandering-monolith': {
     name: 'Monolito Errante',
@@ -3956,11 +3977,11 @@ export const CARDS_ES: Record<string, CardTranslation> = {
   },
   'xulthars-void-spawn': {
     name: 'Engendro del Vacío de Xulthar',
-    text: 'Cuando entra otro Horror tuyo: tu héroe se cura 2. Al morir: hacé 4 de daño de sombra al héroe enemigo.'
+    text: 'Cuando entra otro Horror tuyo: envenená al héroe enemigo (2). Al morir: hacé 4 de daño de sombra al héroe enemigo.'
   },
   'young-stonethrower': {
     name: 'Lanzapiedras Joven',
-    text: 'Cuando entra otro Cavernario tuyo: tu héroe se cura 2. Al atacar: tu héroe se cura 3.'
+    text: 'Cuando entra otro Cavernario tuyo: gana +1 de ataque y +1 de vida. Al atacar: hacé 2 de daño de tierra al héroe enemigo.'
   },
   'young-tyrant': {
     name: 'Tirano Joven',

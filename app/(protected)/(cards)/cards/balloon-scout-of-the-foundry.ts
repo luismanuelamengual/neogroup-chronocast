@@ -1,11 +1,11 @@
 import { defineCard } from '@/app/(protected)/(cards)/utils/defineCard'
-import { damage, healHero } from '@/app/(protected)/(engine)/effects'
+import { damage, damageRandomAlly } from '@/app/(protected)/(engine)/effects'
 
 export default defineCard({
   id: 'balloon-scout-of-the-foundry',
   type: 'ally',
   name: 'Balloon Scout of the Foundry',
-  text: 'When it enters: your hero heals 7. Its ability is paid with energy (⚡).',
+  text: 'When it enters: deal 5 damage to a random enemy ally. Its ability is paid with energy (⚡).',
   faction: 'clockwork',
   restriction: { factions: ['clockwork'] },
   rarity: 'rare',
@@ -27,9 +27,9 @@ export default defineCard({
     }
   },
   onEnter(ctx) {
-    healHero(ctx, 7)
+    damageRandomAlly(ctx, ctx.opponent, 5)
   },
-  ai: { value: 7, tags: ['ability', 'defense', 'energy'] },
+  ai: { value: 7, tags: ['ability', 'removal', 'energy'] },
   art: {
     subject:
       'Balloon Scout of the Foundry: a scout built of black iron with glowing coals, with a cockpit with a tiny pilot, hovering above the ground, steampunk steam era style'

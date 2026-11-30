@@ -1,11 +1,11 @@
 import { defineCard } from '@/app/(protected)/(cards)/utils/defineCard'
-import { healHero } from '@/app/(protected)/(engine)/effects'
+import { buffTribe } from '@/app/(protected)/(engine)/effects'
 
 export default defineCard({
   id: 'hallowed-dream-reader',
   type: 'ally',
   name: 'Hallowed Dream Reader',
-  text: 'When it enters: your hero heals 7.',
+  text: 'When it enters: your other Oracles gain +1 attack and +2 health.',
   faction: 'neutral',
   restriction: { sides: ['dawn'] },
   rarity: 'uncommon',
@@ -18,9 +18,9 @@ export default defineCard({
   attack: 5,
   health: 9,
   onEnter(ctx) {
-    healHero(ctx, 7)
+    buffTribe(ctx, ctx.owner, 'oracle', 1, 2, true)
   },
-  ai: { value: 5, tags: ['heal'] },
+  ai: { value: 5, tags: ['buff', 'tribe'] },
   art: {
     subject:
       'Hallowed Dream Reader: a petite adult woman with umber skin, charcoal grey hair in an undercut and a tattooed neck, dressed in a saffron chiton with gold arm bands, holding a sleeping lantern of dreams, with a mischievous wink, amber accents, mystic healer style'

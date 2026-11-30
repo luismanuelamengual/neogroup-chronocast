@@ -1,11 +1,11 @@
 import { defineCard } from '@/app/(protected)/(cards)/utils/defineCard'
-import { healHero, isTribe } from '@/app/(protected)/(engine)/effects'
+import { buffSelf, isTribe } from '@/app/(protected)/(engine)/effects'
 
 export default defineCard({
   id: 'moonlit-battlemage',
   type: 'ally',
   name: 'Moonlit Battlemage',
-  text: 'When another Magus of yours enters: your hero heals 2.',
+  text: 'When another Magus of yours enters: it gains +1 attack.',
   faction: 'arcane',
   restriction: { factions: ['arcane'], sides: ['dawn'] },
   rarity: 'uncommon',
@@ -17,10 +17,10 @@ export default defineCard({
   health: 3,
   onAllyEnter(ctx, ally) {
     if (isTribe(ally, 'magus')) {
-      healHero(ctx, 2)
+      buffSelf(ctx, 1, 0)
     }
   },
-  ai: { value: 1, tags: ['aggro', 'heal'] },
+  ai: { value: 1, tags: ['aggro', 'tribe'] },
   art: {
     subject:
       'Moonlit Battlemage: a plump elderly half-orc man with light brown skin, silver hair in a messy bun and a scar across one eye, wearing a deep hood, dressed in layered emerald robes with a book chained to the belt, gripping a well-worn weapon, crouched low, with grim determination, tangerine accents, medieval magic order style'

@@ -1,11 +1,11 @@
 import { defineCard } from '@/app/(protected)/(cards)/utils/defineCard'
-import { healHero, isTribe } from '@/app/(protected)/(engine)/effects'
+import { isTribe, repairArmor } from '@/app/(protected)/(engine)/effects'
 
 export default defineCard({
   id: 'oiled-clockmaker',
   type: 'ally',
   name: 'Oiled Clockmaker',
-  text: 'When another Inventor of yours enters: your hero heals 2.',
+  text: 'When another Inventor of yours enters: your armor gains +1 durability.',
   faction: 'clockwork',
   restriction: { factions: ['clockwork'], sides: ['dawn'] },
   rarity: 'uncommon',
@@ -18,10 +18,10 @@ export default defineCard({
   health: 10,
   onAllyEnter(ctx, ally) {
     if (isTribe(ally, 'inventor')) {
-      healHero(ctx, 2)
+      repairArmor(ctx, ctx.owner, 1)
     }
   },
-  ai: { value: 3, tags: ['heal'] },
+  ai: { value: 3, tags: ['defense', 'tribe'] },
   art: {
     subject:
       'Oiled Clockmaker: a wiry young dwarf woman with pale skin, ash brown hair in twin buns and heterochromatic eyes, wearing a welding mask pushed up, dressed in a leather apron full of tools, holding a strange relic, walking calmly, with a mischievous wink, tangerine accents, steampunk steam era style'

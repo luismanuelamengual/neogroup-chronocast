@@ -1,12 +1,12 @@
 import { defineCard } from '@/app/(protected)/(cards)/utils/defineCard'
-import { healHero } from '@/app/(protected)/(engine)/effects'
+import { buffAllies } from '@/app/(protected)/(engine)/effects'
 import { getCard } from '@/app/(protected)/(engine)/utils/registry'
 
 export default defineCard({
   id: 'acolyte-of-spirits',
   type: 'ally',
   name: 'Acolyte of Spirits',
-  text: 'When it enters: your hero heals 2 for each ally in your discard pile (up to 12).',
+  text: 'When it enters: your other allies gain +1 health for each ally in your discard pile (up to +6).',
   faction: 'neutral',
   restriction: { sides: ['dawn'] },
   rarity: 'uncommon',
@@ -20,7 +20,7 @@ export default defineCard({
   onEnter(ctx) {
     const fallen = ctx.engine.player(ctx.owner).discard.filter((card) => getCard(card.cardId).type === 'ally').length
 
-    healHero(ctx, Math.min(12, 2 * fallen))
+    buffAllies(ctx, ctx.owner, 0, Math.min(6, fallen), true)
   },
   ai: { value: 7, tags: ['buff'] },
   art: {

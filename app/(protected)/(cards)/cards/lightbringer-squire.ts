@@ -1,11 +1,11 @@
 import { defineCard } from '@/app/(protected)/(cards)/utils/defineCard'
-import { damage, healHero } from '@/app/(protected)/(engine)/effects'
+import { damage, damageRandomAlly } from '@/app/(protected)/(engine)/effects'
 
 export default defineCard({
   id: 'lightbringer-squire',
   type: 'ally',
   name: 'Lightbringer Squire',
-  text: 'When it enters: deal 2 light damage to the enemy hero and your hero heals 2.',
+  text: 'When it enters: deal 2 light damage to the enemy hero and 2 to a random enemy ally.',
   faction: 'neutral',
   restriction: { sides: ['dawn'] },
   rarity: 'common',
@@ -17,7 +17,7 @@ export default defineCard({
   health: 5,
   onEnter(ctx) {
     damage(ctx, { player: ctx.opponent, slot: 'hero' }, 2, 'light')
-    healHero(ctx, 2)
+    damageRandomAlly(ctx, ctx.opponent, 2, 'light')
   },
   ai: { value: 3 },
   art: {

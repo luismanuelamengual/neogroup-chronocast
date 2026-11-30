@@ -1,11 +1,11 @@
 import { defineCard } from '@/app/(protected)/(cards)/utils/defineCard'
-import { buffAt, healHero } from '@/app/(protected)/(engine)/effects'
+import { buffAt, gainEnergy } from '@/app/(protected)/(engine)/effects'
 
 export default defineCard({
   id: 'prophet-of-the-labyrinth',
   type: 'ally',
   name: 'Prophet of the Labyrinth',
-  text: 'At the start of each phase: your hero heals 2. Its ability is paid with energy (⚡).',
+  text: 'At the start of each phase: your hero gains 1 energy. Its ability is paid with energy (⚡).',
   faction: 'bronze',
   restriction: { factions: ['bronze'] },
   rarity: 'rare',
@@ -27,9 +27,9 @@ export default defineCard({
     }
   },
   onPhaseStart(ctx) {
-    healHero(ctx, 2)
+    gainEnergy(ctx, ctx.owner, 1)
   },
-  ai: { value: 5, tags: ['ability', 'defense', 'energy'] },
+  ai: { value: 5, tags: ['ability', 'ramp', 'energy'] },
   art: {
     subject:
       'Prophet of the Labyrinth: a towering elderly woman with golden skin, silver hair in short curls and a beaded chin piercing, wearing a golden diadem, dressed in linen robes painted with eye symbols, pointing at the sky with a scroll, with a booming laugh, teal accents, ancient bronze-age empire style'

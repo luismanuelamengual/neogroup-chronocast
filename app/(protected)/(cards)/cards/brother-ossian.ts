@@ -1,12 +1,12 @@
 import { defineCard } from '@/app/(protected)/(cards)/utils/defineCard'
-import { damageRandomAlly, healHero } from '@/app/(protected)/(engine)/effects'
+import { damageRandomAlly } from '@/app/(protected)/(engine)/effects'
 
 export default defineCard({
   id: 'brother-ossian',
   type: 'ally',
   reward: true,
   name: 'Brother Ossian',
-  text: 'At the end of each phase: deal 2 shadow damage to a random enemy ally and your hero heals 2.',
+  text: 'At the end of each phase: deal 3 shadow damage to a random enemy ally.',
   flavor: 'He kept praying after he died. Out of habit.',
   faction: 'void',
   restriction: { heroes: ['morgrath-lich-abbot'] },
@@ -19,10 +19,9 @@ export default defineCard({
   attack: 3,
   health: 9,
   onPhaseEnd(ctx) {
-    damageRandomAlly(ctx, ctx.opponent, 2)
-    healHero(ctx, 2)
+    damageRandomAlly(ctx, ctx.opponent, 3)
   },
-  ai: { value: 5, tags: ['heal', 'removal'] },
+  ai: { value: 5, tags: ['removal'] },
   art: {
     subject:
       'a skeletal monk in a hooded brown robe with green ghost-fire in his eyes, holding a rosary of bones in a candlelit ruined abbey'

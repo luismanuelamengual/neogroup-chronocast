@@ -1,11 +1,11 @@
 import { defineCard } from '@/app/(protected)/(cards)/utils/defineCard'
-import { buff, healHero, isTribe } from '@/app/(protected)/(engine)/effects'
+import { buff, buffSelf, isTribe } from '@/app/(protected)/(engine)/effects'
 
 export default defineCard({
   id: 'caeluss-chimera',
   type: 'ally',
   name: "Caelus's Chimera",
-  text: 'When another Colossus of yours enters: it gains +2 attack and +2 health. When it attacks: your hero heals 2.',
+  text: 'When another Colossus of yours enters: it gains +2 attack and +2 health. When it attacks: it gains +2 health.',
   faction: 'bronze',
   restriction: { heroes: ['caelus-the-usurper'] },
   rarity: 'legendary',
@@ -23,7 +23,7 @@ export default defineCard({
     }
   },
   onAttack(ctx) {
-    healHero(ctx, 2)
+    buffSelf(ctx, 0, 2)
   },
   ai: { value: 7, tags: ['buff', 'defense', 'tribe'] },
   art: {

@@ -1,11 +1,11 @@
 import { defineCard } from '@/app/(protected)/(cards)/utils/defineCard'
-import { buffSelf, healHero, tribeAllies } from '@/app/(protected)/(engine)/effects'
+import { buffSelf, heal, slotOf, tribeAllies } from '@/app/(protected)/(engine)/effects'
 
 export default defineCard({
   id: 'acolyte-of-the-senate',
   type: 'ally',
   name: 'Acolyte of the Senate',
-  text: 'When it enters: it gains +1 attack and +1 health for each other Oracle of yours. At the start of each phase: your hero heals 2.',
+  text: 'When it enters: it gains +1 attack and +1 health for each other Oracle of yours. At the start of each phase: your other Oracles heal 2.',
   faction: 'bronze',
   restriction: { factions: ['bronze'] },
   rarity: 'legendary',
@@ -22,7 +22,13 @@ export default defineCard({
     buffSelf(ctx, 1 * count, 1 * count)
   },
   onPhaseStart(ctx) {
-    healHero(ctx, 2)
+    for (const unit of tribeAllies(ctx, ctx.owner, 'oracle', true)) {
+      const ref = slotOf(ctx, unit)
+
+      if (ref) {
+        heal(ctx, ref, 2)
+      }
+    }
   },
   ai: { value: 4, tags: ['buff', 'defense', 'tribe'] },
   art: {

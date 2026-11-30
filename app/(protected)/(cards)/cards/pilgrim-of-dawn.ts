@@ -1,11 +1,11 @@
 import { defineCard } from '@/app/(protected)/(cards)/utils/defineCard'
-import { cleanse, healHero } from '@/app/(protected)/(engine)/effects'
+import { cleanse, healAllAllies } from '@/app/(protected)/(engine)/effects'
 
 export default defineCard({
   id: 'pilgrim-of-dawn',
   type: 'ally',
   name: 'Pilgrim of Dawn',
-  text: 'When it enters: your hero loses its poison and burn and heals 4.',
+  text: 'When it enters: your hero loses its poison and burn, and your allies heal 3.',
   faction: 'neutral',
   restriction: { sides: ['dawn'] },
   rarity: 'common',
@@ -16,7 +16,7 @@ export default defineCard({
   health: 7,
   onEnter(ctx) {
     cleanse(ctx, { player: ctx.owner, slot: 'hero' })
-    healHero(ctx, 4)
+    healAllAllies(ctx, ctx.owner, 3)
   },
   ai: { value: 3, tags: ['antiGear'] },
   art: {
