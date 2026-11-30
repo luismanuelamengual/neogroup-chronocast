@@ -2,7 +2,7 @@ import { describe, expect, it } from 'vitest'
 import { momentSounds } from '@/app/(protected)/(battle)/utils/battleSounds'
 import { attackLines, heavyHeroHit, slotEffects } from '@/app/(protected)/(battle)/utils/effects'
 import { projectPlan, usedCards } from '@/app/(protected)/(battle)/utils/projection'
-import { attackRefs, moveRefs, refsFor, summonRefs } from '@/app/(protected)/(battle)/utils/targets'
+import { attackRefs, moveRefs, refsFor, summonRefs, unreachableRefs } from '@/app/(protected)/(battle)/utils/targets'
 import { emptyTimeline } from '@/app/(protected)/(engine)/models/PlannedAction'
 import { projectTimeline } from '@/app/(protected)/(engine)/utils/projectTimeline'
 import { resolvePhase } from '@/app/(protected)/(engine)/utils/resolvePhase'
@@ -95,6 +95,25 @@ describe('targets', () => {
     expect(refsFor(state, 'a', 'friendlyAlly').map((ref) => ref.slot)).toEqual([0, 1, 4])
     expect(moveRefs(state, 'a', runner.uid).map((ref) => ref.slot)).toEqual([1, 2, 3])
     expect(moveRefs(state, 'a', agile.uid).map((ref) => ref.slot)).toEqual([0, 1, 2, 3])
+  })
+})
+
+describe('flying allies out of reach', () => {
+  it('marks them for grounded allies and the hero, but not for fliers or ranged ones', () => {
+    const state = testMatch()
+    const soldier = place(state, 'a', 'test-soldier', 0)
+    const archer = place(state, 'a', 'test-archer', 1)
+    const bird = place(state, 'a', 'test-bird', 2)
+
+    place(state, 'b', 'test-bird', 1)
+    place(state, 'b', 'test-soldier', 3)
+
+    expect(unreachableRefs(state, 'a', soldier.uid).map((ref) => ref.slot)).toEqual([1])
+    expect(attackRefs(state, 'a').map((ref) => ref.slot)).toEqual(['hero', 0, 1, 2, 3, 4]) // still a slot to aim at
+    expect(unreachableRefs(state, 'a', archer.uid)).toEqual([])
+    expect(unreachableRefs(state, 'a', bird.uid)).toEqual([])
+    // Nor can the hero (with no bow).
+    expect(unreachableRefs(state, 'a', null).map((ref) => ref.slot)).toEqual([1])
   })
 })
 

@@ -4,6 +4,7 @@ import './index.scss'
 import classNames from 'classnames'
 import { CSSProperties, ReactNode } from 'react'
 import { SlotEffects } from '@/app/(protected)/(battle)/utils/effects'
+import { KEYWORD_ICONS } from '@/app/(protected)/(battle)/utils/icons'
 
 export type SlotHighlight = 'attack' | 'move' | 'summon' | 'target' | null
 
@@ -15,6 +16,8 @@ interface BoardSlotProps {
   selected?: boolean
   /** The ally already acted this phase (attacked or used its ability): drawn translucent. */
   exhausted?: boolean
+  /** A flying ally that the attack being aimed can't reach: the slot can still be chosen, but the card shows it won't take the hit. */
+  unreachable?: boolean
   effects?: SlotEffects
   /** Changes with each moment of the resolution, so the animations replay. */
   frameKey?: number
@@ -33,6 +36,7 @@ export default function BoardSlot({
   highlight,
   selected,
   exhausted,
+  unreachable,
   effects,
   frameKey,
   side,
@@ -46,6 +50,7 @@ export default function BoardSlot({
       className={classNames('board-slot', `side-${side}`, className, highlight && `highlight-${highlight}`, {
         selected,
         exhausted,
+        unreachable,
         empty: !children
       })}
       data-slot={slotKey}
@@ -63,6 +68,11 @@ export default function BoardSlot({
       >
         {children ?? <span className="board-slot__label">{label}</span>}
       </span>
+      {unreachable && (
+        <span className="board-slot__unreachable" aria-hidden="true">
+          {KEYWORD_ICONS.flying}
+        </span>
+      )}
       {effects?.dying && <span key={`poof-${frameKey}`} className="board-slot__poof" aria-hidden="true" />}
       {effects?.floats.map((float, index) => (
         <span

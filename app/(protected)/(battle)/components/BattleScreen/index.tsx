@@ -35,7 +35,8 @@ import {
   moveRefs,
   refsFor,
   sameRef,
-  summonRefs
+  summonRefs,
+  unreachableRefs
 } from '@/app/(protected)/(battle)/utils/targets'
 import CardSpotlight, { SpotlightAction, SpotlightCard } from '@/app/(protected)/(cards)/components/CardSpotlight'
 import { ALLY_SLOTS, SUPPORT_SLOTS } from '@/app/(protected)/(engine)/data/rules'
@@ -366,6 +367,22 @@ export default function BattleScreen({
         return NO_HIGHLIGHTS
     }
   }, [board, planning, selection, state, me, works])
+  // While aiming a plain attack that can't reach flying allies: their slots, drawn out of reach.
+  const unreachable: SlotRef[] = useMemo(() => {
+    if (!board || !planning || !selection) {
+      return []
+    }
+
+    if (selection.kind === 'ally' && !selection.ability && selection.mode !== 'move') {
+      return unreachableRefs(board, me, selection.uid)
+    }
+
+    if (selection.kind === 'hero' && !selection.ability) {
+      return unreachableRefs(board, me, null)
+    }
+
+    return []
+  }, [board, planning, selection, me])
 
   const highlightOf = (ref: SlotRef): SlotHighlight => {
     for (const kind of ['target', 'summon', 'attack', 'move'] as const) {
@@ -1049,6 +1066,8 @@ export default function BattleScreen({
 
     if (kind && aimsAtAttached(kind)) {
       aimHint = SUPPORT_TARGETS.includes(kind) ? t('battle.hints.support') : t('battle.hints.attached')
+    } else if (unreachable.length > 0) {
+      aimHint = t('battle.hints.attackGround')
     }
   }
 
@@ -1072,6 +1091,7 @@ export default function BattleScreen({
             highlight={highlightOf(ref)}
             selected={selection?.kind === 'ally' && unit?.uid === selection.uid}
             exhausted={exhausted}
+            unreachable={unreachable.some((candidate) => sameRef(candidate, ref))}
             effects={effects.get(refKey(ref))}
             frameKey={frame.key}
             slotKey={refKey(ref)}

@@ -664,6 +664,7 @@ export const en: Messages = {
     actionsLeft: { one: '{count} action left', other: '{count} actions left' },
     hints: {
       attack: 'Choose who to attack.',
+      attackGround: "Choose who to attack. Flying allies won't take its hit.",
       move: 'Choose where to move it.',
       summon: 'Choose a free slot to summon it.',
       target: 'Choose the target.',

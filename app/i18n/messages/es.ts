@@ -669,6 +669,7 @@ export const es = {
     actionsLeft: { one: 'Queda {count} acción', other: 'Quedan {count} acciones' },
     hints: {
       attack: 'Elegí a quién atacar.',
+      attackGround: 'Elegí a quién atacar. Los voladores no reciben su golpe.',
       move: 'Elegí a dónde moverlo.',
       summon: 'Elegí un slot libre para invocarlo.',
       target: 'Elegí el objetivo.',

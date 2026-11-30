@@ -3,8 +3,10 @@ import { ActiveAbility, CardDefinition } from '@/app/(protected)/(engine)/models
 import { MatchState, Unit } from '@/app/(protected)/(engine)/models/MatchState'
 import { opponentOf, PlayerId } from '@/app/(protected)/(engine)/models/PlayerId'
 import { SlotRef } from '@/app/(protected)/(engine)/models/SlotRef'
+import { isRangedWeapon } from '@/app/(protected)/(engine)/models/Subtype'
 import { TargetKind } from '@/app/(protected)/(engine)/models/TargetKind'
 import { attachedOptions } from '@/app/(protected)/(engine)/utils/attachedTargets'
+import { MatchEngine } from '@/app/(protected)/(engine)/utils/engine'
 import { getCard } from '@/app/(protected)/(engine)/utils/registry'
 
 const SLOTS = Array.from({ length: ALLY_SLOTS }, (_, slot) => slot)
@@ -74,7 +76,57 @@ export function abilityRefs(state: MatchState, player: PlayerId, ability: Active
   })
 }
 
-/** Where an attack can be aimed: the enemy hero or any enemy slot (an empty one too: its ally may move there). */
+/**
+ * Whether the attacks of an ally of `player` (`uid`; null: its hero, with its
+ * weapon) reach flying allies: as the engine checks when they land, only a
+ * striker that flies too or that is ranged (a bow...) can hit one.
+ */
+export function reachesFlyers(state: MatchState, player: PlayerId, uid: number | null): boolean {
+  if (uid == null) {
+    const weapon = state.players[player].hero.weapon
+
+    if (!weapon) {
+      return false
+    }
+
+    const definition = getCard(weapon.card.cardId)
+    const keywords = definition.keywords ?? []
+
+    return keywords.includes('ranged') || keywords.includes('flying') || isRangedWeapon(definition)
+  }
+
+  const unit = state.players[player].allies.find((candidate) => candidate?.uid === uid)
+
+  if (!unit) {
+    return true
+  }
+
+  const engine = new MatchEngine(state)
+
+  return engine.hasKeyword(unit, 'ranged') || engine.hasKeyword(unit, 'flying')
+}
+
+/** The enemy slots whose ally flies out of reach of an attack of `uid` (null: the hero): the attack would miss it. */
+export function unreachableRefs(state: MatchState, player: PlayerId, uid: number | null): SlotRef[] {
+  if (reachesFlyers(state, player, uid)) {
+    return []
+  }
+
+  const enemy = opponentOf(player)
+  const engine = new MatchEngine(state)
+
+  return SLOTS.filter((slot) => {
+    const unit = state.players[enemy].allies[slot]
+
+    return !!unit && !hidden(unit) && engine.hasKeyword(unit, 'flying')
+  }).map((slot) => ({ player: enemy, slot }))
+}
+
+/**
+ * Where an attack can be aimed: the enemy hero or any enemy slot (an empty one
+ * too: its ally may move there; a flier's too, though the attack would miss it
+ * unless it moves away: see `unreachableRefs`).
+ */
 export function attackRefs(state: MatchState, player: PlayerId): SlotRef[] {
   return refsFor(state, player, 'enemySlot')
 }

@@ -67,8 +67,45 @@
     filter: saturate(0.6);
   }
 
+  // A flier the attack being aimed can't reach: the slot can still be chosen (it keeps its ring), but the card
+  // floats up as a ghost (unlike the dimmed exhausted ones): the hit will pass under it.
+  &.unreachable &__body > * {
+    opacity: 0.35;
+    filter: grayscale(0.7);
+    animation: board-slot-hover 1.8s ease-in-out infinite;
+  }
+
+  // A crossed-out wing in a corner.
+  &__unreachable {
+    position: absolute;
+    top: calc(var(--slot) * -0.08);
+    right: calc(var(--slot) * -0.08);
+    z-index: 4;
+    display: grid;
+    place-items: center;
+    width: calc(var(--slot) * 0.32);
+    height: calc(var(--slot) * 0.32);
+    overflow: hidden;
+    border: 2px solid var(--color-outline);
+    border-radius: 50%;
+    background: white;
+    font-size: calc(var(--slot) * 0.18);
+    line-height: 1;
+    pointer-events: none;
+
+    &::after {
+      position: absolute;
+      inset: 45% -10%;
+      background: var(--color-health);
+      content: '';
+      transform: rotate(-45deg);
+    }
+  }
+
   &.selected &__body {
-    box-shadow: 0 0 0 3px white, 0 0 0 6px var(--color-violet);
+    box-shadow:
+      0 0 0 3px white,
+      0 0 0 6px var(--color-violet);
     transform: translateY(-3px);
   }
 
@@ -132,6 +169,17 @@
     box-shadow:
       0 0 0 4px var(--pulse),
       0 0 14px var(--pulse);
+  }
+}
+
+@keyframes board-slot-hover {
+  0%,
+  100% {
+    transform: translateY(-4%) scale(0.92);
+  }
+
+  50% {
+    transform: translateY(-9%) scale(0.92);
   }
 }
 
@@ -210,6 +258,7 @@
 
 @media (prefers-reduced-motion: reduce) {
   .board-slot__body,
+  .board-slot__body > *,
   .board-slot__poof {
     animation-duration: 0.01ms !important;
   }
