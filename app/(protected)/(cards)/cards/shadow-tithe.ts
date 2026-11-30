@@ -9,7 +9,7 @@ export default defineCard({
   text: 'Your hero takes 6 shadow damage. Draw 2 cards.',
   flavor: 'The Eclipse always collects. In blood, if you are short on coin.',
   faction: 'neutral',
-  restriction: { sides: ['eclipse'] },
+  restriction: {},
   rarity: 'rare',
   price: 420,
   cost: 1,

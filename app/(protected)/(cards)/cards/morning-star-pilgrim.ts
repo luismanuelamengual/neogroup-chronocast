@@ -1,11 +1,11 @@
 import { defineCard } from '@/app/(protected)/(cards)/utils/defineCard'
-import { buffAllies, draw } from '@/app/(protected)/(engine)/effects'
+import { buffAllies, healHero } from '@/app/(protected)/(engine)/effects'
 
 export default defineCard({
   id: 'morning-star-pilgrim',
   type: 'ally',
   name: 'Morning Star Pilgrim',
-  text: 'When it dies: draw a card and your allies gain +1 health.',
+  text: 'When it dies: your allies gain +1 health and your hero heals 3.',
   faction: 'neutral',
   restriction: { sides: ['dawn'] },
   rarity: 'uncommon',
@@ -15,10 +15,10 @@ export default defineCard({
   attack: 4,
   health: 6,
   onDeath(ctx) {
-    draw(ctx, ctx.owner, 1)
     buffAllies(ctx, ctx.owner, 0, 1)
+    healHero(ctx, 3)
   },
-  ai: { value: 3, tags: ['draw', 'buff'] },
+  ai: { value: 3, tags: ['buff'] },
   art: {
     subject:
       'Morning Star Pilgrim: a weary pilgrim with a star-shaped lantern on a long staff walking a dawn road, mystic healer style'

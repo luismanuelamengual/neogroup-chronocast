@@ -23,7 +23,7 @@ export default defineCard({
       grantKeyword(ctx, candidates[Math.floor(ctx.random() * candidates.length)], 'stealth')
     }
   },
-  ai: { value: 4, tags: ['draw'] },
+  ai: { value: 4 },
   art: {
     subject:
       'Ghost of the Mainframe: a plump elderly woman with warm beige skin, ultraviolet hair in thick dreadlocks and heavy golden earrings, dressed in an oversized hoodie with cables spilling out, holding a small caged light, leaping through the air, with a fierce scowl, turquoise accents, neon cyberpunk future style'

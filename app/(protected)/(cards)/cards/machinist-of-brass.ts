@@ -1,18 +1,18 @@
 import { defineCard } from '@/app/(protected)/(cards)/utils/defineCard'
-import { buffAt, draw, tribeAllies } from '@/app/(protected)/(engine)/effects'
+import { buffAt } from '@/app/(protected)/(engine)/effects'
 
 export default defineCard({
   id: 'machinist-of-brass',
   type: 'ally',
   name: 'Machinist of Brass',
-  text: 'When it enters: if you have another Inventor, draw a card. Its ability is paid with energy (⚡).',
+  text: 'Its ability is paid with energy (⚡).',
   faction: 'clockwork',
   restriction: { factions: ['clockwork'], sides: ['dawn'] },
   rarity: 'uncommon',
   price: 140,
   cost: 2,
   tribe: 'inventor',
-  attack: 3,
+  attack: 4,
   health: 6,
   ability: {
     name: 'Inspire',
@@ -24,12 +24,7 @@ export default defineCard({
       buffAt(ctx, ctx.targets[0], 1, 2)
     }
   },
-  onEnter(ctx) {
-    if (tribeAllies(ctx, ctx.owner, 'inventor', true).length > 0) {
-      draw(ctx, ctx.owner, 1)
-    }
-  },
-  ai: { value: 2, tags: ['ability', 'draw', 'energy', 'tribe'] },
+  ai: { value: 2, tags: ['ability', 'energy', 'tribe'] },
   art: {
     subject:
       'Machinist of Brass: an athletic adult woman with umber skin, honey blond hair cropped short and a dusting of freckles, wearing brass goggles over the eyes, dressed in grease-stained overalls, operating a sparking lathe arm, with a haunted stare, indigo accents, steampunk steam era style'

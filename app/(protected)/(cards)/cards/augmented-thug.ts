@@ -21,7 +21,7 @@ export default defineCard({
       grantKeyword(ctx, unit, 'stealth')
     }
   },
-  ai: { value: 2, tags: ['draw'] },
+  ai: { value: 2 },
   art: {
     subject:
       'Augmented Thug: a lanky middle-aged man with dark ebony skin, electric teal hair in cornrows, a pointed goatee and a monocle, wearing a fedora, dressed in a sharp black suit with neon tie, cracking brass knuckles, with a confident smirk, cobalt blue accents, neon cyberpunk future style'

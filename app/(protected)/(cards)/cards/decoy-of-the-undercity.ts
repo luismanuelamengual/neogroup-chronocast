@@ -1,11 +1,11 @@
 import { defineCard } from '@/app/(protected)/(cards)/utils/defineCard'
-import { draw, summonCard } from '@/app/(protected)/(engine)/effects'
+import { summonCard } from '@/app/(protected)/(engine)/effects'
 
 export default defineCard({
   id: 'decoy-of-the-undercity',
   type: 'trap',
   name: 'Decoy of the Undercity',
-  text: 'When the enemy uses an ability: summon a Sabertooth Cub and draw a card.',
+  text: 'When the enemy uses an ability: summon a Sabertooth Cub.',
   faction: 'primal',
   restriction: { factions: ['primal'] },
   rarity: 'rare',
@@ -15,7 +15,6 @@ export default defineCard({
   trigger: 'enemyAbility',
   onTrigger(ctx) {
     summonCard(ctx, ctx.owner, 'sabertooth-cub')
-    draw(ctx, ctx.owner, 1)
   },
   ai: { value: 4, tags: ['trap'] },
   art: {

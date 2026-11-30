@@ -5,7 +5,7 @@ export default defineCard({
   id: 'pegasus-of-the-tower',
   type: 'ally',
   name: 'Pegasus of the Tower',
-  text: 'When it enters: draw the first Fae of your deck.',
+  text: 'When it enters: put the first Fae of your deck on top of it.',
   faction: 'arcane',
   restriction: { factions: ['arcane'] },
   rarity: 'uncommon',
@@ -17,9 +17,9 @@ export default defineCard({
   attack: 3,
   health: 5,
   onEnter(ctx) {
-    seekTribe(ctx, ctx.owner, 'fae')
+    seekTribe(ctx, ctx.owner, 'fae', 'top')
   },
-  ai: { value: 2, tags: ['draw', 'tribe'] },
+  ai: { value: 2, tags: ['tribe'] },
   art: {
     subject:
       'Pegasus of the Tower: a pegasus with pale blue skin and starry hair and a trail of glowing pollen, circling warily, rose pink accents, medieval magic order style'

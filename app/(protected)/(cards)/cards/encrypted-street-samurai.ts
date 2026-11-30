@@ -23,7 +23,7 @@ export default defineCard({
       damageAlly(ctx, found.unit, 4)
     }
   },
-  ai: { value: 3, tags: ['draw'] },
+  ai: { value: 3 },
   art: {
     subject:
       'Encrypted Street Samurai: a petite middle-aged man with light brown skin, acid green hair spiky, a braided beard and a jeweled brow piercing, dressed in a sleeveless kevlar vest with chrome pauldrons, drawing a glowing katana, with calm focus, teal accents, neon cyberpunk future style'

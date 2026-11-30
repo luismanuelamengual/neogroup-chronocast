@@ -16,7 +16,7 @@ export default defineCard({
   onPlay(ctx) {
     boostWeapon(ctx, ctx.owner, 2, 2)
   },
-  ai: { value: 3, tags: ['repair', 'draw'] },
+  ai: { value: 3, tags: ['repair'] },
   art: {
     subject:
       'Guard of the Warlord: a towering tower shield standing alone, over rooftops at night, centered and seen from slightly below, violet accents, warrior style'

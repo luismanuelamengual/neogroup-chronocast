@@ -6,7 +6,7 @@ export default defineCard({
   type: 'armor',
   subtype: 'suit',
   name: 'Sharp Jerkin',
-  text: 'When it is equipped: draw the first attachment of your deck.',
+  text: 'When it is equipped: put the first attachment of your deck on top of it.',
   flavor: 'Hug at your own risk.',
   faction: 'neon',
   restriction: { factions: ['neon'] },
@@ -16,7 +16,7 @@ export default defineCard({
   armor: 4,
   durability: 4,
   onPlay(ctx) {
-    seekType(ctx, ctx.owner, 'attachment')
+    seekType(ctx, ctx.owner, 'attachment', 'top')
   },
   ai: { value: 6 },
   art: {

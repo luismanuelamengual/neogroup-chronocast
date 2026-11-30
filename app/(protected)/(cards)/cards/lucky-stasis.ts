@@ -6,11 +6,11 @@ export default defineCard({
   type: 'ability',
   subtype: 'spell',
   name: 'Lucky Stasis',
-  text: "Return a frozen enemy ally to its owner's hand and draw 2 cards. Fast.",
+  text: "Return a frozen enemy ally to its owner's hand and draw a card. Fast.",
   faction: 'arcane',
   restriction: { factions: ['arcane'] },
-  rarity: 'common',
-  price: 55,
+  rarity: 'rare',
+  price: 420,
   cost: 3,
   speed: 'fast',
   targets: ['enemyAlly'],
@@ -19,7 +19,7 @@ export default defineCard({
 
     if (unit && (unit.frozenUntilPhase ?? 0) >= ctx.engine.state.phase) {
       returnAt(ctx, ctx.targets[0])
-      draw(ctx, ctx.owner, 2)
+      draw(ctx, ctx.owner, 1)
     }
   },
   ai: { value: 3, tags: ['draw', 'removal'] },

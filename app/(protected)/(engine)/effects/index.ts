@@ -538,11 +538,22 @@ export function buffTribe(
 }
 
 /**
- * Seeks a card: the first one from the top of the deck that matches goes to
- * the hand (the deck is not shuffled: the match stays reproducible). False
- * when none matches.
+ * Where a seek leaves the card it finds: in the hand (a card more), or on top
+ * of the deck (no card more: it only sets up the next draw).
  */
-export function seek(ctx: EffectContext, player: PlayerId, matches: (card: CardDefinition) => boolean): boolean {
+export type SeekDestination = 'hand' | 'top'
+
+/**
+ * Seeks a card: the first one from the top of the deck that matches goes to
+ * the hand, or with `to` 'top' to the top of the deck (the deck is not
+ * shuffled: the match stays reproducible). False when none matches.
+ */
+export function seek(
+  ctx: EffectContext,
+  player: PlayerId,
+  matches: (card: CardDefinition) => boolean,
+  to: SeekDestination = 'hand'
+): boolean {
   const side = ctx.engine.player(player)
 
   for (let index = side.deck.length - 1; index >= 0; index--) {
@@ -550,8 +561,13 @@ export function seek(ctx: EffectContext, player: PlayerId, matches: (card: CardD
 
     if (matches(getCard(card.cardId))) {
       side.deck.splice(index, 1)
-      ctx.engine.addToHand(player, card)
-      ctx.engine.emit({ type: 'draw', player, cardUid: card.uid })
+
+      if (to === 'top') {
+        side.deck.push(card)
+      } else {
+        ctx.engine.addToHand(player, card)
+        ctx.engine.emit({ type: 'draw', player, cardUid: card.uid })
+      }
 
       return true
     }
@@ -561,8 +577,8 @@ export function seek(ctx: EffectContext, player: PlayerId, matches: (card: CardD
 }
 
 /** Seeks an ally of a tribe (see `seek`). */
-export function seekTribe(ctx: EffectContext, player: PlayerId, tribe: Tribe): boolean {
-  return seek(ctx, player, (card) => card.type === 'ally' && card.tribe === tribe)
+export function seekTribe(ctx: EffectContext, player: PlayerId, tribe: Tribe, to: SeekDestination = 'hand'): boolean {
+  return seek(ctx, player, (card) => card.type === 'ally' && card.tribe === tribe, to)
 }
 
 /** Takes away Chronos capacity for good (never below 0). Returns how much it took. */
@@ -943,13 +959,23 @@ export function consume(ctx: EffectContext, count: number): boolean {
 }
 
 /** Seeks the first card of a type of the deck (see `seek`). */
-export function seekType(ctx: EffectContext, player: PlayerId, type: CardDefinition['type']): boolean {
-  return seek(ctx, player, (card) => card.type === type)
+export function seekType(
+  ctx: EffectContext,
+  player: PlayerId,
+  type: CardDefinition['type'],
+  to: SeekDestination = 'hand'
+): boolean {
+  return seek(ctx, player, (card) => card.type === type, to)
 }
 
 /** Seeks the first card of a subtype of the deck (see `seek`). */
-export function seekSubtype(ctx: EffectContext, player: PlayerId, subtype: string): boolean {
-  return seek(ctx, player, (card) => card.subtype === subtype)
+export function seekSubtype(
+  ctx: EffectContext,
+  player: PlayerId,
+  subtype: string,
+  to: SeekDestination = 'hand'
+): boolean {
+  return seek(ctx, player, (card) => card.subtype === subtype, to)
 }
 
 /** Takes a card of a subtype from the discard pile back to the hand (the last one to get there). False: none. */

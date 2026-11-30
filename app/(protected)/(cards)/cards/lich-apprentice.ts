@@ -1,11 +1,11 @@
 import { defineCard } from '@/app/(protected)/(cards)/utils/defineCard'
-import { discardSize, draw } from '@/app/(protected)/(engine)/effects'
+import { damageEnemyHero, discardSize } from '@/app/(protected)/(engine)/effects'
 
 export default defineCard({
   id: 'lich-apprentice',
   type: 'ally',
   name: 'Lich Apprentice',
-  text: 'When it enters: if your discard pile has 10 or more cards, draw 2 cards.',
+  text: 'When it enters: if your discard pile has 10 or more cards, deal 4 shadow damage to the enemy hero.',
   faction: 'void',
   restriction: { factions: ['void'] },
   rarity: 'rare',
@@ -16,10 +16,10 @@ export default defineCard({
   health: 6,
   onEnter(ctx) {
     if (discardSize(ctx, ctx.owner) >= 10) {
-      draw(ctx, ctx.owner, 2)
+      damageEnemyHero(ctx, 4, 'shadow')
     }
   },
-  ai: { value: 4, tags: ['draw'] },
+  ai: { value: 4 },
   art: {
     subject:
       'Lich Apprentice: a young skeletal mage reading a tome bound in skin by candlelight, full body, pale violet accents, dark end-of-time void style'

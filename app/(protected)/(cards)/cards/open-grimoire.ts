@@ -6,7 +6,7 @@ export default defineCard({
   type: 'ability',
   subtype: 'spell',
   name: 'Open Grimoire',
-  text: 'Draw the first 2 spells of your deck.',
+  text: 'Draw the first spell of your deck.',
   faction: 'arcane',
   restriction: { factions: ['arcane'] },
   rarity: 'uncommon',
@@ -14,9 +14,8 @@ export default defineCard({
   cost: 2,
   onPlay(ctx) {
     seek(ctx, ctx.owner, isSpell)
-    seek(ctx, ctx.owner, isSpell)
   },
-  ai: { value: 2, tags: ['draw'] },
+  ai: { value: 2 },
   art: {
     subject:
       'Open Grimoire: an ancient spellbook floating open on a lectern, pages turning by themselves, glowing glyphs rising off the parchment, close-up, cobalt blue accents, medieval magic order style'

@@ -1,12 +1,12 @@
 import { defineCard } from '@/app/(protected)/(cards)/utils/defineCard'
-import { draw, freeze, unitAt } from '@/app/(protected)/(engine)/effects'
+import { damageAlly, freeze, unitAt } from '@/app/(protected)/(engine)/effects'
 
 export default defineCard({
   id: 'wise-stasis',
   type: 'ability',
   subtype: 'spell',
   name: 'Wise Stasis',
-  text: 'Freeze an enemy ally. If it was already frozen, draw a card.',
+  text: 'Freeze an enemy ally. If it was already frozen, deal 4 arcane damage to it.',
   flavor: 'The wise know when to stop the clock.',
   faction: 'arcane',
   restriction: { factions: ['arcane'] },
@@ -20,8 +20,8 @@ export default defineCard({
 
     freeze(ctx, ctx.targets[0])
 
-    if (wasFrozen) {
-      draw(ctx, ctx.owner, 1)
+    if (unit && wasFrozen) {
+      damageAlly(ctx, unit, 4, 'arcane')
     }
   },
   ai: { value: 1, tags: ['removal'] },

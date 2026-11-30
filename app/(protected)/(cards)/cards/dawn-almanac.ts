@@ -5,17 +5,17 @@ export default defineCard({
   id: 'dawn-almanac',
   type: 'artifact',
   name: 'Dawn Almanac',
-  text: 'Study (2): draw a card.',
+  text: 'Study (3): draw a card.',
   flavor: 'Every sunrise adds a page.',
   faction: 'neutral',
   restriction: { sides: ['dawn'] },
-  rarity: 'common',
-  price: 60,
+  rarity: 'rare',
+  price: 420,
   cost: 1,
   ability: {
     name: 'Study',
     text: 'Draw a card.',
-    cost: 2,
+    cost: 3,
     ai: { tags: ['draw'] },
     activate(ctx) {
       draw(ctx, ctx.owner, 1)

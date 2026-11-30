@@ -1,11 +1,11 @@
 import { defineCard } from '@/app/(protected)/(cards)/utils/defineCard'
-import { draw } from '@/app/(protected)/(engine)/effects'
+import { healHero } from '@/app/(protected)/(engine)/effects'
 
 export default defineCard({
   id: 'dreaming-seer',
   type: 'ally',
   name: 'Dreaming Seer',
-  text: 'At the start of each phase: draw a card if you have fewer cards in hand than the enemy.',
+  text: 'At the start of each phase: if you have fewer cards in hand than the enemy, your hero heals 2.',
   faction: 'neutral',
   restriction: { sides: ['dawn'] },
   rarity: 'uncommon',
@@ -18,7 +18,7 @@ export default defineCard({
   health: 6,
   onPhaseStart(ctx) {
     if (ctx.engine.player(ctx.owner).hand.length < ctx.engine.player(ctx.opponent).hand.length) {
-      draw(ctx, ctx.owner, 1)
+      healHero(ctx, 2)
     }
   },
   ai: { value: 3, tags: ['heal'] },

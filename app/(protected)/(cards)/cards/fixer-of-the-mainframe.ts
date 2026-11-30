@@ -1,11 +1,11 @@
 import { defineCard } from '@/app/(protected)/(cards)/utils/defineCard'
-import { buffTribe, draw } from '@/app/(protected)/(engine)/effects'
+import { buffTribe } from '@/app/(protected)/(engine)/effects'
 
 export default defineCard({
   id: 'fixer-of-the-mainframe',
   type: 'ally',
   name: 'Fixer of the Mainframe',
-  text: 'When it enters: your other Enforcers gain +2 attack and +2 health. When it dies: draw a card.',
+  text: 'When it enters: your other Enforcers gain +2 attack and +2 health. When it dies: your Enforcers gain +1 attack.',
   faction: 'neon',
   restriction: { factions: ['neon'], sides: ['eclipse'] },
   rarity: 'epic',
@@ -18,9 +18,9 @@ export default defineCard({
     buffTribe(ctx, ctx.owner, 'enforcer', 2, 2, true)
   },
   onDeath(ctx) {
-    draw(ctx, ctx.owner, 1)
+    buffTribe(ctx, ctx.owner, 'enforcer', 1, 0)
   },
-  ai: { value: 6, tags: ['buff', 'draw', 'tribe'] },
+  ai: { value: 6, tags: ['buff', 'tribe'] },
   art: {
     subject:
       'Fixer of the Mainframe: a stocky adult android woman with a smooth metal scalp and a gap-toothed grin, wearing a fedora, dressed in a long armored trench coat, holding a lantern, leaning forward eagerly, with grim determination, violet accents, neon cyberpunk future style'

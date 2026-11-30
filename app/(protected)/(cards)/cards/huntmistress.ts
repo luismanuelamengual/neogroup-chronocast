@@ -5,7 +5,7 @@ export default defineCard({
   id: 'huntmistress',
   type: 'ally',
   name: 'Huntmistress',
-  text: 'When it enters: draw the first trap of your deck.',
+  text: 'When it enters: put the first trap of your deck on top of it.',
   flavor: 'She knows where every snare in the jungle lies.',
   faction: 'primal',
   restriction: { factions: ['primal'] },
@@ -17,9 +17,9 @@ export default defineCard({
   attack: 4,
   health: 6,
   onEnter(ctx) {
-    seekType(ctx, ctx.owner, 'trap')
+    seekType(ctx, ctx.owner, 'trap', 'top')
   },
-  ai: { value: 5, tags: ['draw'] },
+  ai: { value: 5 },
   art: {
     subject:
       'Huntmistress: a fierce huntress riding a sabertooth tiger, bow drawn, feathers in her hair, leaping over a jungle river, dynamic action pose, lime green accents, prehistoric jungle era style'

@@ -1,12 +1,12 @@
 import { defineCard } from '@/app/(protected)/(cards)/utils/defineCard'
-import { destroyAt, draw } from '@/app/(protected)/(engine)/effects'
+import { destroyAt } from '@/app/(protected)/(engine)/effects'
 
 export default defineCard({
   id: 'nightwire-net',
   type: 'trap',
   reward: true,
   name: 'Nightwire Net',
-  text: 'When an enemy ally attacks: cancel the attack, destroy it and draw a card.',
+  text: 'When an enemy ally attacks: cancel the attack and destroy it.',
   faction: 'neon',
   restriction: { heroes: ['vex-nightwire'] },
   rarity: 'legendary',
@@ -17,9 +17,8 @@ export default defineCard({
   onTrigger(ctx, event) {
     event.cancel()
     destroyAt(ctx, event.unit)
-    draw(ctx, ctx.owner, 1)
   },
-  ai: { value: 5, tags: ['draw', 'removal', 'trap'] },
+  ai: { value: 5, tags: ['removal', 'trap'] },
   art: {
     subject:
       'Nightwire Net: a weighted rope net hidden under leaves, about to spring, dramatic backlight, turquoise accents'

@@ -34,16 +34,20 @@ describe('Primigenia: the faction of the hunt', () => {
     expect(unit.prey?.by).toBe('a')
   })
 
-  it('Thundering Gatherer draws a card when a trap of its owner goes off', () => {
-    let state = match()
+  it('Thundering Gatherer hurts a random enemy ally when a trap of its owner goes off', () => {
+    const healthAfterTrap = (withGatherer: boolean) => {
+      let state = match()
 
-    place(state, 'a', 'thundering-gatherer', 0)
-    state = playCard(state, 'patented-tripwire')
+      if (withGatherer) {
+        place(state, 'a', 'thundering-gatherer', 0)
+      }
 
-    const before = state.players.a.hand.length
+      state = playCard(state, 'patented-tripwire')
+      state = playCard(state, 'cyborg-champion', [], 'b')
 
-    state = playCard(state, 'cyborg-champion', [], 'b')
-    // The draw of the trap, and the one of the next phase.
-    expect(state.players.a.hand.length).toBe(before + 2)
+      return state.players.b.allies.find(Boolean)!.health
+    }
+
+    expect(healthAfterTrap(true)).toBe(healthAfterTrap(false) - 2)
   })
 })

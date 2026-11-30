@@ -1,11 +1,11 @@
 import { defineCard } from '@/app/(protected)/(cards)/utils/defineCard'
-import { draw, hasPanoply } from '@/app/(protected)/(engine)/effects'
+import { buffAllies, hasPanoply } from '@/app/(protected)/(engine)/effects'
 
 export default defineCard({
   id: 'laureled-dream-reader',
   type: 'ally',
   name: 'Laureled Dream Reader',
-  text: 'When it enters: with Panoply, draw 2 cards.',
+  text: 'When it enters: with Panoply, your other allies gain +1 attack and +1 health.',
   flavor: "She reads the empire's dreams and edits the bad ones.",
   faction: 'bronze',
   restriction: { factions: ['bronze'] },
@@ -19,10 +19,10 @@ export default defineCard({
   health: 11,
   onEnter(ctx) {
     if (hasPanoply(ctx)) {
-      draw(ctx, ctx.owner, 2)
+      buffAllies(ctx, ctx.owner, 1, 1, true)
     }
   },
-  ai: { value: 5, tags: ['draw'] },
+  ai: { value: 5 },
   art: {
     subject:
       'Laureled Dream Reader: a lanky adult woman with dark ebony skin, chestnut hair in a messy bun and a burn scar on the jaw, wearing a sheer veil, dressed in flowing white robes with a laurel crown, holding a sleeping lantern of dreams, with calm focus, indigo accents, ancient bronze-age empire style'

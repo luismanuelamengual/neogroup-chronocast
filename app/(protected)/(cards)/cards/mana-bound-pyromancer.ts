@@ -5,7 +5,7 @@ export default defineCard({
   id: 'mana-bound-pyromancer',
   type: 'ally',
   name: 'Mana-Bound Pyromancer',
-  text: 'When it enters: draw the first ability of your deck.',
+  text: 'When it enters: put the first ability of your deck on top of it.',
   faction: 'neutral',
   restriction: { sides: ['eclipse'] },
   rarity: 'rare',
@@ -18,9 +18,9 @@ export default defineCard({
   attack: 4,
   health: 9,
   onEnter(ctx) {
-    seek(ctx, ctx.owner, (card) => card.type === 'ability')
+    seek(ctx, ctx.owner, (card) => card.type === 'ability', 'top')
   },
-  ai: { value: 5, tags: ['draw'] },
+  ai: { value: 5 },
   art: {
     subject:
       'Mana-Bound Pyromancer: a plump elderly half-orc woman with umber skin, charcoal grey hair slicked back and a beauty mark, wearing a deep hood, dressed in layered emerald robes with a book chained to the belt, conjuring a spiral of flame, with calm focus, lime green accents, mage style'

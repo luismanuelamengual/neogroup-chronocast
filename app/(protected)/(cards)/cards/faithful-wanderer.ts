@@ -5,7 +5,7 @@ export default defineCard({
   id: 'faithful-wanderer',
   type: 'ally',
   name: 'Faithful Wanderer',
-  text: 'When it enters: draw the first Drifter of your deck.',
+  text: 'When it enters: put the first Drifter of your deck on top of it.',
   flavor: 'Lost in time, never in purpose.',
   faction: 'neutral',
   restriction: {},
@@ -17,7 +17,7 @@ export default defineCard({
   attack: 4,
   health: 9,
   onEnter(ctx) {
-    seekTribe(ctx, ctx.owner, 'drifter')
+    seekTribe(ctx, ctx.owner, 'drifter', 'top')
   },
   ai: { value: 3 },
   art: {

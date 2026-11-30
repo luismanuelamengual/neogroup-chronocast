@@ -1,18 +1,18 @@
 import { defineCard } from '@/app/(protected)/(cards)/utils/defineCard'
-import { alliesOf, damage, draw } from '@/app/(protected)/(engine)/effects'
+import { alliesOf, damage } from '@/app/(protected)/(engine)/effects'
 
 export default defineCard({
   id: 'ilyras-slash',
   type: 'ability',
   subtype: 'spell',
   name: "Ilyra's Slash",
-  text: 'Deal 6 arcane damage to an enemy slot, +2 for each frozen enemy ally, and draw a card.',
+  text: 'Deal 6 arcane damage to an enemy slot, +2 for each frozen enemy ally.',
   faction: 'arcane',
   restriction: { heroes: ['ilyra-starweaver'] },
   rarity: 'epic',
   element: 'arcane',
   price: 1200,
-  cost: 4,
+  cost: 3,
   keywords: ['unique'],
   targets: ['enemySlot'],
   onPlay(ctx) {
@@ -21,7 +21,6 @@ export default defineCard({
     ).length
 
     damage(ctx, ctx.targets[0], 6 + 2 * frozen, 'arcane')
-    draw(ctx, ctx.owner, 1)
   },
   ai: { value: 5 },
   art: {

@@ -8,7 +8,7 @@ export default defineCard({
   text: 'At the start of each phase: your hero takes 2 shadow damage and you draw a card.',
   flavor: 'Each tick costs a drop. Each drop buys a secret.',
   faction: 'neutral',
-  restriction: { sides: ['eclipse'] },
+  restriction: {},
   rarity: 'common',
   price: 60,
   cost: 3,

@@ -18,7 +18,7 @@ export default defineCard({
   onEnter(ctx) {
     gainEnergy(ctx, ctx.owner, 1)
   },
-  ai: { value: 4, tags: ['draw'] },
+  ai: { value: 4 },
   art: {
     subject:
       'Restless Deserter: a muscular young lizardfolk woman with olive scales and a jeweled brow piercing, wearing a feathered cap, dressed in a patchwork coat stitched from fabrics of many centuries, dragging a broken standard, with a mischievous wink, violet accents, time rift wanderer style'

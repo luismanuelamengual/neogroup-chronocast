@@ -1,11 +1,11 @@
 import { defineCard } from '@/app/(protected)/(cards)/utils/defineCard'
-import { artifactCount, draw } from '@/app/(protected)/(engine)/effects'
+import { artifactCount, damageEnemyHero, healHero } from '@/app/(protected)/(engine)/effects'
 
 export default defineCard({
   id: 'chronometer',
   type: 'artifact',
   name: 'Chronometer',
-  text: 'At the start of each phase: if you have 4 or more artifacts, draw a card.',
+  text: 'At the start of each phase: if you have 4 or more artifacts, deal 2 damage to the enemy hero and your hero heals 2.',
   faction: 'clockwork',
   restriction: { factions: ['clockwork'] },
   rarity: 'rare',
@@ -13,10 +13,11 @@ export default defineCard({
   cost: 3,
   onPhaseStart(ctx) {
     if (artifactCount(ctx) >= 4) {
-      draw(ctx, ctx.owner, 1)
+      damageEnemyHero(ctx, 2)
+      healHero(ctx, 2)
     }
   },
-  ai: { value: 4, tags: ['draw'] },
+  ai: { value: 4, tags: ['aggro'] },
   art: {
     subject:
       'Chronometer: a brass precision chronometer with many dials and a ticking golden escapement, steampunk clockwork era style'

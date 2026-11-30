@@ -6,7 +6,7 @@ export default defineCard({
   type: 'armor',
   subtype: 'leather',
   name: 'Stray Leather Coat',
-  text: 'When it is equipped: draw the first bow of your deck.',
+  text: 'When it is equipped: put the first bow of your deck on top of it.',
   flavor: 'Found in one century, lost in three more.',
   faction: 'primal',
   restriction: { factions: ['primal'] },
@@ -16,7 +16,7 @@ export default defineCard({
   armor: 2,
   durability: 5,
   onPlay(ctx) {
-    seekSubtype(ctx, ctx.owner, 'bow')
+    seekSubtype(ctx, ctx.owner, 'bow', 'top')
   },
   ai: { value: 3 },
   art: {

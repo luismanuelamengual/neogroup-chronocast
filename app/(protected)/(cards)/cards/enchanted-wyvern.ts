@@ -5,7 +5,7 @@ export default defineCard({
   id: 'enchanted-wyvern',
   type: 'ally',
   name: 'Enchanted Wyvern',
-  text: 'When it enters: draw the first Drake of your deck.',
+  text: 'When it enters: put the first Drake of your deck on top of it.',
   faction: 'arcane',
   restriction: { factions: ['arcane'], sides: ['eclipse'] },
   rarity: 'rare',
@@ -18,9 +18,9 @@ export default defineCard({
   attack: 4,
   health: 9,
   onEnter(ctx) {
-    seekTribe(ctx, ctx.owner, 'drake')
+    seekTribe(ctx, ctx.owner, 'drake', 'top')
   },
-  ai: { value: 5, tags: ['draw'] },
+  ai: { value: 5 },
   art: {
     subject:
       'Enchanted Wyvern: a wyvern with bronze scales and membranous wings spread wide, mid-stride, crimson accents, medieval magic order style'

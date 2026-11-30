@@ -1,11 +1,11 @@
 import { defineCard } from '@/app/(protected)/(cards)/utils/defineCard'
-import { draw, wearWeapon } from '@/app/(protected)/(engine)/effects'
+import { freezeAlly, randomAlly, wearWeapon } from '@/app/(protected)/(engine)/effects'
 
 export default defineCard({
   id: 'timeless-icicle',
   type: 'ally',
   name: 'Timeless Icicle',
-  text: 'When it enters: the enemy weapon loses 1 durability. When it dies: draw a card.',
+  text: 'When it enters: the enemy weapon loses 1 durability. When it dies: freeze a random enemy ally.',
   faction: 'neutral',
   restriction: {},
   rarity: 'epic',
@@ -22,9 +22,13 @@ export default defineCard({
     wearWeapon(ctx, ctx.opponent, 1)
   },
   onDeath(ctx) {
-    draw(ctx, ctx.owner, 1)
+    const unit = randomAlly(ctx, ctx.opponent)
+
+    if (unit) {
+      freezeAlly(ctx, unit)
+    }
   },
-  ai: { value: 8, tags: ['antiGear', 'draw'] },
+  ai: { value: 8, tags: ['antiGear'] },
   art: {
     subject:
       'Timeless Icicle: an elemental icicle with a towering pillar shape made of pale turquoise rift light, sniffing the air, time rift wanderer style'

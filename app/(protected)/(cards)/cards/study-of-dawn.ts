@@ -1,12 +1,12 @@
 import { defineCard } from '@/app/(protected)/(cards)/utils/defineCard'
-import { draw, healAllAllies } from '@/app/(protected)/(engine)/effects'
+import { buffAllies, healAllAllies } from '@/app/(protected)/(engine)/effects'
 
 export default defineCard({
   id: 'study-of-dawn',
   type: 'ability',
   subtype: 'program',
   name: 'Study of Dawn',
-  text: 'Draw a card. Your allies heal 3.',
+  text: 'Your allies heal 3 and gain +1 health.',
   flavor: 'Learn from the light before it rises.',
   faction: 'neutral',
   restriction: { sides: ['dawn'] },
@@ -14,10 +14,10 @@ export default defineCard({
   price: 50,
   cost: 2,
   onPlay(ctx) {
-    draw(ctx, ctx.owner, 1)
     healAllAllies(ctx, ctx.owner, 3)
+    buffAllies(ctx, ctx.owner, 0, 1)
   },
-  ai: { value: 2, tags: ['draw', 'heal'] },
+  ai: { value: 2, tags: ['heal'] },
   art: {
     subject:
       'Study of Dawn: an open book with glowing pages flipping by themselves, over a desert of red dunes, close-up filling the frame, emerald accents, time rift wanderer style'

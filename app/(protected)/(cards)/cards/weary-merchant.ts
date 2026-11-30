@@ -1,11 +1,11 @@
 import { defineCard } from '@/app/(protected)/(cards)/utils/defineCard'
-import { draw } from '@/app/(protected)/(engine)/effects'
+import { gainEnergy, healHero } from '@/app/(protected)/(engine)/effects'
 
 export default defineCard({
   id: 'weary-merchant',
   type: 'ally',
   name: 'Weary Merchant',
-  text: 'When it dies: draw a card.',
+  text: 'When it dies: your hero gains 2 energy and heals 2.',
   flavor: 'She has sold everything except her rest.',
   faction: 'neutral',
   restriction: {},
@@ -15,9 +15,10 @@ export default defineCard({
   attack: 6,
   health: 8,
   onDeath(ctx) {
-    draw(ctx, ctx.owner, 1)
+    gainEnergy(ctx, ctx.owner, 2)
+    healHero(ctx, 2)
   },
-  ai: { value: 4, tags: ['draw'] },
+  ai: { value: 4, tags: ['energy'] },
   art: {
     subject:
       'Weary Merchant: a towering adult woman with freckled fair skin, blue-black hair in a high ponytail and war paint stripes, wearing a straw hat, dressed in a monk robe with a futuristic utility belt, balancing a scale heaped with glowing trinkets, with wide-eyed wonder, ivory accents, time rift wanderer style'

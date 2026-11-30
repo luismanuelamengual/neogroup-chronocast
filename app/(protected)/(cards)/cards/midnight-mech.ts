@@ -5,7 +5,7 @@ export default defineCard({
   id: 'midnight-mech',
   type: 'ally',
   name: 'Midnight Mech',
-  text: 'When it enters: draw the first Cyborg of your deck.',
+  text: 'When it enters: put the first Cyborg of your deck on top of it.',
   faction: 'neon',
   restriction: { factions: ['neon'] },
   rarity: 'uncommon',
@@ -17,9 +17,9 @@ export default defineCard({
   attack: 4,
   health: 8,
   onEnter(ctx) {
-    seekTribe(ctx, ctx.owner, 'cyborg')
+    seekTribe(ctx, ctx.owner, 'cyborg', 'top')
   },
-  ai: { value: 3, tags: ['draw', 'tribe'] },
+  ai: { value: 3, tags: ['tribe'] },
   art: {
     subject:
       'Midnight Mech: a mech built of carbon black with violet circuits, with antenna arrays, marching forward, neon cyberpunk future style'

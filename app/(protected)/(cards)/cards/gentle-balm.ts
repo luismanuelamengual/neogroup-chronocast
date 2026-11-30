@@ -17,7 +17,7 @@ export default defineCard({
     healHero(ctx, 16)
     buffAllies(ctx, ctx.owner, 0, 2)
   },
-  ai: { value: 5, tags: ['draw', 'heal'] },
+  ai: { value: 5, tags: ['heal'] },
   art: {
     subject:
       'Gentle Balm: a small jar of glowing healing balm, over burning grassland, diagonal dynamic composition, ivory accents, mystic healer style'

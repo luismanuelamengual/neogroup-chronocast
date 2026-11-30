@@ -20,7 +20,7 @@ export default defineCard({
       damageRandomAlly(ctx, ctx.opponent, 2, 'lightning')
     }
   },
-  ai: { value: 4, tags: ['draw', 'removal'] },
+  ai: { value: 4, tags: ['removal'] },
   art: {
     subject:
       'Shackle of the Pack: heavy iron shackles snapping closed, in a snowy pass, swirling around the center, lime green accents, hunter style'

@@ -1,11 +1,11 @@
 import { defineCard } from '@/app/(protected)/(cards)/utils/defineCard'
-import { draw, freezeAlly, randomAlly } from '@/app/(protected)/(engine)/effects'
+import { freezeAlly, randomAlly } from '@/app/(protected)/(engine)/effects'
 
 export default defineCard({
   id: 'mana-bound-mine',
   type: 'trap',
   name: 'Mana-Bound Mine',
-  text: 'When the enemy uses an ability: freeze a random enemy ally and draw a card.',
+  text: 'When the enemy uses an ability: freeze a random enemy ally.',
   faction: 'arcane',
   restriction: { factions: ['arcane'] },
   rarity: 'common',
@@ -19,8 +19,6 @@ export default defineCard({
     if (unit) {
       freezeAlly(ctx, unit)
     }
-
-    draw(ctx, ctx.owner, 1)
   },
   ai: { value: 3, tags: ['trap'] },
   art: {

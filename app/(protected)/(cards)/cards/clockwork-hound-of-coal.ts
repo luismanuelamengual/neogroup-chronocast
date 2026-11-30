@@ -5,7 +5,7 @@ export default defineCard({
   id: 'clockwork-hound-of-coal',
   type: 'ally',
   name: 'Clockwork Hound of Coal',
-  text: 'When it dies: draw the first artifact of your deck.',
+  text: 'When it dies: put the first artifact of your deck on top of it.',
   faction: 'clockwork',
   restriction: { factions: ['clockwork'], sides: ['eclipse'] },
   rarity: 'common',
@@ -18,7 +18,7 @@ export default defineCard({
   attack: 1,
   health: 7,
   onDeath(ctx) {
-    seekType(ctx, ctx.owner, 'artifact')
+    seekType(ctx, ctx.owner, 'artifact', 'top')
   },
   ai: { value: 2, tags: ['defense'] },
   art: {

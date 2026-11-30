@@ -1,12 +1,12 @@
 import { defineCard } from '@/app/(protected)/(cards)/utils/defineCard'
-import { draw, gainChronos } from '@/app/(protected)/(engine)/effects'
+import { freezeAlly, gainChronos, randomAlly } from '@/app/(protected)/(engine)/effects'
 
 export default defineCard({
   id: 'hourglass-of-ice',
   type: 'ability',
   subtype: 'gadget',
   name: 'Hourglass of Ice',
-  text: 'You gain 2 Chronos this phase and draw a card. Instant.',
+  text: 'You gain 2 Chronos this phase and freeze a random enemy ally. Instant.',
   flavor: 'Time freezes, one grain at a time.',
   faction: 'neutral',
   restriction: {},
@@ -15,8 +15,13 @@ export default defineCard({
   cost: 2,
   speed: 'instant',
   onPlay(ctx) {
+    const unit = randomAlly(ctx, ctx.opponent)
+
     gainChronos(ctx, ctx.owner, 2)
-    draw(ctx, ctx.owner, 1)
+
+    if (unit) {
+      freezeAlly(ctx, unit)
+    }
   },
   ai: { value: 2, tags: ['ramp'] },
   art: {

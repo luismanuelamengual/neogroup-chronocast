@@ -23,7 +23,7 @@ export default defineCard({
       freeze(ctx, frozen)
     }
   },
-  ai: { value: 4, tags: ['draw', 'removal'] },
+  ai: { value: 4, tags: ['removal'] },
   art: {
     subject:
       'Keen-Eyed Daze: spinning stars and swirls circling a dented helmet, in a misty valley, bursting toward the viewer, scarlet accents, hunter style'

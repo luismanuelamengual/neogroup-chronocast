@@ -5,7 +5,7 @@ export default defineCard({
   id: 'laureled-sentinel',
   type: 'ally',
   name: 'Laureled Sentinel',
-  text: 'When it enters: draw the first Colossus of your deck.',
+  text: 'When it enters: put the first Colossus of your deck on top of it.',
   faction: 'bronze',
   restriction: { factions: ['bronze'], sides: ['eclipse'] },
   rarity: 'uncommon',
@@ -18,9 +18,9 @@ export default defineCard({
   attack: 2,
   health: 10,
   onEnter(ctx) {
-    seekTribe(ctx, ctx.owner, 'colossus')
+    seekTribe(ctx, ctx.owner, 'colossus', 'top')
   },
-  ai: { value: 3, tags: ['draw', 'tribe'] },
+  ai: { value: 3, tags: ['tribe'] },
   art: {
     subject:
       'Laureled Sentinel: a sentinel with marble-white skin and a bronze shield strapped to it, mid-stride, magenta accents, ancient bronze-age empire style'

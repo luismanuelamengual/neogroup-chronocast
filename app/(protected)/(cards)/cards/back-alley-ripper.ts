@@ -1,11 +1,11 @@
 import { defineCard } from '@/app/(protected)/(cards)/utils/defineCard'
-import { draw, unitAt } from '@/app/(protected)/(engine)/effects'
+import { destroyAttachedAt, unitAt } from '@/app/(protected)/(engine)/effects'
 
 export default defineCard({
   id: 'back-alley-ripper',
   type: 'ally',
   name: 'Back-Alley Ripper',
-  text: 'When it attacks an ally that has an attachment: draw a card.',
+  text: 'When it attacks an ally that has an attachment: destroy that attachment.',
   faction: 'neon',
   restriction: { factions: ['neon'] },
   rarity: 'rare',
@@ -16,10 +16,10 @@ export default defineCard({
   health: 8,
   onAttack(ctx, target) {
     if (unitAt(ctx, target)?.attachments?.length) {
-      draw(ctx, ctx.owner, 1)
+      destroyAttachedAt(ctx, target)
     }
   },
-  ai: { value: 4, tags: ['draw'] },
+  ai: { value: 4, tags: ['control'] },
   art: {
     subject:
       'Back-Alley Ripper: a shady cyborg scavenger pulling implants out of a scrap heap, full body, acid green accents, neon cyberpunk future style'

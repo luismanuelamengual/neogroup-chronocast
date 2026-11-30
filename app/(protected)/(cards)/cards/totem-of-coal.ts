@@ -1,19 +1,19 @@
 import { defineCard } from '@/app/(protected)/(cards)/utils/defineCard'
-import { draw, isTribe, spendCharge } from '@/app/(protected)/(engine)/effects'
+import { buff, isTribe, spendCharge } from '@/app/(protected)/(engine)/effects'
 
 export default defineCard({
   id: 'totem-of-coal',
   type: 'artifact',
   name: 'Totem of Coal',
-  text: 'When a Skyship of yours enters: draw a card. (3 uses)',
+  text: 'When a Skyship of yours enters: it gains +1 attack and +2 health. (3 uses)',
   faction: 'clockwork',
   restriction: { factions: ['clockwork'] },
   rarity: 'common',
   price: 65,
-  cost: 4,
+  cost: 3,
   onAllyEnter(ctx, ally) {
     if (isTribe(ally, 'skyship')) {
-      draw(ctx, ctx.owner, 1)
+      buff(ctx, ally, 1, 2)
       spendCharge(ctx)
     }
   },

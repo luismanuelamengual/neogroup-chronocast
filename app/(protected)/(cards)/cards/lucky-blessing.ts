@@ -1,12 +1,12 @@
 import { defineCard } from '@/app/(protected)/(cards)/utils/defineCard'
-import { draw, healHero } from '@/app/(protected)/(engine)/effects'
+import { gainEnergy, healHero } from '@/app/(protected)/(engine)/effects'
 
 export default defineCard({
   id: 'lucky-blessing',
   type: 'ability',
   subtype: 'instinct',
   name: 'Lucky Blessing',
-  text: 'Your hero heals 12. If you have a trap set, draw a card.',
+  text: 'Your hero heals 12. If you have a trap set, your hero gains 2 energy.',
   flavor: 'Luck is a skill, if you ask the lucky.',
   faction: 'primal',
   restriction: { factions: ['primal'] },
@@ -17,7 +17,7 @@ export default defineCard({
     healHero(ctx, 12)
 
     if (ctx.engine.player(ctx.owner).traps.length > 0) {
-      draw(ctx, ctx.owner, 1)
+      gainEnergy(ctx, ctx.owner, 2)
     }
   },
   ai: { value: 3, tags: ['heal'] },

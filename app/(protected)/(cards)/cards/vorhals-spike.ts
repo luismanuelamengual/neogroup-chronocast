@@ -1,12 +1,12 @@
 import { defineCard } from '@/app/(protected)/(cards)/utils/defineCard'
-import { consume, damage, draw } from '@/app/(protected)/(engine)/effects'
+import { consume, damage, gainChronos } from '@/app/(protected)/(engine)/effects'
 
 export default defineCard({
   id: 'vorhals-spike',
   type: 'ability',
   subtype: 'ritual',
   name: "Vorhal's Spike",
-  text: 'Deal 10 time damage to an enemy slot. Consume 2; if you do, draw 2 cards.',
+  text: 'Deal 10 time damage to an enemy slot. Consume 2; if you do, you gain 2 Chronos this phase.',
   faction: 'void',
   restriction: { factions: ['void'] },
   rarity: 'epic',
@@ -19,7 +19,7 @@ export default defineCard({
     damage(ctx, ctx.targets[0], 10)
 
     if (consume(ctx, 2)) {
-      draw(ctx, ctx.owner, 2)
+      gainChronos(ctx, ctx.owner, 2)
     }
   },
   ai: { value: 5 },

@@ -22,20 +22,19 @@ describe('Arcana: the faction of the spells', () => {
     expect(cold.players.b.allies[0]).toBeFalsy()
   })
 
-  it('Wise Stasis draws a card only if the ally was already frozen', () => {
+  it('Wise Stasis hurts the ally only if it was already frozen', () => {
     let warm = match()
 
     place(warm, 'b', 'cyborg-champion', 0)
     warm = playCard(warm, 'wise-stasis', [{ player: 'b', slot: 0 }])
-    // Only the draw of the next phase.
-    expect(warm.players.a.hand.length).toBe(1)
+    expect(warm.players.b.allies[0]!.health).toBe(14)
 
     let cold = match()
     const frozen = place(cold, 'b', 'cyborg-champion', 0)
 
     frozen.frozenUntilPhase = cold.phase + 5
     cold = playCard(cold, 'wise-stasis', [{ player: 'b', slot: 0 }])
-    expect(cold.players.a.hand.length).toBe(2)
+    expect(cold.players.b.allies[0]!.health).toBe(14 - 4)
   })
 
   it('Arcane Mine hurts and freezes the enemy ally that is summoned', () => {

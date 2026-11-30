@@ -17,7 +17,7 @@ export default defineCard({
   onEnter(ctx) {
     boostWeapon(ctx, ctx.owner, 2, 0)
   },
-  ai: { value: 6, tags: ['draw'] },
+  ai: { value: 6 },
   art: {
     subject:
       'Brave Squire: a lanky elderly goblin woman with salt-and-pepper hair in thick dreadlocks and sharp cheekbones, wearing a tricorn hat, dressed in a pirate greatcoat with clock-face buttons, carrying an oversized shield, with a confident smirk, turquoise accents, warrior style'

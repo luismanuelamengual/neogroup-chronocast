@@ -5,7 +5,7 @@ export default defineCard({
   id: 'old-cartographer',
   type: 'ally',
   name: 'Old Cartographer',
-  text: 'When it dies: draw the first ally of your deck.',
+  text: 'When it dies: put the first ally of your deck on top of it.',
   flavor: 'He drew the Rift before it opened.',
   faction: 'neutral',
   restriction: {},
@@ -16,7 +16,7 @@ export default defineCard({
   attack: 4,
   health: 6,
   onDeath(ctx) {
-    seekType(ctx, ctx.owner, 'ally')
+    seekType(ctx, ctx.owner, 'ally', 'top')
   },
   ai: { value: 4, tags: ['summon'] },
   art: {

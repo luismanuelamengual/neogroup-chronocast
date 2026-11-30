@@ -1,12 +1,12 @@
 import { defineCard } from '@/app/(protected)/(cards)/utils/defineCard'
-import { draw } from '@/app/(protected)/(engine)/effects'
+import { buffAllies } from '@/app/(protected)/(engine)/effects'
 
 export default defineCard({
   id: 'charm-of-the-vanguard',
   type: 'attachment',
   subtype: 'charm',
   name: 'Charm of the Vanguard',
-  text: 'Attach to an ally of yours: it gains +1 attack, +4 health and Guardian. When it dies, draw a card.',
+  text: 'Attach to an ally of yours: it gains +1 attack, +4 health and Guardian. When it dies, your allies gain +1 health.',
   faction: 'bronze',
   restriction: { factions: ['bronze'] },
   rarity: 'common',
@@ -17,7 +17,7 @@ export default defineCard({
   health: 4,
   targets: ['friendlyAlly'],
   onHostDeath(ctx) {
-    draw(ctx, ctx.owner, 1)
+    buffAllies(ctx, ctx.owner, 0, 1)
   },
   ai: { value: 3, tags: ['buff'] },
   art: {

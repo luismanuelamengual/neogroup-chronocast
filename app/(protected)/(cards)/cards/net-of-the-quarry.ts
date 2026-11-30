@@ -1,11 +1,11 @@
 import { defineCard } from '@/app/(protected)/(cards)/utils/defineCard'
-import { damage, draw } from '@/app/(protected)/(engine)/effects'
+import { damage, markPreyAlly, unitAt } from '@/app/(protected)/(engine)/effects'
 
 export default defineCard({
   id: 'net-of-the-quarry',
   type: 'trap',
   name: 'Net of the Quarry',
-  text: 'When an enemy ally is summoned: deal 3 damage to it and draw a card.',
+  text: 'When an enemy ally is summoned: deal 3 damage to it and it becomes your Prey.',
   flavor: 'What falls in, stays in.',
   faction: 'primal',
   restriction: { factions: ['primal'] },
@@ -16,10 +16,14 @@ export default defineCard({
   trigger: 'enemySummon',
   onTrigger(ctx, event) {
     if (event.unit) {
-      damage(ctx, event.unit, 3)
-    }
+      const unit = unitAt(ctx, event.unit)
 
-    draw(ctx, ctx.owner, 1)
+      damage(ctx, event.unit, 3)
+
+      if (unit) {
+        markPreyAlly(ctx, unit)
+      }
+    }
   },
   ai: { value: 2, tags: ['trap'] },
   art: {

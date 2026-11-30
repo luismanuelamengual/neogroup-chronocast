@@ -21,7 +21,7 @@ export default defineCard({
     }
   },
   targets: ['enemyAlly', 'enemyAlly'],
-  ai: { value: 4, tags: ['draw'] },
+  ai: { value: 4 },
   art: {
     subject:
       'Study of Flame: an open book with glowing pages flipping by themselves, in a ruined temple, diagonal dynamic composition, saffron yellow accents, mage style'

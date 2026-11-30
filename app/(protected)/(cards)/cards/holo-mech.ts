@@ -1,11 +1,11 @@
 import { defineCard } from '@/app/(protected)/(cards)/utils/defineCard'
-import { draw, isEnhanced, self } from '@/app/(protected)/(engine)/effects'
+import { buffThisPhase, isEnhanced, self } from '@/app/(protected)/(engine)/effects'
 
 export default defineCard({
   id: 'holo-mech',
   type: 'ally',
   name: 'Holo Mech',
-  text: 'When it attacks: if it is Enhanced, draw a card.',
+  text: 'When it attacks: if it is Enhanced, it gains +3 attack this phase.',
   faction: 'neon',
   restriction: { factions: ['neon'] },
   rarity: 'uncommon',
@@ -21,7 +21,7 @@ export default defineCard({
     const unit = self(ctx)
 
     if (unit && isEnhanced(unit)) {
-      draw(ctx, ctx.owner, 1)
+      buffThisPhase(ctx, unit, 3)
     }
   },
   ai: { value: 5, tags: ['aggro'] },

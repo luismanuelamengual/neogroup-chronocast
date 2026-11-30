@@ -1,12 +1,12 @@
 import { defineCard } from '@/app/(protected)/(cards)/utils/defineCard'
-import { buffAt, draw, hasPanoply } from '@/app/(protected)/(engine)/effects'
+import { buffAt, hasPanoply } from '@/app/(protected)/(engine)/effects'
 
 export default defineCard({
   id: 'rally-of-valor',
   type: 'ability',
   subtype: 'tactic',
   name: 'Rally of Valor',
-  text: 'An ally of yours gains +1 attack and +1 health. With Panoply, draw a card.',
+  text: 'An ally of yours gains +1 attack and +1 health, or +2 and +2 with Panoply.',
   flavor: 'Valor is contagious.',
   faction: 'bronze',
   restriction: { factions: ['bronze'] },
@@ -15,11 +15,9 @@ export default defineCard({
   cost: 0,
   targets: ['friendlyAlly'],
   onPlay(ctx) {
-    buffAt(ctx, ctx.targets[0], 1, 1)
+    const amount = hasPanoply(ctx) ? 2 : 1
 
-    if (hasPanoply(ctx)) {
-      draw(ctx, ctx.owner, 1)
-    }
+    buffAt(ctx, ctx.targets[0], amount, amount)
   },
   ai: { value: 1, tags: ['buff'] },
   art: {

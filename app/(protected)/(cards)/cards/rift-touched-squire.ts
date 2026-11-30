@@ -19,7 +19,7 @@ export default defineCard({
   onDeath(ctx) {
     discardRandom(ctx, ctx.opponent)
   },
-  ai: { value: 4, tags: ['draw'] },
+  ai: { value: 4 },
   art: {
     subject:
       'Rift-Touched Squire: a towering elderly dwarf woman with tan skin, salt-and-pepper hair in cornrows and a dusting of freckles, wearing a tricorn hat, dressed in a wool shawl hung with tiny bells, carrying an oversized shield, with calm focus, tangerine accents, time rift wanderer style'

@@ -19,7 +19,7 @@ export default defineCard({
     stunAt(ctx, ctx.targets[0], 1)
     drainEnergy(ctx, ctx.opponent, 2)
   },
-  ai: { value: 4, tags: ['draw', 'removal'] },
+  ai: { value: 4, tags: ['removal'] },
   art: {
     subject:
       'Blazing Daze: spinning stars and swirls circling a dented helmet, above a calm lake at dusk, swirling around the center, violet accents, mage style'

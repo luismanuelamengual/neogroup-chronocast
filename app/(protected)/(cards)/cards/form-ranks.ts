@@ -3,19 +3,19 @@ import { ALLY_SLOTS } from '@/app/(protected)/(engine)/data/rules'
 import { draw } from '@/app/(protected)/(engine)/effects'
 
 /** The most cards it draws. */
-const MAX_DRAW = 3
+const MAX_DRAW = 2
 
 export default defineCard({
   id: 'form-ranks',
   type: 'ability',
   subtype: 'tactic',
   name: 'Form Ranks',
-  text: 'Draw a card for each pair of allies of yours next to each other (up to 3).',
+  text: 'Draw a card for each pair of allies of yours next to each other (up to 2).',
   flavor: 'Shoulder to shoulder, the legion thinks as one.',
   faction: 'bronze',
   restriction: { factions: ['bronze'] },
-  rarity: 'uncommon',
-  price: 160,
+  rarity: 'rare',
+  price: 420,
   cost: 3,
   onPlay(ctx) {
     let pairs = 0

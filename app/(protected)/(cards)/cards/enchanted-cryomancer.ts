@@ -1,11 +1,11 @@
 import { defineCard } from '@/app/(protected)/(cards)/utils/defineCard'
-import { alliesOf, draw } from '@/app/(protected)/(engine)/effects'
+import { alliesOf, damageAlly } from '@/app/(protected)/(engine)/effects'
 
 export default defineCard({
   id: 'enchanted-cryomancer',
   type: 'ally',
   name: 'Enchanted Cryomancer',
-  text: 'When it enters: if an enemy ally is frozen, draw a card.',
+  text: 'When it enters: deal 3 arcane damage to a frozen enemy ally.',
   faction: 'arcane',
   restriction: { factions: ['arcane'], sides: ['dawn'] },
   rarity: 'common',
@@ -17,8 +17,10 @@ export default defineCard({
   attack: 3,
   health: 6,
   onEnter(ctx) {
-    if (alliesOf(ctx, ctx.opponent).some((unit) => (unit.frozenUntilPhase ?? 0) >= ctx.engine.state.phase)) {
-      draw(ctx, ctx.owner, 1)
+    const frozen = alliesOf(ctx, ctx.opponent).find((unit) => ctx.engine.isFrozen(unit))
+
+    if (frozen) {
+      damageAlly(ctx, frozen, 3, 'arcane')
     }
   },
   ai: { value: 3, tags: ['removal'] },

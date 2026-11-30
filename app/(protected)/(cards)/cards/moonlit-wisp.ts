@@ -24,7 +24,7 @@ export default defineCard({
       returnToHand(ctx, cheap[Math.floor(ctx.random() * cheap.length)])
     }
   },
-  ai: { value: 2, tags: ['draw'] },
+  ai: { value: 2 },
   art: {
     subject:
       'Moonlit Wisp: a wisp with rose skin and ivy hair and feathered wings, pawing the ground, turquoise accents, medieval magic order style'

@@ -1,11 +1,11 @@
 import { defineCard } from '@/app/(protected)/(cards)/utils/defineCard'
-import { draw, unitAt } from '@/app/(protected)/(engine)/effects'
+import { healHero, unitAt } from '@/app/(protected)/(engine)/effects'
 
 export default defineCard({
   id: 'unbroken-merchant',
   type: 'ally',
   name: 'Unbroken Merchant',
-  text: 'When it kills an ally: draw a card.',
+  text: 'When it kills an ally: your hero heals 3.',
   flavor: 'Robbed nine times. Still open for business.',
   faction: 'neutral',
   restriction: {},
@@ -21,12 +21,12 @@ export default defineCard({
     if (victim) {
       ctx.engine.afterDamage(() => {
         if (!ctx.engine.findUnit(victim.uid)) {
-          draw(ctx, ctx.owner, 1)
+          healHero(ctx, 3)
         }
       })
     }
   },
-  ai: { value: 3, tags: ['buff'] },
+  ai: { value: 3, tags: ['heal'] },
   art: {
     subject:
       'Unbroken Merchant: a wiry middle-aged catfolk man with platinum blond hair in short curls, a braided beard and a monocle, wearing a deep hood, dressed in a monk robe with a futuristic utility belt, balancing a scale heaped with glowing trinkets, with grim determination, scarlet accents, warrior style'

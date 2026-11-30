@@ -1,12 +1,12 @@
 import { defineCard } from '@/app/(protected)/(cards)/utils/defineCard'
-import { damage, draw } from '@/app/(protected)/(engine)/effects'
+import { damage } from '@/app/(protected)/(engine)/effects'
 
 export default defineCard({
   id: 'the-astronomers-lance',
   type: 'ability',
   subtype: 'spell',
   name: "The Astronomer's Lance",
-  text: 'Deal 10 arcane damage to an enemy slot and draw a card.',
+  text: 'Deal 10 arcane damage to an enemy slot and 2 shadow damage to your hero.',
   faction: 'arcane',
   restriction: { factions: ['arcane'], sides: ['eclipse'] },
   rarity: 'epic',
@@ -17,7 +17,7 @@ export default defineCard({
   targets: ['enemySlot'],
   onPlay(ctx) {
     damage(ctx, ctx.targets[0], 10)
-    draw(ctx, ctx.owner, 1)
+    damage(ctx, { player: ctx.owner, slot: 'hero' }, 2, 'shadow')
   },
   ai: { value: 5 },
   art: {

@@ -5,7 +5,7 @@ export default defineCard({
   id: 'pixie-of-the-ancestors',
   type: 'ally',
   name: 'Pixie of the Ancestors',
-  text: 'When it dies: draw the first Fae of your deck.',
+  text: 'When it dies: put the first Fae of your deck on top of it.',
   faction: 'neutral',
   restriction: { sides: ['dawn'] },
   rarity: 'common',
@@ -18,7 +18,7 @@ export default defineCard({
   attack: 4,
   health: 11,
   onDeath(ctx) {
-    seekTribe(ctx, ctx.owner, 'fae')
+    seekTribe(ctx, ctx.owner, 'fae', 'top')
   },
   ai: { value: 5, tags: ['revive'] },
   art: {

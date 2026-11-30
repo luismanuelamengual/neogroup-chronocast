@@ -5,7 +5,7 @@ export default defineCard({
   id: 'encrypted-monolith',
   type: 'artifact',
   name: 'Encrypted Monolith',
-  text: 'At the start of each phase: draw the first implant of your deck. (2 uses)',
+  text: 'At the start of each phase: put the first implant of your deck on top of it. (2 uses)',
   faction: 'neon',
   restriction: { factions: ['neon'] },
   rarity: 'uncommon',
@@ -13,7 +13,7 @@ export default defineCard({
   cost: 3,
   charges: 2,
   onPhaseStart(ctx) {
-    seekSubtype(ctx, ctx.owner, 'implant')
+    seekSubtype(ctx, ctx.owner, 'implant', 'top')
     spendCharge(ctx)
   },
   ai: { value: 3, tags: ['aggro'] },

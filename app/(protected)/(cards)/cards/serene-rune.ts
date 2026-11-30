@@ -6,7 +6,7 @@ export default defineCard({
   type: 'attachment',
   subtype: 'rune',
   name: 'Serene Rune',
-  text: 'Attach to an ally of yours: it gains +2 attack and +4 health. When it dies, draw the first spell of your deck.',
+  text: 'Attach to an ally of yours: it gains +2 attack and +4 health. When it dies, put the first spell of your deck on top of it.',
   faction: 'arcane',
   restriction: { factions: ['arcane'] },
   rarity: 'common',
@@ -16,7 +16,7 @@ export default defineCard({
   health: 4,
   targets: ['friendlyAlly'],
   onHostDeath(ctx) {
-    seek(ctx, ctx.owner, isSpell)
+    seek(ctx, ctx.owner, isSpell, 'top')
   },
   ai: { value: 3, tags: ['buff'] },
   art: {

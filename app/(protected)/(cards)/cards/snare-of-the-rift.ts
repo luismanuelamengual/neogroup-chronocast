@@ -21,7 +21,7 @@ export default defineCard({
       }
     }
   },
-  ai: { value: 4, tags: ['draw', 'removal'] },
+  ai: { value: 4, tags: ['removal'] },
   art: {
     subject:
       'Snare of the Rift: a looped rope snare snapping shut, over burning grassland, swirling around the center, lime green accents, neon cyberpunk future style'

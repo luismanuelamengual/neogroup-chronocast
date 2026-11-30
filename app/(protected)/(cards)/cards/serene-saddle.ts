@@ -1,12 +1,12 @@
 import { defineCard } from '@/app/(protected)/(cards)/utils/defineCard'
-import { draw } from '@/app/(protected)/(engine)/effects'
+import { gainEnergy } from '@/app/(protected)/(engine)/effects'
 
 export default defineCard({
   id: 'serene-saddle',
   type: 'attachment',
   subtype: 'mount',
   name: 'Serene Saddle',
-  text: 'Attach to an ally of yours: it gains +1 attack and +4 health. When that ally dies: draw a card.',
+  text: 'Attach to an ally of yours: it gains +1 attack and +4 health. When that ally dies: your hero gains 2 energy.',
   faction: 'primal',
   restriction: { factions: ['primal'] },
   rarity: 'epic',
@@ -17,7 +17,7 @@ export default defineCard({
   health: 4,
   targets: ['friendlyAlly'],
   onHostDeath(ctx) {
-    draw(ctx, ctx.owner, 1)
+    gainEnergy(ctx, ctx.owner, 2)
   },
   ai: { value: 4, tags: ['buff'] },
   art: {

@@ -1,11 +1,11 @@
 import { defineCard } from '@/app/(protected)/(cards)/utils/defineCard'
-import { draw, stunRandomAlly } from '@/app/(protected)/(engine)/effects'
+import { healHero, stunRandomAlly } from '@/app/(protected)/(engine)/effects'
 
 export default defineCard({
   id: 'wandering-gust',
   type: 'ally',
   name: 'Wandering Gust',
-  text: 'When it enters: stun a random enemy ally. When it dies: draw a card.',
+  text: 'When it enters: stun a random enemy ally. When it dies: your hero heals 3.',
   faction: 'neutral',
   restriction: { sides: ['dawn'] },
   rarity: 'legendary',
@@ -22,9 +22,9 @@ export default defineCard({
     stunRandomAlly(ctx, ctx.opponent)
   },
   onDeath(ctx) {
-    draw(ctx, ctx.owner, 1)
+    healHero(ctx, 3)
   },
-  ai: { value: 5, tags: ['draw', 'control'] },
+  ai: { value: 5, tags: ['control'] },
   art: {
     subject:
       'Wandering Gust: an elemental gust with a crouching wolf shape made of mossy green and grey stone, prowling low, time rift wanderer style'

@@ -5,7 +5,7 @@ export default defineCard({
   id: 'stray-cartographer',
   type: 'ally',
   name: 'Stray Cartographer',
-  text: 'When it enters: draw the first item of your deck.',
+  text: 'When it enters: put the first item of your deck on top of it.',
   flavor: 'His maps are wrong, but they are wrong beautifully.',
   faction: 'neutral',
   restriction: {},
@@ -15,7 +15,7 @@ export default defineCard({
   attack: 2,
   health: 5,
   onEnter(ctx) {
-    seekType(ctx, ctx.owner, 'item')
+    seekType(ctx, ctx.owner, 'item', 'top')
   },
   ai: { value: 2, tags: ['aggro', 'ramp'] },
   art: {

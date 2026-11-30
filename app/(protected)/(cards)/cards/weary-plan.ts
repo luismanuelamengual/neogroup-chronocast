@@ -6,7 +6,7 @@ export default defineCard({
   type: 'ability',
   subtype: 'program',
   name: 'Weary Plan',
-  text: 'Draw a card for each Enhanced ally of yours (up to 3).',
+  text: 'Draw a card for each Enhanced ally of yours (up to 2).',
   flavor: 'Not elegant, but it works.',
   faction: 'neon',
   restriction: { factions: ['neon'] },
@@ -14,7 +14,7 @@ export default defineCard({
   price: 420,
   cost: 3,
   onPlay(ctx) {
-    draw(ctx, ctx.owner, Math.min(3, enhancedAllies(ctx, ctx.owner).length))
+    draw(ctx, ctx.owner, Math.min(2, enhancedAllies(ctx, ctx.owner).length))
   },
   ai: { value: 4, tags: ['draw'] },
   art: {

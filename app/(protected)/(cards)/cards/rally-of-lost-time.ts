@@ -1,12 +1,12 @@
 import { defineCard } from '@/app/(protected)/(cards)/utils/defineCard'
-import { buffThisPhaseAt, draw } from '@/app/(protected)/(engine)/effects'
+import { buff, buffThisPhaseAt, isTribe, unitAt } from '@/app/(protected)/(engine)/effects'
 
 export default defineCard({
   id: 'rally-of-lost-time',
   type: 'ability',
   subtype: 'tactic',
   name: 'Rally of Lost Time',
-  text: 'An ally of yours gains +2 attack this phase. Draw a card. Instant.',
+  text: 'An ally of yours gains +2 attack this phase; a Legionnaire also gains +2 health. Instant.',
   flavor: 'Soldiers from every era answer the call.',
   faction: 'bronze',
   restriction: { factions: ['bronze'] },
@@ -16,8 +16,13 @@ export default defineCard({
   speed: 'instant',
   targets: ['friendlyAlly'],
   onPlay(ctx) {
+    const unit = unitAt(ctx, ctx.targets[0])
+
     buffThisPhaseAt(ctx, ctx.targets[0], 2)
-    draw(ctx, ctx.owner, 1)
+
+    if (unit && isTribe(unit, 'legionnaire')) {
+      buff(ctx, unit, 0, 2)
+    }
   },
   ai: { value: 1, tags: ['buff'] },
   art: {

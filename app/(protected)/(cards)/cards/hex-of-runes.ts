@@ -1,12 +1,12 @@
 import { defineCard } from '@/app/(protected)/(cards)/utils/defineCard'
-import { draw, returnAt } from '@/app/(protected)/(engine)/effects'
+import { returnAt, stunRandomAlly } from '@/app/(protected)/(engine)/effects'
 
 export default defineCard({
   id: 'hex-of-runes',
   type: 'ability',
   subtype: 'spell',
   name: 'Hex of Runes',
-  text: "Return an enemy ally to its owner's hand and draw a card. Fast.",
+  text: "Return an enemy ally to its owner's hand and stun a random enemy ally. Fast.",
   faction: 'arcane',
   restriction: { factions: ['arcane'] },
   rarity: 'epic',
@@ -16,9 +16,9 @@ export default defineCard({
   targets: ['enemyAlly'],
   onPlay(ctx) {
     returnAt(ctx, ctx.targets[0])
-    draw(ctx, ctx.owner, 1)
+    stunRandomAlly(ctx, ctx.opponent)
   },
-  ai: { value: 6, tags: ['draw', 'removal'] },
+  ai: { value: 6, tags: ['removal'] },
   art: {
     subject:
       'Hex of Runes: a glowing hex sigil burning in the air, in a dark forest clearing, bursting toward the viewer, indigo accents, medieval magic order style'

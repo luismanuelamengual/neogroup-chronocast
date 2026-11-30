@@ -5,7 +5,7 @@ export default defineCard({
   id: 'cursebound-acolyte',
   type: 'ally',
   name: 'Cursebound Acolyte',
-  text: 'When it enters: draw the first curse of your deck.',
+  text: 'When it enters: put the first curse of your deck on top of it.',
   faction: 'void',
   restriction: { factions: ['void'] },
   rarity: 'uncommon',
@@ -15,9 +15,9 @@ export default defineCard({
   attack: 3,
   health: 7,
   onEnter(ctx) {
-    seekSubtype(ctx, ctx.owner, 'curse')
+    seekSubtype(ctx, ctx.owner, 'curse', 'top')
   },
-  ai: { value: 3, tags: ['draw'] },
+  ai: { value: 3 },
   art: {
     subject:
       'Cursebound Acolyte: a young cultist wrapped in chains covered in glowing hex runes, full body, violet accents, dark end-of-time void style'

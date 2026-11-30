@@ -6,7 +6,7 @@ export default defineCard({
   type: 'weapon',
   subtype: 'staff',
   name: "Wandering Sage's Staff",
-  text: 'Ponder (1⚡): draw a card.',
+  text: 'Ponder (2⚡): draw a card.',
   flavor: 'Every knot in the wood is a lesson.',
   faction: 'arcane',
   restriction: { factions: ['arcane'] },
@@ -18,7 +18,7 @@ export default defineCard({
   ability: {
     name: 'Ponder',
     text: 'Draw a card.',
-    cost: 1,
+    cost: 2,
     resource: 'energy',
     ai: { tags: ['draw'] },
     activate(ctx) {

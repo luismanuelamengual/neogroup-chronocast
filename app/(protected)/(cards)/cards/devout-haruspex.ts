@@ -5,7 +5,7 @@ export default defineCard({
   id: 'devout-haruspex',
   type: 'ally',
   name: 'Devout Haruspex',
-  text: 'When it enters: draw the first Oracle of your deck.',
+  text: 'When it enters: put the first Oracle of your deck on top of it.',
   faction: 'neutral',
   restriction: { sides: ['dawn'] },
   rarity: 'rare',
@@ -16,9 +16,9 @@ export default defineCard({
   attack: 3,
   health: 6,
   onEnter(ctx) {
-    seekTribe(ctx, ctx.owner, 'oracle')
+    seekTribe(ctx, ctx.owner, 'oracle', 'top')
   },
-  ai: { value: 3, tags: ['draw', 'tribe'] },
+  ai: { value: 3, tags: ['tribe'] },
   art: {
     subject:
       'Devout Haruspex: a muscular middle-aged woman with sun-weathered bronze skin, jet black hair spiky and a scar across one eye, wearing a golden diadem, dressed in a sea-green himation with pearl strands, reading signs in a golden bowl, with grim determination, tangerine accents, mystic healer style'

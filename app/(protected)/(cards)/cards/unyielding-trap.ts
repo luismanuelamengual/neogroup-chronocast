@@ -1,11 +1,11 @@
 import { defineCard } from '@/app/(protected)/(cards)/utils/defineCard'
-import { draw, repairGear } from '@/app/(protected)/(engine)/effects'
+import { repairGear } from '@/app/(protected)/(engine)/effects'
 
 export default defineCard({
   id: 'unyielding-trap',
   type: 'trap',
   name: 'Unyielding Trap',
-  text: 'When the enemy uses an ability: your weapon and armor gain +2 durability each, and you draw a card.',
+  text: 'When the enemy uses an ability: your weapon and armor gain +2 durability each.',
   faction: 'bronze',
   restriction: { factions: ['bronze'] },
   rarity: 'epic',
@@ -15,7 +15,6 @@ export default defineCard({
   trigger: 'enemyAbility',
   onTrigger(ctx) {
     repairGear(ctx, ctx.owner, 2)
-    draw(ctx, ctx.owner, 1)
   },
   ai: { value: 3, tags: ['trap'] },
   art: {

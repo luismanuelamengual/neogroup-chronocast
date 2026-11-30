@@ -1,12 +1,12 @@
 import { defineCard } from '@/app/(protected)/(cards)/utils/defineCard'
-import { draw, healHero } from '@/app/(protected)/(engine)/effects'
+import { gainEnergy, healHero } from '@/app/(protected)/(engine)/effects'
 
 export default defineCard({
   id: 'healing-prayer',
   type: 'ability',
   subtype: 'instinct',
   name: 'Healing Prayer',
-  text: 'Your hero heals 10 and draw a card.',
+  text: 'Your hero heals 10 and gains 1 energy.',
   flavor: 'Spoken softly, heard everywhere.',
   faction: 'neutral',
   restriction: { sides: ['dawn'] },
@@ -15,9 +15,9 @@ export default defineCard({
   cost: 2,
   onPlay(ctx) {
     healHero(ctx, 10)
-    draw(ctx, ctx.owner, 1)
+    gainEnergy(ctx, ctx.owner, 1)
   },
-  ai: { value: 3, tags: ['draw', 'heal'] },
+  ai: { value: 3, tags: ['heal'] },
   art: {
     subject:
       'Healing Prayer: prayer candles and beads glowing on a stone, above a calm lake at dusk, centered and seen from slightly below, amber accents, mystic healer style'

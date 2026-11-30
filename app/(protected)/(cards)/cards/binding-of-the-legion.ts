@@ -22,7 +22,7 @@ export default defineCard({
       buff(ctx, unit, 1, 1)
     }
   },
-  ai: { value: 6, tags: ['draw', 'removal'] },
+  ai: { value: 6, tags: ['removal'] },
   art: {
     subject:
       'Binding of the Legion: glowing chains coiling tightly around nothing, locking shut, in a ruined temple, centered and seen from slightly below, teal accents, ancient bronze-age empire style'

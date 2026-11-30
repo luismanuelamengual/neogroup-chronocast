@@ -19,7 +19,7 @@ export default defineCard({
   onDeath(ctx) {
     addCardToHand(ctx, ctx.owner, 'wandering-ferryman')
   },
-  ai: { value: 4, tags: ['draw'] },
+  ai: { value: 4 },
   art: {
     subject:
       'Wandering Ferryman: a willowy elderly goblin woman with charcoal grey hair long and straight and an eyepatch, wearing a bowler hat, dressed in a 1920s pinstripe suit with a tattered cape, pushing a long oar trailing light, with a fierce scowl, cobalt blue accents, time rift wanderer style'

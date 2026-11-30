@@ -6,7 +6,7 @@ export default defineCard({
   type: 'weapon',
   subtype: 'orb',
   name: 'Scepter of Flame',
-  text: 'When it is equipped: draw the first spell of your deck.',
+  text: 'When it is equipped: put the first spell of your deck on top of it.',
   flavor: 'Wave it, and the world gets warmer.',
   faction: 'arcane',
   restriction: { factions: ['arcane'] },
@@ -18,7 +18,7 @@ export default defineCard({
   attack: 1,
   durability: 2,
   onPlay(ctx) {
-    seek(ctx, ctx.owner, isSpell)
+    seek(ctx, ctx.owner, isSpell, 'top')
   },
   ai: { value: 1 },
   art: {

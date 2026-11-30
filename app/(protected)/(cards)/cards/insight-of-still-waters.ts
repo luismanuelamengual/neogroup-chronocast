@@ -1,12 +1,12 @@
 import { defineCard } from '@/app/(protected)/(cards)/utils/defineCard'
-import { alliesOf, draw } from '@/app/(protected)/(engine)/effects'
+import { alliesOf, healHero } from '@/app/(protected)/(engine)/effects'
 
 export default defineCard({
   id: 'insight-of-still-waters',
   type: 'ability',
   subtype: 'program',
   name: 'Insight of Still Waters',
-  text: 'Draw a card, or 2 if you have no allies.',
+  text: 'Your hero heals 4, or 8 if you have no allies.',
   flavor: 'Calm water shows the clearest future.',
   faction: 'neutral',
   restriction: { sides: ['dawn'] },
@@ -14,9 +14,9 @@ export default defineCard({
   price: 40,
   cost: 1,
   onPlay(ctx) {
-    draw(ctx, ctx.owner, alliesOf(ctx, ctx.owner).length === 0 ? 2 : 1)
+    healHero(ctx, alliesOf(ctx, ctx.owner).length === 0 ? 8 : 4)
   },
-  ai: { value: 1, tags: ['draw'] },
+  ai: { value: 1, tags: ['heal'] },
   art: {
     subject:
       'Insight of Still Waters: a giant glowing eye opening in the sky, over rooftops at night, swirling around the center, magenta accents, mystic healer style'

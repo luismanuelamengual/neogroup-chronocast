@@ -5,7 +5,7 @@ export default defineCard({
   id: 'codebreaker-of-the-hawk',
   type: 'ally',
   name: 'Codebreaker of the Hawk',
-  text: 'When it enters: draw the first Netrunner of your deck. Its ability is paid with energy (⚡).',
+  text: 'When it enters: put the first Netrunner of your deck on top of it. Its ability is paid with energy (⚡).',
   faction: 'neutral',
   restriction: { sides: ['eclipse'] },
   rarity: 'uncommon',
@@ -26,9 +26,9 @@ export default defineCard({
     }
   },
   onEnter(ctx) {
-    seekTribe(ctx, ctx.owner, 'netrunner')
+    seekTribe(ctx, ctx.owner, 'netrunner', 'top')
   },
-  ai: { value: 2, tags: ['ability', 'aggro', 'draw', 'energy', 'tribe'] },
+  ai: { value: 2, tags: ['ability', 'aggro', 'energy', 'tribe'] },
   art: {
     subject:
       'Codebreaker of the Hawk: a broad-shouldered young man with sun-weathered bronze skin, charcoal grey hair in a topknot, mutton chops and a beaded chin piercing, dressed in a lab coat with VR rig, twisting a cube of glowing code, with a haunted stare, turquoise accents, hunter style'

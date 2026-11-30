@@ -5,7 +5,7 @@ export default defineCard({
   id: 'iron-gorgon',
   type: 'ally',
   name: 'Iron Gorgon',
-  text: 'When it enters: draw the first weapon of your deck. Its ability is paid with energy (⚡).',
+  text: 'When it enters: put the first weapon of your deck on top of it. Its ability is paid with energy (⚡).',
   faction: 'neutral',
   restriction: {},
   rarity: 'uncommon',
@@ -27,9 +27,9 @@ export default defineCard({
     }
   },
   onEnter(ctx) {
-    seek(ctx, ctx.owner, (card) => card.type === 'weapon')
+    seek(ctx, ctx.owner, (card) => card.type === 'weapon', 'top')
   },
-  ai: { value: 5, tags: ['ability', 'draw', 'energy'] },
+  ai: { value: 5, tags: ['ability', 'energy'] },
   art: {
     subject:
       'Iron Gorgon: a gorgon with bronze-tinted skin and a cracked marble crown, charging head-on, indigo accents, warrior style'

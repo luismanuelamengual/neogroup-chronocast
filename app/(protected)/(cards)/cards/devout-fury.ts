@@ -1,12 +1,12 @@
 import { defineCard } from '@/app/(protected)/(cards)/utils/defineCard'
-import { alliesOf, boostWeapon, draw, isPrey } from '@/app/(protected)/(engine)/effects'
+import { boostWeapon } from '@/app/(protected)/(engine)/effects'
 
 export default defineCard({
   id: 'devout-fury',
   type: 'ability',
   subtype: 'instinct',
   name: 'Devout Fury',
-  text: 'Your weapon gains +1 attack. If an enemy ally is your Prey, draw a card.',
+  text: 'Your weapon gains +1 attack.',
   flavor: 'The faithful hit hardest.',
   faction: 'primal',
   restriction: { factions: ['primal'] },
@@ -15,10 +15,6 @@ export default defineCard({
   cost: 0,
   onPlay(ctx) {
     boostWeapon(ctx, ctx.owner, 1, 0)
-
-    if (alliesOf(ctx, ctx.opponent).some((unit) => isPrey(ctx, unit))) {
-      draw(ctx, ctx.owner, 1)
-    }
   },
   ai: { value: 1, tags: ['buff'] },
   art: {

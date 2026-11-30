@@ -5,7 +5,7 @@ export default defineCard({
   id: 'faithful-cartographer',
   type: 'ally',
   name: 'Faithful Cartographer',
-  text: 'When it enters: draw the first artifact of your deck and the first item.',
+  text: 'When it enters: put the first artifact and the first item of your deck on top of it.',
   flavor: 'He maps the roads that do not exist yet.',
   faction: 'neutral',
   restriction: {},
@@ -16,8 +16,8 @@ export default defineCard({
   attack: 6,
   health: 11,
   onEnter(ctx) {
-    seekType(ctx, ctx.owner, 'artifact')
-    seekType(ctx, ctx.owner, 'item')
+    seekType(ctx, ctx.owner, 'artifact', 'top')
+    seekType(ctx, ctx.owner, 'item', 'top')
   },
   ai: { value: 5 },
   art: {

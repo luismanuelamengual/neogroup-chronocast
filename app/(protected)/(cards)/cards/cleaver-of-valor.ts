@@ -6,7 +6,7 @@ export default defineCard({
   type: 'weapon',
   subtype: 'axe',
   name: 'Cleaver of Valor',
-  text: 'When it is equipped: draw the first armor of your deck.',
+  text: 'When it is equipped: put the first armor of your deck on top of it.',
   flavor: 'Courage, sharpened to an edge.',
   faction: 'bronze',
   restriction: { factions: ['bronze'] },
@@ -16,7 +16,7 @@ export default defineCard({
   attack: 3,
   durability: 2,
   onPlay(ctx) {
-    seekType(ctx, ctx.owner, 'armor')
+    seekType(ctx, ctx.owner, 'armor', 'top')
   },
   ai: { value: 2 },
   art: {

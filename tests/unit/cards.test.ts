@@ -149,7 +149,7 @@ describe('the card catalog', () => {
       count('legendary'),
       count('exotic'),
       count('mythic')
-    ]).toEqual([313, 252, 181, 97, 63, 14, 6])
+    ]).toEqual([311, 250, 185, 97, 63, 14, 6])
   })
 
   it('leaves the retired types out of what players can own (the campaign rewards stay)', () => {

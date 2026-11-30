@@ -1,12 +1,12 @@
 import { defineCard } from '@/app/(protected)/(cards)/utils/defineCard'
-import { damage, draw, unitAt } from '@/app/(protected)/(engine)/effects'
+import { damage, gainEnergy, unitAt } from '@/app/(protected)/(engine)/effects'
 
 export default defineCard({
   id: 'barrage-of-the-hawk',
   type: 'ability',
   subtype: 'spell',
   name: 'Barrage of the Hawk',
-  text: 'Deal 6 wind damage to an enemy ally. Fast. If it dies, draw a card.',
+  text: 'Deal 6 wind damage to an enemy ally. Fast. If it dies, your hero gains 1 energy.',
   flavor: 'The hawk calls, and the arrows follow.',
   faction: 'arcane',
   restriction: { factions: ['arcane'] },
@@ -22,7 +22,7 @@ export default defineCard({
     damage(ctx, ctx.targets[0], 6)
 
     if (uid && !ctx.engine.findUnit(uid)) {
-      draw(ctx, ctx.owner, 1)
+      gainEnergy(ctx, ctx.owner, 1)
     }
   },
   ai: { value: 2, tags: ['removal'] },

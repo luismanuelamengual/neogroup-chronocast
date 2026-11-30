@@ -18,7 +18,7 @@ export default defineCard({
   onPlay(ctx) {
     disarmAt(ctx, ctx.targets[0], 3)
   },
-  ai: { value: 4, tags: ['draw', 'removal'] },
+  ai: { value: 4, tags: ['removal'] },
   art: {
     subject:
       'Frost of Ruin: a spiral of razor-sharp frost shards, in a snowy pass, close-up filling the frame, emerald accents, mage style'

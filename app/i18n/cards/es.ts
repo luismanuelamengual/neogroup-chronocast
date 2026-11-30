@@ -31,7 +31,7 @@ export const CARDS_ES: Record<string, CardTranslation> = {
   },
   'adas-strike': {
     name: 'Golpe de Ada',
-    text: 'Hacé 3 de daño a un slot enemigo por cada artefacto tuyo, y robá una carta.',
+    text: 'Hacé 3 de daño a un slot enemigo por cada artefacto tuyo.',
     flavor: 'Medido dos veces, golpeado una.'
   },
   'adrenal-pump': {
@@ -45,12 +45,12 @@ export const CARDS_ES: Record<string, CardTranslation> = {
   },
   'aegis-of-the-first-fire': {
     name: 'Égida del Primer Fuego',
-    text: 'Tu arma gana +3 de durabilidad. Robá una carta.',
+    text: 'Tu arma gana +3 de durabilidad.',
     flavor: 'El primer fuego todavía protege a sus hijos.'
   },
   'airship-of-brass': {
     name: 'Dirigible de Latón',
-    text: 'Al entrar: si tenés otra Aeronave, robá una carta. Al empezar cada fase: tus otras Aeronaves se curan 2.'
+    text: 'Al empezar cada fase: tus otras Aeronaves se curan 2.'
   },
   'alchemist-of-the-clocktower': {
     name: 'Alquimista de la Torre del Reloj',
@@ -128,7 +128,7 @@ export const CARDS_ES: Record<string, CardTranslation> = {
   },
   'armored-fury': {
     name: 'Furia Acorazada',
-    text: 'Un aliado tuyo gana +3 de ataque y +4 de vida. Instantánea. Si un aliado enemigo es tu Presa, robá una carta.',
+    text: 'Un aliado tuyo gana +3 de ataque y +4 de vida. Instantánea.',
     flavor: 'Furia, ahora blindada.'
   },
   'armored-mace': {
@@ -199,11 +199,11 @@ export const CARDS_ES: Record<string, CardTranslation> = {
   },
   'back-alley-clinic': {
     name: 'Clínica Clandestina',
-    text: 'Robá el primer implante de tu mazo y robá una carta.'
+    text: 'Robá el primer implante de tu mazo.'
   },
   'back-alley-ripper': {
     name: 'Destripador del Callejón',
-    text: 'Al atacar a un aliado con un adjunto: robá una carta.'
+    text: 'Al atacar a un aliado con un adjunto: destruí ese adjunto.'
   },
   'balloon-scout-of-pistons': {
     name: 'Globo Explorador de Pistones',
@@ -240,12 +240,12 @@ export const CARDS_ES: Record<string, CardTranslation> = {
   },
   'barrage-of-the-comet': {
     name: 'Andanada del Cometa',
-    text: 'Hacé 5 de daño arcano a un slot enemigo. Si tenés poder mágico, robá una carta.',
+    text: 'Hacé 5 de daño arcano a un slot enemigo, +2 si tenés poder mágico.',
     flavor: 'Pedirle deseos a una estrella fugaz rara vez termina así.'
   },
   'barrage-of-the-hawk': {
     name: 'Andanada del Halcón',
-    text: 'Hacé 6 de daño de viento a un aliado enemigo. Rápida. Si muere, robá una carta.',
+    text: 'Hacé 6 de daño de viento a un aliado enemigo. Rápida. Si muere, tu héroe gana 1 de energía.',
     flavor: 'El halcón llama y las flechas lo siguen.'
   },
   'battle-scarred-disarm': {
@@ -274,12 +274,12 @@ export const CARDS_ES: Record<string, CardTranslation> = {
   },
   'binding-of-lightning': {
     name: 'Atadura del Relámpago',
-    text: 'Aturdí a un aliado enemigo por dos fases y robá una carta. Rápida.',
+    text: 'Aturdí a un aliado enemigo por dos fases. Rápida.',
     flavor: 'Cadenas que chispean y pican.'
   },
   'binding-of-ruin': {
     name: 'Atadura de la Ruina',
-    text: 'Devolvé a un aliado tuyo a tu mano y robá una carta. Rápida.',
+    text: 'Devolvé a un aliado tuyo a tu mano. Rápida.',
     flavor: 'Cadenas forjadas con cosas rotas.'
   },
   'binding-of-the-legion': {
@@ -347,7 +347,7 @@ export const CARDS_ES: Record<string, CardTranslation> = {
   },
   'blessed-secret': {
     name: 'Secreto Bendito',
-    text: 'Robá una carta y tu héroe se cura 3.',
+    text: 'Tu héroe se cura 3 y tus aliados Mejorados se curan 3.',
     flavor: 'Los dioses también guardan secretos.'
   },
   bloodclock: {
@@ -398,7 +398,7 @@ export const CARDS_ES: Record<string, CardTranslation> = {
   },
   'bold-blessing': {
     name: 'Bendición Audaz',
-    text: 'Tu héroe se cura 10. Robá una carta por cada aliado Protector tuyo.',
+    text: 'Tu héroe se cura 10. Tus aliados Protectores ganan +2 de vida.',
     flavor: 'La fortuna favorece a los ruidosos.'
   },
   'bold-gust': { name: 'Ráfaga Audaz', text: 'Al entrar: devolvé un aliado enemigo al azar a la mano de su dueño.' },
@@ -446,7 +446,7 @@ export const CARDS_ES: Record<string, CardTranslation> = {
   },
   'bounty-hunter-of-borrowed-hours': {
     name: 'Cazarrecompensas de las Horas Prestadas',
-    text: 'Al entrar: robá una carta si el rival tiene más aliados que vos.',
+    text: 'Al entrar: si el rival tiene más aliados que vos, gana +2 de ataque.',
     flavor: 'Cobra deudas en minutos y segundos.'
   },
   'bounty-hunter-of-flame': {
@@ -472,7 +472,10 @@ export const CARDS_ES: Record<string, CardTranslation> = {
     text: 'Cuando el ataque de un aliado enemigo golpea a tu héroe: ese aliado pierde 2 de ataque.',
     flavor: 'Silenciosos en la muñeca, ruidosos en la cacería.'
   },
-  'bramble-of-the-wanderer': { name: 'Zarza del Errante', text: 'Al morir: robá el primer Elemental de tu mazo.' },
+  'bramble-of-the-wanderer': {
+    name: 'Zarza del Errante',
+    text: 'Al morir: poné el primer Elemental de tu mazo arriba de todo.'
+  },
   'brand-of-the-comet': {
     name: 'Estigma del Cometa',
     text: 'Adjuntala a un aliado enemigo: no puede usar su habilidad y tiene -1 de ataque.'
@@ -506,7 +509,7 @@ export const CARDS_ES: Record<string, CardTranslation> = {
   },
   'brave-secret': {
     name: 'Secreto Valiente',
-    text: 'Robá 2 cartas.',
+    text: 'Tomá una carta al azar de la mano del rival. Tu héroe se cura 5.',
     flavor: 'El coraje es más fácil cuando nadie sabe.'
   },
   'brave-squire': {
@@ -550,7 +553,7 @@ export const CARDS_ES: Record<string, CardTranslation> = {
   },
   'campfire-tales': {
     name: 'Relatos de Fogata',
-    text: 'Tus aliados se curan 4. Robá una carta.',
+    text: 'Tus aliados se curan 4 y tu héroe se cura 4.',
     flavor: 'Cada cicatriz tiene una historia que vale contar.'
   },
   'carrion-feaster': {
@@ -586,7 +589,7 @@ export const CARDS_ES: Record<string, CardTranslation> = {
   },
   'charm-of-the-vanguard': {
     name: 'Dije de la Vanguardia',
-    text: 'Adjuntalo a un aliado tuyo: gana +1 de ataque, +4 de vida y Protector. Cuando muere, robá una carta.'
+    text: 'Adjuntalo a un aliado tuyo: gana +1 de ataque, +4 de vida y Protector. Cuando muere, tus aliados ganan +1 de vida.'
   },
   'chief-mechanic': {
     name: 'Jefe de Mecánicos',
@@ -602,7 +605,10 @@ export const CARDS_ES: Record<string, CardTranslation> = {
     name: 'Esqueleto de Cromo',
     text: 'Adjuntalo a un aliado tuyo: gana +3 de ataque, +6 de vida y Protector.'
   },
-  chronometer: { name: 'Cronómetro', text: 'Al empezar cada fase: si tenés 4 artefactos o más, robá una carta.' },
+  chronometer: {
+    name: 'Cronómetro',
+    text: 'Al empezar cada fase: si tenés 4 artefactos o más, hacé 2 de daño al héroe enemigo y tu héroe se cura 2.'
+  },
   'circlet-of-flame': {
     name: 'Diadema de Llamas',
     text: 'Al equiparla: tus Dracos ganan Vuelo.',
@@ -625,7 +631,7 @@ export const CARDS_ES: Record<string, CardTranslation> = {
   },
   'cleaver-of-valor': {
     name: 'Cuchilla del Valor',
-    text: 'Al equiparla: robá la primera armadura de tu mazo.',
+    text: 'Al equiparla: poné la primera armadura de tu mazo arriba de todo.',
     flavor: 'Coraje afilado hasta el filo.'
   },
   'clever-chrononaut': {
@@ -672,7 +678,7 @@ export const CARDS_ES: Record<string, CardTranslation> = {
   },
   'clockwork-hound-of-coal': {
     name: 'Sabueso Mecánico del Carbón',
-    text: 'Al morir: robá el primer artefacto de tu mazo.'
+    text: 'Al morir: poné el primer artefacto de tu mazo arriba de todo.'
   },
   'cobraskin-shroud': {
     name: 'Vendas de Piel de Cobra',
@@ -685,7 +691,7 @@ export const CARDS_ES: Record<string, CardTranslation> = {
   },
   'codebreaker-of-the-hawk': {
     name: 'Descifrador del Halcón',
-    text: 'Al entrar: robá el primer Hacker de tu mazo. Su habilidad se paga con energía (⚡).',
+    text: 'Al entrar: poné el primer Hacker de tu mazo arriba de todo. Su habilidad se paga con energía (⚡).',
     ability: { name: 'Aturdir', text: 'Aturdí a un aliado enemigo.' }
   },
   'cog-drone': { name: 'Dron de Engranajes', flavor: 'Chico, leal y un poco humeante.' },
@@ -735,7 +741,7 @@ export const CARDS_ES: Record<string, CardTranslation> = {
   },
   'crawler-of-the-grave': {
     name: 'Reptante de la Tumba',
-    text: 'Al entrar: si tu pila tiene 6 cartas o más, robá una carta.'
+    text: 'Al entrar: si tu pila tiene 6 cartas o más, gana Robo de vida.'
   },
   'creeping-shadow': {
     name: 'Sombra Reptante',
@@ -757,7 +763,7 @@ export const CARDS_ES: Record<string, CardTranslation> = {
   },
   'crystal-cockatrice': {
     name: 'Cocatriz de Cristal',
-    text: 'Al entrar: robá una carta. Al empezar cada fase: hacé 1 de daño de arcano al héroe enemigo.'
+    text: 'Al entrar: hacé 2 de daño arcano a cada aliado enemigo congelado. Al empezar cada fase: hacé 1 de daño de arcano al héroe enemigo.'
   },
   'crystal-wisp': {
     name: 'Fuego Fatuo de Cristal',
@@ -775,7 +781,10 @@ export const CARDS_ES: Record<string, CardTranslation> = {
     name: 'Maldición de la Ruina',
     text: 'Adjuntalo a un aliado enemigo: cuando muere, el rival descarta una carta al azar.'
   },
-  'cursebound-acolyte': { name: 'Acólito Maldito', text: 'Al entrar: robá la primera maldición de tu mazo.' },
+  'cursebound-acolyte': {
+    name: 'Acólito Maldito',
+    text: 'Al entrar: poné la primera maldición de tu mazo arriba de todo.'
+  },
   'cursed-idol': {
     name: 'Ídolo Maldito',
     text: 'Al empezar cada fase: cada héroe recibe 2 de daño de sombra. (5 usos)'
@@ -832,7 +841,7 @@ export const CARDS_ES: Record<string, CardTranslation> = {
   },
   'dawn-almanac': {
     name: 'Almanaque del Amanecer',
-    text: 'Estudiar (2): robá una carta.',
+    text: 'Estudiar (3): robá una carta.',
     flavor: 'Cada amanecer agrega una página.',
     ability: { name: 'Estudiar', text: 'Robá una carta.' }
   },
@@ -860,7 +869,7 @@ export const CARDS_ES: Record<string, CardTranslation> = {
   'deathless-sentinel': { name: 'Centinela Inmortal', text: 'Al morir: Consumir 3; si lo hacés, vuelve al juego.' },
   'decoy-of-the-undercity': {
     name: 'Señuelo de la Ciudad Baja',
-    text: 'Cuando el rival usa una habilidad: invocá un Cachorro Dientes de Sable y robá una carta.'
+    text: 'Cuando el rival usa una habilidad: invocá un Cachorro Dientes de Sable.'
   },
   'devout-bell': {
     name: 'Campana Devota',
@@ -869,10 +878,10 @@ export const CARDS_ES: Record<string, CardTranslation> = {
   },
   'devout-fury': {
     name: 'Furia Devota',
-    text: 'Tu arma gana +1 de ataque. Si un aliado enemigo es tu Presa, robá una carta.',
+    text: 'Tu arma gana +1 de ataque.',
     flavor: 'Los fieles pegan más fuerte.'
   },
-  'devout-haruspex': { name: 'Arúspice Devota', text: 'Al entrar: robá el primer Oráculo de tu mazo.' },
+  'devout-haruspex': { name: 'Arúspice Devota', text: 'Al entrar: poné el primer Oráculo de tu mazo arriba de todo.' },
   'devout-prayer-staff': {
     name: 'Vara de Plegarias Devota',
     text: 'Cuando tu héroe ataca con él: devolvé a un aliado enemigo congelado al azar a la mano de su dueño.',
@@ -946,7 +955,7 @@ export const CARDS_ES: Record<string, CardTranslation> = {
   },
   'dreaming-seer': {
     name: 'Vidente Soñador',
-    text: 'Al empezar cada fase: robá una carta si tenés menos cartas en la mano que el rival.'
+    text: 'Al empezar cada fase: si tenés menos cartas en la mano que el rival, tu héroe se cura 2.'
   },
   'drone-of-the-datastream': {
     name: 'Dron del Flujo de Datos',
@@ -963,7 +972,7 @@ export const CARDS_ES: Record<string, CardTranslation> = {
   },
   'echoes-of-the-pile': {
     name: 'Ecos de la Pila',
-    text: 'Robá una carta por cada 3 aliados en tu pila de descarte (hasta 3).',
+    text: 'Los últimos 2 aliados de tu pila de descarte vuelven arriba de tu mazo.',
     flavor: 'Los muertos hablan. Al Vacío le alcanza con escuchar.'
   },
   'eclipse-assassin': {
@@ -1017,14 +1026,17 @@ export const CARDS_ES: Record<string, CardTranslation> = {
   },
   'enchanted-cryomancer': {
     name: 'Criomante Encantada',
-    text: 'Al entrar: si hay un aliado enemigo congelado, robá una carta.'
+    text: 'Al entrar: hacé 3 de daño arcano a un aliado enemigo congelado.'
   },
   'enchanted-shot': {
     name: 'Disparo Encantado',
     text: 'Hacé 12 de daño arcano a un aliado enemigo. Si sobrevive, congelalo.',
     flavor: 'La flecha conoce el camino.'
   },
-  'enchanted-wyvern': { name: 'Guiverno Encantado', text: 'Al entrar: robá el primer Draco de tu mazo.' },
+  'enchanted-wyvern': {
+    name: 'Guiverno Encantado',
+    text: 'Al entrar: poné el primer Draco de tu mazo arriba de todo.'
+  },
   'enchantress-of-runes': {
     name: 'Encantadora de las Runas',
     text: 'Al entrar: congelá a un aliado enemigo al azar. Al empezar cada fase: hacé 1 de daño de arcano al héroe enemigo.'
@@ -1035,13 +1047,13 @@ export const CARDS_ES: Record<string, CardTranslation> = {
   },
   'enchantress-of-the-tower': {
     name: 'Encantadora de la Torre',
-    text: 'Al entrar: si tenés poder mágico, robá una carta.',
+    text: 'Al entrar: si tenés poder mágico, tu héroe se cura 3.',
     flavor: 'Sus canciones unen piedra y luz de estrellas.'
   },
   'encrypted-mech': { name: 'Mecha Encriptado', text: 'Al entrar: el héroe enemigo pierde 1 de energía.' },
   'encrypted-monolith': {
     name: 'Monolito Encriptado',
-    text: 'Al empezar cada fase: robá el primer implante de tu mazo. (2 usos)'
+    text: 'Al empezar cada fase: poné el primer implante de tu mazo arriba de todo. (2 usos)'
   },
   'encrypted-street-samurai': {
     name: 'Samurái Callejero Encriptado',
@@ -1054,7 +1066,7 @@ export const CARDS_ES: Record<string, CardTranslation> = {
   },
   'endless-plan': {
     name: 'Plan Interminable',
-    text: 'Robá una carta. Si tu pila tiene 10 cartas o más, robá otra.',
+    text: 'Hacé 2 de daño de sombra al héroe enemigo, o 5 si tu pila tiene 10 cartas o más.',
     flavor: 'Paso uno: esperar. Paso dos: esperar más.'
   },
   'endless-tentacle': { name: 'Tentáculo Interminable', text: 'Al morir: hacé 5 de daño de sombra al héroe enemigo.' },
@@ -1082,10 +1094,13 @@ export const CARDS_ES: Record<string, CardTranslation> = {
     text: 'Al atacar: congelá al aliado al que ataca.',
     flavor: 'A medias presente, peligrosa por completo.'
   },
-  'ethereal-runecarver': { name: 'Tallarrunas Etérea', text: 'Al entrar: robá el primer Hechicero de tu mazo.' },
+  'ethereal-runecarver': {
+    name: 'Tallarrunas Etérea',
+    text: 'Al entrar: poné el primer Hechicero de tu mazo arriba de todo.'
+  },
   'ethereal-terminal': {
     name: 'Terminal Etérea',
-    text: 'Al empezar cada fase: robá una carta. (2 usos)',
+    text: 'Al empezar cada fase: ganás 1 Cronos en esta fase. (2 usos)',
     flavor: 'Se conecta a bibliotecas que ya no existen.'
   },
   'executioners-gauntlets': {
@@ -1110,7 +1125,7 @@ export const CARDS_ES: Record<string, CardTranslation> = {
   },
   'faithful-cartographer': {
     name: 'Cartógrafo Fiel',
-    text: 'Al entrar: robá el primer artefacto y el primer objeto de tu mazo.',
+    text: 'Al entrar: poné el primer artefacto y el primer objeto de tu mazo arriba de todo.',
     flavor: 'Dibuja los caminos que todavía no existen.'
   },
   'faithful-moment': {
@@ -1120,7 +1135,7 @@ export const CARDS_ES: Record<string, CardTranslation> = {
   },
   'faithful-wanderer': {
     name: 'Vagabunda Fiel',
-    text: 'Al entrar: robá el primer Errante de tu mazo.',
+    text: 'Al entrar: poné el primer Errante de tu mazo arriba de todo.',
     flavor: 'Perdido en el tiempo, nunca en su propósito.'
   },
   'fang-the-sabertooth': {
@@ -1155,11 +1170,11 @@ export const CARDS_ES: Record<string, CardTranslation> = {
   },
   'fixer-of-the-mainframe': {
     name: 'Intermediaria del Servidor Central',
-    text: 'Al entrar: tus otros Sicarios ganan +2 de ataque y +2 de vida. Al morir: robá una carta.'
+    text: 'Al entrar: tus otros Sicarios ganan +2 de ataque y +2 de vida. Al morir: tus Sicarios ganan +1 de ataque.'
   },
   'fixer-of-the-undercity': {
     name: 'Intermediario de la Ciudad Baja',
-    text: 'Al morir: tus Sicarios ganan +1 de ataque y +1 de vida. Al entrar: robá una carta.'
+    text: 'Al morir: tus Sicarios ganan +1 de ataque y +1 de vida.'
   },
   'flail-of-the-vanguard': {
     name: 'Mangual de la Vanguardia',
@@ -1169,7 +1184,7 @@ export const CARDS_ES: Record<string, CardTranslation> = {
   'flaming-oil': { name: 'Aceite Ardiente', text: 'Quemá a un aliado enemigo (4). Rápida.' },
   'flask-of-dawn': {
     name: 'Frasco del Alba',
-    text: 'Robá el primer Elemental de tu mazo y robá el primer Elemental de tu mazo.'
+    text: 'Robá el primer Elemental de tu mazo.'
   },
   'flask-of-dusk': {
     name: 'Frasco del Ocaso',
@@ -1215,14 +1230,14 @@ export const CARDS_ES: Record<string, CardTranslation> = {
   },
   'flickering-stance': {
     name: 'Postura Titilante',
-    text: 'Tu armadura gana +2 de durabilidad. Robá una carta.',
+    text: 'Tu armadura gana +2 de durabilidad.',
     flavor: 'Acá, allá, en ninguna parte.'
   },
   'flickering-ward': { name: 'Guarda Titilante', flavor: 'Parpadea justo antes de que llegue el golpe.' },
   'focus-of-lightning': { name: 'Foco del Relámpago', flavor: 'Sostenelo fuerte y rezá.' },
   'forbidden-lands-map': {
     name: 'Mapa de Tierras Prohibidas',
-    text: 'Si el rival tiene tanta capacidad de Cronos como vos o más, pierde 1. Robá una carta.',
+    text: 'Si el rival tiene tanta capacidad de Cronos como vos o más, pierde 1.',
     flavor: 'Aquí hay monstruos. Aquí estás vos.'
   },
   'foreman-of-gears': {
@@ -1248,7 +1263,7 @@ export const CARDS_ES: Record<string, CardTranslation> = {
   },
   'form-ranks': {
     name: 'Llamado a Formación',
-    text: 'Robá una carta por cada par de aliados tuyos que estén uno al lado del otro (hasta 3).',
+    text: 'Robá una carta por cada par de aliados tuyos que estén uno al lado del otro (hasta 2).',
     flavor: 'Hombro con hombro, la legión piensa como uno.'
   },
   'forsaken-resurrection': {
@@ -1291,7 +1306,7 @@ export const CARDS_ES: Record<string, CardTranslation> = {
   },
   'frost-of-the-pack': {
     name: 'Escarcha de la Jauría',
-    text: 'Un aliado enemigo pierde Sigilo, Rápido y Represalia durante dos fases. Robá una carta.',
+    text: 'Un aliado enemigo pierde Sigilo, Rápido y Represalia durante dos fases.',
     flavor: 'Los lobos corren más rápido sobre suelo helado.'
   },
   'frost-storm': {
@@ -1428,7 +1443,7 @@ export const CARDS_ES: Record<string, CardTranslation> = {
   },
   'griffin-of-the-last-stand': {
     name: 'Grifo de la Última Defensa',
-    text: 'Al entrar: robá el primer Coloso de tu mazo. Al atacar: gana +1 de ataque.'
+    text: 'Al entrar: poné el primer Coloso de tu mazo arriba de todo. Al atacar: gana +1 de ataque.'
   },
   'grim-collector': {
     name: 'Coleccionista Sombrío',
@@ -1450,7 +1465,7 @@ export const CARDS_ES: Record<string, CardTranslation> = {
   },
   'guard-of-the-ancestors': {
     name: 'Guardia de los Ancestros',
-    text: 'Tu armadura gana +4 de durabilidad y tu héroe se cura 8. Robá una carta.',
+    text: 'Tu armadura gana +4 de durabilidad, tu héroe se cura 8 y tus aliados se curan 2.',
     flavor: 'Los muertos montan guardia por los vivos.'
   },
   'guard-of-the-warlord': {
@@ -1508,7 +1523,7 @@ export const CARDS_ES: Record<string, CardTranslation> = {
   },
   'healing-prayer': {
     name: 'Plegaria Sanadora',
-    text: 'Tu héroe se cura 10 y robá una carta.',
+    text: 'Tu héroe se cura 10 y gana 1 de energía.',
     flavor: 'Dicha en voz baja, oída en todas partes.'
   },
   'heart-of-the-volcano': {
@@ -1537,12 +1552,12 @@ export const CARDS_ES: Record<string, CardTranslation> = {
   },
   'hex-of-runes': {
     name: 'Maleficio de las Runas',
-    text: 'Devolvé un aliado enemigo a la mano de su dueño y robá una carta. Rápida.'
+    text: 'Devolvé un aliado enemigo a la mano de su dueño y aturdí a un aliado enemigo al azar. Rápida.'
   },
   'hex-of-steel': { name: 'Maleficio de Acero', text: 'Congelá a un aliado enemigo y a los aliados a su lado.' },
   'hex-of-the-enchanted-wood': {
     name: 'Maleficio del Bosque Encantado',
-    text: 'Devolvé un aliado enemigo a la mano de su dueño. Rápida. Robá una carta.',
+    text: 'Devolvé un aliado enemigo que cueste 3 o menos a la mano de su dueño. Rápida.',
     flavor: 'Los árboles recuerdan quién los taló.'
   },
   'hex-of-the-hunt': {
@@ -1565,7 +1580,7 @@ export const CARDS_ES: Record<string, CardTranslation> = {
   },
   'hollow-vision': {
     name: 'Visión Hueca',
-    text: 'Consumir 2 (desterrá 2 cartas de tu pila). Robá 3 cartas.',
+    text: 'Consumir 2 (desterrá 2 cartas de tu pila). Robá 2 cartas.',
     flavor: 'Muestra lo que falta.'
   },
   'hollow-void-spawn': {
@@ -1574,10 +1589,10 @@ export const CARDS_ES: Record<string, CardTranslation> = {
     ability: { name: 'Curar', text: 'Un aliado tuyo se cura 6.' }
   },
   'holo-decoy': { name: 'Señuelo Holográfico', flavor: 'Dispárenle. No le molesta.' },
-  'holo-mech': { name: 'Mecha Holográfico', text: 'Al atacar: si está Mejorado, robá una carta.' },
+  'holo-mech': { name: 'Mecha Holográfico', text: 'Al atacar: si está Mejorado, gana +3 de ataque esta fase.' },
   'holo-secret': {
     name: 'Secreto Holográfico',
-    text: 'Robá 2 cartas. Tus aliados Mejorados ganan +2 de ataque esta fase.',
+    text: 'Tus aliados Mejorados ganan +2 de ataque y se curan 4.',
     flavor: 'Encriptado dos veces, susurrado una.'
   },
   'hoplite-conscript': { name: 'Conscripto Hoplita', flavor: 'Ayer campesino. Hoy, un muro.' },
@@ -1592,7 +1607,7 @@ export const CARDS_ES: Record<string, CardTranslation> = {
   },
   'hourglass-of-ice': {
     name: 'Reloj de Arena de Hielo',
-    text: 'Ganás 2 Chronos en esta fase y robás una carta. Instantánea.',
+    text: 'Ganás 2 Cronos en esta fase y congelá a un aliado enemigo al azar. Instantánea.',
     flavor: 'El tiempo se congela, grano por grano.'
   },
   'hourglass-of-storms': {
@@ -1624,7 +1639,7 @@ export const CARDS_ES: Record<string, CardTranslation> = {
   },
   huntmistress: {
     name: 'Señora de la Caza',
-    text: 'Al entrar: robá la primera trampa de tu mazo.',
+    text: 'Al entrar: poné la primera trampa de tu mazo arriba de todo.',
     flavor: 'Sabe dónde está cada lazo de la selva.'
   },
   'hydra-of-the-senate': { name: 'Hidra del Senado', text: 'Al morir: invocá 2 Conscriptos Hoplitas.' },
@@ -1636,11 +1651,11 @@ export const CARDS_ES: Record<string, CardTranslation> = {
   },
   'ilyras-slash': {
     name: 'Tajo de Ilyra',
-    text: 'Hacé 6 de daño arcano a un slot enemigo, +2 por cada aliado enemigo congelado, y robá una carta.'
+    text: 'Hacé 6 de daño arcano a un slot enemigo, +2 por cada aliado enemigo congelado.'
   },
   'imperial-arsenal': {
     name: 'Arsenal Imperial',
-    text: 'Robá la primera arma y la primera armadura de tu mazo.'
+    text: 'Robá la primera arma o armadura de tu mazo.'
   },
   'imperial-charioteer': {
     name: 'Auriga Imperial',
@@ -1657,7 +1672,7 @@ export const CARDS_ES: Record<string, CardTranslation> = {
   },
   'implant-clinic': {
     name: 'Clínica de Implantes',
-    text: 'Al empezar cada fase: si tenés un aliado Mejorado, robá una carta. (3 usos)'
+    text: 'Al empezar cada fase: un aliado Mejorado tuyo al azar se cura 4 y gana +1 de ataque. (3 usos)'
   },
   'implant-of-spirits': {
     name: 'Implante de los Espíritus',
@@ -1687,12 +1702,12 @@ export const CARDS_ES: Record<string, CardTranslation> = {
   },
   'insight-of-still-waters': {
     name: 'Revelación de las Aguas Quietas',
-    text: 'Robá una carta, o 2 si no tenés aliados.',
+    text: 'Tu héroe se cura 4, u 8 si no tenés aliados.',
     flavor: 'El agua quieta muestra el futuro más claro.'
   },
   'insight-of-the-warlord': {
     name: 'Revelación del Caudillo',
-    text: 'Robá el primer Coloso y la primera arma de tu mazo.'
+    text: 'Robá el primer Coloso o la primera arma de tu mazo.'
   },
   'iris-shadehunter': {
     name: 'Iris Cazasombras',
@@ -1701,7 +1716,7 @@ export const CARDS_ES: Record<string, CardTranslation> = {
   },
   'iron-gorgon': {
     name: 'Gorgona de Hierro',
-    text: 'Al entrar: robá la primera arma de tu mazo. Su habilidad se paga con energía (⚡).',
+    text: 'Al entrar: poné la primera arma de tu mazo arriba de todo. Su habilidad se paga con energía (⚡).',
     ability: { name: 'Inspirar', text: 'Un aliado tuyo gana +1 de ataque y +2 de vida.' }
   },
   'iron-mark': {
@@ -1755,12 +1770,12 @@ export const CARDS_ES: Record<string, CardTranslation> = {
   'keen-eyed-hide': { name: 'Piel Curtida de Ojo Certero', flavor: 'Curtida por un cazador que nunca falló.' },
   'keen-eyed-secret': {
     name: 'Secreto de Ojo Certero',
-    text: 'Robá una carta.',
+    text: 'Un aliado enemigo no puede atacar en esta fase. Rápida.',
     flavor: 'Los mejores cazadores no dicen nada.'
   },
   'kill-switch': {
     name: 'Interruptor de Apagado',
-    text: 'Adjuntalo a un aliado enemigo: no puede usar su habilidad. Cuando muere, robá una carta.'
+    text: 'Adjuntalo a un aliado enemigo: no puede usar su habilidad.'
   },
   'kite-shield-of-iron': { name: 'Escudo Cometa de Hierro', flavor: 'Hierro simple. Simplemente irrompible.' },
   'kite-shield-of-rage': {
@@ -1852,10 +1867,13 @@ export const CARDS_ES: Record<string, CardTranslation> = {
   },
   'laureled-dream-reader': {
     name: 'Lectora de Sueños Laureada',
-    text: 'Al entrar: con Panoplia, robá 2 cartas.',
+    text: 'Al entrar: con Panoplia, tus otros aliados ganan +1 de ataque y +1 de vida.',
     flavor: 'Lee los sueños del imperio y corrige los malos.'
   },
-  'laureled-sentinel': { name: 'Centinela Laureado', text: 'Al entrar: robá el primer Coloso de tu mazo.' },
+  'laureled-sentinel': {
+    name: 'Centinela Laureado',
+    text: 'Al entrar: poné el primer Coloso de tu mazo arriba de todo.'
+  },
   'lava-jackal': {
     name: 'Chacal de Lava',
     text: 'Al morir: si lo mató un aliado enemigo, ese aliado es destruido; si lo mató el héroe enemigo, le hace 2 de daño de fuego.',
@@ -1909,7 +1927,10 @@ export const CARDS_ES: Record<string, CardTranslation> = {
     text: 'Los ataques de tus aliados hacen 2 de daño más. Al jugarlo, si no tenés aliados: robá una carta.',
     flavor: 'Levantalo, y vendrán.'
   },
-  'lich-apprentice': { name: 'Aprendiz de Liche', text: 'Al entrar: si tu pila tiene 10 cartas o más, robá 2 cartas.' },
+  'lich-apprentice': {
+    name: 'Aprendiz de Liche',
+    text: 'Al entrar: si tu pila tiene 10 cartas o más, hacé 4 de daño de sombra al héroe enemigo.'
+  },
   'lightbringer-squire': {
     name: 'Escudero Portaluz',
     text: 'Al entrar: hacé 2 de daño de luz al héroe enemigo y 2 a un aliado enemigo al azar.'
@@ -1932,12 +1953,12 @@ export const CARDS_ES: Record<string, CardTranslation> = {
   'lost-chrononaut': { name: 'Crononauta Perdido', flavor: 'Partió en el año 3000. Todavía no lo encuentra.' },
   'lost-stance': {
     name: 'Postura Perdida',
-    text: 'Tu arma y tu armadura ganan +3 de durabilidad cada una. Robá una carta.',
+    text: 'Tu arma y tu armadura ganan +3 de durabilidad cada una.',
     flavor: 'Fuera del tiempo, nunca fuera de equilibrio.'
   },
   'lost-vision': {
     name: 'Visión Perdida',
-    text: 'Robá 3 cartas y después descartá una al azar.',
+    text: 'Robá 3 cartas y después descartá 2 al azar.',
     flavor: 'Un vistazo a un siglo que nadie vivió.'
   },
   'loyal-charioteer': {
@@ -1951,7 +1972,7 @@ export const CARDS_ES: Record<string, CardTranslation> = {
   },
   'lucky-blessing': {
     name: 'Bendición Afortunada',
-    text: 'Tu héroe se cura 12. Si tenés una trampa puesta, robá una carta.',
+    text: 'Tu héroe se cura 12. Si tenés una trampa puesta, tu héroe gana 2 de energía.',
     flavor: 'La suerte es una habilidad, según los afortunados.'
   },
   'lucky-shrine': {
@@ -1960,7 +1981,7 @@ export const CARDS_ES: Record<string, CardTranslation> = {
   },
   'lucky-stasis': {
     name: 'Estasis Afortunada',
-    text: 'Devolvé a un aliado enemigo congelado a la mano de su dueño y robá 2 cartas. Rápida.'
+    text: 'Devolvé a un aliado enemigo congelado a la mano de su dueño y robá una carta. Rápida.'
   },
   'luminous-resurrection': {
     name: 'Resurrección Luminosa',
@@ -1969,7 +1990,7 @@ export const CARDS_ES: Record<string, CardTranslation> = {
   'luminous-squire': { name: 'Escudero Luminoso', text: 'Al morir: tus aliados ganan +1 de ataque y +1 de vida.' },
   'machinist-of-brass': {
     name: 'Maquinista de Latón',
-    text: 'Al entrar: si tenés otro Inventor, robá una carta. Su habilidad se paga con energía (⚡).',
+    text: 'Su habilidad se paga con energía (⚡).',
     ability: { name: 'Inspirar', text: 'Un aliado tuyo gana +1 de ataque y +2 de vida.' }
   },
   'machinist-of-the-foundry': {
@@ -2005,11 +2026,11 @@ export const CARDS_ES: Record<string, CardTranslation> = {
   },
   'mana-bound-mine': {
     name: 'Mina Atada al Maná',
-    text: 'Cuando el enemigo usa una habilidad: congelá a un aliado enemigo al azar y robá una carta.'
+    text: 'Cuando el enemigo usa una habilidad: congelá a un aliado enemigo al azar.'
   },
   'mana-bound-pyromancer': {
     name: 'Piromante Atada al Maná',
-    text: 'Al entrar: robá la primera habilidad de tu mazo.'
+    text: 'Al entrar: poné la primera habilidad de tu mazo arriba de todo.'
   },
   'manacle-of-the-hawk': {
     name: 'Grillete del Halcón',
@@ -2057,7 +2078,7 @@ export const CARDS_ES: Record<string, CardTranslation> = {
   },
   'mercenary-of-borrowed-hours': {
     name: 'Mercenaria de las Horas Prestadas',
-    text: 'Al entrar: robá una carta. Su habilidad se paga con energía (⚡).',
+    text: 'Al entrar: tu héroe gana 1 de energía. Su habilidad se paga con energía (⚡).',
     ability: { name: 'Golpe', text: 'Hacé 6 de daño de tiempo a un slot enemigo.' }
   },
   'mercenary-of-the-crossroads': {
@@ -2079,7 +2100,7 @@ export const CARDS_ES: Record<string, CardTranslation> = {
   },
   'midnight-countermeasure': {
     name: 'Contramedida de Medianoche',
-    text: 'Cuando el rival usa una habilidad: robá una carta y hacé 4 de daño de sombra al héroe enemigo.'
+    text: 'Cuando el rival usa una habilidad: hacé 4 de daño de sombra al héroe enemigo.'
   },
   'midnight-daze': {
     name: 'Aturdimiento de Medianoche',
@@ -2090,7 +2111,7 @@ export const CARDS_ES: Record<string, CardTranslation> = {
     name: 'Insignia de Medianoche',
     text: 'Adjuntalo a un aliado tuyo: gana +1 de ataque y Rápido. Al empezar cada fase, gana +1 de ataque y +1 de vida.'
   },
-  'midnight-mech': { name: 'Mecha de Medianoche', text: 'Al entrar: robá el primer Cíborg de tu mazo.' },
+  'midnight-mech': { name: 'Mecha de Medianoche', text: 'Al entrar: poné el primer Cíborg de tu mazo arriba de todo.' },
   'might-of-iron': {
     name: 'Fuerza de Hierro',
     text: 'Un aliado tuyo gana +4 de ataque en esta fase y Barrido. Instantánea.',
@@ -2167,7 +2188,7 @@ export const CARDS_ES: Record<string, CardTranslation> = {
   },
   'morning-star-pilgrim': {
     name: 'Peregrina del Lucero',
-    text: 'Al morir: robá una carta y tus aliados ganan +1 de vida.'
+    text: 'Al morir: tus aliados ganan +1 de vida y tu héroe se cura 3.'
   },
   'nameless-saddle': {
     name: 'Montura Sin Nombre',
@@ -2192,7 +2213,7 @@ export const CARDS_ES: Record<string, CardTranslation> = {
   },
   'net-of-the-quarry': {
     name: 'Red de la Presa',
-    text: 'Cuando se invoca un aliado enemigo: hacele 3 de daño y robá una carta.',
+    text: 'Cuando se invoca un aliado enemigo: hacele 3 de daño y pasa a ser tu Presa.',
     flavor: 'Lo que cae, se queda.'
   },
   'net-of-the-volcano': {
@@ -2231,7 +2252,7 @@ export const CARDS_ES: Record<string, CardTranslation> = {
   },
   'nightwire-net': {
     name: 'Red Nightwire',
-    text: 'Cuando ataca un aliado enemigo: cancelá el ataque, destruilo y robá una carta.'
+    text: 'Cuando ataca un aliado enemigo: cancelá el ataque y destruilo.'
   },
   'nocturnal-call': {
     name: 'Llamado Nocturno',
@@ -2258,7 +2279,7 @@ export const CARDS_ES: Record<string, CardTranslation> = {
     text: 'Canalizar: cuando lanzás un hechizo, se cura 3.',
     flavor: 'Le canta al musgo de las piedras viejas.'
   },
-  'nysas-bow': { name: 'Arco de Nysa', text: 'Cuando tu héroe ataca a una Presa con él: robá una carta.' },
+  'nysas-bow': { name: 'Arco de Nysa', text: 'Cuando tu héroe ataca a una Presa con él: tu héroe se cura 3.' },
   'nyx-hollowsong': {
     name: 'Nyx Hollowsong',
     text: 'Debilitación Total (5): todos los aliados enemigos tienen -2 de ataque. Cuando muere un aliado enemigo con una maldición, tu héroe se cura 3.',
@@ -2300,12 +2321,12 @@ export const CARDS_ES: Record<string, CardTranslation> = {
   },
   'old-cartographer': {
     name: 'Cartógrafo Viejo',
-    text: 'Al morir: robá el primer aliado de tu mazo.',
+    text: 'Al morir: poné el primer aliado de tu mazo arriba de todo.',
     flavor: 'Dibujó la Grieta antes de que se abriera.'
   },
   'old-chrononaut': {
     name: 'Crononauta Vieja',
-    text: 'Al entrar: robá una carta.',
+    text: 'Al entrar: si tenés menos aliados que el rival, ganás 2 Cronos en esta fase.',
     flavor: 'Recuerda el mañana mejor que el ayer.'
   },
   'old-potion': {
@@ -2320,7 +2341,7 @@ export const CARDS_ES: Record<string, CardTranslation> = {
   },
   'omnigears-gyrocopter': {
     name: 'Girocóptero de Omnigear',
-    text: 'Al entrar: tus otras Aeronaves ganan +2 de ataque y +2 de vida. Al morir: robá una carta.'
+    text: 'Al entrar: tus otras Aeronaves ganan +2 de ataque y +2 de vida.'
   },
   'omnigears-hammer': {
     name: 'Martillo de Omnigear',
@@ -2343,7 +2364,7 @@ export const CARDS_ES: Record<string, CardTranslation> = {
   },
   'open-grimoire': {
     name: 'Grimorio Abierto',
-    text: 'Robá los 2 primeros hechizos de tu mazo.'
+    text: 'Robá el primer hechizo de tu mazo.'
   },
   'optic-implant': { name: 'Implante Óptico', text: 'Adjuntalo a un aliado tuyo: gana +1 de ataque y A distancia.' },
   'orb-of-flame': {
@@ -2358,7 +2379,7 @@ export const CARDS_ES: Record<string, CardTranslation> = {
   },
   'ossuary-altar': {
     name: 'Altar del Osario',
-    text: 'Cuando muere un aliado enemigo que tenía una maldición: robá una carta. (3 usos)'
+    text: 'Cuando muere un aliado enemigo que tenía una maldición: hacé 3 de daño de sombra al héroe enemigo. (3 usos)'
   },
   'ossuary-knight': {
     name: 'Caballero Osario',
@@ -2397,11 +2418,11 @@ export const CARDS_ES: Record<string, CardTranslation> = {
   },
   'pale-zealot': {
     name: 'Fanático Pálido',
-    text: 'Al entrar: robá el primer Cultista de tu mazo. Al morir: hacé 3 de daño de sombra al héroe enemigo.'
+    text: 'Al entrar: poné el primer Cultista de tu mazo arriba de todo. Al morir: hacé 3 de daño de sombra al héroe enemigo.'
   },
   'panopticon-feed': {
     name: 'Señal del Panóptico',
-    text: 'Robá 2 cartas y aturdí a un aliado enemigo al azar.',
+    text: 'Aturdí a un aliado enemigo al azar.',
     flavor: 'Sonreí. Siempre estás en cámara.'
   },
   'parasite-code': {
@@ -2425,7 +2446,7 @@ export const CARDS_ES: Record<string, CardTranslation> = {
   },
   'patient-bard': {
     name: 'Barda Paciente',
-    text: 'Al entrar: robá el primer adjunto de tu mazo.',
+    text: 'Al entrar: poné el primer adjunto de tu mazo arriba de todo.',
     flavor: 'Espera el momento perfecto para cantar.'
   },
   'patient-sabertooth': {
@@ -2446,7 +2467,10 @@ export const CARDS_ES: Record<string, CardTranslation> = {
     text: 'Al entrar: devolvé un aliado enemigo que cueste 2 o menos a la mano de su dueño.',
     flavor: 'Solo bebe de lagos que reflejan las estrellas.'
   },
-  'pegasus-of-the-tower': { name: 'Pegaso de la Torre', text: 'Al entrar: robá la primera Hada de tu mazo.' },
+  'pegasus-of-the-tower': {
+    name: 'Pegaso de la Torre',
+    text: 'Al entrar: poné la primera Hada de tu mazo arriba de todo.'
+  },
   'phalanx-oath': {
     name: 'Juramento de la Falange',
     text: 'Al empezar cada fase, si tenés al menos un aliado: tu héroe se cura 2.',
@@ -2457,7 +2481,7 @@ export const CARDS_ES: Record<string, CardTranslation> = {
     text: 'Sus ataques hacen 2 de daño más por cada aliado a su lado.',
     flavor: 'Un escudo es un muro. Doce son un imperio.'
   },
-  'phalanx-of-steel': { name: 'Falange de Acero', text: 'Al entrar: si tenés otro Legionario, robá una carta.' },
+  'phalanx-of-steel': { name: 'Falange de Acero', text: 'Al entrar: si tenés otro Legionario, gana Protector.' },
   'phalanx-of-the-legion': {
     name: 'Falange de la Legión',
     text: 'Al entrar: tus otros Legionarios ganan +1 de ataque y +2 de vida.',
@@ -2509,7 +2533,10 @@ export const CARDS_ES: Record<string, CardTranslation> = {
     name: 'Hadita de los Espíritus',
     text: 'Al entrar: hacé 1 de daño de luz al héroe enemigo por cada Hada tuya.'
   },
-  'pixie-of-the-ancestors': { name: 'Hadita de los Ancestros', text: 'Al morir: robá la primera Hada de tu mazo.' },
+  'pixie-of-the-ancestors': {
+    name: 'Hadita de los Ancestros',
+    text: 'Al morir: poné la primera Hada de tu mazo arriba de todo.'
+  },
   'plague-bearer': {
     name: 'Portador de la Plaga',
     text: 'Al empezar cada fase: hacé 1 de daño de sombra a cada aliado enemigo que tenga una maldición.'
@@ -2546,7 +2573,7 @@ export const CARDS_ES: Record<string, CardTranslation> = {
   },
   'portable-workshop': {
     name: 'Taller Portátil',
-    text: 'Al empezar cada fase: robá el primer artefacto de tu mazo. (2 usos)'
+    text: 'Al empezar cada fase: poné el primer artefacto de tu mazo arriba de todo. (2 usos)'
   },
   'praetor-sabina': {
     name: 'Pretora Sabina',
@@ -2640,7 +2667,7 @@ export const CARDS_ES: Record<string, CardTranslation> = {
   },
   'rally-of-lost-time': {
     name: 'Arenga del Tiempo Perdido',
-    text: 'Un aliado tuyo gana +2 de ataque esta fase. Robá una carta. Instantánea.',
+    text: 'Un aliado tuyo gana +2 de ataque esta fase; si es un Legionario, también gana +2 de vida. Instantánea.',
     flavor: 'Soldados de todas las eras responden al llamado.'
   },
   'rally-of-steel': {
@@ -2675,7 +2702,7 @@ export const CARDS_ES: Record<string, CardTranslation> = {
   },
   'rally-of-valor': {
     name: 'Arenga del Valor',
-    text: 'Un aliado tuyo gana +1 de ataque y +1 de vida. Con Panoplia, robá una carta.',
+    text: 'Un aliado tuyo gana +1 de ataque y +1 de vida, o +2 y +2 con Panoplia.',
     flavor: 'El valor es contagioso.'
   },
   'raptor-hatchling': { name: 'Cría de Raptor', flavor: 'Nació con hambre.' },
@@ -2689,7 +2716,10 @@ export const CARDS_ES: Record<string, CardTranslation> = {
     name: 'Berserker Temerario',
     text: 'Al atacar: gana +2 de ataque en esta fase y tu héroe recibe 2 de daño de sombra.'
   },
-  'recruit-of-the-warlord': { name: 'Recluta del Caudillo', text: 'Al entrar: robá la primera arma de tu mazo.' },
+  'recruit-of-the-warlord': {
+    name: 'Recluta del Caudillo',
+    text: 'Al entrar: poné la primera arma de tu mazo arriba de todo.'
+  },
   'reflex-booster': {
     name: 'Potenciador de Reflejos',
     text: 'Adjuntalo a un aliado tuyo: cada vez que ataca, gana +2 de ataque esta fase.'
@@ -2781,7 +2811,7 @@ export const CARDS_ES: Record<string, CardTranslation> = {
   },
   'rift-touched-wanderer': {
     name: 'Vagabundo Tocado por la Grieta',
-    text: 'Al entrar: robá una carta. Su habilidad se paga con energía (⚡).',
+    text: 'Su habilidad se paga con energía (⚡).',
     ability: { name: 'Aturdir', text: 'Aturdí a un aliado enemigo.' }
   },
   'risen-skeleton': { name: 'Esqueleto Alzado', flavor: 'La muerte fue solo una siesta larga.' },
@@ -2831,7 +2861,7 @@ export const CARDS_ES: Record<string, CardTranslation> = {
   },
   'runic-pyromancer': {
     name: 'Piromante Rúnica',
-    text: 'Al entrar: robá el primer Hechicero de tu mazo. Su habilidad se paga con energía (⚡).',
+    text: 'Al entrar: poné el primer Hechicero de tu mazo arriba de todo. Su habilidad se paga con energía (⚡).',
     ability: { name: 'Curar', text: 'Un aliado tuyo se cura 5.' }
   },
   'rusty-sabotage': {
@@ -2852,7 +2882,7 @@ export const CARDS_ES: Record<string, CardTranslation> = {
   },
   'sanctuary-bell': {
     name: 'Campana del Santuario',
-    text: 'Al empezar cada fase: robá una carta si tu héroe tiene más vida que el héroe enemigo. (4 usos)'
+    text: 'Al empezar cada fase: si tu héroe tiene más vida que el héroe enemigo, tus aliados se curan 2. (4 usos)'
   },
   'sandstorm-of-dawn': {
     name: 'Tormenta de Arena del Alba',
@@ -2880,7 +2910,7 @@ export const CARDS_ES: Record<string, CardTranslation> = {
   },
   'scavenger-of-borrowed-hours': {
     name: 'Carroñera de las Horas Prestadas',
-    text: 'Al entrar: destruí el artefacto enemigo más caro. Al morir: robá una carta.'
+    text: 'Al entrar: destruí el artefacto enemigo más caro. Al morir: hacé 2 de daño al héroe enemigo.'
   },
   'scavenger-of-storms': {
     name: 'Carroñera de Tormentas',
@@ -2893,7 +2923,7 @@ export const CARDS_ES: Record<string, CardTranslation> = {
   },
   'scavenger-of-the-crossroads': {
     name: 'Carroñero de la Encrucijada',
-    text: 'Al entrar: ganás 1 Cronos en esta fase. Al morir: robá una carta.'
+    text: 'Al entrar: ganás 1 Cronos en esta fase. Al morir: tu héroe gana 1 de energía.'
   },
   'scavenger-of-the-rift': {
     name: 'Carroñera de la Grieta',
@@ -2902,7 +2932,7 @@ export const CARDS_ES: Record<string, CardTranslation> = {
   },
   'scepter-of-flame': {
     name: 'Cetro de Llamas',
-    text: 'Al equiparlo: robá el primer hechizo de tu mazo.',
+    text: 'Al equiparlo: poné el primer hechizo de tu mazo arriba de todo.',
     flavor: 'Agitalo y el mundo se calienta.'
   },
   'scepter-of-storms': {
@@ -2950,9 +2980,12 @@ export const CARDS_ES: Record<string, CardTranslation> = {
   },
   'senate-archive': {
     name: 'Archivo del Senado',
-    text: 'Consultar (2⚡): robá una carta.',
+    text: 'Consultar (2⚡): un aliado tuyo que esté al lado de otro aliado gana +1 de ataque y +1 de vida.',
     flavor: 'El imperio lo recuerda todo. Por un precio.',
-    ability: { name: 'Consultar', text: 'Robá una carta.' }
+    ability: {
+      name: 'Consultar',
+      text: 'Un aliado tuyo que esté al lado de otro aliado gana +1 de ataque y +1 de vida.'
+    }
   },
   'serene-prayer-staff': {
     name: 'Vara de Plegarias Serena',
@@ -2965,11 +2998,11 @@ export const CARDS_ES: Record<string, CardTranslation> = {
   },
   'serene-rune': {
     name: 'Runa Serena',
-    text: 'Adjuntalo a un aliado tuyo: gana +2 de ataque y +4 de vida. Cuando muere, robá el primer hechizo de tu mazo.'
+    text: 'Adjuntalo a un aliado tuyo: gana +2 de ataque y +4 de vida. Cuando muere, poné el primer hechizo de tu mazo arriba de todo.'
   },
   'serene-saddle': {
     name: 'Montura Serena',
-    text: 'Adjuntala a un aliado tuyo: gana +1 de ataque y +4 de vida. Cuando ese aliado muere: robá una carta.'
+    text: 'Adjuntala a un aliado tuyo: gana +1 de ataque y +4 de vida. Cuando ese aliado muere: tu héroe gana 2 de energía.'
   },
   'serene-stance': {
     name: 'Postura Serena',
@@ -3015,7 +3048,7 @@ export const CARDS_ES: Record<string, CardTranslation> = {
   'sharp-crossbow': { name: 'Ballesta Afilada', flavor: 'Una saeta, una lección.' },
   'sharp-jerkin': {
     name: 'Jubón Afilado',
-    text: 'Al equiparla: robá el primer adjunto de tu mazo.',
+    text: 'Al equiparla: poné el primer adjunto de tu mazo arriba de todo.',
     flavor: 'Abrazar bajo tu propio riesgo.'
   },
   'sharp-raptor': { name: 'Raptor Afilado', text: 'Al morir: tus Saurios ganan +1 de ataque y +1 de vida.' },
@@ -3074,7 +3107,7 @@ export const CARDS_ES: Record<string, CardTranslation> = {
   },
   'sky-tinker': {
     name: 'Hojalatero del Cielo',
-    text: 'Al entrar: robá el primer artefacto de tu mazo que cueste 2 o menos.'
+    text: 'Al entrar: poné el primer artefacto de tu mazo que cueste 2 o menos arriba de todo.'
   },
   'slash-of-rot': {
     name: 'Tajo de la Podredumbre',
@@ -3118,7 +3151,7 @@ export const CARDS_ES: Record<string, CardTranslation> = {
   },
   'snare-of-rage': {
     name: 'Lazo de la Ira',
-    text: 'Cuando el rival usa una habilidad: robá una carta y hacé 4 de daño al héroe enemigo.'
+    text: 'Cuando el rival usa una habilidad: hacé 4 de daño al héroe enemigo.'
   },
   'snare-of-the-ambush': {
     name: 'Lazo de la Emboscada',
@@ -3141,7 +3174,7 @@ export const CARDS_ES: Record<string, CardTranslation> = {
   },
   'solar-idol': {
     name: 'Ídolo Solar',
-    text: 'Al empezar cada fase: si tenés 3 o más aliados, robá una carta. (3 usos)',
+    text: 'Al empezar cada fase: si tenés 3 o más aliados, ganan +1 de vida. (3 usos)',
     flavor: 'Bebe el sol y devuelve coraje.'
   },
   'solar-muster': {
@@ -3159,7 +3192,7 @@ export const CARDS_ES: Record<string, CardTranslation> = {
   },
   'soul-tithe': {
     name: 'Diezmo de Almas',
-    text: 'Cada jugador destierra las últimas 3 cartas de su pila. Robá una carta por cada carta enemiga desterrada.'
+    text: 'Cada jugador destierra las últimas 3 cartas de su pila. Tu héroe se cura 2 por cada carta enemiga desterrada.'
   },
   'soulreaper-scythe': {
     name: 'Guadaña Segadora de Almas',
@@ -3360,7 +3393,7 @@ export const CARDS_ES: Record<string, CardTranslation> = {
   },
   'stray-cartographer': {
     name: 'Cartógrafo Extraviado',
-    text: 'Al entrar: robá el primer objeto de tu mazo.',
+    text: 'Al entrar: poné el primer objeto de tu mazo arriba de todo.',
     flavor: 'Sus mapas están mal, pero están mal con belleza.'
   },
   'stray-fury': {
@@ -3370,7 +3403,7 @@ export const CARDS_ES: Record<string, CardTranslation> = {
   },
   'stray-leather-coat': {
     name: 'Abrigo de Cuero Extraviado',
-    text: 'Al equiparla: robá el primer arco de tu mazo.',
+    text: 'Al equiparla: poné el primer arco de tu mazo arriba de todo.',
     flavor: 'Encontrado en un siglo, perdido en tres más.'
   },
   'stray-strike': {
@@ -3384,7 +3417,7 @@ export const CARDS_ES: Record<string, CardTranslation> = {
   },
   'study-of-dawn': {
     name: 'Estudio del Alba',
-    text: 'Robá una carta. Tus aliados se curan 3.',
+    text: 'Tus aliados se curan 3 y ganan +1 de vida.',
     flavor: 'Aprendé de la luz antes de que salga.'
   },
   'study-of-flame': {
@@ -3395,7 +3428,7 @@ export const CARDS_ES: Record<string, CardTranslation> = {
   'subdermal-mesh': { name: 'Malla Subdérmica', text: 'Adjuntalo a un aliado tuyo: gana +4 de vida y Represalia.' },
   'sudden-sprout': {
     name: 'Brote Espontáneo',
-    text: 'Un aliado tuyo gana +2 de ataque y +2 de vida (+3 y +4 si es un Saurio). Robá una carta.',
+    text: 'Un aliado tuyo gana +2 de ataque y +2 de vida (+3 y +4 si es un Saurio).',
     flavor: 'De la noche a la mañana, la selva se duplica.'
   },
   'summons-of-steam': {
@@ -3458,7 +3491,7 @@ export const CARDS_ES: Record<string, CardTranslation> = {
   },
   'taurons-prophet': {
     name: 'Profetisa de Tauron',
-    text: 'Al entrar: si tenés otro Oráculo, robá una carta. Al morir: tus otros aliados ganan +1 de ataque.'
+    text: 'Al entrar: tus otros Oráculos ganan +1 de vida. Al morir: tus otros aliados ganan +1 de ataque.'
   },
   'temper-the-steel': {
     name: 'Templar el Acero',
@@ -3471,7 +3504,7 @@ export const CARDS_ES: Record<string, CardTranslation> = {
   },
   'temple-keeper-of-the-laurel': {
     name: 'Guardiana del Templo del Laurel',
-    text: 'Al entrar: si tenés otro Oráculo, robá una carta.'
+    text: 'Al entrar: si tenés otro Oráculo, tu héroe se cura 4.'
   },
   'temple-keeper-of-the-sun-temple': {
     name: 'Guardián del Templo del Sol',
@@ -3484,11 +3517,11 @@ export const CARDS_ES: Record<string, CardTranslation> = {
   },
   'the-astronomers-lance': {
     name: 'Lanza del Astrónomo',
-    text: 'Hacé 10 de daño de arcano a un slot enemigo y robá una carta.'
+    text: 'Hacé 10 de daño de arcano a un slot enemigo y 2 de daño de sombra a tu héroe.'
   },
   'the-copperwick-engine': {
     name: 'La Máquina Copperwick',
-    text: 'Ganás 2 Cronos en esta fase, robá 2 cartas y invocá un Dron de Engranajes.'
+    text: 'Ganás 2 Cronos en esta fase e invocá un Dron de Engranajes.'
   },
   'the-dawn-angel': {
     name: 'El Ángel del Alba',
@@ -3516,7 +3549,10 @@ export const CARDS_ES: Record<string, CardTranslation> = {
     text: 'Al entrar: tus otros Elementales ganan +1 de ataque y +1 de vida. Su habilidad se paga con energía (⚡).',
     ability: { name: 'Curar', text: 'Un aliado tuyo se cura 5.' }
   },
-  'thundering-gatherer': { name: 'Recolector Atronador', text: 'Cuando se activa una trampa tuya: robá una carta.' },
+  'thundering-gatherer': {
+    name: 'Recolector Atronador',
+    text: 'Cuando se activa una trampa tuya: hacé 2 de daño a un aliado enemigo al azar.'
+  },
   'thundering-raptor': {
     name: 'Raptor Atronador',
     text: 'Al morir: invocá una Cría de Raptor.',
@@ -3544,7 +3580,7 @@ export const CARDS_ES: Record<string, CardTranslation> = {
   'timeless-gust': { name: 'Ráfaga Atemporal', text: 'Al morir: invocá una Chispa de la Grieta.' },
   'timeless-icicle': {
     name: 'Carámbano Atemporal',
-    text: 'Al entrar: el arma enemiga pierde 1 de durabilidad. Al morir: robá una carta.'
+    text: 'Al entrar: el arma enemiga pierde 1 de durabilidad. Al morir: congelá a un aliado enemigo al azar.'
   },
   'timeless-rune': {
     name: 'Runa Atemporal',
@@ -3573,23 +3609,26 @@ export const CARDS_ES: Record<string, CardTranslation> = {
   },
   'tireless-zeppelin': {
     name: 'Zepelín Incansable',
-    text: 'Al entrar: robá la primera Aeronave de tu mazo. Su habilidad se paga con energía (⚡).',
+    text: 'Al entrar: poné la primera Aeronave de tu mazo arriba de todo. Su habilidad se paga con energía (⚡).',
     ability: { name: 'Inspirar', text: 'Un aliado tuyo gana +1 de ataque y +2 de vida.' }
   },
   'titan-of-valor': { name: 'Titán del Valor', text: 'Al atacar: gana +1 de ataque.' },
   'tome-of-endings': {
     name: 'Tomo de los Finales',
-    text: 'Hacé 5 de daño de sombra a todos los aliados enemigos, un aliado al azar de tu pila de descarte vuelve al juego y robá 2 cartas.'
+    text: 'Hacé 5 de daño de sombra a todos los aliados enemigos y un aliado al azar de tu pila de descarte vuelve al juego.'
   },
   'tonic-of-the-wanderer': {
     name: 'Tónico del Errante',
-    text: 'Robá el primer aliado y la primera habilidad de tu mazo.'
+    text: 'Robá el primer aliado o la primera habilidad de tu mazo.'
   },
   'torque-wrench': {
     name: 'Llave de Torsión',
     text: 'Cuando tu héroe ataca con ella: un artefacto tuyo al azar con usos gana 1 uso.'
   },
-  'totem-of-coal': { name: 'Tótem del Carbón', text: 'Cuando entra una Aeronave tuya: robá una carta. (3 usos)' },
+  'totem-of-coal': {
+    name: 'Tótem del Carbón',
+    text: 'Cuando entra una Aeronave tuya: gana +1 de ataque y +2 de vida. (3 usos)'
+  },
   'totem-of-the-herd': {
     name: 'Tótem de la Manada',
     text: 'Al empezar cada fase: tus Bestias se curan 2.',
@@ -3634,7 +3673,7 @@ export const CARDS_ES: Record<string, CardTranslation> = {
   },
   'tracking-stasis': {
     name: 'Estasis Rastreadora',
-    text: 'Congelá a un aliado enemigo. Robá una carta si tiene 6 de ataque o más.',
+    text: 'Congelá a un aliado enemigo. Si tiene 6 de ataque o más, hacele 3 de daño.',
     flavor: 'Quieto ahí. Se terminó la cacería.'
   },
   'tracking-vest': {
@@ -3681,7 +3720,7 @@ export const CARDS_ES: Record<string, CardTranslation> = {
   },
   'unbroken-merchant': {
     name: 'Mercader Invicto',
-    text: 'Cuando mata a un aliado: robá una carta.',
+    text: 'Cuando mata a un aliado: tu héroe se cura 3.',
     flavor: 'Lo robaron nueve veces. Sigue abierto.'
   },
   'unbroken-plan': {
@@ -3694,14 +3733,17 @@ export const CARDS_ES: Record<string, CardTranslation> = {
     text: 'Los ataques de tus aliados hacen 3 de daño más. Cuando un aliado tuyo recibe daño: muere.',
     flavor: 'Poder infinito, paciencia finita.'
   },
-  'unyielding-charioteer': { name: 'Auriga Inquebrantable', text: 'Al entrar: robá el primer Legionario de tu mazo.' },
+  'unyielding-charioteer': {
+    name: 'Auriga Inquebrantable',
+    text: 'Al entrar: poné el primer Legionario de tu mazo arriba de todo.'
+  },
   'unyielding-trap': {
     name: 'Trampa Inquebrantable',
-    text: 'Cuando el enemigo usa una habilidad: tu arma y tu armadura ganan +2 de durabilidad cada una, y robás una carta.'
+    text: 'Cuando el enemigo usa una habilidad: tu arma y tu armadura ganan +2 de durabilidad cada una.'
   },
   'upgrade-broker': {
     name: 'Corredor de Mejoras',
-    text: 'Al terminar cada fase: si tenés 3 o más aliados Mejorados, robá una carta.'
+    text: 'Al terminar cada fase: si tenés 2 o más aliados Mejorados, se curan 3.'
   },
   'uprooting-dagger': {
     name: 'Daga del Desarraigo',
@@ -3809,7 +3851,7 @@ export const CARDS_ES: Record<string, CardTranslation> = {
   },
   'vigor-of-the-shieldwall': {
     name: 'Vigor del Muro de Escudos',
-    text: 'Tus aliados ganan +1 de ataque y +2 de vida. Robá una carta por cada trampa que tengas puesta.',
+    text: 'Tus aliados ganan +1 de ataque y +2 de vida.',
     flavor: 'Trabá los escudos, respirá con ellos, resistí con ellos.'
   },
   'virus-of-dusk': {
@@ -3837,14 +3879,17 @@ export const CARDS_ES: Record<string, CardTranslation> = {
     name: 'Marca Volátil',
     text: 'Adjuntalo a un aliado enemigo: cuando muere, hacé 4 de daño de sombra al héroe enemigo.'
   },
-  'volatile-runecarver': { name: 'Tallarrunas Volátil', text: 'Al entrar: si tenés otro Hechicero, robá una carta.' },
+  'volatile-runecarver': {
+    name: 'Tallarrunas Volátil',
+    text: 'Al entrar: si tenés otro Hechicero, hacé 2 de daño a un aliado enemigo al azar.'
+  },
   'vorhals-flagellant': {
     name: 'Flagelante de Vorhal',
     text: 'Cuando entra otro Cultista tuyo: hacé 2 de daño de sombra al héroe enemigo. Al morir: invocá un Esqueleto Alzado.'
   },
   'vorhals-spike': {
     name: 'Púa de Vorhal',
-    text: 'Hacé 10 de daño de tiempo a un slot enemigo. Consumir 2; si lo hacés, robá 2 cartas.'
+    text: 'Hacé 10 de daño de tiempo a un slot enemigo. Consumir 2; si lo hacés, ganás 2 Cronos en esta fase.'
   },
   'vow-of-the-dawn': { name: 'Voto del Alba', text: 'Un aliado tuyo gana +2 de vida y Robo de vida.' },
   'wandering-ferryman': {
@@ -3854,7 +3899,7 @@ export const CARDS_ES: Record<string, CardTranslation> = {
   },
   'wandering-gust': {
     name: 'Ráfaga Errante',
-    text: 'Al entrar: aturdí a un aliado enemigo al azar. Al morir: robá una carta.'
+    text: 'Al entrar: aturdí a un aliado enemigo al azar. Al morir: tu héroe se cura 3.'
   },
   'wandering-mist': {
     name: 'Neblina Errante',
@@ -3866,7 +3911,7 @@ export const CARDS_ES: Record<string, CardTranslation> = {
   },
   'wandering-plan': {
     name: 'Plan Errante',
-    text: 'Robá una carta por cada aliado enemigo (hasta 3).',
+    text: 'Hacé 2 de daño a todos los aliados enemigos.',
     flavor: 'El plan cambia en cada era.'
   },
   'wandering-rune': {
@@ -3875,7 +3920,7 @@ export const CARDS_ES: Record<string, CardTranslation> = {
   },
   'wandering-sage-staff': {
     name: 'Báculo del Sabio Errante',
-    text: 'Meditar (1⚡): robá una carta.',
+    text: 'Meditar (2⚡): robá una carta.',
     flavor: 'Cada nudo de la madera es una lección.',
     ability: { name: 'Meditar', text: 'Robá una carta.' }
   },
@@ -3913,12 +3958,12 @@ export const CARDS_ES: Record<string, CardTranslation> = {
   },
   'weary-merchant': {
     name: 'Mercader Cansada',
-    text: 'Al morir: robá una carta.',
+    text: 'Al morir: tu héroe gana 2 de energía y se cura 2.',
     flavor: 'Vendió todo menos su descanso.'
   },
   'weary-plan': {
     name: 'Plan Cansado',
-    text: 'Robá una carta por cada aliado Mejorado tuyo (hasta 3).',
+    text: 'Robá una carta por cada aliado Mejorado tuyo (hasta 2).',
     flavor: 'No es elegante, pero funciona.'
   },
   'weary-stasis': {
@@ -3962,16 +4007,16 @@ export const CARDS_ES: Record<string, CardTranslation> = {
   },
   'wind-up-tin-sentry': {
     name: 'Centinela de Hojalata a Cuerda',
-    text: 'Al entrar: robá el primer Autómata de tu mazo.'
+    text: 'Al entrar: poné el primer Autómata de tu mazo arriba de todo.'
   },
   'wired-tripwire': {
     name: 'Cable Trampa Conectado',
-    text: 'Cuando se invoca un aliado enemigo: congelalo y robá una carta.',
+    text: 'Cuando se invoca un aliado enemigo: congelalo.',
     flavor: 'Un cable, cien voltios.'
   },
   'wise-stasis': {
     name: 'Estasis Sabia',
-    text: 'Congelá a un aliado enemigo. Si ya estaba congelado, robá una carta.',
+    text: 'Congelá a un aliado enemigo. Si ya estaba congelado, hacele 4 de daño arcano.',
     flavor: 'Los sabios saben cuándo detener el reloj.'
   },
   'xulthars-crystal': {
@@ -3988,7 +4033,7 @@ export const CARDS_ES: Record<string, CardTranslation> = {
   },
   'young-tyrant': {
     name: 'Tirano Joven',
-    text: 'Al atacar a una Presa: robá una carta.',
+    text: 'Al atacar a una Presa: gana +1 de ataque.',
     flavor: 'Un rey en formación, ya un tirano.'
   }
 }

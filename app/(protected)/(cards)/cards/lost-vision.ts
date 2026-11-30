@@ -6,7 +6,7 @@ export default defineCard({
   type: 'ability',
   subtype: 'program',
   name: 'Lost Vision',
-  text: 'Draw 3 cards, then discard a random card.',
+  text: 'Draw 3 cards, then discard 2 random cards.',
   flavor: 'A glimpse of a century nobody lived.',
   faction: 'neutral',
   restriction: {},
@@ -15,6 +15,7 @@ export default defineCard({
   cost: 3,
   onPlay(ctx) {
     draw(ctx, ctx.owner, 3)
+    discardRandom(ctx, ctx.owner)
     discardRandom(ctx, ctx.owner)
   },
   ai: { value: 3, tags: ['draw'] },

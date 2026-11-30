@@ -48,10 +48,10 @@ describe('the computer player by levels', () => {
 
   it('looking two phases ahead beats the greedy computer', () => {
     let wins = 0
-    const matches = 24
+    const matches = 72
 
     for (let seed = 1; seed <= matches; seed++) {
-      // Half of the matches on each side.
+      // Half of the matches on each side. 72 so that the luck of the draw evens out.
       const state = seed % 2 ? duel(5, 1, seed) : duel(1, 5, seed)
 
       wins += state.result?.winner === (seed % 2 ? 'a' : 'b') ? 1 : 0

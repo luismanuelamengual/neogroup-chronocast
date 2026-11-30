@@ -5,7 +5,7 @@ export default defineCard({
   id: 'tireless-zeppelin',
   type: 'ally',
   name: 'Tireless Zeppelin',
-  text: 'When it enters: draw the first Skyship of your deck. Its ability is paid with energy (⚡).',
+  text: 'When it enters: put the first Skyship of your deck on top of it. Its ability is paid with energy (⚡).',
   faction: 'clockwork',
   restriction: { factions: ['clockwork'] },
   rarity: 'rare',
@@ -28,9 +28,9 @@ export default defineCard({
     }
   },
   onEnter(ctx) {
-    seekTribe(ctx, ctx.owner, 'skyship')
+    seekTribe(ctx, ctx.owner, 'skyship', 'top')
   },
-  ai: { value: 3, tags: ['ability', 'draw', 'energy', 'tribe'] },
+  ai: { value: 3, tags: ['ability', 'energy', 'tribe'] },
   art: {
     subject:
       'Tireless Zeppelin: a zeppelin built of carbon black with violet circuits, with a cracked glass dome, raising a mechanical arm, steampunk steam era style'
