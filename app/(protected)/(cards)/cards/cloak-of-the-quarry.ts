@@ -9,7 +9,7 @@ export default defineCard({
   text: 'Every damage your Caveborn take is 1 lower.',
   flavor: 'The prey never sees it coming.',
   faction: 'primal',
-  restriction: { factions: ['primal'], sides: ['eclipse'] },
+  restriction: { factions: ['primal'], sides: ['dawn'] },
   rarity: 'uncommon',
   price: 140,
   cost: 3,

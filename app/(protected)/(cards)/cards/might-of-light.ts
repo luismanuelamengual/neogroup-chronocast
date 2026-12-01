@@ -9,7 +9,7 @@ export default defineCard({
   text: 'Your Fae gain +2 attack and +3 health.',
   flavor: 'Even shadows step aside.',
   faction: 'arcane',
-  restriction: { factions: ['arcane'], sides: ['dawn'] },
+  restriction: { factions: ['arcane'], sides: ['eclipse'] },
   rarity: 'rare',
   price: 480,
   cost: 3,

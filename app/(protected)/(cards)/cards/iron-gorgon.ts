@@ -7,7 +7,7 @@ export default defineCard({
   name: 'Iron Gorgon',
   text: 'When it enters: put the first weapon of your deck on top of it. Its ability is paid with energy (⚡).',
   faction: 'neutral',
-  restriction: {},
+  restriction: { sides: ['eclipse'] },
   rarity: 'rare',
   resist: ['earth'],
   weak: ['acid'],

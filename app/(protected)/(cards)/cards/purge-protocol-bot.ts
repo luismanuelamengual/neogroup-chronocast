@@ -7,7 +7,7 @@ export default defineCard({
   name: 'Purge Protocol Bot',
   text: 'When it enters: destroy every card attached to enemy allies.',
   faction: 'neon',
-  restriction: { factions: ['neon'] },
+  restriction: { factions: ['neon'], sides: ['eclipse'] },
   rarity: 'epic',
   price: 1100,
   cost: 5,

@@ -8,7 +8,7 @@ export default defineCard({
   text: 'When it dies: deal 4 damage to the ally that killed it.',
   flavor: 'His honor has a password.',
   faction: 'neon',
-  restriction: { factions: ['neon'], sides: ['eclipse'] },
+  restriction: { factions: ['neon'], sides: ['dawn'] },
   rarity: 'uncommon',
   price: 160,
   cost: 4,

@@ -3223,7 +3223,7 @@ export const CARDS_ES: Record<string, CardTranslation> = {
   },
   'spike-of-the-ambush': {
     name: 'Púa de la Emboscada',
-    text: 'Hace 3 de daño a un slot enemigo, +2 por cada Sicario propio.'
+    text: 'Hace 3 de daño a un slot enemigo, +2 por cada Cíborg propio.'
   },
   'spike-of-the-comet': {
     name: 'Púa del Cometa',
@@ -3649,7 +3649,7 @@ export const CARDS_ES: Record<string, CardTranslation> = {
   'toxic-cloud': { name: 'Nube Tóxica', text: 'Envenena a todos los aliados, también a los propios (3).' },
   'toxin-of-midnight': {
     name: 'Toxina de Medianoche',
-    text: 'Envenena a un aliado enemigo (2), +2 por cada Sicario propio.',
+    text: 'Envenena a un aliado enemigo (2), +2 por cada Cíborg propio.',
     flavor: 'Destilada entre neones, servida fría.'
   },
   'toxin-of-pistons': {

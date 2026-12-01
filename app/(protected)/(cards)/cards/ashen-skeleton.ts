@@ -7,7 +7,7 @@ export default defineCard({
   name: 'Ashen Skeleton',
   text: 'When another Undead of yours enters: it gains +2 attack and +2 health. Its ability is paid with energy (⚡).',
   faction: 'void',
-  restriction: { factions: ['void'], sides: ['dawn'] },
+  restriction: { factions: ['void'], sides: ['eclipse'] },
   rarity: 'legendary',
   element: 'fire',
   resist: ['shadow', 'ice'],

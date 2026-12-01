@@ -7,7 +7,7 @@ export default defineCard({
   name: 'Fixer of the Undercity',
   text: 'When it dies: your Enforcers gain +1 attack and +1 health.',
   faction: 'neon',
-  restriction: { factions: ['neon'], sides: ['eclipse'] },
+  restriction: { factions: ['neon'], sides: ['dawn'] },
   rarity: 'common',
   price: 50,
   cost: 4,

@@ -7,7 +7,7 @@ export default defineCard({
   name: 'Recruit of the Warlord',
   text: 'When it enters: put the first weapon of your deck on top of it.',
   faction: 'neutral',
-  restriction: { sides: ['eclipse'] },
+  restriction: { sides: ['dawn'] },
   rarity: 'common',
   price: 50,
   cost: 2,

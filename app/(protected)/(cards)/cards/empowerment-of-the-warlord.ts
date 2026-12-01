@@ -9,7 +9,7 @@ export default defineCard({
   text: 'An ally of yours gains +1 attack and +1 health (+3 and +3 if it is a Caveborn).',
   flavor: 'His shout is worth a hundred swords.',
   faction: 'primal',
-  restriction: { factions: ['primal'], sides: ['eclipse'] },
+  restriction: { factions: ['primal'], sides: ['dawn'] },
   rarity: 'common',
   price: 40,
   cost: 2,

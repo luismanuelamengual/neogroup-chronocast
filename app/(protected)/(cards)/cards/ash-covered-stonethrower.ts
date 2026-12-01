@@ -8,7 +8,7 @@ export default defineCard({
   text: 'At the start of each phase: deal 2 earth damage to every enemy ally that is your Prey.',
   flavor: 'The volcano taught him to throw.',
   faction: 'primal',
-  restriction: { factions: ['primal'], sides: ['eclipse'] },
+  restriction: { factions: ['primal'], sides: ['dawn'] },
   rarity: 'legendary',
   element: 'fire',
   resist: ['ice'],

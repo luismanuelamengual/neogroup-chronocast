@@ -7,7 +7,7 @@ export default defineCard({
   name: 'Reckless Berserker',
   text: 'When it attacks: it gains +2 attack this phase and your hero takes 2 shadow damage.',
   faction: 'neutral',
-  restriction: { sides: ['eclipse'] },
+  restriction: { sides: ['dawn'] },
   rarity: 'common',
   price: 60,
   cost: 4,

@@ -8,7 +8,7 @@ export default defineCard({
   text: 'When another ally of yours dies: it gains +1 attack.',
   flavor: 'It guards the dead so they may rest.',
   faction: 'neutral',
-  restriction: { sides: ['dawn'] },
+  restriction: { sides: ['eclipse'] },
   rarity: 'uncommon',
   element: 'shadow',
   resist: ['shadow', 'ice'],

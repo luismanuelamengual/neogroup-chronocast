@@ -7,7 +7,7 @@ export default defineCard({
   name: "Omnigear's Gyrocopter",
   text: 'When it enters: your other Skyships gain +2 attack and +2 health.',
   faction: 'clockwork',
-  restriction: { factions: ['clockwork'], sides: ['dawn'] },
+  restriction: { factions: ['clockwork'], sides: ['eclipse'] },
   rarity: 'rare',
   weak: ['wind'],
   price: 540,

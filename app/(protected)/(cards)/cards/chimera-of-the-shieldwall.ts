@@ -7,7 +7,7 @@ export default defineCard({
   name: 'Chimera of the Shieldwall',
   text: 'When it dies: your allies gain +3 health.',
   faction: 'neutral',
-  restriction: { sides: ['dawn'] },
+  restriction: { sides: ['eclipse'] },
   rarity: 'epic',
   resist: ['earth'],
   weak: ['acid'],

@@ -7,7 +7,7 @@ export default defineCard({
   name: 'Young Stonethrower',
   text: 'When another Caveborn of yours enters: it gains +1 attack and +1 health. When it attacks: deal 2 earth damage to the enemy hero.',
   faction: 'primal',
-  restriction: { factions: ['primal'], sides: ['eclipse'] },
+  restriction: { factions: ['primal'], sides: ['dawn'] },
   rarity: 'rare',
   resist: ['ice'],
   price: 420,

@@ -8,7 +8,7 @@ export default defineCard({
   text: 'When it enters: a random enemy ally becomes your Prey and takes 6 earth damage.',
   flavor: 'Older than the jungle, and hungrier.',
   faction: 'primal',
-  restriction: { factions: ['primal'], sides: ['dawn'] },
+  restriction: { factions: ['primal'], sides: ['eclipse'] },
   rarity: 'exotic',
   price: 3320,
   element: 'earth',

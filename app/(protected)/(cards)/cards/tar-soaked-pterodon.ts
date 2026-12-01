@@ -7,7 +7,7 @@ export default defineCard({
   name: 'Tar-Soaked Pterodon',
   text: 'When another Saurian of yours enters: it gains +1 attack and +1 health. When it attacks: it burns its target (2).',
   faction: 'primal',
-  restriction: { factions: ['primal'], sides: ['dawn'] },
+  restriction: { factions: ['primal'], sides: ['eclipse'] },
   rarity: 'exotic',
   element: 'acid',
   weak: ['ice'],

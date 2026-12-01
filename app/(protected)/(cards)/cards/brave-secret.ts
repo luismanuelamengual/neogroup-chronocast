@@ -9,7 +9,7 @@ export default defineCard({
   text: "Take a random card from the rival's hand. Your hero heals 5.",
   flavor: 'Courage is easier when nobody knows.',
   faction: 'neon',
-  restriction: { factions: ['neon'], sides: ['dawn'] },
+  restriction: { factions: ['neon'], sides: ['eclipse'] },
   rarity: 'rare',
   price: 420,
   cost: 3,

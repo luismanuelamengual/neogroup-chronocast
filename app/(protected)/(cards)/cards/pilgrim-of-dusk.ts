@@ -7,7 +7,7 @@ export default defineCard({
   name: 'Pilgrim of Dusk',
   text: 'When it enters: the enemy discards a random card and your hero takes 3 shadow damage.',
   faction: 'neutral',
-  restriction: { sides: ['eclipse'] },
+  restriction: { sides: ['dawn'] },
   rarity: 'common',
   element: 'shadow',
   price: 50,

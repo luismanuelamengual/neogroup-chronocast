@@ -7,7 +7,7 @@ export default defineCard({
   name: 'Griffin of the Last Stand',
   text: 'When it enters: put the first Colossus of your deck on top of it. When it attacks: it gains +1 attack.',
   faction: 'neutral',
-  restriction: { sides: ['dawn'] },
+  restriction: { sides: ['eclipse'] },
   rarity: 'uncommon',
   resist: ['earth'],
   weak: ['acid'],

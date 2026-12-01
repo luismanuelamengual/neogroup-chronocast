@@ -8,7 +8,7 @@ export default defineCard({
   text: "When it enters: return an enemy ally that costs 2 or less to its owner's hand.",
   flavor: 'It drinks only from lakes that reflect the stars.',
   faction: 'neutral',
-  restriction: { sides: ['dawn'] },
+  restriction: { sides: ['eclipse'] },
   rarity: 'rare',
   resist: ['arcane'],
   weak: ['shadow'],

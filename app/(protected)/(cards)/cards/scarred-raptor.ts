@@ -8,7 +8,7 @@ export default defineCard({
   text: 'When it dies: a random enemy ally becomes your Prey.',
   flavor: 'Every scar taught it a new trick.',
   faction: 'primal',
-  restriction: { factions: ['primal'], sides: ['dawn'] },
+  restriction: { factions: ['primal'], sides: ['eclipse'] },
   rarity: 'common',
   weak: ['ice'],
   price: 50,

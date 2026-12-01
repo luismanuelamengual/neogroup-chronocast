@@ -12,7 +12,7 @@ export default defineCampaign({
     { rival: 'ilyra-starweaver' },
     { rival: 'legate-varro', cpuSetup: { extraHealth: 5 } },
     { rival: 'nyx-hollowsong', cpuSetup: { extraHealth: 5 } },
-    { rival: 'vex-nightwire', cpuSetup: { allies: ['cyber-hound-of-the-grid'] } },
+    { rival: 'vex-nightwire', cpuSetup: { allies: ['augmented-brute'] } },
     { rival: 'ooma-bonewhisper', cpuSetup: { allies: ['dire-wolf-of-the-fang'] } },
     { rival: 'queen-static', cpuSetup: { allies: ['midnight-mech'] } },
     { rival: 'caelus-the-usurper', cpuSetup: { extraHealth: 5 } },

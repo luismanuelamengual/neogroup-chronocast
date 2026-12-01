@@ -7,7 +7,7 @@ export default defineCard({
   name: 'Ashen Hierophant',
   text: 'When it dies: your Cultists gain +1 attack and +1 health. When it enters: poison the enemy hero (3).',
   faction: 'void',
-  restriction: { factions: ['void'], sides: ['eclipse'] },
+  restriction: { factions: ['void'], sides: ['dawn'] },
   rarity: 'rare',
   element: 'fire',
   price: 420,

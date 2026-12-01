@@ -7,7 +7,7 @@ export default defineCard({
   name: 'Neon Mech',
   text: 'When it attacks: deal 2 lightning damage to the enemy hero.',
   faction: 'neon',
-  restriction: { factions: ['neon'] },
+  restriction: { factions: ['neon'], sides: ['eclipse'] },
   rarity: 'uncommon',
   element: 'lightning',
   weak: ['lightning'],

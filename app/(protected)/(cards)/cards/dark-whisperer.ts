@@ -7,7 +7,7 @@ export default defineCard({
   name: 'Dark Whisperer',
   text: 'When it enters: take 1 energy from the enemy hero.',
   faction: 'neutral',
-  restriction: { sides: ['eclipse'] },
+  restriction: { sides: ['dawn'] },
   rarity: 'common',
   price: 50,
   cost: 3,

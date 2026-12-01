@@ -7,7 +7,7 @@ export default defineCard({
   name: 'Stone Golem of Dawn',
   text: 'When it enters: your armor gains +2 durability.',
   faction: 'neutral',
-  restriction: { sides: ['dawn'] },
+  restriction: { sides: ['eclipse'] },
   rarity: 'common',
   element: 'earth',
   resist: ['earth'],

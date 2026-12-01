@@ -8,7 +8,7 @@ export default defineCard({
   text: 'When it attacks: deal 2 damage to the enemy hero.',
   flavor: 'Nothing on the battlefield goes to waste.',
   faction: 'neutral',
-  restriction: { sides: ['eclipse'] },
+  restriction: { sides: ['dawn'] },
   rarity: 'common',
   price: 60,
   cost: 4,

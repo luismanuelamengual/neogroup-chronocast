@@ -7,7 +7,7 @@ export default defineCard({
   name: 'Thief of Dusk',
   text: 'When it attacks the enemy hero: the enemy discards a random card.',
   faction: 'neutral',
-  restriction: { sides: ['eclipse'] },
+  restriction: { sides: ['dawn'] },
   rarity: 'uncommon',
   price: 150,
   cost: 4,

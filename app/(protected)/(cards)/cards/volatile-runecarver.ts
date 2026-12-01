@@ -7,7 +7,7 @@ export default defineCard({
   name: 'Volatile Runecarver',
   text: 'When it enters: if you have another Magus, deal 2 damage to a random enemy ally.',
   faction: 'neutral',
-  restriction: { sides: ['eclipse'] },
+  restriction: { sides: ['dawn'] },
   rarity: 'common',
   resist: ['arcane'],
   price: 60,

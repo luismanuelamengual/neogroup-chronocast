@@ -8,7 +8,7 @@ export default defineCard({
   text: 'When it enters: summon 2 Cog Drones.',
   flavor: 'The first machine Omnigear built. The only one it kept.',
   faction: 'clockwork',
-  restriction: { factions: ['clockwork'], sides: ['dawn'] },
+  restriction: { factions: ['clockwork'], sides: ['eclipse'] },
   rarity: 'rare',
   price: 540,
   resist: ['acid'],

@@ -7,7 +7,7 @@ export default defineCard({
   name: 'Flask of Dawn',
   text: 'Draw the first Elemental of your deck.',
   faction: 'neutral',
-  restriction: { sides: ['dawn'] },
+  restriction: { sides: ['eclipse'] },
   rarity: 'common',
   price: 60,
   cost: 2,

@@ -7,7 +7,7 @@ export default defineCard({
   name: 'Fixer of the Datastream',
   text: 'When it attacks an ally: first destroy every card attached to it.',
   faction: 'neon',
-  restriction: { factions: ['neon'], sides: ['eclipse'] },
+  restriction: { factions: ['neon'], sides: ['dawn'] },
   rarity: 'legendary',
   element: 'sonic',
   price: 2320,

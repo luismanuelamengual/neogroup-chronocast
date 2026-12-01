@@ -8,7 +8,7 @@ export default defineCard({
   text: 'When it dies: summon a Risen Skeleton.',
   flavor: 'He preaches the gospel of decay.',
   faction: 'void',
-  restriction: { factions: ['void'], sides: ['eclipse'] },
+  restriction: { factions: ['void'], sides: ['dawn'] },
   rarity: 'common',
   price: 60,
   cost: 4,

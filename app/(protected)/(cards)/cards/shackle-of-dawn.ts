@@ -9,7 +9,7 @@ export default defineCard({
   text: 'Stun an enemy ally. Your Enhanced allies heal 3. Fast.',
   flavor: 'Even the sunrise can take prisoners.',
   faction: 'neon',
-  restriction: { factions: ['neon'], sides: ['dawn'] },
+  restriction: { factions: ['neon'], sides: ['eclipse'] },
   rarity: 'uncommon',
   price: 140,
   cost: 3,

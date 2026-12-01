@@ -6,7 +6,7 @@ export default defineCard({
   type: 'ability',
   subtype: 'program',
   name: 'Toxin of Midnight',
-  text: 'Poison an enemy ally (2), +2 for each Enforcer of yours.',
+  text: 'Poison an enemy ally (2), +2 for each Cyborg of yours.',
   flavor: 'Brewed in neon, served cold.',
   faction: 'neon',
   restriction: { factions: ['neon'], sides: ['eclipse'] },
@@ -15,7 +15,7 @@ export default defineCard({
   cost: 3,
   targets: ['enemyAlly'],
   onPlay(ctx) {
-    poison(ctx, ctx.targets[0], 2 + 2 * tribeAllies(ctx, ctx.owner, 'enforcer').length)
+    poison(ctx, ctx.targets[0], 2 + 2 * tribeAllies(ctx, ctx.owner, 'cyborg').length)
   },
   ai: { value: 2, tags: ['removal'] },
   art: {

@@ -8,7 +8,7 @@ export default defineCard({
   text: 'When it dies: your other Enforcers gain +2 attack.',
   flavor: 'She never misses a deadline.',
   faction: 'neutral',
-  restriction: { sides: ['eclipse'] },
+  restriction: { sides: ['dawn'] },
   rarity: 'uncommon',
   price: 160,
   cost: 4,

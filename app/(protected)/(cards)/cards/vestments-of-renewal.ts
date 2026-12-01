@@ -9,7 +9,7 @@ export default defineCard({
   text: 'When it is equipped: your Fae gain +1 attack and +2 health.',
   flavor: 'Worn by healers who never sleep.',
   faction: 'arcane',
-  restriction: { factions: ['arcane'], sides: ['dawn'] },
+  restriction: { factions: ['arcane'], sides: ['eclipse'] },
   rarity: 'uncommon',
   price: 120,
   cost: 3,

@@ -8,7 +8,7 @@ export default defineCard({
   text: 'When it enters: poison every enemy ally (1).',
   flavor: 'Steals your secrets and leaves a bite.',
   faction: 'neutral',
-  restriction: { sides: ['eclipse'] },
+  restriction: { sides: ['dawn'] },
   rarity: 'uncommon',
   element: 'acid',
   price: 180,

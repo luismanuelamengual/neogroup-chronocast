@@ -8,7 +8,7 @@ export default defineCard({
   text: 'When it attacks: it gains +1 attack this phase for every 5 cards in your discard pile.',
   flavor: 'It does not smile. It just looks like it.',
   faction: 'void',
-  restriction: { factions: ['void'], sides: ['dawn'] },
+  restriction: { factions: ['void'], sides: ['eclipse'] },
   rarity: 'rare',
   resist: ['shadow', 'ice'],
   price: 540,

@@ -7,7 +7,7 @@ export default defineCard({
   name: 'Bloodsworn Cutthroat',
   text: 'When it kills an ally: it gains +2 attack.',
   faction: 'neutral',
-  restriction: { sides: ['eclipse'] },
+  restriction: { sides: ['dawn'] },
   rarity: 'common',
   price: 50,
   cost: 3,

@@ -7,7 +7,7 @@ export default defineCard({
   name: 'Feral Healer',
   text: 'When it attacks: the ally it attacks becomes your Prey.',
   faction: 'primal',
-  restriction: { factions: ['primal'], sides: ['eclipse'] },
+  restriction: { factions: ['primal'], sides: ['dawn'] },
   rarity: 'common',
   resist: ['ice'],
   price: 60,

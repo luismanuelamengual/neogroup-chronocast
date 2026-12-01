@@ -7,7 +7,7 @@ export default defineCard({
   name: 'Sandstorm of Dawn',
   text: 'When it enters: freeze a random enemy ally for 2 phases.',
   faction: 'neutral',
-  restriction: { sides: ['dawn'] },
+  restriction: { sides: ['eclipse'] },
   rarity: 'rare',
   element: 'earth',
   resist: ['earth'],

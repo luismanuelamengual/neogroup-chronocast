@@ -7,7 +7,7 @@ export default defineCard({
   name: 'Virus of the Silent Trail',
   text: 'When another Netrunner of yours enters: the enemy hero loses 1 energy.',
   faction: 'neutral',
-  restriction: { sides: ['eclipse'] },
+  restriction: { sides: ['dawn'] },
   rarity: 'common',
   element: 'acid',
   price: 40,

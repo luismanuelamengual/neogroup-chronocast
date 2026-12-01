@@ -7,7 +7,7 @@ export default defineCard({
   name: 'Dawnwing Griffin',
   text: 'When it enters: your hero and your allies lose their poison and burn.',
   faction: 'neutral',
-  restriction: { sides: ['dawn'] },
+  restriction: { sides: ['eclipse'] },
   rarity: 'uncommon',
   price: 140,
   cost: 4,

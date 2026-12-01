@@ -7,7 +7,7 @@ export default defineCard({
   name: 'Hungry Cave Painter',
   text: 'When another Caveborn of yours enters: it gains +1 attack and +1 health.',
   faction: 'primal',
-  restriction: { factions: ['primal'], sides: ['eclipse'] },
+  restriction: { factions: ['primal'], sides: ['dawn'] },
   rarity: 'common',
   resist: ['ice'],
   price: 50,

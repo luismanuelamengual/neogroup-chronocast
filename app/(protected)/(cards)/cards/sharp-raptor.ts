@@ -7,7 +7,7 @@ export default defineCard({
   name: 'Sharp Raptor',
   text: 'When it dies: your Saurians gain +1 attack and +1 health.',
   faction: 'neutral',
-  restriction: {},
+  restriction: { sides: ['eclipse'] },
   rarity: 'uncommon',
   weak: ['ice'],
   price: 200,

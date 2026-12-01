@@ -8,7 +8,7 @@ export default defineCard({
   text: 'At the start of each phase: if it is Enhanced, deal 2 damage to a random enemy ally.',
   flavor: 'Rent is due. So are your teeth.',
   faction: 'neon',
-  restriction: { factions: ['neon'], sides: ['eclipse'] },
+  restriction: { factions: ['neon'], sides: ['dawn'] },
   rarity: 'uncommon',
   price: 160,
   cost: 4,

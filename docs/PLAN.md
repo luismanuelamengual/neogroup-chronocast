@@ -273,16 +273,19 @@ En negrita, los 3 héroes iniciales.
 
 Cada carta que no es un héroe es **del Alba, del Eclipse o neutral**: una carta de un bando lo dice en su restricción (`{ sides: ['dawn'] }`, sola o junto a su facción) y solo la usan los héroes de ese bando; una neutral no lleva `sides` y la usa cualquiera. Las exclusivas de un héroe son de su bando. `sideOf(card)` da el bando de una carta (`null`: neutral).
 
-El reparto se hizo por el tema de cada carta: luz, curación, protección y valor van al Alba; veneno, maldiciones, robo de vida, emboscadas y furia van al Eclipse; lo genérico (los elementos, el acero, la puntería) queda neutral. En los aliados de facción manda la tribu: cada facción tiene una tribu del Alba, una del Eclipse y una neutral.
+**Pueblos contra criaturas** (30/11/2026): los aliados del Alba son pueblos (humanos y humanoides con cultura: elfos, enanos, gnomos, orcos, halflings, neandertales, gente-animal) y los del Eclipse son criaturas (bestias, saurios, monstruos míticos, dracos, hadas, autómatas, robots y mechs, no-muertos, horrores, elementales). Los androides de Neón se dibujan como humanos con implantes y son del Alba. Los héroes siguen la misma regla. En los aliados de facción manda la tribu:
 
-| Facción     | Tribu del Alba | Tribu del Eclipse | Tribu neutral |
-| ----------- | -------------- | ----------------- | ------------- |
-| `bronze`    | Legionario     | Coloso            | Oráculo       |
-| `arcane`    | Hechicero      | Draco             | Hada          |
-| `primal`    | Saurio         | Cavernario        | Fiera         |
-| `clockwork` | Inventor       | Autómata          | Aeronave      |
-| `neon`      | Hacker         | Sicario           | Cíborg        |
-| `void`      | No-muerto      | Cultista y Horror | (ninguna)     |
+| Facción     | Tribu del Alba   | Tribu del Eclipse       | Tribu neutral |
+| ----------- | ---------------- | ----------------------- | ------------- |
+| `bronze`    | Legionario       | Coloso                  | Oráculo       |
+| `arcane`    | Hechicero        | Draco y Hada            | (ninguna)     |
+| `primal`    | Cavernario       | Saurio                  | Fiera         |
+| `clockwork` | Inventor         | Autómata                | Aeronave      |
+| `neon`      | Hacker y Sicario | Cíborg (robots y mechs) | Cíborg humano |
+| `void`      | Cultista         | No-muerto y Horror      | (ninguna)     |
+| Errantes    | Errante          | Elemental               | Fiera         |
+
+Las cartas que no son aliados conservan el reparto por tema: luz, curación, protección y valor van al Alba; veneno, maldiciones, robo de vida, emboscadas y furia van al Eclipse; lo genérico (los elementos, el acero, la puntería) queda neutral. Las que potencian a una tribu van al bando de esa tribu. The Dawn Angel es neutral de bando.
 
 El Sello del Alba y el Sello del Eclipse son de su bando: cada uno destruye al otro con su habilidad.
 

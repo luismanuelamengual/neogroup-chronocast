@@ -7,7 +7,7 @@ export default defineCard({
   name: "Kade's Courier",
   text: 'When it enters: deal 1 damage to the enemy hero for each Enforcer of yours. When it attacks: deal 3 damage to the enemy hero.',
   faction: 'neon',
-  restriction: { factions: ['neon'], sides: ['eclipse'] },
+  restriction: { factions: ['neon'], sides: ['dawn'] },
   rarity: 'epic',
   price: 1300,
   cost: 5,

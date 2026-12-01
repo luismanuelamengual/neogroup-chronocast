@@ -8,7 +8,7 @@ export default defineCard({
   text: 'When it attacks a Prey: it gains +1 attack.',
   flavor: 'A king in the making, a tyrant already.',
   faction: 'primal',
-  restriction: { factions: ['primal'], sides: ['dawn'] },
+  restriction: { factions: ['primal'], sides: ['eclipse'] },
   rarity: 'common',
   weak: ['ice'],
   price: 40,

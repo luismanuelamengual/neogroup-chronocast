@@ -7,7 +7,7 @@ export default defineCard({
   name: 'Night Ambusher',
   text: 'Its attacks against a damaged ally deal 3 more damage.',
   faction: 'neutral',
-  restriction: { sides: ['eclipse'] },
+  restriction: { sides: ['dawn'] },
   rarity: 'rare',
   price: 420,
   cost: 5,

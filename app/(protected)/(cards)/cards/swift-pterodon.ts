@@ -8,7 +8,7 @@ export default defineCard({
   text: 'When it enters: deal 3 wind damage to every enemy ally that is your Prey.',
   flavor: 'The sky belonged to it first.',
   faction: 'primal',
-  restriction: { factions: ['primal'], sides: ['dawn'] },
+  restriction: { factions: ['primal'], sides: ['eclipse'] },
   rarity: 'rare',
   weak: ['ice'],
   price: 490,

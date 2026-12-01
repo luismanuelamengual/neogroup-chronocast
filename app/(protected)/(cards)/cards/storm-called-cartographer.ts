@@ -7,7 +7,7 @@ export default defineCard({
   name: 'Storm-Called Cartographer',
   text: 'When it dies: deal 2 lightning damage to the enemy hero and to a random enemy ally.',
   faction: 'neutral',
-  restriction: { sides: ['eclipse'] },
+  restriction: { sides: ['dawn'] },
   rarity: 'common',
   element: 'lightning',
   price: 50,

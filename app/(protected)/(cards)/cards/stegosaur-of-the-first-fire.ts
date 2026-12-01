@@ -7,7 +7,7 @@ export default defineCard({
   name: 'Stegosaur of the First Fire',
   text: 'When it attacks a Prey: it gains +2 attack and +2 health.',
   faction: 'primal',
-  restriction: { factions: ['primal'], sides: ['dawn'] },
+  restriction: { factions: ['primal'], sides: ['eclipse'] },
   rarity: 'epic',
   element: 'fire',
   weak: ['ice'],

@@ -7,7 +7,7 @@ export default defineCard({
   name: 'Overdriven Sentry Bot',
   text: 'At the end of each phase: your Enhanced allies heal 2.',
   faction: 'neon',
-  restriction: { factions: ['neon'] },
+  restriction: { factions: ['neon'], sides: ['eclipse'] },
   rarity: 'epic',
   element: 'sonic',
   weak: ['lightning'],

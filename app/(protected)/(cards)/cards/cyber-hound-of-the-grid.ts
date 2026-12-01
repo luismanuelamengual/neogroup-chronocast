@@ -8,7 +8,7 @@ export default defineCard({
   text: 'When it enters: if you have an Enhanced ally, it gains +2 attack and +2 health.',
   flavor: 'It sniffs out data like blood.',
   faction: 'neon',
-  restriction: { factions: ['neon'] },
+  restriction: { factions: ['neon'], sides: ['eclipse'] },
   rarity: 'common',
   weak: ['lightning'],
   price: 50,

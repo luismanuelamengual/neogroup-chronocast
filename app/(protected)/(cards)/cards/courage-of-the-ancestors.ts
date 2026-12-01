@@ -9,7 +9,7 @@ export default defineCard({
   text: 'An ally of yours gains +3 attack and +4 health.',
   flavor: 'They were brave. So are you.',
   faction: 'neutral',
-  restriction: { sides: ['dawn'] },
+  restriction: { sides: ['eclipse'] },
   rarity: 'rare',
   price: 380,
   cost: 3,

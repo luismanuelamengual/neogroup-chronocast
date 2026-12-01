@@ -7,7 +7,7 @@ export default defineCard({
   name: 'Herald of First Light',
   text: 'When it enters: put the first ally of your discard pile in your hand.',
   faction: 'neutral',
-  restriction: { sides: ['dawn'] },
+  restriction: { sides: ['eclipse'] },
   rarity: 'rare',
   price: 420,
   cost: 5,

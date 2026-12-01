@@ -8,7 +8,7 @@ export default defineCard({
   name: "Gorrak's Recurve Bow",
   text: 'When it is equipped: your Saurians gain +1 attack and +2 health.',
   faction: 'primal',
-  restriction: { factions: ['primal'], sides: ['dawn'] },
+  restriction: { factions: ['primal'], sides: ['eclipse'] },
   rarity: 'epic',
   price: 1100,
   cost: 4,

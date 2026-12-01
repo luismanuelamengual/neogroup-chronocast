@@ -7,7 +7,7 @@ export default defineCard({
   name: 'Scarred Spearman',
   text: 'When a trap of yours goes off: it gains +2 attack this phase and heals 4.',
   faction: 'primal',
-  restriction: { factions: ['primal'], sides: ['eclipse'] },
+  restriction: { factions: ['primal'], sides: ['dawn'] },
   rarity: 'rare',
   resist: ['ice'],
   price: 600,

@@ -7,7 +7,7 @@ export default defineCard({
   name: 'Eclipse Assassin',
   text: 'When it enters: destroy a random enemy ally that has 4 health or less.',
   faction: 'neutral',
-  restriction: { sides: ['eclipse'] },
+  restriction: { sides: ['dawn'] },
   rarity: 'epic',
   price: 1050,
   cost: 5,

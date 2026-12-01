@@ -7,7 +7,7 @@ export default defineCard({
   name: 'Nymph of the Ancestors',
   text: 'When it dies: summon a Guardian Spirit.',
   faction: 'neutral',
-  restriction: { sides: ['dawn'] },
+  restriction: { sides: ['eclipse'] },
   rarity: 'common',
   resist: ['arcane'],
   weak: ['shadow'],

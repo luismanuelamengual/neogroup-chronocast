@@ -9,7 +9,7 @@ export default defineCard({
   text: 'Deal 6 damage to an enemy slot, or 9 if your hero has a weapon.',
   flavor: 'One more swing. Always one more.',
   faction: 'neutral',
-  restriction: { sides: ['dawn'] },
+  restriction: { sides: ['eclipse'] },
   rarity: 'common',
   price: 50,
   cost: 2,

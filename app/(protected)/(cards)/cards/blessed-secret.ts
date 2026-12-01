@@ -9,7 +9,7 @@ export default defineCard({
   text: 'Your hero heals 3 and your Enhanced allies heal 3.',
   flavor: 'The gods keep secrets too.',
   faction: 'neon',
-  restriction: { factions: ['neon'], sides: ['dawn'] },
+  restriction: { factions: ['neon'], sides: ['eclipse'] },
   rarity: 'common',
   price: 50,
   cost: 2,

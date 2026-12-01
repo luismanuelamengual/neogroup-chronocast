@@ -7,7 +7,7 @@ export default defineCard({
   name: 'Fixer of the Mainframe',
   text: 'When it enters: your other Enforcers gain +2 attack and +2 health. When it dies: your Enforcers gain +1 attack.',
   faction: 'neon',
-  restriction: { factions: ['neon'], sides: ['eclipse'] },
+  restriction: { factions: ['neon'], sides: ['dawn'] },
   rarity: 'epic',
   price: 1300,
   cost: 5,

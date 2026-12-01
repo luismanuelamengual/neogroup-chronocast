@@ -7,7 +7,7 @@ export default defineCard({
   name: 'Drone of the Datastream',
   text: 'When it dies: your Cyborgs gain +1 attack and +1 health. When it attacks: deal 1 sonic damage to the enemy hero.',
   faction: 'neon',
-  restriction: { factions: ['neon'] },
+  restriction: { factions: ['neon'], sides: ['eclipse'] },
   rarity: 'uncommon',
   element: 'sonic',
   weak: ['lightning'],

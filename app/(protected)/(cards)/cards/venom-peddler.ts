@@ -7,7 +7,7 @@ export default defineCard({
   name: 'Venom Peddler',
   text: 'At the start of each phase: poison a random enemy ally (1).',
   faction: 'neutral',
-  restriction: { sides: ['eclipse'] },
+  restriction: { sides: ['dawn'] },
   rarity: 'common',
   price: 60,
   cost: 3,

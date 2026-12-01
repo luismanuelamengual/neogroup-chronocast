@@ -8,7 +8,7 @@ export default defineCard({
   text: 'When it enters: the enemy hero loses 1 energy for each Netrunner of yours.',
   flavor: 'She hunts in packets, not packs.',
   faction: 'neutral',
-  restriction: { sides: ['eclipse'] },
+  restriction: { sides: ['dawn'] },
   rarity: 'uncommon',
   price: 200,
   cost: 4,

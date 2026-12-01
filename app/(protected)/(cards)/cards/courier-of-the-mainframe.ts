@@ -7,7 +7,7 @@ export default defineCard({
   name: 'Courier of the Mainframe',
   text: 'When it attacks: the enemy hero loses 1 energy; if it had none, deal 3 damage to it.',
   faction: 'neon',
-  restriction: { factions: ['neon'], sides: ['eclipse'] },
+  restriction: { factions: ['neon'], sides: ['dawn'] },
   rarity: 'epic',
   element: 'sonic',
   price: 1400,

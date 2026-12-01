@@ -7,7 +7,7 @@ export default defineCard({
   name: 'Midnight Mech',
   text: 'When it enters: put the first Cyborg of your deck on top of it.',
   faction: 'neon',
-  restriction: { factions: ['neon'] },
+  restriction: { factions: ['neon'], sides: ['eclipse'] },
   rarity: 'common',
   element: 'shadow',
   weak: ['lightning'],

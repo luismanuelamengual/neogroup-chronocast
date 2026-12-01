@@ -7,7 +7,7 @@ export default defineCard({
   name: 'Holo Mech',
   text: 'When it attacks: if it is Enhanced, it gains +3 attack this phase.',
   faction: 'neon',
-  restriction: { factions: ['neon'] },
+  restriction: { factions: ['neon'], sides: ['eclipse'] },
   rarity: 'uncommon',
   element: 'sonic',
   weak: ['lightning'],

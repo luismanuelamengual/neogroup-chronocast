@@ -7,7 +7,7 @@ export default defineCard({
   name: 'Grim Collector',
   text: 'At the end of each phase: deal 1 shadow damage to every damaged enemy ally.',
   faction: 'neutral',
-  restriction: { sides: ['eclipse'] },
+  restriction: { sides: ['dawn'] },
   rarity: 'uncommon',
   price: 150,
   cost: 4,

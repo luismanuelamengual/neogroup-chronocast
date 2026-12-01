@@ -8,7 +8,7 @@ export default defineCard({
   text: 'When it enters: destroy the enemy weapon.',
   flavor: 'By the time you see her, it is over.',
   faction: 'neutral',
-  restriction: { sides: ['eclipse'] },
+  restriction: { sides: ['dawn'] },
   rarity: 'rare',
   price: 540,
   cost: 4,

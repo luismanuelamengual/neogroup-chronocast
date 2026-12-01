@@ -7,7 +7,7 @@ export default defineCard({
   name: 'Hallowed Revenant',
   text: 'When it enters: deal 1 shadow damage to the enemy hero for each Undead of yours.',
   faction: 'neutral',
-  restriction: { sides: ['dawn'] },
+  restriction: { sides: ['eclipse'] },
   rarity: 'common',
   element: 'shadow',
   resist: ['shadow', 'ice'],

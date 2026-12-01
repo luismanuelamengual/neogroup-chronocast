@@ -8,7 +8,7 @@ export default defineCard({
   text: 'When it enters: your other Enforcers gain Stealth.',
   flavor: 'More chrome than brains.',
   faction: 'neon',
-  restriction: { factions: ['neon'], sides: ['eclipse'] },
+  restriction: { factions: ['neon'], sides: ['dawn'] },
   rarity: 'common',
   price: 50,
   cost: 3,

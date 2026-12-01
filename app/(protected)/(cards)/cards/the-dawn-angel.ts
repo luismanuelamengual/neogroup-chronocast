@@ -7,7 +7,7 @@ export default defineCard({
   name: 'The Dawn Angel',
   text: 'When it enters: a random ally of your discard pile returns to play.',
   faction: 'arcane',
-  restriction: { factions: ['arcane'], sides: ['dawn'] },
+  restriction: { factions: ['arcane'] },
   rarity: 'legendary',
   price: 2320,
   resist: ['arcane'],

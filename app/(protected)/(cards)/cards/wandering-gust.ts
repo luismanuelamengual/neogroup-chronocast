@@ -7,7 +7,7 @@ export default defineCard({
   name: 'Wandering Gust',
   text: 'When it enters: stun a random enemy ally. When it dies: your hero heals 3.',
   faction: 'neutral',
-  restriction: { sides: ['dawn'] },
+  restriction: { sides: ['eclipse'] },
   rarity: 'rare',
   element: 'wind',
   resist: ['wind'],

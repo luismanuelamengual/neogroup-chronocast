@@ -7,7 +7,7 @@ export default defineCard({
   name: 'Stalking Fortune Teller',
   text: 'When it enters: deal 3 damage to a random enemy ally. When it attacks: deal 1 damage to the enemy hero.',
   faction: 'neutral',
-  restriction: { sides: ['eclipse'] },
+  restriction: { sides: ['dawn'] },
   rarity: 'uncommon',
   price: 140,
   cost: 4,

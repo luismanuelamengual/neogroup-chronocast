@@ -7,7 +7,7 @@ export default defineCard({
   name: 'Thunderhead of Dawn',
   text: 'When it enters: deal 4 lightning damage to a random enemy ally and your hero gains 1 energy.',
   faction: 'neutral',
-  restriction: { sides: ['dawn'] },
+  restriction: { sides: ['eclipse'] },
   rarity: 'rare',
   element: 'lightning',
   resist: ['lightning'],

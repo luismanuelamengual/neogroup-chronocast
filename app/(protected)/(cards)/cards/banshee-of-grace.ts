@@ -7,7 +7,7 @@ export default defineCard({
   name: 'Banshee of Grace',
   text: 'When it dies: your allies heal 6.',
   faction: 'neutral',
-  restriction: { sides: ['dawn'] },
+  restriction: { sides: ['eclipse'] },
   rarity: 'legendary',
   element: 'sonic',
   resist: ['shadow', 'ice'],

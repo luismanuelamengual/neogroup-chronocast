@@ -12,7 +12,7 @@ export default defineCampaign({
     { rival: 'kora-wildfang' },
     { rival: 'ilyra-starweaver', cpuSetup: { extraHealth: 5 } },
     { rival: 'vex-nightwire', cpuSetup: { extraHealth: 5 } },
-    { rival: 'nyx-hollowsong', cpuSetup: { allies: ['bone-knight-of-the-void'] } },
+    { rival: 'nyx-hollowsong', cpuSetup: { allies: ['pale-zealot'] } },
     { rival: 'ooma-bonewhisper', cpuSetup: { allies: ['dire-wolf-of-the-fang'] } },
     { rival: 'ada-copperwick', cpuSetup: { allies: ['timeless-fortune-teller'] } },
     { rival: 'malachar-the-unmade', cpuSetup: { extraHealth: 5 } },

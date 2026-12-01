@@ -12,7 +12,7 @@ export default defineCampaign({
     { rival: 'ilyra-starweaver' },
     { rival: 'legate-varro', cpuSetup: { extraHealth: 5 } },
     { rival: 'nyx-hollowsong', cpuSetup: { extraHealth: 5 } },
-    { rival: 'ooma-bonewhisper', cpuSetup: { allies: ['pilgrim-of-dusk'] } },
+    { rival: 'ooma-bonewhisper', cpuSetup: { allies: ['thundering-raptor'] } },
     { rival: 'ada-copperwick', cpuSetup: { allies: ['machinist-of-brass'] } },
     { rival: 'caelus-the-usurper', cpuSetup: { allies: ['loyal-gorgon'] } },
     { rival: 'chancellor-brassmaw', cpuSetup: { extraHealth: 5 } },

@@ -7,7 +7,7 @@ export default defineCard({
   name: 'Tar-Soaked Ankylosaur',
   text: 'When it enters: your other Saurians heal 4.',
   faction: 'primal',
-  restriction: { factions: ['primal'], sides: ['dawn'] },
+  restriction: { factions: ['primal'], sides: ['eclipse'] },
   rarity: 'uncommon',
   element: 'acid',
   weak: ['ice'],

@@ -7,7 +7,7 @@ export default defineCard({
   name: 'Pixie of the Ancestors',
   text: 'When it dies: put the first Fae of your deck on top of it.',
   faction: 'neutral',
-  restriction: { sides: ['dawn'] },
+  restriction: { sides: ['eclipse'] },
   rarity: 'common',
   resist: ['arcane'],
   weak: ['shadow'],

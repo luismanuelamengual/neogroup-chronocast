@@ -7,7 +7,7 @@ export default defineCard({
   name: 'Banshee of the Last Hour',
   text: 'When it enters: deal 1 shadow damage to the enemy hero for every 3 cards in your discard pile.',
   faction: 'void',
-  restriction: { factions: ['void'], sides: ['dawn'] },
+  restriction: { factions: ['void'], sides: ['eclipse'] },
   rarity: 'uncommon',
   element: 'sonic',
   resist: ['shadow', 'ice'],

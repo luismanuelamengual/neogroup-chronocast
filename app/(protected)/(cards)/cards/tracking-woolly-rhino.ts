@@ -8,7 +8,7 @@ export default defineCard({
   text: 'When another Beast of yours enters: it gains +1 attack.',
   flavor: 'It follows a trail by smell, and ends it by charging.',
   faction: 'neutral',
-  restriction: { sides: ['dawn'] },
+  restriction: { sides: ['eclipse'] },
   rarity: 'uncommon',
   price: 180,
   cost: 4,

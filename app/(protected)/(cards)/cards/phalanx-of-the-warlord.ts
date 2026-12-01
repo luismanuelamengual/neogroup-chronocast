@@ -8,7 +8,7 @@ export default defineCard({
   text: 'When it attacks: it gains +2 attack and your hero takes 1 shadow damage.',
   flavor: 'They move as one, and fall as none.',
   faction: 'neutral',
-  restriction: { sides: ['eclipse'] },
+  restriction: { sides: ['dawn'] },
   rarity: 'uncommon',
   price: 160,
   cost: 4,

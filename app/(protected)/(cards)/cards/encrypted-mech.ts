@@ -7,7 +7,7 @@ export default defineCard({
   name: 'Encrypted Mech',
   text: 'When it enters: the enemy hero loses 1 energy.',
   faction: 'neon',
-  restriction: { factions: ['neon'] },
+  restriction: { factions: ['neon'], sides: ['eclipse'] },
   rarity: 'common',
   weak: ['lightning'],
   price: 60,

@@ -7,7 +7,7 @@ export default defineCard({
   name: "Vorhal's Flagellant",
   text: 'When another Cultist of yours enters: deal 2 shadow damage to the enemy hero. When it dies: summon a Risen Skeleton.',
   faction: 'void',
-  restriction: { factions: ['void'], sides: ['eclipse'] },
+  restriction: { factions: ['void'], sides: ['dawn'] },
   rarity: 'rare',
   price: 540,
   cost: 4,

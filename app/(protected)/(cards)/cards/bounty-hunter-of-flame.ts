@@ -8,7 +8,7 @@ export default defineCard({
   text: 'When it enters: burn every enemy ally (1).',
   flavor: 'Wanted: anyone flammable.',
   faction: 'neutral',
-  restriction: { sides: ['eclipse'] },
+  restriction: { sides: ['dawn'] },
   rarity: 'legendary',
   element: 'fire',
   price: 2300,

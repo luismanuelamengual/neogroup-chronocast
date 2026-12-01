@@ -8,7 +8,7 @@ export default defineCard({
   text: 'When it enters: summon a Raptor Hatchling.',
   flavor: 'The jungle trembles when it wakes.',
   faction: 'neutral',
-  restriction: {},
+  restriction: { sides: ['eclipse'] },
   rarity: 'common',
   weak: ['ice'],
   price: 60,

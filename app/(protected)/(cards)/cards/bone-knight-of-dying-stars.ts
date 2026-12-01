@@ -7,7 +7,7 @@ export default defineCard({
   name: 'Bone Knight of Dying Stars',
   text: 'When another Undead of yours enters: deal 2 shadow damage to a random enemy ally.',
   faction: 'void',
-  restriction: { factions: ['void'], sides: ['dawn'] },
+  restriction: { factions: ['void'], sides: ['eclipse'] },
   rarity: 'rare',
   element: 'arcane',
   resist: ['shadow', 'ice'],

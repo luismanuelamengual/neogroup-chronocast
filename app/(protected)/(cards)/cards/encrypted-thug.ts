@@ -7,7 +7,7 @@ export default defineCard({
   name: 'Encrypted Thug',
   text: 'When another Enforcer of yours enters: deal 2 damage to a random enemy ally.',
   faction: 'neon',
-  restriction: { factions: ['neon'], sides: ['eclipse'] },
+  restriction: { factions: ['neon'], sides: ['dawn'] },
   rarity: 'common',
   price: 40,
   cost: 3,

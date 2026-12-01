@@ -7,7 +7,7 @@ export default defineCard({
   name: 'Mana-Bound Pyromancer',
   text: 'When it enters: put the first ability of your deck on top of it.',
   faction: 'neutral',
-  restriction: { sides: ['eclipse'] },
+  restriction: { sides: ['dawn'] },
   rarity: 'common',
   element: 'fire',
   resist: ['arcane'],

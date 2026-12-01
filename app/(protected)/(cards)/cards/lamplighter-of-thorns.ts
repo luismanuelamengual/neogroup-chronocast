@@ -8,7 +8,7 @@ export default defineCard({
   text: 'When it dies: deal 5 damage to a random enemy ally.',
   flavor: 'His lamps burn in the darkest thickets.',
   faction: 'neutral',
-  restriction: { sides: ['eclipse'] },
+  restriction: { sides: ['dawn'] },
   rarity: 'uncommon',
   price: 180,
   cost: 4,

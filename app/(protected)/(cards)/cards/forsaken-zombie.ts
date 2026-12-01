@@ -8,7 +8,7 @@ export default defineCard({
   text: 'When it enters: banish up to 2 cards of your discard pile; it gains +2 attack for each one.',
   flavor: 'Nobody came back for him, so he came back for them.',
   faction: 'void',
-  restriction: { factions: ['void'], sides: ['dawn'] },
+  restriction: { factions: ['void'], sides: ['eclipse'] },
   rarity: 'rare',
   resist: ['shadow', 'ice'],
   price: 410,

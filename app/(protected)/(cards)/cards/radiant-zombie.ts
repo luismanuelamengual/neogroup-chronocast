@@ -8,7 +8,7 @@ export default defineCard({
   text: 'When it enters: your other Undead gain +2 health.',
   flavor: 'Blessed by mistake.',
   faction: 'neutral',
-  restriction: { sides: ['dawn'] },
+  restriction: { sides: ['eclipse'] },
   rarity: 'uncommon',
   element: 'shadow',
   resist: ['shadow', 'ice'],

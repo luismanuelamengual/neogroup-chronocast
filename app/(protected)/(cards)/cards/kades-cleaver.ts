@@ -9,7 +9,7 @@ export default defineCard({
   text: 'When your hero attacks with it: your Enforcers gain +1 attack this phase.',
   flavor: 'Order, one cut at a time.',
   faction: 'neon',
-  restriction: { factions: ['neon'], sides: ['eclipse'] },
+  restriction: { factions: ['neon'], sides: ['dawn'] },
   rarity: 'rare',
   price: 420,
   cost: 3,

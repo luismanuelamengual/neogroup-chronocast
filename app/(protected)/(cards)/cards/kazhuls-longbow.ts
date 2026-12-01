@@ -8,7 +8,7 @@ export default defineCard({
   name: "Kazhul's Longbow",
   text: 'When your hero attacks with it: your Caveborn gain +1 attack.',
   faction: 'primal',
-  restriction: { factions: ['primal'], sides: ['eclipse'] },
+  restriction: { factions: ['primal'], sides: ['dawn'] },
   rarity: 'epic',
   price: 1100,
   cost: 4,

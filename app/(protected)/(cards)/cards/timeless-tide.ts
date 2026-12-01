@@ -8,7 +8,7 @@ export default defineCard({
   text: 'At the end of each phase: deal 2 damage to a random enemy ally.',
   flavor: 'It rises in every century at once.',
   faction: 'neutral',
-  restriction: {},
+  restriction: { sides: ['eclipse'] },
   rarity: 'epic',
   element: 'water',
   resist: ['water'],

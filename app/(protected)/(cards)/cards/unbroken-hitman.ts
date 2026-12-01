@@ -8,7 +8,7 @@ export default defineCard({
   text: 'When it attacks: poison the ally it attacks (2).',
   flavor: 'Shot twice. Still working.',
   faction: 'neutral',
-  restriction: { sides: ['eclipse'] },
+  restriction: { sides: ['dawn'] },
   rarity: 'epic',
   price: 1300,
   cost: 5,

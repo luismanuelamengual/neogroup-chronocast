@@ -8,7 +8,7 @@ export default defineCard({
   text: 'When it dies: your other Undead gain +2 attack.',
   flavor: 'It eats only what is already lost.',
   faction: 'neutral',
-  restriction: { sides: ['dawn'] },
+  restriction: { sides: ['eclipse'] },
   rarity: 'rare',
   resist: ['shadow', 'ice'],
   price: 600,

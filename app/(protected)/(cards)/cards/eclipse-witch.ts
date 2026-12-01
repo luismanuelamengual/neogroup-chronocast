@@ -7,7 +7,7 @@ export default defineCard({
   name: 'Eclipse Witch',
   text: 'When it enters: deal 3 shadow damage to every enemy ally and 3 to your hero.',
   faction: 'neutral',
-  restriction: { sides: ['eclipse'] },
+  restriction: { sides: ['dawn'] },
   rarity: 'legendary',
   element: 'shadow',
   price: 2200,

@@ -8,7 +8,7 @@ export default defineCard({
   text: 'When it dies: the enemy hero loses 2 energy.',
   flavor: 'Not a leaf moves when he passes.',
   faction: 'neutral',
-  restriction: { sides: ['eclipse'] },
+  restriction: { sides: ['dawn'] },
   rarity: 'common',
   price: 50,
   cost: 3,

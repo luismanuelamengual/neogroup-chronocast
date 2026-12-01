@@ -8,7 +8,7 @@ export default defineCard({
   name: 'Nocturnal Shot',
   text: 'Deal 5 shadow damage to an enemy slot, +2 for each Drifter of yours.',
   faction: 'neutral',
-  restriction: { sides: ['eclipse'] },
+  restriction: { sides: ['dawn'] },
   rarity: 'epic',
   element: 'shadow',
   price: 1100,

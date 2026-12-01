@@ -12,7 +12,7 @@ export default defineCampaign({
     { rival: 'kora-wildfang' },
     { rival: 'vex-nightwire', cpuSetup: { extraHealth: 5 } },
     { rival: 'nyx-hollowsong', cpuSetup: { extraHealth: 5 } },
-    { rival: 'ooma-bonewhisper', cpuSetup: { allies: ['pilgrim-of-dusk'] } },
+    { rival: 'ooma-bonewhisper', cpuSetup: { allies: ['thundering-raptor'] } },
     { rival: 'ada-copperwick', cpuSetup: { allies: ['machinist-of-brass'] } },
     { rival: 'chancellor-brassmaw', cpuSetup: { allies: ['brass-steam-knight'] } },
     { rival: 'malachar-the-unmade', cpuSetup: { extraHealth: 5 } },

@@ -8,7 +8,7 @@ export default defineCard({
   name: 'Storm Plate',
   text: 'At the start of each phase: deal 2 lightning damage to a random enemy ally.',
   faction: 'neon',
-  restriction: { factions: ['neon'], sides: ['dawn'] },
+  restriction: { factions: ['neon'], sides: ['eclipse'] },
   rarity: 'legendary',
   price: 2320,
   element: 'lightning',

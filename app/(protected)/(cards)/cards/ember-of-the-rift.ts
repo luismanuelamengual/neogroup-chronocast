@@ -7,7 +7,7 @@ export default defineCard({
   name: 'Ember of the Rift',
   text: 'When it enters: burn the enemy hero (3).',
   faction: 'neutral',
-  restriction: {},
+  restriction: { sides: ['eclipse'] },
   rarity: 'rare',
   element: 'fire',
   resist: ['fire'],

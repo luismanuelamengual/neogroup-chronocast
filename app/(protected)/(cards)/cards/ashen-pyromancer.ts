@@ -7,7 +7,7 @@ export default defineCard({
   name: 'Ashen Pyromancer',
   text: 'When it enters: burn every enemy ally (2) and your hero (2).',
   faction: 'neutral',
-  restriction: { sides: ['eclipse'] },
+  restriction: { sides: ['dawn'] },
   rarity: 'exotic',
   element: 'fire',
   price: 3160,

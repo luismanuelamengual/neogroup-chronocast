@@ -8,7 +8,7 @@ export default defineCard({
   text: '',
   flavor: 'Born hungry.',
   faction: 'primal',
-  restriction: { factions: ['primal'], sides: ['dawn'] },
+  restriction: { factions: ['primal'], sides: ['eclipse'] },
   rarity: 'common',
   weak: ['ice'],
   cost: 1,

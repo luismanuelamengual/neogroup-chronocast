@@ -7,7 +7,7 @@ export default defineCard({
   name: 'Doomsayer of Rot',
   text: 'When it dies: the rival discards a random card.',
   faction: 'void',
-  restriction: { factions: ['void'], sides: ['eclipse'] },
+  restriction: { factions: ['void'], sides: ['dawn'] },
   rarity: 'common',
   price: 50,
   cost: 3,

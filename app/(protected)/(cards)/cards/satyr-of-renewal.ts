@@ -7,7 +7,7 @@ export default defineCard({
   name: 'Satyr of Renewal',
   text: 'At the start of each phase: your Fae heal 2.',
   faction: 'neutral',
-  restriction: { sides: ['dawn'] },
+  restriction: { sides: ['eclipse'] },
   rarity: 'common',
   resist: ['arcane'],
   weak: ['shadow'],

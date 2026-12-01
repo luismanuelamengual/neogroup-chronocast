@@ -8,7 +8,7 @@ export default defineCard({
   text: 'When it dies: your hero gains 2 energy.',
   flavor: 'She has been angry since the Bronze Age.',
   faction: 'neutral',
-  restriction: { sides: ['eclipse'] },
+  restriction: { sides: ['dawn'] },
   rarity: 'common',
   price: 50,
   cost: 3,

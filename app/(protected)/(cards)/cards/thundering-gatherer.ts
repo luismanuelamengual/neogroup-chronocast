@@ -7,7 +7,7 @@ export default defineCard({
   name: 'Thundering Gatherer',
   text: 'When a trap of yours goes off: deal 2 damage to a random enemy ally.',
   faction: 'primal',
-  restriction: { factions: ['primal'], sides: ['eclipse'] },
+  restriction: { factions: ['primal'], sides: ['dawn'] },
   rarity: 'uncommon',
   resist: ['ice'],
   price: 200,

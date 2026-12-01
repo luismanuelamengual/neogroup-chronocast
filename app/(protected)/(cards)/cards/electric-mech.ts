@@ -7,7 +7,7 @@ export default defineCard({
   name: 'Electric Mech',
   text: 'When it enters: your other Cyborgs gain +1 attack and +1 health.',
   faction: 'neon',
-  restriction: { factions: ['neon'] },
+  restriction: { factions: ['neon'], sides: ['eclipse'] },
   rarity: 'common',
   weak: ['lightning'],
   price: 60,

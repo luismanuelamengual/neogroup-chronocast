@@ -8,7 +8,7 @@ export default defineCard({
   text: '',
   flavor: 'Death was just a long nap.',
   faction: 'void',
-  restriction: { factions: ['void'], sides: ['dawn'] },
+  restriction: { factions: ['void'], sides: ['eclipse'] },
   rarity: 'common',
   resist: ['shadow', 'ice'],
   cost: 1,

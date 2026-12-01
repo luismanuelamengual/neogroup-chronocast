@@ -7,7 +7,7 @@ export default defineCard({
   name: 'Dawnbell Healer',
   text: 'When it attacks: your allies heal 1.',
   faction: 'neutral',
-  restriction: { sides: ['dawn'] },
+  restriction: { sides: ['eclipse'] },
   rarity: 'common',
   price: 60,
   cost: 3,
