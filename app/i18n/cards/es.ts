@@ -611,7 +611,7 @@ export const CARDS_ES: Record<string, CardTranslation> = {
   },
   'circlet-of-flame': {
     name: 'Diadema de Llamas',
-    text: 'Al equiparla: los Dracos ganan Vuelo.',
+    text: 'Al equiparla: los Dracos ganan Volador.',
     flavor: 'Bajo ella, las ideas arden más fuerte.'
   },
   'circlet-of-mana': {
@@ -1645,9 +1645,9 @@ export const CARDS_ES: Record<string, CardTranslation> = {
   'hydra-of-the-senate': { name: 'Hidra del Senado', text: 'Al morir: invoca 2 Conscriptos Hoplitas.' },
   'ilyra-starweaver': {
     name: 'Ilyra Starweaver',
-    text: 'Lluvia de Estrellas (3): hace 5 de daño de arcano a 3 slots enemigos distintos. Poder mágico +1 (los hechizos hacen 1 de daño más).',
+    text: 'Lluvia de Estrellas (3): hace 4 de daño de arcano a 3 slots enemigos distintos. Poder mágico +1 (los hechizos hacen 1 de daño más).',
     flavor: 'Lee el futuro en las constelaciones, y después lo reescribe.',
-    ability: { name: 'Lluvia de Estrellas', text: 'Hace 5 de daño de arcano a 3 slots enemigos distintos.' }
+    ability: { name: 'Lluvia de Estrellas', text: 'Hace 4 de daño de arcano a 3 slots enemigos distintos.' }
   },
   'ilyras-slash': {
     name: 'Tajo de Ilyra',
@@ -1735,7 +1735,7 @@ export const CARDS_ES: Record<string, CardTranslation> = {
     text: 'Cuando el héroe ataca con ella: el aliado al que golpea queda como Presa.',
     flavor: 'Lanzada por la selva, atrapada por nadie.'
   },
-  'jetpack-courier': { name: 'Mensajera a Reacción', text: 'Mientras tenga 2 o más adjuntos, tiene Vuelo.' },
+  'jetpack-courier': { name: 'Mensajera a Reacción', text: 'Mientras tenga 2 o más adjuntos, tiene Volador.' },
   'kades-cleaver': {
     name: 'Cuchilla de Plasma de Kade',
     text: 'Cuando el héroe ataca con ella: los Sicarios ganan +1 de ataque esta fase.',
@@ -3155,7 +3155,7 @@ export const CARDS_ES: Record<string, CardTranslation> = {
   },
   'snare-of-the-ambush': {
     name: 'Lazo de la Emboscada',
-    text: 'Devuelve a la mano de su dueño a todos los aliados enemigos con Vuelo.'
+    text: 'Devuelve a la mano de su dueño a todos los aliados enemigos con Volador.'
   },
   'snare-of-the-rift': {
     name: 'Lazo de la Grieta',
@@ -3232,7 +3232,7 @@ export const CARDS_ES: Record<string, CardTranslation> = {
   },
   'spike-of-the-hawk': {
     name: 'Púa del Halcón',
-    text: 'Hace 5 de daño de viento a un aliado enemigo; si tiene Vuelo, lo devuelve a la mano de su dueño.',
+    text: 'Hace 5 de daño de viento a un aliado enemigo; si tiene Volador, lo devuelve a la mano de su dueño.',
     flavor: 'Veloz como el halcón que la guía.'
   },
   'spike-of-the-hunt': {
@@ -3841,7 +3841,7 @@ export const CARDS_ES: Record<string, CardTranslation> = {
   },
   'vigor-of-the-archmage': {
     name: 'Vigor del Archimago',
-    text: 'Un aliado propio gana Vuelo y +2 de vida.',
+    text: 'Un aliado propio gana Volador y +2 de vida.',
     flavor: 'El archimago comparte una chispa de su energía infinita.'
   },
   'vigor-of-the-jungle': {

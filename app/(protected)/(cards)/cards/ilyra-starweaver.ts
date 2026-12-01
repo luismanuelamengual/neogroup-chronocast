@@ -5,7 +5,7 @@ export default defineCard({
   id: 'ilyra-starweaver',
   type: 'hero',
   name: 'Ilyra Starweaver',
-  text: 'Starfall (3): deal 5 arcane damage to 3 different enemy slots. Spell power +1 (your spells deal 1 more damage).',
+  text: 'Starfall (3): deal 4 arcane damage to 3 different enemy slots. Spell power +1 (your spells deal 1 more damage).',
   flavor: 'She reads the future in the constellations, then rewrites it.',
   faction: 'arcane',
   side: 'dawn',
@@ -17,7 +17,7 @@ export default defineCard({
   spellPower: 1,
   ability: {
     name: 'Starfall',
-    text: 'Deal 5 arcane damage to 3 different enemy slots.',
+    text: 'Deal 4 arcane damage to 3 different enemy slots.',
     cost: 3,
     targets: ['enemySlot', 'enemySlot', 'enemySlot'],
     canActivate(ctx) {
@@ -27,7 +27,7 @@ export default defineCard({
     },
     activate(ctx) {
       for (const target of ctx.targets) {
-        damage(ctx, target, 5)
+        damage(ctx, target, 4)
       }
     }
   },

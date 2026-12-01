@@ -168,7 +168,7 @@ Todas las constantes de esta sección viven en `(engine)/data/rules.ts` (`STARTI
 | `weapon`     | Arma               | Se adjunta al héroe: ataque y durabilidad, a veces con efecto (veneno, robo de vida...).                                                                                               |
 | `armor`      | Armadura           | Se adjunta al héroe: reducción de daño por golpe y durabilidad en golpes, y a veces un efecto (espinas, resistencia...).                                                               |
 | `item`       | Objeto             | Consumible de un solo uso (poción, bomba).                                                                                                                                             |
-| `attachment` | Adjunto            | Se adjunta a un aliado (propio o enemigo): suma ataque o vida, da palabras clave (Protector, Sigilo, Vuelo...), reduce o duplica el daño recibido. Se descarta cuando muere el aliado. |
+| `attachment` | Adjunto            | Se adjunta a un aliado (propio o enemigo): suma ataque o vida, da palabras clave (Protector, Sigilo, Volador...), reduce o duplica el daño recibido. Se descarta cuando muere el aliado. |
 | `artifact`   | Artefacto          | Queda en un slot de soporte con un efecto continuo o por fase; algunos tienen usos (`charges`) y se descartan al gastarlos.                                                            |
 | `location`   | Ubicación          | Efecto continuo de campo. Una por jugador.                                                                                                                                             |
 | `trap`       | Trampa             | Se juega boca abajo y se activa sola cuando se cumple su condición. Encaja con el juego simultáneo.                                                                                    |
@@ -182,7 +182,7 @@ Todas las constantes de esta sección viven en `(engine)/data/rules.ts` (`STARTI
 | `charge`    | Embestida          | Puede atacar desde el paso siguiente al que entra, sin esperar a la próxima fase |
 | `ranged`    | A distancia        | Sus ataques ignoran a los Protectores y no reciben el contraataque de Represalia |
 | `agile`     | Ágil               | Al moverse puede cambiar de lugar con cualquier aliado, no solo con un vecino    |
-| `flying`    | Vuelo              | Solo lo pueden atacar aliados con Vuelo o A distancia                            |
+| `flying`    | Volador            | Solo lo pueden atacar aliados con Volador o A distancia                          |
 | `stealth`   | Sigilo             | No se lo puede elegir como objetivo hasta que ataque                             |
 | `frenzy`    | Furia              | Puede atacar dos veces por fase                                                  |
 | `poison`    | Veneno             | El daño que hace a un aliado lo destruye                                         |

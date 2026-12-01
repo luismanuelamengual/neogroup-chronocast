@@ -125,7 +125,7 @@ describe("the heroes' abilities", () => {
     expect(next.players.a.hand).toHaveLength(2)
   })
 
-  it('Ilyra deals 5 arcane damage to three different enemy slots, never twice to the same one', () => {
+  it('Ilyra deals 4 arcane damage to three different enemy slots, never twice to the same one', () => {
     const state = match('ilyra-starweaver', { b: ['faithful-wanderer', 'faithful-wanderer'] })
     const health = state.players.b.hero.health
     const { state: next, fails } = run(
@@ -141,9 +141,9 @@ describe("the heroes' abilities", () => {
     )
 
     expect(fails).toEqual([])
-    expect(next.players.b.hero.health).toBe(health - 5)
-    expect(next.players.b.allies[0]!.health).toBe(9 - 5)
-    expect(next.players.b.allies[1]!.health).toBe(9 - 5)
+    expect(next.players.b.hero.health).toBe(health - 4)
+    expect(next.players.b.allies[0]!.health).toBe(9 - 4)
+    expect(next.players.b.allies[1]!.health).toBe(9 - 4)
 
     const twice = run(
       match('ilyra-starweaver', { b: ['faithful-wanderer'] }),

@@ -385,7 +385,7 @@ export const es = {
       charge: 'Embestida',
       ranged: 'A distancia',
       agile: 'Ágil',
-      flying: 'Vuelo',
+      flying: 'Volador',
       stealth: 'Sigilo',
       frenzy: 'Furia',
       poison: 'Veneno',
