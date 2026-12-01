@@ -9,7 +9,7 @@ export default defineCard({
   text: 'Your allies gain +1 attack and +2 health.',
   flavor: 'Lock shields, breathe together, stand together.',
   faction: 'primal',
-  restriction: { factions: ['primal'] },
+  restriction: { factions: ['primal', 'bronze'] },
   rarity: 'rare',
   price: 480,
   cost: 3,

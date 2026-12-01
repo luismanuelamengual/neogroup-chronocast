@@ -8,7 +8,7 @@ export default defineCard({
   text: 'The attacks of your allies deal 3 more damage. When an ally of yours takes damage: it dies.',
   flavor: 'Infinite power, finite patience.',
   faction: 'clockwork',
-  restriction: { factions: ['clockwork'] },
+  restriction: { factions: ['clockwork', 'arcane'] },
   rarity: 'common',
   price: 60,
   cost: 2,

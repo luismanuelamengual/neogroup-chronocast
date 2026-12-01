@@ -8,7 +8,7 @@ export default defineCard({
   name: 'Frost of the Hawk',
   text: 'Freeze an enemy ally and deal 3 ice damage to the enemy hero.',
   faction: 'arcane',
-  restriction: { factions: ['arcane'] },
+  restriction: { factions: ['arcane', 'primal'] },
   rarity: 'uncommon',
   element: 'ice',
   price: 160,

@@ -8,7 +8,7 @@ export default defineCard({
   text: 'When an enemy ally is summoned: freeze it.',
   flavor: 'One wire, one hundred volts.',
   faction: 'primal',
-  restriction: { factions: ['primal'] },
+  restriction: { factions: ['primal', 'neon'] },
   rarity: 'common',
   price: 60,
   cost: 2,

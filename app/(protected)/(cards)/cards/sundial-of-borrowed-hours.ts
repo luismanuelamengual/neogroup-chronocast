@@ -7,7 +7,7 @@ export default defineCard({
   name: 'Sundial of Borrowed Hours',
   text: 'At the start of each phase: your hero gains 1 energy. (3 uses)',
   faction: 'clockwork',
-  restriction: { factions: ['clockwork'] },
+  restriction: { factions: ['clockwork', 'bronze'] },
   rarity: 'common',
   price: 60,
   cost: 2,

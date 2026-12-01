@@ -9,7 +9,7 @@ export default defineCard({
   text: 'Freeze an enemy ally that costs 2 or less.',
   flavor: 'Even time needs to rest.',
   faction: 'arcane',
-  restriction: { factions: ['arcane'] },
+  restriction: { factions: ['arcane', 'clockwork'] },
   rarity: 'common',
   price: 40,
   cost: 2,

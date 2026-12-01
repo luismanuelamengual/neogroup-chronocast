@@ -9,7 +9,7 @@ export default defineCard({
   text: 'When your hero attacks with it: a random ally of yours heals 4.',
   flavor: 'Its light finds the lost and the hurt.',
   faction: 'arcane',
-  restriction: { factions: ['arcane'] },
+  restriction: { factions: ['arcane', 'bronze'] },
   rarity: 'rare',
   price: 420,
   cost: 3,

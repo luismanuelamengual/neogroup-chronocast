@@ -8,7 +8,7 @@ export default defineCard({
   name: 'Hex of Steel',
   text: 'Freeze an enemy ally and the allies next to it.',
   faction: 'arcane',
-  restriction: { factions: ['arcane'] },
+  restriction: { factions: ['arcane', 'void'] },
   rarity: 'uncommon',
   price: 140,
   cost: 2,

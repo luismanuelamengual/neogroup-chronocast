@@ -9,7 +9,7 @@ export default defineCard({
   text: "Return an enemy ally to its owner's hand and deal 3 arcane damage to the enemy hero. Fast.",
   flavor: 'Set at sunset, sprung by moonrise.',
   faction: 'arcane',
-  restriction: { factions: ['arcane'] },
+  restriction: { factions: ['arcane', 'primal'] },
   rarity: 'rare',
   price: 380,
   cost: 3,

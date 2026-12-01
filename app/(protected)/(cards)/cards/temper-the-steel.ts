@@ -8,7 +8,7 @@ export default defineCard({
   name: 'Temper the Steel',
   text: 'Your weapon and armor gain +2 durability each. Instant.',
   faction: 'bronze',
-  restriction: { factions: ['bronze'] },
+  restriction: { factions: ['bronze', 'clockwork'] },
   rarity: 'uncommon',
   price: 140,
   cost: 2,

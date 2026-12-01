@@ -9,7 +9,7 @@ export default defineCard({
   text: 'The last weapon or armor of your discard pile returns to your hand.',
   flavor: 'Nothing broken stays broken in her forge.',
   faction: 'bronze',
-  restriction: { factions: ['bronze'] },
+  restriction: { factions: ['bronze', 'clockwork'] },
   rarity: 'common',
   price: 60,
   cost: 2,

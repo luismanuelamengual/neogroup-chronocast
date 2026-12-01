@@ -316,17 +316,19 @@ Un héroe puede usar la carta si cumple **todos** los criterios que la carta lis
 
 ### 4.3 Pool de cartas de cada héroe
 
-Cada héroe puede usar **entre 320 y 360 cartas**, repartidas en tres capas (`(cards)/data/heroPools.ts`, `poolLayer` y `heroPoolLayers` en `(cards)/utils/heroPool.ts`):
+Cada héroe puede usar **entre 340 y 380 cartas**, repartidas en tres capas (`(cards)/data/heroPools.ts`, `poolLayer` y `heroPoolLayers` en `(cards)/utils/heroPool.ts`):
 
 | Capa      | Qué cartas son                                                                                        | Por héroe |
 | --------- | ----------------------------------------------------------------------------------------------------- | --------- |
 | `neutral` | Sin restricción: las usa cualquier héroe                                                              | 140 a 165 |
 | `side`    | Solo piden bando (`{ sides: [...] }`): las usan los 6 héroes del Alba o del Eclipse                   | 105 a 130 |
-| `faction` | Piden facción o héroe: las compartidas por la facción, las de facción y bando (tribus) y las de firma | 60 a 85   |
+| `faction` | Piden facción o héroe: las compartidas por la facción, las de facción y bando (tribus) y las de firma | 70 a 100  |
 
-El objetivo de diseño es ~150 neutrales, ~115 de bando y ~70 de facción (52 compartidas por los dos héroes de la facción, ~15 de su tribu y ~3 de firma).
+El objetivo de diseño es ~150 neutrales, ~115 de bando y ~80 de facción (52 compartidas por los dos héroes de la facción, ~15 de su tribu, ~3 de firma y ~10 que le abren otras facciones).
 
-**Cartas prestadas.** 20 cartas de cada facción solo piden bando (10 del Alba y 10 del Eclipse): conservan su `faction` (y con ella el arte y el marco de su era), pero las puede usar cualquier héroe de ese bando. Los aliados van al bando de su tribu (pueblos al Alba, criaturas al Eclipse). Son las únicas cartas cuya `faction` no aparece en su restricción. `tests/unit/heroPools.test.ts` falla si algún héroe sale de esos rangos.
+**Cartas prestadas.** 20 cartas de cada facción solo piden bando (10 del Alba y 10 del Eclipse): conservan su `faction` (y con ella el arte y el marco de su era), pero las puede usar cualquier héroe de ese bando. Los aliados van al bando de su tribu (pueblos al Alba, criaturas al Eclipse). Son las únicas cartas cuya `faction` no aparece en su restricción.
+
+**Cartas de varias facciones.** Algunas cartas de facción también se abren a otra facción cuando tienen sentido para ella por su tema (`{ factions: ['arcane', 'clockwork'] }`): un reloj detenido sirve a Relojería, un muro de escudos a Bronce, un maleficio al Vacío. No hay parejas fijas: se decide carta por carta, y solo con cartas cuyo efecto no depende de una mecánica exclusiva de su facción (Presa, Mejorado, Panoplia, Consumir…). La primera facción de la lista es siempre la de la carta, que conserva su arte y su marco.
 
 Cada bando tiene su personalidad en las cartas que solo piden bando: el **Alba** cura, protege (Protector, Represalia, limpiar veneno y quemadura) y da segundas oportunidades (revivir, recuperar aliados de la pila); el **Eclipse** paga con la vida de su héroe para ganar poder (energía, Chronos, cartas), envenena, quema y hace descartar al rival.
 

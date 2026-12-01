@@ -9,7 +9,7 @@ export default defineCard({
   text: 'Deal 7 lightning damage to 2 different enemy slots.',
   flavor: 'Why choose?',
   faction: 'arcane',
-  restriction: { factions: ['arcane'] },
+  restriction: { factions: ['arcane', 'neon'] },
   rarity: 'exotic',
   price: 3160,
   cost: 5,

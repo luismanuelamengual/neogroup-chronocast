@@ -7,7 +7,7 @@ export default defineCard({
   name: 'Plasma Arm',
   text: 'Attach to an ally of yours: it gains +3 attack and its attacks deal lightning damage.',
   faction: 'neon',
-  restriction: { factions: ['neon'] },
+  restriction: { factions: ['neon', 'clockwork'] },
   rarity: 'uncommon',
   price: 160,
   cost: 2,

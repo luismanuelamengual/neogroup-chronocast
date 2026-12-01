@@ -9,7 +9,7 @@ export default defineCard({
   text: 'Your weapon and armor gain +3 durability each.',
   flavor: 'Out of time, never out of balance.',
   faction: 'clockwork',
-  restriction: { factions: ['clockwork'] },
+  restriction: { factions: ['clockwork', 'bronze'] },
   rarity: 'uncommon',
   price: 160,
   cost: 3,

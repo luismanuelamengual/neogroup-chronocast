@@ -7,7 +7,7 @@ export default defineCard({
   name: 'Clock of Dusk',
   text: 'At the start of each phase: the enemy hero loses 1 energy. (3 uses)',
   faction: 'clockwork',
-  restriction: { factions: ['clockwork'] },
+  restriction: { factions: ['clockwork', 'void'] },
   rarity: 'common',
   price: 50,
   cost: 2,

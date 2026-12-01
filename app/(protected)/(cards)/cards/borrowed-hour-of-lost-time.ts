@@ -9,7 +9,7 @@ export default defineCard({
   text: 'Your hero gains 3 energy. Instant.',
   flavor: 'Borrowed from a day that never came.',
   faction: 'clockwork',
-  restriction: { factions: ['clockwork'] },
+  restriction: { factions: ['clockwork', 'void'] },
   rarity: 'uncommon',
   price: 140,
   cost: 2,

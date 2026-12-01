@@ -9,7 +9,7 @@ export default defineCard({
   text: 'An ally of yours that has an attachment gains +6 attack this phase. Instant.',
   flavor: 'Mages to the tower! Bring your books!',
   faction: 'bronze',
-  restriction: { factions: ['bronze'] },
+  restriction: { factions: ['bronze', 'arcane'] },
   rarity: 'uncommon',
   price: 140,
   cost: 2,

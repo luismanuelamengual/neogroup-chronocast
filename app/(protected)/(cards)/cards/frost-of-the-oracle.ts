@@ -9,7 +9,7 @@ export default defineCard({
   text: 'Stun an enemy ally and a random ally next to it. Fast.',
   flavor: 'She saw the winter coming and sent it ahead.',
   faction: 'bronze',
-  restriction: { factions: ['bronze'] },
+  restriction: { factions: ['bronze', 'arcane'] },
   rarity: 'epic',
   price: 1090,
   cost: 3,

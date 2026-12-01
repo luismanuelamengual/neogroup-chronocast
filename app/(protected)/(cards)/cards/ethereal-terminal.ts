@@ -8,7 +8,7 @@ export default defineCard({
   text: 'At the start of each phase: you gain 1 Chronos this phase. (2 uses)',
   flavor: 'It connects to libraries that no longer exist.',
   faction: 'clockwork',
-  restriction: { factions: ['clockwork'] },
+  restriction: { factions: ['clockwork', 'neon'] },
   rarity: 'uncommon',
   price: 140,
   cost: 3,

@@ -9,7 +9,7 @@ export default defineCard({
   text: 'Freeze a random enemy ally.',
   flavor: 'Every step costs a little blood.',
   faction: 'arcane',
-  restriction: { factions: ['arcane'] },
+  restriction: { factions: ['arcane', 'void'] },
   rarity: 'common',
   price: 40,
   cost: 2,

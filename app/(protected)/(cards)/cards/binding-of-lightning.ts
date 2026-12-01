@@ -9,7 +9,7 @@ export default defineCard({
   text: 'Stun an enemy ally for two phases. Fast.',
   flavor: 'Chains that spark and sting.',
   faction: 'neon',
-  restriction: { factions: ['neon'] },
+  restriction: { factions: ['neon', 'arcane'] },
   rarity: 'uncommon',
   price: 160,
   cost: 3,

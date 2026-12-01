@@ -8,7 +8,7 @@ export default defineCard({
   text: 'Every damage your allies take is 1 lower.',
   flavor: 'It broadcasts nothing. Loudly.',
   faction: 'neon',
-  restriction: { factions: ['neon'] },
+  restriction: { factions: ['neon', 'bronze'] },
   rarity: 'uncommon',
   price: 140,
   cost: 2,

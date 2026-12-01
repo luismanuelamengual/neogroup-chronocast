@@ -9,7 +9,7 @@ export default defineCard({
   text: 'When an attack of your hero with it kills an ally: your hero heals 6.',
   flavor: 'Every arrow comes back with something.',
   faction: 'primal',
-  restriction: { factions: ['primal'] },
+  restriction: { factions: ['primal', 'void'] },
   rarity: 'epic',
   price: 1100,
   cost: 5,

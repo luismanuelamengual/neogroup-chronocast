@@ -9,7 +9,7 @@ export default defineCard({
   text: 'Your weapon gains +2 attack and +2 durability.',
   flavor: "No one touches the warlord's people.",
   faction: 'clockwork',
-  restriction: { factions: ['clockwork'] },
+  restriction: { factions: ['clockwork', 'bronze'] },
   rarity: 'uncommon',
   price: 160,
   cost: 3,

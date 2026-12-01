@@ -9,7 +9,7 @@ export default defineCard({
   text: 'Attach to an enemy ally: each time it takes damage, your hero heals 2.',
   flavor: 'It feeds on magic, one rune at a time.',
   faction: 'void',
-  restriction: { factions: ['void'] },
+  restriction: { factions: ['void', 'arcane'] },
   rarity: 'common',
   price: 50,
   cost: 1,

@@ -9,7 +9,7 @@ export default defineCard({
   text: 'Poison an enemy ally (1) for every 2 cards in your discard pile (up to 5).',
   flavor: 'Rot finds the weak spot first.',
   faction: 'void',
-  restriction: { factions: ['void'] },
+  restriction: { factions: ['void', 'primal'] },
   rarity: 'common',
   price: 50,
   cost: 1,

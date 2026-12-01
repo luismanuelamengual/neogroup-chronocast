@@ -8,7 +8,7 @@ export default defineCard({
   name: 'Open Grimoire',
   text: 'Draw the first spell of your deck.',
   faction: 'arcane',
-  restriction: { factions: ['arcane'] },
+  restriction: { factions: ['arcane', 'void'] },
   rarity: 'common',
   price: 50,
   cost: 2,

@@ -9,7 +9,7 @@ export default defineCard({
   text: "Return the enemy ally with the most attack to its owner's hand. Slow.",
   flavor: 'Hot coals hide under the leaves.',
   faction: 'arcane',
-  restriction: { factions: ['arcane'] },
+  restriction: { factions: ['arcane', 'primal'] },
   rarity: 'uncommon',
   price: 140,
   cost: 2,

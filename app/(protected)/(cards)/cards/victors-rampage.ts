@@ -8,7 +8,7 @@ export default defineCard({
   text: 'When an enemy ally dies: your hero heals 4. (6 uses)',
   flavor: 'Every fallen foe is a breath of life.',
   faction: 'void',
-  restriction: { factions: ['void'] },
+  restriction: { factions: ['void', 'bronze'] },
   rarity: 'uncommon',
   price: 160,
   cost: 2,

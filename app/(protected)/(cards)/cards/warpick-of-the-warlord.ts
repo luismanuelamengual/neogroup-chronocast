@@ -9,7 +9,7 @@ export default defineCard({
   text: 'When it is equipped: your armor gains +2 durability.',
   flavor: 'It has broken crowns.',
   faction: 'bronze',
-  restriction: { factions: ['bronze'] },
+  restriction: { factions: ['bronze', 'primal'] },
   rarity: 'common',
   price: 40,
   cost: 2,

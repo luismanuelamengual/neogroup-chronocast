@@ -8,7 +8,7 @@ export default defineCard({
   name: 'Hex of Runes',
   text: "Return an enemy ally to its owner's hand and stun a random enemy ally. Fast.",
   faction: 'arcane',
-  restriction: { factions: ['arcane'] },
+  restriction: { factions: ['arcane', 'void'] },
   rarity: 'rare',
   price: 540,
   cost: 3,

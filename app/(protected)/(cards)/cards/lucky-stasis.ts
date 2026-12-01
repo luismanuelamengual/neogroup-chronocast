@@ -8,7 +8,7 @@ export default defineCard({
   name: 'Lucky Stasis',
   text: "Return a frozen enemy ally to its owner's hand and draw a card. Fast.",
   faction: 'arcane',
-  restriction: { factions: ['arcane'] },
+  restriction: { factions: ['arcane', 'clockwork'] },
   rarity: 'rare',
   price: 420,
   cost: 4,

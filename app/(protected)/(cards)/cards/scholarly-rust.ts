@@ -8,7 +8,7 @@ export default defineCard({
   name: 'Scholarly Rust',
   text: 'The enemy weapon and armor lose 2 durability each. Fast.',
   faction: 'clockwork',
-  restriction: { factions: ['clockwork'] },
+  restriction: { factions: ['clockwork', 'void'] },
   rarity: 'common',
   price: 50,
   cost: 2,

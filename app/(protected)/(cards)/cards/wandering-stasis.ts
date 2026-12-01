@@ -9,7 +9,7 @@ export default defineCard({
   text: "Return every enemy ally that costs 2 or less to its owner's hand.",
   flavor: 'Time pauses to look around.',
   faction: 'arcane',
-  restriction: { factions: ['arcane'] },
+  restriction: { factions: ['arcane', 'clockwork'] },
   rarity: 'uncommon',
   price: 140,
   cost: 2,

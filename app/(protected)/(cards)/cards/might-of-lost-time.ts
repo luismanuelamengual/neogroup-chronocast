@@ -9,7 +9,7 @@ export default defineCard({
   text: 'Your allies gain +3 attack this phase. Instant.',
   flavor: 'Power borrowed from forgotten heroes.',
   faction: 'bronze',
-  restriction: { factions: ['bronze'] },
+  restriction: { factions: ['bronze', 'clockwork'] },
   rarity: 'uncommon',
   price: 200,
   cost: 3,

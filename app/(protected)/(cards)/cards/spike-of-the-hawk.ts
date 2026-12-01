@@ -9,7 +9,7 @@ export default defineCard({
   text: "Deal 5 wind damage to an enemy ally; if it has Flying, return it to its owner's hand.",
   flavor: 'Swift as the hawk that guides it.',
   faction: 'arcane',
-  restriction: { factions: ['arcane'] },
+  restriction: { factions: ['arcane', 'primal'] },
   rarity: 'epic',
   element: 'wind',
   price: 1100,

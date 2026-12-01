@@ -9,7 +9,7 @@ export default defineCard({
   text: 'When your hero attacks with it: you gain 1 Chronos this phase.',
   flavor: 'It digs through time instead of stone.',
   faction: 'clockwork',
-  restriction: { factions: ['clockwork'] },
+  restriction: { factions: ['clockwork', 'neon'] },
   rarity: 'epic',
   element: 'time',
   price: 1000,

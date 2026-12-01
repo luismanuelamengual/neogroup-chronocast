@@ -8,7 +8,7 @@ export default defineCard({
   text: 'When an enemy ally attacks: deal 7 light damage to it.',
   flavor: 'It softens every blow.',
   faction: 'primal',
-  restriction: { factions: ['primal'] },
+  restriction: { factions: ['primal', 'arcane'] },
   rarity: 'legendary',
   element: 'light',
   price: 2080,

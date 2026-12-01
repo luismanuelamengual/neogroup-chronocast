@@ -8,7 +8,7 @@ export default defineCard({
   name: 'Shock Gauntlet',
   text: 'Attach to an ally of yours: it gains +2 attack. Each time it attacks, deal 1 lightning damage to a random enemy ally.',
   faction: 'neon',
-  restriction: { factions: ['neon'] },
+  restriction: { factions: ['neon', 'clockwork'] },
   rarity: 'common',
   price: 60,
   cost: 2,

@@ -9,7 +9,7 @@ export default defineCard({
   text: 'An ally of yours gains +3 attack and +4 health. Instant.',
   flavor: 'Rage, now with plating.',
   faction: 'primal',
-  restriction: { factions: ['primal'] },
+  restriction: { factions: ['primal', 'bronze'] },
   rarity: 'rare',
   price: 360,
   cost: 3,

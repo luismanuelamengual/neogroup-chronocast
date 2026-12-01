@@ -9,7 +9,7 @@ export default defineCard({
   text: 'Attach to an enemy ally: when it dies, a random ally of your discard pile returns to play.',
   flavor: 'She saw your weakness long ago.',
   faction: 'void',
-  restriction: { factions: ['void'] },
+  restriction: { factions: ['void', 'arcane'] },
   rarity: 'uncommon',
   price: 140,
   cost: 3,

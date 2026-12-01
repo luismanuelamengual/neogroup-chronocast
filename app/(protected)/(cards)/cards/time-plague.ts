@@ -9,7 +9,7 @@ export default defineCard({
   text: 'The rival loses 2 Chronos capacity (it keeps at least 2), and you lose 1.',
   flavor: 'Time rots for everyone. Some more than others.',
   faction: 'void',
-  restriction: { factions: ['void'] },
+  restriction: { factions: ['void', 'clockwork'] },
   rarity: 'uncommon',
   price: 160,
   cost: 3,

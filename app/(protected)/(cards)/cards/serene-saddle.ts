@@ -8,7 +8,7 @@ export default defineCard({
   name: 'Serene Saddle',
   text: 'Attach to an ally of yours: it gains +1 attack and +4 health. When that ally dies: your hero gains 2 energy.',
   faction: 'primal',
-  restriction: { factions: ['primal'] },
+  restriction: { factions: ['primal', 'bronze'] },
   rarity: 'rare',
   price: 420,
   cost: 3,

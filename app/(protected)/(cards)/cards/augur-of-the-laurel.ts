@@ -7,7 +7,7 @@ export default defineCard({
   name: 'Augur of the Laurel',
   text: 'At the start of each phase: the allies next to it heal 2.',
   faction: 'bronze',
-  restriction: { factions: ['bronze'] },
+  restriction: { factions: ['bronze', 'arcane'] },
   rarity: 'common',
   resist: ['light'],
   price: 50,

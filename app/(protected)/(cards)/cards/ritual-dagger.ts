@@ -8,7 +8,7 @@ export default defineCard({
   name: 'Ritual Dagger',
   text: 'When it is equipped: sacrifice an ally of yours (the one you choose, or the weakest); it gains as much attack as that ally had.',
   faction: 'void',
-  restriction: { factions: ['void'] },
+  restriction: { factions: ['void', 'primal'] },
   rarity: 'common',
   price: 60,
   cost: 2,

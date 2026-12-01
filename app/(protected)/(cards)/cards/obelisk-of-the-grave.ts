@@ -7,7 +7,7 @@ export default defineCard({
   name: 'Obelisk of the Grave',
   text: 'When an ally of yours dies: your hero heals 3. (4 uses)',
   faction: 'void',
-  restriction: { factions: ['void'] },
+  restriction: { factions: ['void', 'bronze'] },
   rarity: 'common',
   price: 50,
   cost: 2,

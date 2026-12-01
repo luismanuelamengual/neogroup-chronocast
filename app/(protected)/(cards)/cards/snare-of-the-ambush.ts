@@ -8,7 +8,7 @@ export default defineCard({
   name: 'Snare of the Ambush',
   text: "Return every enemy ally with Flying to its owner's hand.",
   faction: 'arcane',
-  restriction: { factions: ['arcane'] },
+  restriction: { factions: ['arcane', 'primal'] },
   rarity: 'uncommon',
   price: 200,
   cost: 2,

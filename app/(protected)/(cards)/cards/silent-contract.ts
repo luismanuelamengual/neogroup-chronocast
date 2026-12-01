@@ -9,7 +9,7 @@ export default defineCard({
   text: 'An ally of yours that is not stunned or frozen destroys an enemy ally, and then it is stunned this phase.',
   flavor: 'Paid in advance. Done in silence.',
   faction: 'neon',
-  restriction: { factions: ['neon'] },
+  restriction: { factions: ['neon', 'void'] },
   rarity: 'epic',
   price: 1100,
   cost: 4,

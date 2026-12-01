@@ -9,7 +9,7 @@ export default defineCard({
   text: 'Destroy an enemy ally with 4 health or less. Fast.',
   flavor: 'Frozen in ash, like the cities of old.',
   faction: 'void',
-  restriction: { factions: ['void'] },
+  restriction: { factions: ['void', 'clockwork'] },
   rarity: 'rare',
   price: 380,
   cost: 3,

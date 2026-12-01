@@ -9,7 +9,7 @@ export default defineCard({
   text: 'Channel: when you cast a spell, it gains +1 durability.',
   flavor: 'The sky obeys it, mostly.',
   faction: 'arcane',
-  restriction: { factions: ['arcane'] },
+  restriction: { factions: ['arcane', 'neon'] },
   rarity: 'uncommon',
   element: 'lightning',
   price: 140,

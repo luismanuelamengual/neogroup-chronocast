@@ -8,7 +8,7 @@ export default defineCard({
   name: 'Overclock Chip',
   text: 'Attach to an ally of yours: it gains +3 attack. At the end of each phase, it takes 1 damage.',
   faction: 'neon',
-  restriction: { factions: ['neon'] },
+  restriction: { factions: ['neon', 'clockwork'] },
   rarity: 'common',
   price: 60,
   cost: 1,

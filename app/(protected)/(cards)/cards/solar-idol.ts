@@ -11,7 +11,7 @@ export default defineCard({
   text: 'At the start of each phase: if you have 3 or more allies, they gain +1 health. (3 uses)',
   flavor: 'It drinks the sun and gives back courage.',
   faction: 'bronze',
-  restriction: { factions: ['bronze'] },
+  restriction: { factions: ['bronze', 'primal'] },
   rarity: 'common',
   price: 50,
   cost: 2,

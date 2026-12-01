@@ -9,7 +9,7 @@ export default defineCard({
   text: 'When your hero attacks with it: it gains +1 attack.',
   flavor: 'It punches through armor and patience alike.',
   faction: 'bronze',
-  restriction: { factions: ['bronze'] },
+  restriction: { factions: ['bronze', 'neon'] },
   rarity: 'uncommon',
   price: 160,
   cost: 3,

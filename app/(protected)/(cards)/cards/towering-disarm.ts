@@ -9,7 +9,7 @@ export default defineCard({
   text: 'Destroy an enemy artifact or face-down trap. Fast.',
   flavor: 'Drop it. Now.',
   faction: 'clockwork',
-  restriction: { factions: ['clockwork'] },
+  restriction: { factions: ['clockwork', 'neon'] },
   rarity: 'common',
   price: 60,
   cost: 2,

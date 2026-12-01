@@ -8,7 +8,7 @@ export default defineCard({
   text: '',
   flavor: 'The empire remembers everything. For a price.',
   faction: 'bronze',
-  restriction: { factions: ['bronze'] },
+  restriction: { factions: ['bronze', 'arcane'] },
   rarity: 'common',
   price: 60,
   cost: 2,

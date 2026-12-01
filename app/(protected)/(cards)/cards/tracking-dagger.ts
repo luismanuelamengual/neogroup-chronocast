@@ -9,7 +9,7 @@ export default defineCard({
   text: 'When your hero attacks an ally with it: poison that ally (3).',
   flavor: 'It points toward its last victim.',
   faction: 'void',
-  restriction: { factions: ['void'] },
+  restriction: { factions: ['void', 'primal'] },
   rarity: 'exotic',
   price: 3160,
   cost: 6,

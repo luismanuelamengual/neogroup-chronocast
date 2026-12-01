@@ -8,7 +8,7 @@ export default defineCard({
   text: 'At the start of each phase: you gain 1 Chronos capacity. (2 uses)',
   flavor: 'Its shadow points to the end.',
   faction: 'clockwork',
-  restriction: { factions: ['clockwork'] },
+  restriction: { factions: ['clockwork', 'bronze'] },
   rarity: 'epic',
   price: 1090,
   cost: 4,

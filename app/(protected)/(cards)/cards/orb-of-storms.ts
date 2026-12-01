@@ -9,7 +9,7 @@ export default defineCard({
   text: 'When your hero attacks with it: deal 2 lightning damage to a random enemy ally.',
   flavor: 'A storm in a jar, minus the jar.',
   faction: 'arcane',
-  restriction: { factions: ['arcane'] },
+  restriction: { factions: ['arcane', 'neon'] },
   rarity: 'rare',
   element: 'lightning',
   price: 420,

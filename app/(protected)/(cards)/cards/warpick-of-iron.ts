@@ -9,7 +9,7 @@ export default defineCard({
   text: 'When it is equipped: destroy the enemy armor.',
   flavor: 'Made to open helmets like nutshells.',
   faction: 'clockwork',
-  restriction: { factions: ['clockwork'] },
+  restriction: { factions: ['clockwork', 'bronze'] },
   rarity: 'rare',
   price: 480,
   cost: 4,

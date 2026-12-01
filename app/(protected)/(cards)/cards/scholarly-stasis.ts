@@ -8,7 +8,7 @@ export default defineCard({
   name: 'Scholarly Stasis',
   text: 'Freeze an enemy ally and your artifacts gain 1 use.',
   faction: 'clockwork',
-  restriction: { factions: ['clockwork'] },
+  restriction: { factions: ['clockwork', 'arcane'] },
   rarity: 'rare',
   element: 'time',
   price: 360,
