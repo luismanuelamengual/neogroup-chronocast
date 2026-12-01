@@ -977,7 +977,7 @@ export const en: Messages = {
       intro:
         'A rift in time swallowed the Ninth Legion. Varro found it on the other side: in a Rome that never was, ruled by a usurper who wants the real one.',
       ending:
-        'Caelus falls and his laurel crown shatters into a thousand clocks. The Ninth goes home, a century late, with the eagle held high.',
+        'Taurus falls and his laurel crown shatters into a thousand clocks. The Ninth goes home, a century late, with the eagle held high.',
       stages: {
         s1: {
           name: 'Ilyra Starweaver',
@@ -1005,19 +1005,19 @@ export const en: Messages = {
         },
         s7: {
           name: 'Chancellor Brassmaw',
-          text: 'A brass automaton chancellor who owns almost every clock. Caelus the Usurper sent this champion to stop the march before the final battle.'
+          text: 'A brass automaton chancellor who owns almost every clock. Taurus the Usurper sent this champion to stop the march before the final battle.'
         },
         s8: {
           name: 'Malachar the Unmade',
-          text: 'A sorcerer who unmade himself to see what lies beyond time. Caelus the Usurper sent this champion to stop the march before the final battle.'
+          text: 'A sorcerer who unmade himself to see what lies beyond time. Taurus the Usurper sent this champion to stop the march before the final battle.'
         },
         s9: {
           name: 'Queen Static',
-          text: 'A queen who lives in the noise between channels. Caelus the Usurper sent this champion to stop the march before the final battle.'
+          text: 'A queen who lives in the noise between channels. Taurus the Usurper sent this champion to stop the march before the final battle.'
         },
         s10: {
-          name: 'Caelus the Usurper',
-          text: 'On his bronze throne, surrounded by broken clocks, Caelus waits. His praetorians know no fear.'
+          name: 'Taurus the Usurper',
+          text: 'On his bronze throne, surrounded by broken clocks, Taurus waits. His praetorians know no fear.'
         }
       }
     },
@@ -1057,7 +1057,7 @@ export const en: Messages = {
           text: 'A queen who lives in the noise between channels. Morgrath, the Lich Abbot sent this champion to stop the march before the final battle.'
         },
         s8: {
-          name: 'Caelus the Usurper',
+          name: 'Taurus the Usurper',
           text: 'A minotaur emperor of a Rome that never was, wearing a stolen crown. Morgrath, the Lich Abbot sent this champion to stop the march before the final battle.'
         },
         s9: {
@@ -1102,7 +1102,7 @@ export const en: Messages = {
           text: 'A queen who lives in the noise between channels. Word of the journey has spread, and this rival wants to end it.'
         },
         s7: {
-          name: 'Caelus the Usurper',
+          name: 'Taurus the Usurper',
           text: 'A minotaur emperor of a Rome that never was, wearing a stolen crown. Ooma Bonewhisper sent this champion to stop the march before the final battle.'
         },
         s8: {
@@ -1155,7 +1155,7 @@ export const en: Messages = {
           text: 'A queen who lives in the noise between channels. Kora Wildfang sent this champion to stop the march before the final battle.'
         },
         s8: {
-          name: 'Caelus the Usurper',
+          name: 'Taurus the Usurper',
           text: 'A minotaur emperor of a Rome that never was, wearing a stolen crown. Kora Wildfang sent this champion to stop the march before the final battle.'
         },
         s9: {
@@ -1204,7 +1204,7 @@ export const en: Messages = {
           text: 'A queen who lives in the noise between channels. Chancellor Brassmaw sent this champion to stop the march before the final battle.'
         },
         s8: {
-          name: 'Caelus the Usurper',
+          name: 'Taurus the Usurper',
           text: 'A minotaur emperor of a Rome that never was, wearing a stolen crown. Chancellor Brassmaw sent this champion to stop the march before the final battle.'
         },
         s9: {
@@ -1249,7 +1249,7 @@ export const en: Messages = {
           text: 'An inventor from the steam era whose machines run on stolen seconds. Word of the journey has spread, and this rival wants to end it.'
         },
         s7: {
-          name: 'Caelus the Usurper',
+          name: 'Taurus the Usurper',
           text: 'A minotaur emperor of a Rome that never was, wearing a stolen crown. Queen Static sent this champion to stop the march before the final battle.'
         },
         s8: {
@@ -1302,7 +1302,7 @@ export const en: Messages = {
           text: 'An abbot dead for three centuries who still says mass to his ghosts. Nyx Hollowsong sent this champion to stop the march before the final battle.'
         },
         s8: {
-          name: 'Caelus the Usurper',
+          name: 'Taurus the Usurper',
           text: 'A minotaur emperor of a Rome that never was, wearing a stolen crown. Nyx Hollowsong sent this champion to stop the march before the final battle.'
         },
         s9: {
@@ -1367,9 +1367,9 @@ export const en: Messages = {
     'caelus-the-usurper': {
       title: 'The True Crown',
       intro:
-        'Caelus, the minotaur emperor, already rules a Rome that never was. For nobody to call his crown fake he needs just one more thing: the legate of the Ninth Legion on his knees, the only Roman who never bowed to a beast.',
+        'Taurus, the minotaur emperor, already rules a Rome that never was. For nobody to call his crown fake he needs just one more thing: the legate of the Ninth Legion on his knees, the only Roman who never bowed to a beast.',
       ending:
-        'Varro falls on his shield, but he does not kneel. Caelus keeps the victory and the doubt: is a crown you have to win by force a real crown at all?',
+        'Varro falls on his shield, but he does not kneel. Taurus keeps the victory and the doubt: is a crown you have to win by force a real crown at all?',
       stages: {
         s1: {
           name: 'Kora Wildfang',
@@ -1453,7 +1453,7 @@ export const en: Messages = {
           text: 'A queen who lives in the noise between channels. Chancellor Brassmaw sent this champion to stop the march before the final battle.'
         },
         s9: {
-          name: 'Caelus the Usurper',
+          name: 'Taurus the Usurper',
           text: 'A minotaur emperor of a Rome that never was, wearing a stolen crown. Chancellor Brassmaw sent this champion to stop the march before the final battle.'
         },
         s10: {
@@ -1502,7 +1502,7 @@ export const en: Messages = {
           text: 'A queen who lives in the noise between channels. Ada Copperwick sent this champion to stop the march before the final battle.'
         },
         s9: {
-          name: 'Caelus the Usurper',
+          name: 'Taurus the Usurper',
           text: 'A minotaur emperor of a Rome that never was, wearing a stolen crown. Ada Copperwick sent this champion to stop the march before the final battle.'
         },
         s10: {
@@ -1514,9 +1514,9 @@ export const en: Messages = {
     'queen-static': {
       title: 'Prime Time',
       intro:
-        'Queen Static lives in the noise between channels, and the noise has started to repeat a name: Caelus. A minotaur emperor from a Rome that never was wants her signal to announce his coronation in every era at once.',
+        'Queen Static lives in the noise between channels, and the noise has started to repeat a name: Taurus. A minotaur emperor from a Rome that never was wants her signal to announce his coronation in every era at once.',
       ending:
-        'Caelus falls off his throne live, in front of every screen in history. Queen Static keeps the broadcast going: it is the best thing she has ever aired.',
+        'Taurus falls off his throne live, in front of every screen in history. Queen Static keeps the broadcast going: it is the best thing she has ever aired.',
       stages: {
         s1: {
           name: 'Legate Varro',
@@ -1544,19 +1544,19 @@ export const en: Messages = {
         },
         s7: {
           name: 'Ada Copperwick',
-          text: 'An inventor from the steam era whose machines run on stolen seconds. Caelus the Usurper sent this champion to stop the march before the final battle.'
+          text: 'An inventor from the steam era whose machines run on stolen seconds. Taurus the Usurper sent this champion to stop the march before the final battle.'
         },
         s8: {
           name: 'Malachar the Unmade',
-          text: 'A sorcerer who unmade himself to see what lies beyond time. Caelus the Usurper sent this champion to stop the march before the final battle.'
+          text: 'A sorcerer who unmade himself to see what lies beyond time. Taurus the Usurper sent this champion to stop the march before the final battle.'
         },
         s9: {
           name: 'Morgrath, the Lich Abbot',
-          text: 'An abbot dead for three centuries who still says mass to his ghosts. Caelus the Usurper sent this champion to stop the march before the final battle.'
+          text: 'An abbot dead for three centuries who still says mass to his ghosts. Taurus the Usurper sent this champion to stop the march before the final battle.'
         },
         s10: {
-          name: 'Caelus the Usurper',
-          text: 'On his bronze throne, in front of a thousand stolen cameras, Caelus clears his throat. The coronation is about to begin.'
+          name: 'Taurus the Usurper',
+          text: 'On his bronze throne, in front of a thousand stolen cameras, Taurus clears his throat. The coronation is about to begin.'
         }
       }
     }

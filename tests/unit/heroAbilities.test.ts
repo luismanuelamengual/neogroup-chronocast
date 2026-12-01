@@ -161,7 +161,7 @@ describe("the heroes' abilities", () => {
     expect(twice.state.players.a.energy).toBe(10)
   })
 
-  it('Caelus gives his allies +1 attack each phase only while he has a weapon', () => {
+  it('Taurus gives his allies +1 attack each phase only while he has a weapon', () => {
     const bare = match('caelus-the-usurper', { a: ['faithful-wanderer'] })
     const armed = match('caelus-the-usurper', { a: ['faithful-wanderer'] })
 
@@ -171,7 +171,7 @@ describe("the heroes' abilities", () => {
     expect(run(armed).state.players.a.allies[0]!.attack).toBe(5)
   })
 
-  it("Caelus's Tribute takes 1 Chronos capacity from the rival and gives it to him", () => {
+  it("Taurus's Tribute takes 1 Chronos capacity from the rival and gives it to him", () => {
     const idle = run(match('caelus-the-usurper')).state
     const { state: next, fails } = run(match('caelus-the-usurper'), plan(ability()))
 

@@ -260,7 +260,7 @@ Cada héroe tiene una **facción** (sección 1) y un **bando** (`side` en su arc
 
 | Facción     | ☀️ Alba (`dawn`)             | 🌑 Eclipse (`eclipse`)  |
 | ----------- | ---------------------------- | ----------------------- |
-| `bronze`    | **Legado Varro** (común)     | Caelus el Usurpador     |
+| `bronze`    | **Legado Varro** (común)     | Taurus el Usurpador     |
 | `arcane`    | **Ilyra Starweaver** (común) | Morgrath, el Abad Liche |
 | `primal`    | **Kora Wildfang** (común)    | Ooma Bonewhisper        |
 | `clockwork` | Ada Copperwick               | Canciller Bocabronce    |

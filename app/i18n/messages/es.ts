@@ -982,7 +982,7 @@ export const es = {
       intro:
         'Una grieta en el tiempo se tragó a la Novena Legión. Varro la encontró del otro lado: en una Roma que nunca existió, gobernada por un usurpador que quiere la de verdad.',
       ending:
-        'Caelus cae y su corona de laureles se parte en mil relojes. La Novena vuelve a casa, con un siglo de atraso y el águila en alto.',
+        'Taurus cae y su corona de laureles se parte en mil relojes. La Novena vuelve a casa, con un siglo de atraso y el águila en alto.',
       stages: {
         s1: {
           name: 'Ilyra Starweaver',
@@ -1010,19 +1010,19 @@ export const es = {
         },
         s7: {
           name: 'Canciller Bocabronce',
-          text: 'Un canciller autómata de bronce, dueño de casi todos los relojes. Caelus el Usurpador mandó a este campeón a frenar la marcha antes de la batalla final.'
+          text: 'Un canciller autómata de bronce, dueño de casi todos los relojes. Taurus el Usurpador mandó a este campeón a frenar la marcha antes de la batalla final.'
         },
         s8: {
           name: 'Malachar el Deshecho',
-          text: 'Un hechicero que se deshizo a sí mismo para ver qué hay más allá del tiempo. Caelus el Usurpador mandó a este campeón a frenar la marcha antes de la batalla final.'
+          text: 'Un hechicero que se deshizo a sí mismo para ver qué hay más allá del tiempo. Taurus el Usurpador mandó a este campeón a frenar la marcha antes de la batalla final.'
         },
         s9: {
           name: 'Reina Estática',
-          text: 'Una reina que vive en el ruido entre los canales. Caelus el Usurpador mandó a este campeón a frenar la marcha antes de la batalla final.'
+          text: 'Una reina que vive en el ruido entre los canales. Taurus el Usurpador mandó a este campeón a frenar la marcha antes de la batalla final.'
         },
         s10: {
-          name: 'Caelus el Usurpador',
-          text: 'En su trono de bronce, rodeado de relojes rotos, Caelus espera. Sus pretorianos no conocen el miedo.'
+          name: 'Taurus el Usurpador',
+          text: 'En su trono de bronce, rodeado de relojes rotos, Taurus espera. Sus pretorianos no conocen el miedo.'
         }
       }
     },
@@ -1062,7 +1062,7 @@ export const es = {
           text: 'Una reina que vive en el ruido entre los canales. Morgrath, el Abad Liche mandó a este campeón a frenar la marcha antes de la batalla final.'
         },
         s8: {
-          name: 'Caelus el Usurpador',
+          name: 'Taurus el Usurpador',
           text: 'Un emperador minotauro de una Roma que nunca existió, con una corona robada. Morgrath, el Abad Liche mandó a este campeón a frenar la marcha antes de la batalla final.'
         },
         s9: {
@@ -1107,7 +1107,7 @@ export const es = {
           text: 'Una reina que vive en el ruido entre los canales. El viaje ya es conocido, y este rival quiere terminarlo.'
         },
         s7: {
-          name: 'Caelus el Usurpador',
+          name: 'Taurus el Usurpador',
           text: 'Un emperador minotauro de una Roma que nunca existió, con una corona robada. Ooma Bonewhisper mandó a este campeón a frenar la marcha antes de la batalla final.'
         },
         s8: {
@@ -1160,7 +1160,7 @@ export const es = {
           text: 'Una reina que vive en el ruido entre los canales. Kora Wildfang mandó a este campeón a frenar la marcha antes de la batalla final.'
         },
         s8: {
-          name: 'Caelus el Usurpador',
+          name: 'Taurus el Usurpador',
           text: 'Un emperador minotauro de una Roma que nunca existió, con una corona robada. Kora Wildfang mandó a este campeón a frenar la marcha antes de la batalla final.'
         },
         s9: {
@@ -1209,7 +1209,7 @@ export const es = {
           text: 'Una reina que vive en el ruido entre los canales. Canciller Bocabronce mandó a este campeón a frenar la marcha antes de la batalla final.'
         },
         s8: {
-          name: 'Caelus el Usurpador',
+          name: 'Taurus el Usurpador',
           text: 'Un emperador minotauro de una Roma que nunca existió, con una corona robada. Canciller Bocabronce mandó a este campeón a frenar la marcha antes de la batalla final.'
         },
         s9: {
@@ -1254,7 +1254,7 @@ export const es = {
           text: 'Una inventora de la era del vapor cuyas máquinas funcionan con segundos robados. El viaje ya es conocido, y este rival quiere terminarlo.'
         },
         s7: {
-          name: 'Caelus el Usurpador',
+          name: 'Taurus el Usurpador',
           text: 'Un emperador minotauro de una Roma que nunca existió, con una corona robada. Reina Estática mandó a este campeón a frenar la marcha antes de la batalla final.'
         },
         s8: {
@@ -1307,7 +1307,7 @@ export const es = {
           text: 'Un abad muerto hace tres siglos que todavía le da misa a sus fantasmas. Nyx Hollowsong mandó a este campeón a frenar la marcha antes de la batalla final.'
         },
         s8: {
-          name: 'Caelus el Usurpador',
+          name: 'Taurus el Usurpador',
           text: 'Un emperador minotauro de una Roma que nunca existió, con una corona robada. Nyx Hollowsong mandó a este campeón a frenar la marcha antes de la batalla final.'
         },
         s9: {
@@ -1372,9 +1372,9 @@ export const es = {
     'caelus-the-usurper': {
       title: 'La Corona Verdadera',
       intro:
-        'Caelus, el emperador minotauro, ya gobierna una Roma que nunca existió. Para que nadie llame falsa a su corona le falta una sola cosa: que se arrodille el legado de la Novena Legión, el único romano que nunca se inclinó ante una bestia.',
+        'Taurus, el emperador minotauro, ya gobierna una Roma que nunca existió. Para que nadie llame falsa a su corona le falta una sola cosa: que se arrodille el legado de la Novena Legión, el único romano que nunca se inclinó ante una bestia.',
       ending:
-        'Varro cae sobre su escudo, pero no se arrodilla. Caelus se queda con la victoria y con la duda: una corona que hay que ganar a la fuerza, ¿es una corona de verdad?',
+        'Varro cae sobre su escudo, pero no se arrodilla. Taurus se queda con la victoria y con la duda: una corona que hay que ganar a la fuerza, ¿es una corona de verdad?',
       stages: {
         s1: {
           name: 'Kora Wildfang',
@@ -1458,7 +1458,7 @@ export const es = {
           text: 'Una reina que vive en el ruido entre los canales. Canciller Bocabronce mandó a este campeón a frenar la marcha antes de la batalla final.'
         },
         s9: {
-          name: 'Caelus el Usurpador',
+          name: 'Taurus el Usurpador',
           text: 'Un emperador minotauro de una Roma que nunca existió, con una corona robada. Canciller Bocabronce mandó a este campeón a frenar la marcha antes de la batalla final.'
         },
         s10: {
@@ -1507,7 +1507,7 @@ export const es = {
           text: 'Una reina que vive en el ruido entre los canales. Ada Copperwick mandó a este campeón a frenar la marcha antes de la batalla final.'
         },
         s9: {
-          name: 'Caelus el Usurpador',
+          name: 'Taurus el Usurpador',
           text: 'Un emperador minotauro de una Roma que nunca existió, con una corona robada. Ada Copperwick mandó a este campeón a frenar la marcha antes de la batalla final.'
         },
         s10: {
@@ -1519,9 +1519,9 @@ export const es = {
     'queen-static': {
       title: 'Horario Central',
       intro:
-        'La Reina Estática vive en el ruido entre canales, y el ruido empezó a repetir un nombre: Caelus. Un emperador minotauro de una Roma que nunca existió quiere su señal para anunciar su coronación en todas las eras a la vez.',
+        'La Reina Estática vive en el ruido entre canales, y el ruido empezó a repetir un nombre: Taurus. Un emperador minotauro de una Roma que nunca existió quiere su señal para anunciar su coronación en todas las eras a la vez.',
       ending:
-        'Caelus se cae de su trono en vivo, frente a todas las pantallas de la historia. La Reina Estática deja la transmisión al aire: es lo mejor que emitió en su vida.',
+        'Taurus se cae de su trono en vivo, frente a todas las pantallas de la historia. La Reina Estática deja la transmisión al aire: es lo mejor que emitió en su vida.',
       stages: {
         s1: {
           name: 'Legado Varro',
@@ -1549,19 +1549,19 @@ export const es = {
         },
         s7: {
           name: 'Ada Copperwick',
-          text: 'Una inventora de la era del vapor cuyas máquinas funcionan con segundos robados. Caelus el Usurpador mandó a este campeón a frenar la marcha antes de la batalla final.'
+          text: 'Una inventora de la era del vapor cuyas máquinas funcionan con segundos robados. Taurus el Usurpador mandó a este campeón a frenar la marcha antes de la batalla final.'
         },
         s8: {
           name: 'Malachar el Deshecho',
-          text: 'Un hechicero que se deshizo a sí mismo para ver qué hay más allá del tiempo. Caelus el Usurpador mandó a este campeón a frenar la marcha antes de la batalla final.'
+          text: 'Un hechicero que se deshizo a sí mismo para ver qué hay más allá del tiempo. Taurus el Usurpador mandó a este campeón a frenar la marcha antes de la batalla final.'
         },
         s9: {
           name: 'Morgrath, el Abad Liche',
-          text: 'Un abad muerto hace tres siglos que todavía le da misa a sus fantasmas. Caelus el Usurpador mandó a este campeón a frenar la marcha antes de la batalla final.'
+          text: 'Un abad muerto hace tres siglos que todavía le da misa a sus fantasmas. Taurus el Usurpador mandó a este campeón a frenar la marcha antes de la batalla final.'
         },
         s10: {
-          name: 'Caelus el Usurpador',
-          text: 'En su trono de bronce, frente a mil cámaras robadas, Caelus se aclara la garganta. La coronación está por empezar.'
+          name: 'Taurus el Usurpador',
+          text: 'En su trono de bronce, frente a mil cámaras robadas, Taurus se aclara la garganta. La coronación está por empezar.'
         }
       }
     }

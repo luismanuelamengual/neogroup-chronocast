@@ -115,7 +115,7 @@ durabilidad).
 
 ## Héroes
 Kora: Scout Shot además deja Presa; pasiva: cuando se activa una trampa tuya, tu héroe gana 1
-energía. Varro: pasiva Panoplia: tus Legionarios +1 ataque. Caelus: su +1 ataque por fase pide
+energía. Varro: pasiva Panoplia: tus Legionarios +1 ataque. Taurus: su +1 ataque por fase pide
 arma equipada. Ilyra: pasiva Poder mágico +1. Morgrath: habilidad pasa a hechizo: congela a los
 aliados enemigos con 4 o menos de vida y les hace 4 de sombra (deja de revivir). Brassmaw:
 pasiva cura 1 por artefacto tuyo (hasta 3). Vex: pasiva: tus aliados Mejorados son Rápidos.

@@ -4,7 +4,7 @@ import { alliesOf, buff, drainChronosCapacity, gainChronosCapacity } from '@/app
 export default defineCard({
   id: 'caelus-the-usurper',
   type: 'hero',
-  name: 'Caelus the Usurper',
+  name: 'Taurus the Usurper',
   text: 'Tribute (5): the rival loses 1 Chronos capacity and you gain it. At the start of each phase, if your hero has a weapon, your allies gain +1 attack.',
   flavor: 'A beast who stole a crown from a Rome that never was, and wants the real one.',
   faction: 'bronze',

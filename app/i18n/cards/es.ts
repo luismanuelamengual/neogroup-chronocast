@@ -533,18 +533,18 @@ export const CARDS_ES: Record<string, CardTranslation> = {
     flavor: 'Siguió rezando después de morir. Por costumbre.'
   },
   'caelus-the-usurper': {
-    name: 'Caelus el Usurpador',
+    name: 'Taurus el Usurpador',
     text: 'Tributo (5): el rival pierde 1 de capacidad de Cronos y el jugador la gana. Al empezar cada fase, si el héroe tiene un arma, los aliados ganan +1 de ataque.',
     flavor: 'Una bestia que robó una corona de una Roma que nunca existió, y quiere la verdadera.',
     ability: { name: 'Tributo', text: 'El rival pierde 1 de capacidad de Cronos y el jugador la gana.' }
   },
   'caeluss-axe': {
-    name: 'Hacha de Caelus',
+    name: 'Hacha de Taurus',
     text: 'Cuando un ataque del héroe con ella mata a un aliado: los Colosos ganan +1 de ataque y +1 de vida.',
     flavor: 'Arrebatada a un rey. Conservada por un usurpador.'
   },
   'caeluss-chimera': {
-    name: 'Quimera de Caelus',
+    name: 'Quimera de Taurus',
     text: 'Cuando entra otro Coloso propio: gana +2 de ataque y +2 de vida. Al atacar: gana +2 de vida.'
   },
   'camouflaged-brontosaur': {

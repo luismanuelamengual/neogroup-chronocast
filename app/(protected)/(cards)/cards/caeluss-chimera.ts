@@ -4,7 +4,7 @@ import { buff, buffSelf, isTribe } from '@/app/(protected)/(engine)/effects'
 export default defineCard({
   id: 'caeluss-chimera',
   type: 'ally',
-  name: "Caelus's Chimera",
+  name: "Taurus's Chimera",
   text: 'When another Colossus of yours enters: it gains +2 attack and +2 health. When it attacks: it gains +2 health.',
   faction: 'bronze',
   restriction: { heroes: ['caelus-the-usurper'] },
@@ -28,6 +28,6 @@ export default defineCard({
   ai: { value: 7, tags: ['buff', 'defense', 'tribe'] },
   art: {
     subject:
-      "Caelus's Chimera: a chimera with a storm-grey hide and old battle scars, turning its head toward the viewer, saffron yellow accents, ancient bronze-age empire style"
+      "Taurus's Chimera: a chimera with a storm-grey hide and old battle scars, turning its head toward the viewer, saffron yellow accents, ancient bronze-age empire style"
   }
 })

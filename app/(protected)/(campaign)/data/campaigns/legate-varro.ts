@@ -1,7 +1,7 @@
 import { defineCampaign } from '@/app/(protected)/(campaign)/utils/defineCampaign'
 
 /**
- * Legate Varro: nine rivals from the other eras and Caelus the Usurper as the
+ * Legate Varro: nine rivals from the other eras and Taurus the Usurper as the
  * boss. The story texts live in the translations (campaigns.legate-varro).
  */
 export default defineCampaign({
