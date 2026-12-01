@@ -4,7 +4,7 @@ import { damageEnemyHero, tribeAllies } from '@/app/(protected)/(engine)/effects
 export default defineCard({
   id: 'hallowed-revenant',
   type: 'ally',
-  name: 'Hallowed Revenant',
+  name: 'Hollow Revenant',
   text: 'When it enters: deal 1 shadow damage to the enemy hero for each Undead of yours.',
   faction: 'neutral',
   restriction: { sides: ['eclipse'] },
@@ -23,6 +23,6 @@ export default defineCard({
   ai: { value: 2, tags: ['aggro', 'tribe'] },
   art: {
     subject:
-      'Hallowed Revenant: a revenant with mummified bandages and candles stuck in its shoulders, sniffing the air, crimson accents, mystic healer style'
+      'Hollow Revenant: a revenant with mummified bandages and candles stuck in its shoulders, sniffing the air, crimson accents, mystic healer style'
   }
 })

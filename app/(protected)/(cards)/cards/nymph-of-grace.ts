@@ -4,7 +4,7 @@ import { buffAllies } from '@/app/(protected)/(engine)/effects'
 export default defineCard({
   id: 'nymph-of-grace',
   type: 'ally',
-  name: 'Nymph of Grace',
+  name: 'Nymph of the Mire',
   text: 'When it enters: your other allies gain +2 health.',
   faction: 'neutral',
   restriction: { sides: ['eclipse'] },
@@ -23,6 +23,6 @@ export default defineCard({
   ai: { value: 4, tags: ['buff'] },
   art: {
     subject:
-      'Nymph of Grace: a nymph with lilac skin and silver hair and a crown of mushrooms, pawing the ground, cobalt blue accents, mystic healer style'
+      'Nymph of the Mire: a nymph with lilac skin and silver hair and a crown of mushrooms, pawing the ground, cobalt blue accents, mystic healer style'
   }
 })

@@ -4,7 +4,7 @@ import { heal, slotOf, tribeAllies } from '@/app/(protected)/(engine)/effects'
 export default defineCard({
   id: 'satyr-of-renewal',
   type: 'ally',
-  name: 'Satyr of Renewal',
+  name: 'Satyr of the Revels',
   text: 'At the start of each phase: your Fae heal 2.',
   faction: 'neutral',
   restriction: { sides: ['eclipse'] },
@@ -28,6 +28,6 @@ export default defineCard({
   ai: { value: 2, tags: ['heal'] },
   art: {
     subject:
-      'Satyr of Renewal: a satyr with snowy coat and silver mane and small curled horns, charging head-on, saffron yellow accents, mystic healer style'
+      'Satyr of the Revels: a satyr with snowy coat and silver mane and small curled horns, charging head-on, saffron yellow accents, mystic healer style'
   }
 })

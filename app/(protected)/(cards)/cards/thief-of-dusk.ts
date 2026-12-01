@@ -4,7 +4,7 @@ import { discardRandom } from '@/app/(protected)/(engine)/effects'
 export default defineCard({
   id: 'thief-of-dusk',
   type: 'ally',
-  name: 'Thief of Dusk',
+  name: 'Thief of the Bazaar',
   text: 'When it attacks the enemy hero: the enemy discards a random card.',
   faction: 'neutral',
   restriction: { sides: ['dawn'] },

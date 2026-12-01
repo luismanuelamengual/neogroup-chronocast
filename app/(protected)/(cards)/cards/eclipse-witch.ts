@@ -4,7 +4,7 @@ import { damage, damageAllAllies } from '@/app/(protected)/(engine)/effects'
 export default defineCard({
   id: 'eclipse-witch',
   type: 'ally',
-  name: 'Eclipse Witch',
+  name: 'Ember Witch',
   text: 'When it enters: deal 3 shadow damage to every enemy ally and 3 to your hero.',
   faction: 'neutral',
   restriction: { sides: ['dawn'] },
@@ -22,6 +22,6 @@ export default defineCard({
   ai: { value: 3 },
   art: {
     subject:
-      'Eclipse Witch: a witch floating before a black sun, a ring of shadow fire bursting from her outstretched arms, dark ritual mood'
+      'Ember Witch: a witch floating before a black sun, a ring of shadow fire bursting from her outstretched arms, dark ritual mood'
   }
 })

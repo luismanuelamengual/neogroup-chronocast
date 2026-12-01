@@ -5,7 +5,7 @@ export default defineCard({
   id: 'blessed-secret',
   type: 'ability',
   subtype: 'program',
-  name: 'Blessed Secret',
+  name: 'Chrome Secret',
   text: 'Your hero heals 3 and your Enhanced allies heal 3.',
   flavor: 'The gods keep secrets too.',
   faction: 'neon',
@@ -27,6 +27,6 @@ export default defineCard({
   ai: { value: 2, tags: ['heal'] },
   art: {
     subject:
-      'Blessed Secret: a sealed envelope with a glowing wax seal, half hidden in shadow, over rooftops at night, bursting toward the viewer, gold accents, mystic healer style'
+      'Chrome Secret: a sealed envelope with a glowing wax seal, half hidden in shadow, over rooftops at night, bursting toward the viewer, gold accents, mystic healer style'
   }
 })

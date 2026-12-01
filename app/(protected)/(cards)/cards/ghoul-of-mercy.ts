@@ -4,7 +4,7 @@ import { buff, tribeAllies } from '@/app/(protected)/(engine)/effects'
 export default defineCard({
   id: 'ghoul-of-mercy',
   type: 'ally',
-  name: 'Ghoul of Mercy',
+  name: 'Ghoul of the Crypt',
   text: 'When it dies: your other Undead gain +2 attack.',
   flavor: 'It eats only what is already lost.',
   faction: 'neutral',
@@ -24,6 +24,6 @@ export default defineCard({
   ai: { value: 6 },
   art: {
     subject:
-      'Ghoul of Mercy: a ghoul with rotting green flesh and a cracked halo, roaring with jaws wide open, violet accents, mystic healer style'
+      'Ghoul of the Crypt: a ghoul with rotting green flesh and a cracked halo, roaring with jaws wide open, violet accents, mystic healer style'
   }
 })

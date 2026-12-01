@@ -28,6 +28,6 @@ export default defineCard({
   ai: { value: 0 },
   art: {
     subject:
-      'an old tribal shaman woman with bone jewelry and a mammoth skull staff, green spirit light swirling around her in a prehistoric jungle'
+      'an ancient bipedal saurian matriarch with scaled hide, a crest hung with bone jewelry and a mammoth skull staff, green spirit light swirling around her in a prehistoric jungle'
   }
 })

@@ -215,9 +215,9 @@ export const CARDS_ES: Record<string, CardTranslation> = {
     text: 'Al entrar: hace 5 de daño a un aliado enemigo al azar. Su habilidad se paga con energía (⚡).',
     ability: { name: 'Golpe', text: 'Hace 8 de daño a un slot enemigo.' }
   },
-  'banshee-of-grace': { name: 'Banshee de la Gracia', text: 'Al morir: los aliados se curan 6.' },
+  'banshee-of-grace': { name: 'Banshee del Pesar', text: 'Al morir: los aliados se curan 6.' },
   'banshee-of-light': {
-    name: 'Banshee de la Luz',
+    name: 'Banshee de las Cenizas',
     text: 'Cuando entra otro No-muerto propio: gana +1 de ataque y +1 de vida.'
   },
   'banshee-of-shadows': {
@@ -346,7 +346,7 @@ export const CARDS_ES: Record<string, CardTranslation> = {
     flavor: 'Tocado por mil peregrinos.'
   },
   'blessed-secret': {
-    name: 'Secreto Bendito',
+    name: 'Secreto Cromado',
     text: 'El héroe se cura 3 y los aliados Mejorados se curan 3.',
     flavor: 'Los dioses también guardan secretos.'
   },
@@ -535,7 +535,7 @@ export const CARDS_ES: Record<string, CardTranslation> = {
   'caelus-the-usurper': {
     name: 'Caelus el Usurpador',
     text: 'Tributo (5): el rival pierde 1 de capacidad de Cronos y el jugador la gana. Al empezar cada fase, si el héroe tiene un arma, los aliados ganan +1 de ataque.',
-    flavor: 'Robó una corona de una Roma que nunca existió, y quiere la verdadera.',
+    flavor: 'Una bestia que robó una corona de una Roma que nunca existió, y quiere la verdadera.',
     ability: { name: 'Tributo', text: 'El rival pierde 1 de capacidad de Cronos y el jugador la gana.' }
   },
   'caeluss-axe': {
@@ -581,7 +581,7 @@ export const CARDS_ES: Record<string, CardTranslation> = {
   'chancellor-brassmaw': {
     name: 'Canciller Bocabronce',
     text: 'Contrato Forzoso (4): toma el control de un aliado enemigo hasta el final de la próxima fase; después vuelve a su dueño. Cuando muere un aliado bajo contrato, gana 2 de energía.',
-    flavor: 'Es dueño de las fábricas, de la ciudad y de casi todos los relojes.',
+    flavor: 'Lo construyeron para contar el dinero. Ahora el dinero es suyo.',
     ability: {
       name: 'Contrato Forzoso',
       text: 'Toma el control de un aliado enemigo hasta el final de la próxima fase; después vuelve a su dueño.'
@@ -851,7 +851,7 @@ export const CARDS_ES: Record<string, CardTranslation> = {
     flavor: 'Ninguna noche ganó jamás. Este sello se encarga de eso.',
     ability: { name: 'Romper el Eclipse', text: 'Destruye todos los Sellos del Eclipse en juego.' }
   },
-  'dawnbell-healer': { name: 'Sanadora de la Campana del Alba', text: 'Al atacar: los aliados se curan 1.' },
+  'dawnbell-healer': { name: 'Sanadora de la Campana del Ocaso', text: 'Al atacar: los aliados se curan 1.' },
   'dawnguard-paladin': {
     name: 'Paladín de la Guardia del Alba',
     text: 'Todo daño que reciben los otros aliados Protectores es 1 menor.'
@@ -863,7 +863,7 @@ export const CARDS_ES: Record<string, CardTranslation> = {
     flavor: 'La hora más oscura es la que llega justo antes de la luz.'
   },
   'dawnwing-griffin': {
-    name: 'Grifo Ala del Alba',
+    name: 'Grifo Ala del Ocaso',
     text: 'Al entrar: el héroe y los aliados pierden su veneno y su quemadura.'
   },
   'deathless-sentinel': { name: 'Centinela Inmortal', text: 'Al morir: Consumir 3; si lo hace, vuelve al juego.' },
@@ -976,7 +976,7 @@ export const CARDS_ES: Record<string, CardTranslation> = {
     flavor: 'Los muertos hablan. Al Vacío le alcanza con escuchar.'
   },
   'eclipse-assassin': {
-    name: 'Asesino del Eclipse',
+    name: 'Asesino del Gremio',
     text: 'Al entrar: destruye a un aliado enemigo al azar que tenga 4 de vida o menos.'
   },
   'eclipse-sigil': {
@@ -986,7 +986,7 @@ export const CARDS_ES: Record<string, CardTranslation> = {
     ability: { name: 'Devorar el Alba', text: 'Destruye todos los Sellos del Alba en juego.' }
   },
   'eclipse-witch': {
-    name: 'Bruja del Eclipse',
+    name: 'Bruja de las Brasas',
     text: 'Al entrar: hace 3 de daño de sombra a cada aliado enemigo y 3 al héroe propio.'
   },
   'electric-glitch': {
@@ -1183,7 +1183,7 @@ export const CARDS_ES: Record<string, CardTranslation> = {
   },
   'flaming-oil': { name: 'Aceite Ardiente', text: 'Quema a un aliado enemigo (4). Rápida.' },
   'flask-of-dawn': {
-    name: 'Frasco del Alba',
+    name: 'Frasco del Vacío',
     text: 'Roba el primer Elemental del mazo.'
   },
   'flask-of-dusk': {
@@ -1389,7 +1389,7 @@ export const CARDS_ES: Record<string, CardTranslation> = {
     flavor: 'Vive donde el código se olvidó de mirar.'
   },
   'ghoul-of-mercy': {
-    name: 'Necrófago de la Misericordia',
+    name: 'Necrófago de la Cripta',
     text: 'Al morir: los otros No Muertos ganan +2 de ataque.',
     flavor: 'Solo come lo que ya está perdido.'
   },
@@ -1425,7 +1425,7 @@ export const CARDS_ES: Record<string, CardTranslation> = {
     text: 'Al equiparlo: los Saurios ganan +1 de ataque y +2 de vida.'
   },
   'grave-hound-of-grace': {
-    name: 'Sabueso de Tumba de la Gracia',
+    name: 'Sabueso de Tumba del Ocaso',
     text: 'Cuando muere otro aliado propio: gana +1 de ataque.',
     flavor: 'Cuida a los muertos para que descansen.'
   },
@@ -1493,7 +1493,7 @@ export const CARDS_ES: Record<string, CardTranslation> = {
     text: 'Al entrar: los otros Oráculos ganan +1 de ataque y +2 de vida.'
   },
   'hallowed-revenant': {
-    name: 'Aparecido Consagrado',
+    name: 'Aparecido Hueco',
     text: 'Al entrar: hace 1 de daño de sombra al héroe enemigo por cada No-muerto propio.'
   },
   'harpoon-of-the-ambush': {
@@ -1532,7 +1532,7 @@ export const CARDS_ES: Record<string, CardTranslation> = {
     flavor: 'Todavía late, una vez cada cien años.'
   },
   'herald-of-first-light': {
-    name: 'Heraldo de la Primera Luz',
+    name: 'Heraldo de la Corte Salvaje',
     text: 'Al entrar: pone en la mano el primer aliado de la pila.'
   },
   'heros-laurel': {
@@ -2118,7 +2118,7 @@ export const CARDS_ES: Record<string, CardTranslation> = {
     flavor: 'Fuerza forjada, no heredada.'
   },
   'might-of-light': {
-    name: 'Fuerza de la Luz',
+    name: 'Fuerza de lo Salvaje',
     text: 'Las Hadas ganan +2 de ataque y +3 de vida.',
     flavor: 'Hasta las sombras se corren.'
   },
@@ -2272,7 +2272,7 @@ export const CARDS_ES: Record<string, CardTranslation> = {
     text: 'Al equiparla: el héroe enemigo pierde 2 de energía.',
     flavor: 'Más oscuro que la noche en la que se esconde.'
   },
-  'nymph-of-grace': { name: 'Ninfa de la Gracia', text: 'Al entrar: los otros aliados ganan +2 de vida.' },
+  'nymph-of-grace': { name: 'Ninfa del Pantano', text: 'Al entrar: los otros aliados ganan +2 de vida.' },
   'nymph-of-the-ancestors': { name: 'Ninfa de los Ancestros', text: 'Al morir: invoca un Espíritu Guardián.' },
   'nymph-of-the-tower': {
     name: 'Ninfa de la Torre',
@@ -2507,7 +2507,7 @@ export const CARDS_ES: Record<string, CardTranslation> = {
     text: 'Al entrar: el héroe pierde su veneno y su quemadura, y los aliados se curan 3.'
   },
   'pilgrim-of-dusk': {
-    name: 'Peregrina del Ocaso',
+    name: 'Peregrina del Largo Camino',
     text: 'Al entrar: el rival descarta una carta al azar y el héroe propio recibe 3 de daño de sombra.'
   },
   'pilgrim-of-ice': {
@@ -2651,7 +2651,7 @@ export const CARDS_ES: Record<string, CardTranslation> = {
     flavor: 'Quedate en la luz y no te muevas.'
   },
   'radiant-zombie': {
-    name: 'Zombi Radiante',
+    name: 'Zombi Pálido',
     text: 'Al entrar: los otros No Muertos ganan +2 de vida.',
     flavor: 'Bendecido por error.'
   },
@@ -2885,11 +2885,11 @@ export const CARDS_ES: Record<string, CardTranslation> = {
     text: 'Al empezar cada fase: si el héroe tiene más vida que el héroe enemigo, los aliados se curan 2. (4 usos)'
   },
   'sandstorm-of-dawn': {
-    name: 'Tormenta de Arena del Alba',
+    name: 'Tormenta de Arena del Ocaso',
     text: 'Al entrar: congela a un aliado enemigo al azar durante 2 fases.'
   },
   'satyr-of-embers': { name: 'Sátiro de Brasas', text: 'Al entrar: las otras Hadas ganan +2 de ataque y +2 de vida.' },
-  'satyr-of-renewal': { name: 'Sátiro de la Renovación', text: 'Al empezar cada fase: las Hadas se curan 2.' },
+  'satyr-of-renewal': { name: 'Sátiro de la Juerga', text: 'Al empezar cada fase: las Hadas se curan 2.' },
   'saurian-bone-bow': {
     name: 'Arco de Hueso Saurio',
     text: 'Los ataques a una Presa hacen 3 de daño más.',
@@ -3011,7 +3011,7 @@ export const CARDS_ES: Record<string, CardTranslation> = {
   },
   'servo-legs': { name: 'Piernas Servo', text: 'Se adjunta a un aliado propio: gana +2 de vida y Ágil.' },
   'shackle-of-dawn': {
-    name: 'Grillete del Alba',
+    name: 'Grillete del Ocaso',
     text: 'Aturde a un aliado enemigo. Los aliados Mejorados se curan 3. Rápida.',
     flavor: 'Hasta el amanecer puede tomar prisioneros.'
   },
@@ -3365,7 +3365,7 @@ export const CARDS_ES: Record<string, CardTranslation> = {
     text: 'Canalizar: cuando se lanza un hechizo propio, un aliado propio al azar se cura 3.',
     flavor: 'Cada herida que toca se olvida de sí misma.'
   },
-  'stone-golem-of-dawn': { name: 'Gólem de Piedra del Alba', text: 'Al entrar: la armadura gana +2 de durabilidad.' },
+  'stone-golem-of-dawn': { name: 'Gólem de Piedra del Ocaso', text: 'Al entrar: la armadura gana +2 de durabilidad.' },
   'stone-golem-of-lightning': {
     name: 'Gólem de Piedra del Relámpago',
     text: 'Al entrar: hace 7 de daño de tierra al héroe enemigo.'
@@ -3533,11 +3533,11 @@ export const CARDS_ES: Record<string, CardTranslation> = {
     flavor: 'Una menos.'
   },
   'thief-of-dusk': {
-    name: 'Ladrona del Ocaso',
+    name: 'Ladrona del Bazar',
     text: 'Cuando ataca al héroe enemigo: el rival descarta una carta al azar.'
   },
   'thunderhead-of-dawn': {
-    name: 'Nubarrón del Alba',
+    name: 'Nubarrón del Vacío',
     text: 'Al entrar: hace 4 de daño de rayo a un aliado enemigo al azar y el héroe gana 1 de energía.'
   },
   'thunderhead-of-dusk': {
@@ -3784,7 +3784,7 @@ export const CARDS_ES: Record<string, CardTranslation> = {
     flavor: 'Chasquido, picadura, sueño.'
   },
   'vestments-of-renewal': {
-    name: 'Hábito de la Renovación',
+    name: 'Hábito de la Arboleda',
     text: 'Al equiparla: las Hadas ganan +1 de ataque y +2 de vida.',
     flavor: 'La visten sanadores que nunca duermen.'
   },

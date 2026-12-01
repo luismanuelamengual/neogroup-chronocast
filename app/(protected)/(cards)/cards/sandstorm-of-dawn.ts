@@ -4,7 +4,7 @@ import { freezeAlly, randomAlly } from '@/app/(protected)/(engine)/effects'
 export default defineCard({
   id: 'sandstorm-of-dawn',
   type: 'ally',
-  name: 'Sandstorm of Dawn',
+  name: 'Sandstorm of Dusk',
   text: 'When it enters: freeze a random enemy ally for 2 phases.',
   faction: 'neutral',
   restriction: { sides: ['eclipse'] },
@@ -27,6 +27,6 @@ export default defineCard({
   ai: { value: 6, tags: ['defense'] },
   art: {
     subject:
-      'Sandstorm of Dawn: an elemental sandstorm with a hunched beast shape made of deep teal water, prowling low, time rift wanderer style'
+      'Sandstorm of Dusk: an elemental sandstorm with a hunched beast shape made of deep teal water, prowling low, time rift wanderer style'
   }
 })

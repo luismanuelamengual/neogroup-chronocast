@@ -4,7 +4,7 @@ import { healAllAllies } from '@/app/(protected)/(engine)/effects'
 export default defineCard({
   id: 'dawnbell-healer',
   type: 'ally',
-  name: 'Dawnbell Healer',
+  name: 'Duskbell Healer',
   text: 'When it attacks: your allies heal 1.',
   faction: 'neutral',
   restriction: { sides: ['eclipse'] },
@@ -21,6 +21,6 @@ export default defineCard({
   ai: { value: 3 },
   art: {
     subject:
-      'Dawnbell Healer: a small fae healer ringing a tiny silver bell that sprinkles glowing motes over allies, mystic healer style'
+      'Duskbell Healer: a small fae healer ringing a tiny silver bell that sprinkles glowing motes over allies, mystic healer style'
   }
 })

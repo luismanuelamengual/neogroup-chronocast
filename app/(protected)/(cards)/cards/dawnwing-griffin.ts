@@ -4,7 +4,7 @@ import { alliesOf, cleanse, slotOf } from '@/app/(protected)/(engine)/effects'
 export default defineCard({
   id: 'dawnwing-griffin',
   type: 'ally',
-  name: 'Dawnwing Griffin',
+  name: 'Duskwing Griffin',
   text: 'When it enters: your hero and your allies lose their poison and burn.',
   faction: 'neutral',
   restriction: { sides: ['eclipse'] },
@@ -29,6 +29,6 @@ export default defineCard({
   ai: { value: 3 },
   art: {
     subject:
-      'Dawnwing Griffin: a white-feathered griffin with golden-tipped wings landing in a burst of morning light that washes away green poison mist, mystic healer style'
+      'Duskwing Griffin: a white-feathered griffin with golden-tipped wings landing in a burst of morning light that washes away green poison mist, mystic healer style'
   }
 })

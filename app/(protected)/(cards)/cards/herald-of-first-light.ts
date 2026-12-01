@@ -4,7 +4,7 @@ import { alliesToHand } from '@/app/(protected)/(engine)/effects'
 export default defineCard({
   id: 'herald-of-first-light',
   type: 'ally',
-  name: 'Herald of First Light',
+  name: 'Herald of the Wild Court',
   text: 'When it enters: put the first ally of your discard pile in your hand.',
   faction: 'neutral',
   restriction: { sides: ['eclipse'] },
@@ -21,6 +21,6 @@ export default defineCard({
   ai: { value: 3 },
   art: {
     subject:
-      'Herald of First Light: a radiant winged fae herald blowing a golden trumpet, a spectral warrior stepping out of the light behind it, mystic healer style'
+      'Herald of the Wild Court: a radiant winged fae herald blowing a golden trumpet, a spectral warrior stepping out of the light behind it, mystic healer style'
   }
 })

@@ -4,7 +4,7 @@ import { healAllAllies } from '@/app/(protected)/(engine)/effects'
 export default defineCard({
   id: 'banshee-of-grace',
   type: 'ally',
-  name: 'Banshee of Grace',
+  name: 'Banshee of Sorrow',
   text: 'When it dies: your allies heal 6.',
   faction: 'neutral',
   restriction: { sides: ['eclipse'] },
@@ -23,6 +23,6 @@ export default defineCard({
   ai: { value: 7, tags: ['heal'] },
   art: {
     subject:
-      'Banshee of Grace: a banshee with ash-grey skin and a wailing open mouth, turning its head toward the viewer, indigo accents, mystic healer style'
+      'Banshee of Sorrow: a banshee with ash-grey skin and a wailing open mouth, turning its head toward the viewer, indigo accents, mystic healer style'
   }
 })

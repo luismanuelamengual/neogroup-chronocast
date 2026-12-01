@@ -9,7 +9,7 @@ export default defineCard({
   type: 'hero',
   name: 'Chancellor Brassmaw',
   text: 'Forced Contract (4): take control of an enemy ally until the end of the next phase; then it goes back to its owner. When an ally under contract dies, gain 2 energy.',
-  flavor: 'He owns the factories, the city and most of the clocks.',
+  flavor: 'He was built to count the money. Now the money is his.',
   faction: 'clockwork',
   side: 'eclipse',
   restriction: { heroes: ['chancellor-brassmaw'] },
@@ -42,6 +42,6 @@ export default defineCard({
   ai: { value: 0 },
   art: {
     subject:
-      'a fat sinister Victorian chancellor with a brass mechanical jaw, a monocle and a top hat sitting behind a giant desk of gears'
+      'a hulking sinister brass automaton chancellor with a grinding mechanical jaw, a glowing monocle lens for an eye and a riveted top hat, sitting behind a giant desk of gears'
   }
 })

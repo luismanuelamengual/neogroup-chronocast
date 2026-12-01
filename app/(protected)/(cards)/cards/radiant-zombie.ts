@@ -4,7 +4,7 @@ import { buff, tribeAllies } from '@/app/(protected)/(engine)/effects'
 export default defineCard({
   id: 'radiant-zombie',
   type: 'ally',
-  name: 'Radiant Zombie',
+  name: 'Pallid Zombie',
   text: 'When it enters: your other Undead gain +2 health.',
   flavor: 'Blessed by mistake.',
   faction: 'neutral',
@@ -26,6 +26,6 @@ export default defineCard({
   ai: { value: 3 },
   art: {
     subject:
-      'Radiant Zombie: a zombie with pale glowing white spirit-light and exposed ribs, rearing up, magenta accents, mystic healer style'
+      'Pallid Zombie: a zombie with pale glowing white spirit-light and exposed ribs, rearing up, magenta accents, mystic healer style'
   }
 })

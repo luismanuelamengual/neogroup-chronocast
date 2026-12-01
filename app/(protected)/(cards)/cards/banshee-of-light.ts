@@ -4,7 +4,7 @@ import { buff, isTribe } from '@/app/(protected)/(engine)/effects'
 export default defineCard({
   id: 'banshee-of-light',
   type: 'ally',
-  name: 'Banshee of Light',
+  name: 'Banshee of Ashes',
   text: 'When another Undead of yours enters: it gains +1 attack and +1 health.',
   faction: 'neutral',
   restriction: { sides: ['eclipse'] },
@@ -24,6 +24,6 @@ export default defineCard({
   ai: { value: 3, tags: ['buff', 'tribe'] },
   art: {
     subject:
-      'Banshee of Light: a banshee with translucent blue ectoplasm and rusted chains, circling warily, rose pink accents, mystic healer style'
+      'Banshee of Ashes: a banshee with translucent blue ectoplasm and rusted chains, circling warily, rose pink accents, mystic healer style'
   }
 })

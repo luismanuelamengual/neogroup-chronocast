@@ -5,7 +5,7 @@ export default defineCard({
   id: 'might-of-light',
   type: 'ability',
   subtype: 'spell',
-  name: 'Might of Light',
+  name: 'Might of the Wilds',
   text: 'Your Fae gain +2 attack and +3 health.',
   flavor: 'Even shadows step aside.',
   faction: 'arcane',
@@ -19,6 +19,6 @@ export default defineCard({
   ai: { value: 5, tags: ['buff', 'tribe'] },
   art: {
     subject:
-      'Might of Light: a huge glowing fist-shaped aura of raw power, over rooftops at night, bursting toward the viewer, gold accents, mystic healer style'
+      'Might of the Wilds: a huge glowing fist-shaped aura of raw power, over rooftops at night, bursting toward the viewer, gold accents, mystic healer style'
   }
 })

@@ -997,7 +997,7 @@ export const en: Messages = {
         },
         s5: {
           name: 'Ooma Bonewhisper',
-          text: 'A shaman of the first tribes who speaks with the bones of the ancestors. Word of the journey has spread, and this rival wants to end it.'
+          text: 'The oldest of the saurians, who speaks with the bones of the ancestors. Word of the journey has spread, and this rival wants to end it.'
         },
         s6: {
           name: 'Ada Copperwick',
@@ -1005,7 +1005,7 @@ export const en: Messages = {
         },
         s7: {
           name: 'Chancellor Brassmaw',
-          text: 'A chancellor with a brass jaw who owns almost every clock. Caelus the Usurper sent this champion to stop the march before the final battle.'
+          text: 'A brass automaton chancellor who owns almost every clock. Caelus the Usurper sent this champion to stop the march before the final battle.'
         },
         s8: {
           name: 'Malachar the Unmade',
@@ -1050,7 +1050,7 @@ export const en: Messages = {
         },
         s6: {
           name: 'Ooma Bonewhisper',
-          text: 'A shaman of the first tribes who speaks with the bones of the ancestors. Word of the journey has spread, and this rival wants to end it.'
+          text: 'The oldest of the saurians, who speaks with the bones of the ancestors. Word of the journey has spread, and this rival wants to end it.'
         },
         s7: {
           name: 'Queen Static',
@@ -1058,7 +1058,7 @@ export const en: Messages = {
         },
         s8: {
           name: 'Caelus the Usurper',
-          text: 'An emperor of a Rome that never was, wearing a stolen crown. Morgrath, the Lich Abbot sent this champion to stop the march before the final battle.'
+          text: 'A minotaur emperor of a Rome that never was, wearing a stolen crown. Morgrath, the Lich Abbot sent this champion to stop the march before the final battle.'
         },
         s9: {
           name: 'Malachar the Unmade',
@@ -1103,7 +1103,7 @@ export const en: Messages = {
         },
         s7: {
           name: 'Caelus the Usurper',
-          text: 'An emperor of a Rome that never was, wearing a stolen crown. Ooma Bonewhisper sent this champion to stop the march before the final battle.'
+          text: 'A minotaur emperor of a Rome that never was, wearing a stolen crown. Ooma Bonewhisper sent this champion to stop the march before the final battle.'
         },
         s8: {
           name: 'Malachar the Unmade',
@@ -1122,7 +1122,7 @@ export const en: Messages = {
     'ooma-bonewhisper': {
       title: 'The Ash Wakes',
       intro:
-        'The ancestors whisper the same promise every night: the mountain will wake, and its power with it. Ooma gathers her bones and walks toward the smoke, but someone from the jungle will not let her through.',
+        'The ancestors whisper the same promise every night: the mountain will wake, and its power with it. Ooma, matriarch of the saurians, gathers her bones and walks toward the smoke, but a huntress from the jungle will not let her through.',
       ending:
         'Kora falls and the jungle goes silent. Ooma reaches the top, lays her bones on the warm ash, and the mountain answers her.',
       stages: {
@@ -1156,11 +1156,11 @@ export const en: Messages = {
         },
         s8: {
           name: 'Caelus the Usurper',
-          text: 'An emperor of a Rome that never was, wearing a stolen crown. Kora Wildfang sent this champion to stop the march before the final battle.'
+          text: 'A minotaur emperor of a Rome that never was, wearing a stolen crown. Kora Wildfang sent this champion to stop the march before the final battle.'
         },
         s9: {
           name: 'Chancellor Brassmaw',
-          text: 'A chancellor with a brass jaw who owns almost every clock. Kora Wildfang sent this champion to stop the march before the final battle.'
+          text: 'A brass automaton chancellor who owns almost every clock. Kora Wildfang sent this champion to stop the march before the final battle.'
         },
         s10: {
           name: 'Kora Wildfang',
@@ -1197,7 +1197,7 @@ export const en: Messages = {
         },
         s6: {
           name: 'Ooma Bonewhisper',
-          text: 'A shaman of the first tribes who speaks with the bones of the ancestors. Word of the journey has spread, and this rival wants to end it.'
+          text: 'The oldest of the saurians, who speaks with the bones of the ancestors. Word of the journey has spread, and this rival wants to end it.'
         },
         s7: {
           name: 'Queen Static',
@@ -1205,7 +1205,7 @@ export const en: Messages = {
         },
         s8: {
           name: 'Caelus the Usurper',
-          text: 'An emperor of a Rome that never was, wearing a stolen crown. Chancellor Brassmaw sent this champion to stop the march before the final battle.'
+          text: 'A minotaur emperor of a Rome that never was, wearing a stolen crown. Chancellor Brassmaw sent this champion to stop the march before the final battle.'
         },
         s9: {
           name: 'Malachar the Unmade',
@@ -1242,7 +1242,7 @@ export const en: Messages = {
         },
         s5: {
           name: 'Ooma Bonewhisper',
-          text: 'A shaman of the first tribes who speaks with the bones of the ancestors. Word of the journey has spread, and this rival wants to end it.'
+          text: 'The oldest of the saurians, who speaks with the bones of the ancestors. Word of the journey has spread, and this rival wants to end it.'
         },
         s6: {
           name: 'Ada Copperwick',
@@ -1250,11 +1250,11 @@ export const en: Messages = {
         },
         s7: {
           name: 'Caelus the Usurper',
-          text: 'An emperor of a Rome that never was, wearing a stolen crown. Queen Static sent this champion to stop the march before the final battle.'
+          text: 'A minotaur emperor of a Rome that never was, wearing a stolen crown. Queen Static sent this champion to stop the march before the final battle.'
         },
         s8: {
           name: 'Chancellor Brassmaw',
-          text: 'A chancellor with a brass jaw who owns almost every clock. Queen Static sent this champion to stop the march before the final battle.'
+          text: 'A brass automaton chancellor who owns almost every clock. Queen Static sent this champion to stop the march before the final battle.'
         },
         s9: {
           name: 'Morgrath, the Lich Abbot',
@@ -1295,7 +1295,7 @@ export const en: Messages = {
         },
         s6: {
           name: 'Ooma Bonewhisper',
-          text: 'A shaman of the first tribes who speaks with the bones of the ancestors. Word of the journey has spread, and this rival wants to end it.'
+          text: 'The oldest of the saurians, who speaks with the bones of the ancestors. Word of the journey has spread, and this rival wants to end it.'
         },
         s7: {
           name: 'Morgrath, the Lich Abbot',
@@ -1303,11 +1303,11 @@ export const en: Messages = {
         },
         s8: {
           name: 'Caelus the Usurper',
-          text: 'An emperor of a Rome that never was, wearing a stolen crown. Nyx Hollowsong sent this champion to stop the march before the final battle.'
+          text: 'A minotaur emperor of a Rome that never was, wearing a stolen crown. Nyx Hollowsong sent this champion to stop the march before the final battle.'
         },
         s9: {
           name: 'Chancellor Brassmaw',
-          text: 'A chancellor with a brass jaw who owns almost every clock. Nyx Hollowsong sent this champion to stop the march before the final battle.'
+          text: 'A brass automaton chancellor who owns almost every clock. Nyx Hollowsong sent this champion to stop the march before the final battle.'
         },
         s10: {
           name: 'Nyx Hollowsong',
@@ -1344,7 +1344,7 @@ export const en: Messages = {
         },
         s6: {
           name: 'Ooma Bonewhisper',
-          text: 'A shaman of the first tribes who speaks with the bones of the ancestors. Word of the journey has spread, and this rival wants to end it.'
+          text: 'The oldest of the saurians, who speaks with the bones of the ancestors. Word of the journey has spread, and this rival wants to end it.'
         },
         s7: {
           name: 'Morgrath, the Lich Abbot',
@@ -1356,7 +1356,7 @@ export const en: Messages = {
         },
         s9: {
           name: 'Chancellor Brassmaw',
-          text: 'A chancellor with a brass jaw who owns almost every clock. Malachar the Unmade sent this champion to stop the march before the final battle.'
+          text: 'A brass automaton chancellor who owns almost every clock. Malachar the Unmade sent this champion to stop the march before the final battle.'
         },
         s10: {
           name: 'Malachar the Unmade',
@@ -1367,7 +1367,7 @@ export const en: Messages = {
     'caelus-the-usurper': {
       title: 'The True Crown',
       intro:
-        'Caelus already rules a Rome that never was. For nobody to call his crown fake he needs just one more thing: the legate of the Ninth Legion on his knees, the only Roman who never obeyed him.',
+        'Caelus, the minotaur emperor, already rules a Rome that never was. For nobody to call his crown fake he needs just one more thing: the legate of the Ninth Legion on his knees, the only Roman who never bowed to a beast.',
       ending:
         'Varro falls on his shield, but he does not kneel. Caelus keeps the victory and the doubt: is a crown you have to win by force a real crown at all?',
       stages: {
@@ -1393,7 +1393,7 @@ export const en: Messages = {
         },
         s6: {
           name: 'Ooma Bonewhisper',
-          text: 'A shaman of the first tribes who speaks with the bones of the ancestors. Word of the journey has spread, and this rival wants to end it.'
+          text: 'The oldest of the saurians, who speaks with the bones of the ancestors. Word of the journey has spread, and this rival wants to end it.'
         },
         s7: {
           name: 'Morgrath, the Lich Abbot',
@@ -1405,7 +1405,7 @@ export const en: Messages = {
         },
         s9: {
           name: 'Chancellor Brassmaw',
-          text: 'A chancellor with a brass jaw who owns almost every clock. Legate Varro sent this champion to stop the march before the final battle.'
+          text: 'A brass automaton chancellor who owns almost every clock. Legate Varro sent this champion to stop the march before the final battle.'
         },
         s10: {
           name: 'Legate Varro',
@@ -1442,7 +1442,7 @@ export const en: Messages = {
         },
         s6: {
           name: 'Ooma Bonewhisper',
-          text: 'A shaman of the first tribes who speaks with the bones of the ancestors. Word of the journey has spread, and this rival wants to end it.'
+          text: 'The oldest of the saurians, who speaks with the bones of the ancestors. Word of the journey has spread, and this rival wants to end it.'
         },
         s7: {
           name: 'Ada Copperwick',
@@ -1454,7 +1454,7 @@ export const en: Messages = {
         },
         s9: {
           name: 'Caelus the Usurper',
-          text: 'An emperor of a Rome that never was, wearing a stolen crown. Chancellor Brassmaw sent this champion to stop the march before the final battle.'
+          text: 'A minotaur emperor of a Rome that never was, wearing a stolen crown. Chancellor Brassmaw sent this champion to stop the march before the final battle.'
         },
         s10: {
           name: 'Chancellor Brassmaw',
@@ -1465,7 +1465,7 @@ export const en: Messages = {
     'chancellor-brassmaw': {
       title: 'The Machine Strike',
       intro:
-        'Brassmaw owns the factories, the city and most of the clocks. Until the day his machines stop obeying: Ada Copperwick taught them to think, and now they have declared they no longer need owners.',
+        'Brassmaw, an automaton built to keep the books, now owns the factories, the city and most of the clocks. Until the day the other machines stop obeying: Ada Copperwick taught them to think, and now they have declared they no longer need owners.',
       ending:
         'Ada falls and the assembly lines start moving again. Brassmaw signs a new contract with himself and keeps her blueprints at half price.',
       stages: {
@@ -1491,7 +1491,7 @@ export const en: Messages = {
         },
         s6: {
           name: 'Ooma Bonewhisper',
-          text: 'A shaman of the first tribes who speaks with the bones of the ancestors. Word of the journey has spread, and this rival wants to end it.'
+          text: 'The oldest of the saurians, who speaks with the bones of the ancestors. Word of the journey has spread, and this rival wants to end it.'
         },
         s7: {
           name: 'Malachar the Unmade',
@@ -1503,7 +1503,7 @@ export const en: Messages = {
         },
         s9: {
           name: 'Caelus the Usurper',
-          text: 'An emperor of a Rome that never was, wearing a stolen crown. Ada Copperwick sent this champion to stop the march before the final battle.'
+          text: 'A minotaur emperor of a Rome that never was, wearing a stolen crown. Ada Copperwick sent this champion to stop the march before the final battle.'
         },
         s10: {
           name: 'Ada Copperwick',
@@ -1514,7 +1514,7 @@ export const en: Messages = {
     'queen-static': {
       title: 'Prime Time',
       intro:
-        'Queen Static lives in the noise between channels, and the noise has started to repeat a name: Caelus. An emperor from a Rome that never was wants her signal to announce his coronation in every era at once.',
+        'Queen Static lives in the noise between channels, and the noise has started to repeat a name: Caelus. A minotaur emperor from a Rome that never was wants her signal to announce his coronation in every era at once.',
       ending:
         'Caelus falls off his throne live, in front of every screen in history. Queen Static keeps the broadcast going: it is the best thing she has ever aired.',
       stages: {
@@ -1540,7 +1540,7 @@ export const en: Messages = {
         },
         s6: {
           name: 'Ooma Bonewhisper',
-          text: 'A shaman of the first tribes who speaks with the bones of the ancestors. Word of the journey has spread, and this rival wants to end it.'
+          text: 'The oldest of the saurians, who speaks with the bones of the ancestors. Word of the journey has spread, and this rival wants to end it.'
         },
         s7: {
           name: 'Ada Copperwick',

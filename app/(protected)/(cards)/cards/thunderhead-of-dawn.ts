@@ -4,7 +4,7 @@ import { damageRandomAlly, gainEnergy } from '@/app/(protected)/(engine)/effects
 export default defineCard({
   id: 'thunderhead-of-dawn',
   type: 'ally',
-  name: 'Thunderhead of Dawn',
+  name: 'Thunderhead of the Void',
   text: 'When it enters: deal 4 lightning damage to a random enemy ally and your hero gains 1 energy.',
   faction: 'neutral',
   restriction: { sides: ['eclipse'] },
@@ -24,6 +24,6 @@ export default defineCard({
   ai: { value: 5, tags: ['ramp', 'removal'] },
   art: {
     subject:
-      'Thunderhead of Dawn: an elemental thunderhead with a serpent-like coil made of mossy green and grey stone, pawing the ground, time rift wanderer style'
+      'Thunderhead of the Void: an elemental thunderhead with a serpent-like coil made of mossy green and grey stone, pawing the ground, time rift wanderer style'
   }
 })

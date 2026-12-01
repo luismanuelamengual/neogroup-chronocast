@@ -4,7 +4,7 @@ import { alliesOf, destroy } from '@/app/(protected)/(engine)/effects'
 export default defineCard({
   id: 'eclipse-assassin',
   type: 'ally',
-  name: 'Eclipse Assassin',
+  name: 'Guild Assassin',
   text: 'When it enters: destroy a random enemy ally that has 4 health or less.',
   faction: 'neutral',
   restriction: { sides: ['dawn'] },
@@ -26,6 +26,6 @@ export default defineCard({
   ai: { value: 3 },
   art: {
     subject:
-      'Eclipse Assassin: a shadow-cloaked assassin with a blade of black glass under a darkened sun, a fallen guard at their feet, dark ritual mood'
+      'Guild Assassin: a shadow-cloaked assassin with a blade of black glass under a darkened sun, a fallen guard at their feet, dark ritual mood'
   }
 })

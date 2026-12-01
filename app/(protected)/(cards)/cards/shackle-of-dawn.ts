@@ -5,7 +5,7 @@ export default defineCard({
   id: 'shackle-of-dawn',
   type: 'ability',
   subtype: 'program',
-  name: 'Shackle of Dawn',
+  name: 'Shackle of Dusk',
   text: 'Stun an enemy ally. Your Enhanced allies heal 3. Fast.',
   flavor: 'Even the sunrise can take prisoners.',
   faction: 'neon',
@@ -29,6 +29,6 @@ export default defineCard({
   ai: { value: 3, tags: ['removal'] },
   art: {
     subject:
-      'Shackle of Dawn: heavy iron shackles snapping closed, in a misty valley, seen from above, ivory accents, neon cyberpunk future style'
+      'Shackle of Dusk: heavy iron shackles snapping closed, in a misty valley, seen from above, ivory accents, neon cyberpunk future style'
   }
 })

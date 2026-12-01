@@ -6,7 +6,7 @@ export default defineCard({
   type: 'hero',
   name: 'Caelus the Usurper',
   text: 'Tribute (5): the rival loses 1 Chronos capacity and you gain it. At the start of each phase, if your hero has a weapon, your allies gain +1 attack.',
-  flavor: 'He stole a crown from a Rome that never was, and wants the real one.',
+  flavor: 'A beast who stole a crown from a Rome that never was, and wants the real one.',
   faction: 'bronze',
   side: 'eclipse',
   restriction: { heroes: ['caelus-the-usurper'] },
@@ -34,6 +34,6 @@ export default defineCard({
   ai: { value: 0 },
   art: {
     subject:
-      'a cruel Roman emperor with a cracked golden laurel crown and a purple cloak, sitting on a bronze throne surrounded by shattered clocks'
+      'a towering black-furred minotaur emperor with a cracked golden laurel crown between his horns and a purple cloak, sitting on a bronze throne surrounded by shattered clocks'
   }
 })

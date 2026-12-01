@@ -1002,7 +1002,7 @@ export const es = {
         },
         s5: {
           name: 'Ooma Bonewhisper',
-          text: 'Una chamana de las primeras tribus que habla con los huesos de los ancestros. El viaje ya es conocido, y este rival quiere terminarlo.'
+          text: 'La más antigua de los saurios, que habla con los huesos de los ancestros. El viaje ya es conocido, y este rival quiere terminarlo.'
         },
         s6: {
           name: 'Ada Copperwick',
@@ -1010,7 +1010,7 @@ export const es = {
         },
         s7: {
           name: 'Canciller Bocabronce',
-          text: 'Un canciller con mandíbula de bronce, dueño de casi todos los relojes. Caelus el Usurpador mandó a este campeón a frenar la marcha antes de la batalla final.'
+          text: 'Un canciller autómata de bronce, dueño de casi todos los relojes. Caelus el Usurpador mandó a este campeón a frenar la marcha antes de la batalla final.'
         },
         s8: {
           name: 'Malachar el Deshecho',
@@ -1055,7 +1055,7 @@ export const es = {
         },
         s6: {
           name: 'Ooma Bonewhisper',
-          text: 'Una chamana de las primeras tribus que habla con los huesos de los ancestros. El viaje ya es conocido, y este rival quiere terminarlo.'
+          text: 'La más antigua de los saurios, que habla con los huesos de los ancestros. El viaje ya es conocido, y este rival quiere terminarlo.'
         },
         s7: {
           name: 'Reina Estática',
@@ -1063,7 +1063,7 @@ export const es = {
         },
         s8: {
           name: 'Caelus el Usurpador',
-          text: 'Un emperador de una Roma que nunca existió, con una corona robada. Morgrath, el Abad Liche mandó a este campeón a frenar la marcha antes de la batalla final.'
+          text: 'Un emperador minotauro de una Roma que nunca existió, con una corona robada. Morgrath, el Abad Liche mandó a este campeón a frenar la marcha antes de la batalla final.'
         },
         s9: {
           name: 'Malachar el Deshecho',
@@ -1108,7 +1108,7 @@ export const es = {
         },
         s7: {
           name: 'Caelus el Usurpador',
-          text: 'Un emperador de una Roma que nunca existió, con una corona robada. Ooma Bonewhisper mandó a este campeón a frenar la marcha antes de la batalla final.'
+          text: 'Un emperador minotauro de una Roma que nunca existió, con una corona robada. Ooma Bonewhisper mandó a este campeón a frenar la marcha antes de la batalla final.'
         },
         s8: {
           name: 'Malachar el Deshecho',
@@ -1127,7 +1127,7 @@ export const es = {
     'ooma-bonewhisper': {
       title: 'Despierta la Ceniza',
       intro:
-        'Los ancestros susurran la misma promesa todas las noches: la montaña va a despertar, y con ella su poder. Ooma junta sus huesos y camina hacia el humo, pero alguien de la jungla no la quiere dejar pasar.',
+        'Los ancestros susurran la misma promesa todas las noches: la montaña va a despertar, y con ella su poder. Ooma, matriarca de los saurios, junta sus huesos y camina hacia el humo, pero una cazadora de la jungla no la quiere dejar pasar.',
       ending:
         'Kora cae y la jungla queda en silencio. Ooma llega a la cima, apoya los huesos en la ceniza tibia, y la montaña le contesta.',
       stages: {
@@ -1161,11 +1161,11 @@ export const es = {
         },
         s8: {
           name: 'Caelus el Usurpador',
-          text: 'Un emperador de una Roma que nunca existió, con una corona robada. Kora Wildfang mandó a este campeón a frenar la marcha antes de la batalla final.'
+          text: 'Un emperador minotauro de una Roma que nunca existió, con una corona robada. Kora Wildfang mandó a este campeón a frenar la marcha antes de la batalla final.'
         },
         s9: {
           name: 'Canciller Bocabronce',
-          text: 'Un canciller con mandíbula de bronce, dueño de casi todos los relojes. Kora Wildfang mandó a este campeón a frenar la marcha antes de la batalla final.'
+          text: 'Un canciller autómata de bronce, dueño de casi todos los relojes. Kora Wildfang mandó a este campeón a frenar la marcha antes de la batalla final.'
         },
         s10: {
           name: 'Kora Wildfang',
@@ -1202,7 +1202,7 @@ export const es = {
         },
         s6: {
           name: 'Ooma Bonewhisper',
-          text: 'Una chamana de las primeras tribus que habla con los huesos de los ancestros. El viaje ya es conocido, y este rival quiere terminarlo.'
+          text: 'La más antigua de los saurios, que habla con los huesos de los ancestros. El viaje ya es conocido, y este rival quiere terminarlo.'
         },
         s7: {
           name: 'Reina Estática',
@@ -1210,7 +1210,7 @@ export const es = {
         },
         s8: {
           name: 'Caelus el Usurpador',
-          text: 'Un emperador de una Roma que nunca existió, con una corona robada. Canciller Bocabronce mandó a este campeón a frenar la marcha antes de la batalla final.'
+          text: 'Un emperador minotauro de una Roma que nunca existió, con una corona robada. Canciller Bocabronce mandó a este campeón a frenar la marcha antes de la batalla final.'
         },
         s9: {
           name: 'Malachar el Deshecho',
@@ -1247,7 +1247,7 @@ export const es = {
         },
         s5: {
           name: 'Ooma Bonewhisper',
-          text: 'Una chamana de las primeras tribus que habla con los huesos de los ancestros. El viaje ya es conocido, y este rival quiere terminarlo.'
+          text: 'La más antigua de los saurios, que habla con los huesos de los ancestros. El viaje ya es conocido, y este rival quiere terminarlo.'
         },
         s6: {
           name: 'Ada Copperwick',
@@ -1255,11 +1255,11 @@ export const es = {
         },
         s7: {
           name: 'Caelus el Usurpador',
-          text: 'Un emperador de una Roma que nunca existió, con una corona robada. Reina Estática mandó a este campeón a frenar la marcha antes de la batalla final.'
+          text: 'Un emperador minotauro de una Roma que nunca existió, con una corona robada. Reina Estática mandó a este campeón a frenar la marcha antes de la batalla final.'
         },
         s8: {
           name: 'Canciller Bocabronce',
-          text: 'Un canciller con mandíbula de bronce, dueño de casi todos los relojes. Reina Estática mandó a este campeón a frenar la marcha antes de la batalla final.'
+          text: 'Un canciller autómata de bronce, dueño de casi todos los relojes. Reina Estática mandó a este campeón a frenar la marcha antes de la batalla final.'
         },
         s9: {
           name: 'Morgrath, el Abad Liche',
@@ -1300,7 +1300,7 @@ export const es = {
         },
         s6: {
           name: 'Ooma Bonewhisper',
-          text: 'Una chamana de las primeras tribus que habla con los huesos de los ancestros. El viaje ya es conocido, y este rival quiere terminarlo.'
+          text: 'La más antigua de los saurios, que habla con los huesos de los ancestros. El viaje ya es conocido, y este rival quiere terminarlo.'
         },
         s7: {
           name: 'Morgrath, el Abad Liche',
@@ -1308,11 +1308,11 @@ export const es = {
         },
         s8: {
           name: 'Caelus el Usurpador',
-          text: 'Un emperador de una Roma que nunca existió, con una corona robada. Nyx Hollowsong mandó a este campeón a frenar la marcha antes de la batalla final.'
+          text: 'Un emperador minotauro de una Roma que nunca existió, con una corona robada. Nyx Hollowsong mandó a este campeón a frenar la marcha antes de la batalla final.'
         },
         s9: {
           name: 'Canciller Bocabronce',
-          text: 'Un canciller con mandíbula de bronce, dueño de casi todos los relojes. Nyx Hollowsong mandó a este campeón a frenar la marcha antes de la batalla final.'
+          text: 'Un canciller autómata de bronce, dueño de casi todos los relojes. Nyx Hollowsong mandó a este campeón a frenar la marcha antes de la batalla final.'
         },
         s10: {
           name: 'Nyx Hollowsong',
@@ -1349,7 +1349,7 @@ export const es = {
         },
         s6: {
           name: 'Ooma Bonewhisper',
-          text: 'Una chamana de las primeras tribus que habla con los huesos de los ancestros. El viaje ya es conocido, y este rival quiere terminarlo.'
+          text: 'La más antigua de los saurios, que habla con los huesos de los ancestros. El viaje ya es conocido, y este rival quiere terminarlo.'
         },
         s7: {
           name: 'Morgrath, el Abad Liche',
@@ -1361,7 +1361,7 @@ export const es = {
         },
         s9: {
           name: 'Canciller Bocabronce',
-          text: 'Un canciller con mandíbula de bronce, dueño de casi todos los relojes. Malachar el Deshecho mandó a este campeón a frenar la marcha antes de la batalla final.'
+          text: 'Un canciller autómata de bronce, dueño de casi todos los relojes. Malachar el Deshecho mandó a este campeón a frenar la marcha antes de la batalla final.'
         },
         s10: {
           name: 'Malachar el Deshecho',
@@ -1372,7 +1372,7 @@ export const es = {
     'caelus-the-usurper': {
       title: 'La Corona Verdadera',
       intro:
-        'Caelus ya gobierna una Roma que nunca existió. Para que nadie llame falsa a su corona le falta una sola cosa: que se arrodille el legado de la Novena Legión, el único romano que nunca le obedeció.',
+        'Caelus, el emperador minotauro, ya gobierna una Roma que nunca existió. Para que nadie llame falsa a su corona le falta una sola cosa: que se arrodille el legado de la Novena Legión, el único romano que nunca se inclinó ante una bestia.',
       ending:
         'Varro cae sobre su escudo, pero no se arrodilla. Caelus se queda con la victoria y con la duda: una corona que hay que ganar a la fuerza, ¿es una corona de verdad?',
       stages: {
@@ -1398,7 +1398,7 @@ export const es = {
         },
         s6: {
           name: 'Ooma Bonewhisper',
-          text: 'Una chamana de las primeras tribus que habla con los huesos de los ancestros. El viaje ya es conocido, y este rival quiere terminarlo.'
+          text: 'La más antigua de los saurios, que habla con los huesos de los ancestros. El viaje ya es conocido, y este rival quiere terminarlo.'
         },
         s7: {
           name: 'Morgrath, el Abad Liche',
@@ -1410,7 +1410,7 @@ export const es = {
         },
         s9: {
           name: 'Canciller Bocabronce',
-          text: 'Un canciller con mandíbula de bronce, dueño de casi todos los relojes. Legado Varro mandó a este campeón a frenar la marcha antes de la batalla final.'
+          text: 'Un canciller autómata de bronce, dueño de casi todos los relojes. Legado Varro mandó a este campeón a frenar la marcha antes de la batalla final.'
         },
         s10: {
           name: 'Legado Varro',
@@ -1447,7 +1447,7 @@ export const es = {
         },
         s6: {
           name: 'Ooma Bonewhisper',
-          text: 'Una chamana de las primeras tribus que habla con los huesos de los ancestros. El viaje ya es conocido, y este rival quiere terminarlo.'
+          text: 'La más antigua de los saurios, que habla con los huesos de los ancestros. El viaje ya es conocido, y este rival quiere terminarlo.'
         },
         s7: {
           name: 'Ada Copperwick',
@@ -1459,7 +1459,7 @@ export const es = {
         },
         s9: {
           name: 'Caelus el Usurpador',
-          text: 'Un emperador de una Roma que nunca existió, con una corona robada. Canciller Bocabronce mandó a este campeón a frenar la marcha antes de la batalla final.'
+          text: 'Un emperador minotauro de una Roma que nunca existió, con una corona robada. Canciller Bocabronce mandó a este campeón a frenar la marcha antes de la batalla final.'
         },
         s10: {
           name: 'Canciller Bocabronce',
@@ -1470,7 +1470,7 @@ export const es = {
     'chancellor-brassmaw': {
       title: 'La Huelga de las Máquinas',
       intro:
-        'Bocabronce es dueño de las fábricas, de la ciudad y de casi todos los relojes. Hasta el día en que sus máquinas dejan de obedecer: Ada Copperwick les enseñó a pensar, y ahora declararon que ya no necesitan dueños.',
+        'Bocabronce, un autómata construido para llevar las cuentas, hoy es dueño de las fábricas, de la ciudad y de casi todos los relojes. Hasta el día en que las otras máquinas dejan de obedecer: Ada Copperwick les enseñó a pensar, y ahora declararon que ya no necesitan dueños.',
       ending:
         'Ada cae y las líneas de montaje vuelven a moverse. Bocabronce firma un contrato nuevo consigo mismo y se queda con los planos de ella a mitad de precio.',
       stages: {
@@ -1496,7 +1496,7 @@ export const es = {
         },
         s6: {
           name: 'Ooma Bonewhisper',
-          text: 'Una chamana de las primeras tribus que habla con los huesos de los ancestros. El viaje ya es conocido, y este rival quiere terminarlo.'
+          text: 'La más antigua de los saurios, que habla con los huesos de los ancestros. El viaje ya es conocido, y este rival quiere terminarlo.'
         },
         s7: {
           name: 'Malachar el Deshecho',
@@ -1508,7 +1508,7 @@ export const es = {
         },
         s9: {
           name: 'Caelus el Usurpador',
-          text: 'Un emperador de una Roma que nunca existió, con una corona robada. Ada Copperwick mandó a este campeón a frenar la marcha antes de la batalla final.'
+          text: 'Un emperador minotauro de una Roma que nunca existió, con una corona robada. Ada Copperwick mandó a este campeón a frenar la marcha antes de la batalla final.'
         },
         s10: {
           name: 'Ada Copperwick',
@@ -1519,7 +1519,7 @@ export const es = {
     'queen-static': {
       title: 'Horario Central',
       intro:
-        'La Reina Estática vive en el ruido entre canales, y el ruido empezó a repetir un nombre: Caelus. Un emperador de una Roma que nunca existió quiere su señal para anunciar su coronación en todas las eras a la vez.',
+        'La Reina Estática vive en el ruido entre canales, y el ruido empezó a repetir un nombre: Caelus. Un emperador minotauro de una Roma que nunca existió quiere su señal para anunciar su coronación en todas las eras a la vez.',
       ending:
         'Caelus se cae de su trono en vivo, frente a todas las pantallas de la historia. La Reina Estática deja la transmisión al aire: es lo mejor que emitió en su vida.',
       stages: {
@@ -1545,7 +1545,7 @@ export const es = {
         },
         s6: {
           name: 'Ooma Bonewhisper',
-          text: 'Una chamana de las primeras tribus que habla con los huesos de los ancestros. El viaje ya es conocido, y este rival quiere terminarlo.'
+          text: 'La más antigua de los saurios, que habla con los huesos de los ancestros. El viaje ya es conocido, y este rival quiere terminarlo.'
         },
         s7: {
           name: 'Ada Copperwick',
