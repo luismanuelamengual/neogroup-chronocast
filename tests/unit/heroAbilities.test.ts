@@ -351,16 +351,77 @@ describe("the heroes' abilities", () => {
     )
   })
 
-  it('Queen Static makes the rival discard 2 random cards at the end of the phase', () => {
+  it('Queen Static makes the rival discard 2 random cards right away when they have more than 2', () => {
     const state = match('queen-static')
-    const hand = state.players.b.hand.length
-    const { state: next, fails, events } = run(state, plan(ability()))
 
-    expect(hand).toBeGreaterThanOrEqual(2)
+    state.players.b.hand = ['astral-bolt', 'astral-bolt', 'astral-bolt', 'astral-bolt'].map((id) => card(state, id))
+
+    const { state: next, fails, events } = run(state, plan(ability()))
+    const burns = events.flatMap((event, index) => (event.type === 'burn' && event.player === 'b' ? [index] : []))
+    const phaseEnd = events.findIndex((event) => event.type === 'step' && event.step === 1)
+
     expect(fails).toEqual([])
-    expect(events.filter((event) => event.type === 'discard')).toHaveLength(2)
+    expect(burns).toHaveLength(2)
+    // In the step of the ability, not at the end of the phase.
+    expect(Math.max(...burns)).toBeLessThan(phaseEnd)
     // Two discarded, and the draw of the new phase.
-    expect(next.players.b.hand).toHaveLength(hand - 2 + 1)
+    expect(next.players.b.hand).toHaveLength(4 - 2 + 1)
+    expect(next.players.b.discard.filter((entry) => entry.cardId === 'astral-bolt')).toHaveLength(2)
+  })
+
+  it('Queen Static makes the rival discard only 1 card when they have 2 or fewer', () => {
+    const state = match('queen-static')
+
+    state.players.b.hand = [card(state, 'astral-bolt'), card(state, 'astral-bolt')]
+
+    const { state: next, events } = run(state, plan(ability()))
+
+    expect(events.filter((event) => event.type === 'burn' && event.player === 'b')).toHaveLength(1)
+    expect(next.players.b.hand).toHaveLength(2 - 1 + 1)
+  })
+
+  it("Queen Static interferes with the rival's plan: a programmed card that gets discarded fails", () => {
+    const state = match('queen-static')
+    const [early, late] = [card(state, 'astral-bolt'), card(state, 'astral-bolt')]
+
+    state.players.b.hand = [early, late]
+    state.players.b.sacrificesThisPhase = 0
+
+    // Step 0: the rival turns a card into Chronos (instant, before the ability); step 1: the other one, already discarded.
+    const result = resolvePhase(state, {
+      a: plan(ability()),
+      b: plan(
+        { kind: 'sacrifice', cardUid: early.uid },
+        { kind: 'play', cardUid: late.uid, targets: [{ player: 'a', slot: 'hero' }] }
+      )
+    })
+    const fails = result.events.flatMap((event) =>
+      event.type === 'fail' ? [{ player: event.player, reason: event.reason }] : []
+    )
+
+    expect(result.events.some((event) => event.type === 'sacrifice' && event.player === 'b')).toBe(true)
+    expect(fails).toEqual([{ player: 'b', reason: 'noCard' }])
+    expect(result.state.players.b.discard.some((entry) => entry.uid === late.uid)).toBe(true)
+  })
+
+  it('Queen Static does nothing to an empty hand (and the computer does not waste it)', () => {
+    const state = match('queen-static')
+
+    state.players.b.hand = []
+
+    const { fails, events } = run(state, plan(ability()))
+
+    expect(fails).toEqual([])
+    expect(events.some((event) => event.type === 'burn')).toBe(false)
+    expect(planTimeline(state, 'a').some((action) => action.kind === 'heroAbility')).toBe(false)
+  })
+
+  it('The computer with Queen Static programs Interference at the start of the phase, before the rival uses the cards', () => {
+    const state = match('queen-static')
+
+    state.players.b.hand = [card(state, 'astral-bolt'), card(state, 'astral-bolt')]
+
+    expect(planTimeline(state, 'a')[0]).toMatchObject({ kind: 'heroAbility' })
   })
 
   it('Ada puts the chosen artifact of the deck in play for free and shuffles the deck', () => {

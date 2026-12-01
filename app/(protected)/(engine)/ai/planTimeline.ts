@@ -13,7 +13,7 @@ import { projectTimeline } from '@/app/(protected)/(engine)/utils/projectTimelin
 import { getCard } from '@/app/(protected)/(engine)/utils/registry'
 
 /** Hero abilities used before the cards: they put cards in play for free or make them cheaper. */
-const EARLY_ABILITY_TAGS = ['summonHand', 'deckArtifact', 'allyDiscount']
+const EARLY_ABILITY_TAGS = ['summonHand', 'deckArtifact', 'allyDiscount', 'disrupt']
 /** Above this capacity the computer stops turning cards into Chronos. */
 const SACRIFICE_UNTIL_CAPACITY = 8
 
@@ -359,6 +359,11 @@ function worthCasting(
 
   if (tags.includes('heal')) {
     return side.hero.maxHealth - side.hero.health >= 15
+  }
+
+  // Discarding from the rival's hand: only with cards there (early in the phase, before the rival uses them).
+  if (tags.includes('disrupt')) {
+    return state.players[opponentOf(player)].hand.length > 0
   }
 
   if (tags.includes('repair')) {

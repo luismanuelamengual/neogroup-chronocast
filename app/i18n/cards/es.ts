@@ -829,7 +829,10 @@ export const CARDS_ES: Record<string, CardTranslation> = {
       text: 'Un aliado enemigo no puede atacar hasta el final de la fase siguiente.'
     }
   },
-  'dark-whisperer': { name: 'Susurradora Oscura', text: 'Al entrar: le quita 1 de energía al héroe enemigo y la gana.' },
+  'dark-whisperer': {
+    name: 'Susurradora Oscura',
+    text: 'Al entrar: le quita 1 de energía al héroe enemigo y la gana.'
+  },
   'data-siphon': {
     name: 'Sifón de Datos',
     text: 'Se adjunta a un aliado propio: cada vez que ataca, le roba 1 de energía al héroe enemigo.'
@@ -1371,7 +1374,10 @@ export const CARDS_ES: Record<string, CardTranslation> = {
     text: 'El héroe se cura 16 y los aliados ganan +2 de vida.',
     flavor: 'Para rodillas raspadas y corazones rotos.'
   },
-  'gentle-banner': { name: 'Estandarte Gentil', text: 'Cuando entra un Oráculo propio: gana +1 de ataque y +2 de vida.' },
+  'gentle-banner': {
+    name: 'Estandarte Gentil',
+    text: 'Cuando entra un Oráculo propio: gana +1 de ataque y +2 de vida.'
+  },
   'gentle-bard': {
     name: 'Barda Gentil',
     text: 'Al terminar cada fase: los aliados se curan 2.',
@@ -1884,7 +1890,10 @@ export const CARDS_ES: Record<string, CardTranslation> = {
     text: 'Al entrar: hace 3 de daño de hielo a cada aliado enemigo.'
   },
   'learned-mist': { name: 'Neblina Erudita', text: 'Al entrar: quema a un aliado enemigo al azar (5).' },
-  'learned-wyvern': { name: 'Guiverno Erudito', text: 'Cuando entra otro Draco propio: gana +1 de ataque y +1 de vida.' },
+  'learned-wyvern': {
+    name: 'Guiverno Erudito',
+    text: 'Cuando entra otro Draco propio: gana +1 de ataque y +1 de vida.'
+  },
   'leech-of-lost-time': {
     name: 'Sanguijuela del Tiempo Perdido',
     text: 'Se adjunta a un aliado enemigo: tiene -1 de ataque. Al empezar cada fase: recibe 1 de daño de sombra y el héroe se cura 1.'
@@ -2194,7 +2203,10 @@ export const CARDS_ES: Record<string, CardTranslation> = {
     name: 'Montura Sin Nombre',
     text: 'Se adjunta a un aliado propio: gana +2 de ataque y +3 de vida. Cuando ese aliado ataca: gana +1 de ataque.'
   },
-  'nanite-swarm': { name: 'Enjambre de Nanitos', text: 'Se adjunta a un aliado propio: al empezar cada fase, se cura 3.' },
+  'nanite-swarm': {
+    name: 'Enjambre de Nanitos',
+    text: 'Se adjunta a un aliado propio: al empezar cada fase, se cura 3.'
+  },
   'neon-mech': { name: 'Mecha de Neón', text: 'Al atacar: hace 2 de daño de rayo al héroe enemigo.' },
   'neon-thug': {
     name: 'Matón de Neón',
@@ -2618,9 +2630,12 @@ export const CARDS_ES: Record<string, CardTranslation> = {
   },
   'queen-static': {
     name: 'Reina Estática',
-    text: 'Interferencia (4): al terminar esta fase, el rival descarta 2 cartas al azar. Al final de cada fase, hace 2 de daño de rayo al héroe enemigo.',
+    text: 'Interferencia (4): el rival descarta de inmediato 1 carta al azar (2 si tiene más de 2 cartas en la mano). Al final de cada fase, hace 2 de daño de rayo al héroe enemigo.',
     flavor: 'Vive en el ruido entre los canales.',
-    ability: { name: 'Interferencia', text: 'Al terminar esta fase, el rival descarta 2 cartas al azar.' }
+    ability: {
+      name: 'Interferencia',
+      text: 'El rival descarta de inmediato 1 carta al azar (2 si tiene más de 2 cartas en la mano).'
+    }
   },
   'queen-statics-blowgun': {
     name: 'Pistola de Arco de la Reina Estática',

@@ -612,8 +612,9 @@ export function banishFromDiscard(ctx: EffectContext, player: PlayerId, count: n
 }
 
 /**
- * A random card of a hand goes to the discard pile. Cards already programmed
- * on the timeline are safe: use it at the end of a phase, never in the middle.
+ * A random card of a hand goes to the discard pile, right away. In the middle
+ * of a phase it can take a card the player programmed for a later step: that
+ * action fails when its turn comes (`noCard`).
  */
 export function discardRandom(ctx: EffectContext, player: PlayerId): boolean {
   const side = ctx.engine.player(player)
