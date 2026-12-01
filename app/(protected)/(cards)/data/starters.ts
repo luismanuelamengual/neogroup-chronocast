@@ -2,8 +2,10 @@ import { DeckList } from '@/app/(protected)/(engine)/models/DeckList'
 
 /**
  * The starter heroes and their starter packs (docs/PLAN.md, section 6.2): the
- * hero plus 39 common and uncommon cards it can use, at most 4 copies each.
- * Hand-built (not random) so each one is a playable deck with a cost curve.
+ * hero plus 39 common cards it can use, at most 4 copies each (only commons,
+ * so the first deck is the plain base of the game and every better card is
+ * earned). Hand-built (not random) so each one is a playable deck with a cost
+ * curve.
  */
 const STARTER_LISTS: Record<string, [string, number][]> = {
   'legate-varro': [
@@ -11,59 +13,60 @@ const STARTER_LISTS: Record<string, [string, number][]> = {
     ['augur-of-the-laurel', 3],
     ['bloodsworn-cutthroat', 3],
     ['unyielding-charioteer', 3],
-    ['phalanx-of-bronze', 3],
-    ['mercenary-of-the-crossroads', 2],
-    ['flickering-mist', 2],
+    ['slinger-of-the-sun-temple', 3],
+    ['wandering-wanderer', 2],
+    ['legion-smith', 2],
     ['rally-of-steel', 3],
     ['imperial-horn', 3],
-    ['frost-of-the-oracle', 2],
+    ['lance-of-the-wilds', 2],
     ['sharp-crossbow', 2],
     ['cleaver-of-valor', 1],
-    ['blessed-halo', 2],
+    ['plate-of-steel', 2],
     ['flickering-ward', 1],
-    ['centurions-resolve', 2],
+    ['faithful-amulet', 2],
     ['tonic-of-the-wanderer', 2],
-    ['dawn-sigil', 1],
+    ['solar-idol', 1],
     ['courage-of-the-last-stand', 1]
   ],
   'ilyra-starweaver': [
     ['enchantress-of-the-tower', 3],
-    ['moonlit-wisp', 3],
-    ['enchantress-of-the-archmage', 3],
-    ['arcane-runecarver', 3],
-    ['bounty-hunter-of-the-rift', 3],
-    ['twilight-cryomancer', 2],
-    ['satyr-of-embers', 2],
-    ['barrage-of-the-comet', 3],
+    ['enchanted-cryomancer', 3],
+    ['ethereal-apprentice', 3],
+    ['tower-apprentice', 3],
+    ['volatile-runecarver', 3],
+    ['mana-bound-pyromancer', 2],
+    ['scavenger-of-storms', 2],
+    ['slash-of-the-last-stand', 3],
     ['flickering-bolt', 3],
     ['flickering-stance', 2],
     ['focus-of-lightning', 2],
-    ['orb-of-storms', 1],
+    ['scepter-of-flame', 1],
     ['flickering-ward', 2],
-    ['flickering-mantle', 1],
-    ['arcane-mine', 2],
-    ['hourglass-shard-of-borrowed-hours', 2],
-    ['serene-rune', 1],
-    ['stray-strike', 1]
+    ['frozen-ward', 1],
+    ['mana-bound-mine', 2],
+    ['tonic-of-the-wanderer', 2],
+    ['implant-of-the-quarry', 1],
+    ['frost-of-the-arcanum', 1]
   ],
   'kora-wildfang': [
     ['armored-fortune-teller', 3],
     ['amber-eyed-wolf-pup', 3],
     ['dire-wolf-of-amber', 3],
-    ['armored-dune-worm', 3],
+    ['dire-wolf-of-the-fang', 3],
     ['wandering-wanderer', 3],
     ['crooked-moon-wolf', 2],
-    ['faithful-cartographer', 2],
-    ['armored-fury', 3],
-    ['sudden-sprout', 3],
+    ['feral-healer', 2],
+    ['empowerment-of-the-dawnbell', 3],
+    ['koras-hunting-call', 2],
+    ['summons-of-the-wilds', 1],
     ['tracking-horn', 2],
-    ['keen-eyed-crossbow', 2],
+    ['longbow-of-the-hawk', 2],
     ['sharp-crossbow', 1],
     ['stray-leather-coat', 2],
     ['flickering-ward', 1],
-    ['hungry-blessing', 2],
-    ['blessed-idol', 2],
-    ['dawn-sigil', 1],
+    ['implant-of-the-quarry', 2],
+    ['solar-idol', 2],
+    ['snare-of-the-wilds', 1],
     ['hunters-snare', 1]
   ]
 }

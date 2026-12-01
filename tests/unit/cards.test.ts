@@ -5,7 +5,7 @@ import { CARD_FILES } from '@/app/(protected)/(cards)/cards/index.generated'
 import { basicDeck } from '@/app/(protected)/(cards)/data/heroDecks'
 import { PRICE_RANGES } from '@/app/(protected)/(cards)/data/rarities'
 import { STARTER_HERO_IDS, starterDeck } from '@/app/(protected)/(cards)/data/starters'
-import { ALL_CARDS, CARDS, HEROES } from '@/app/(protected)/(cards)/utils/catalog'
+import { ALL_CARDS, CARDS, findCard, HEROES } from '@/app/(protected)/(cards)/utils/catalog'
 import { cardProblems } from '@/app/(protected)/(cards)/utils/defineCard'
 import { HERO_ABILITY_MIN_COST } from '@/app/(protected)/(engine)/data/rules'
 import { CardDefinition } from '@/app/(protected)/(engine)/models/CardDefinition'
@@ -179,6 +179,14 @@ describe('the card catalog', () => {
 
       expect(validateDeck(deck), heroId).toEqual([])
       expect(deck.cards.length + 1).toBe(40)
+    }
+  })
+
+  it('the starter decks only have common cards', () => {
+    for (const heroId of STARTER_HERO_IDS) {
+      const uncommon = starterDeck(heroId).cards.filter((cardId) => findCard(cardId).rarity !== 'common')
+
+      expect(uncommon, heroId).toEqual([])
     }
   })
 })
