@@ -5,7 +5,7 @@ export default defineCard({
   id: 'malachar-the-unmade',
   type: 'hero',
   name: 'Malachar the Unmade',
-  text: 'Unmaking Frost (6), a spell: freeze every enemy ally. When you play a spell, deal 1 shadow damage to the enemy hero.',
+  text: 'Unmaking Frost (5), a spell: freeze every enemy ally. When you play a spell, deal 1 shadow damage to the enemy hero.',
   flavor: 'He unmade himself to see what lies beyond time.',
   faction: 'arcane',
   side: 'eclipse',
@@ -17,7 +17,7 @@ export default defineCard({
   ability: {
     name: 'Unmaking Frost',
     text: 'A spell: freeze every enemy ally.',
-    cost: 6,
+    cost: 5,
     spell: true,
     ai: { tags: ['removal'] },
     activate(ctx) {

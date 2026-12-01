@@ -2017,7 +2017,7 @@ export const CARDS_ES: Record<string, CardTranslation> = {
   },
   'malachar-the-unmade': {
     name: 'Malachar el Deshecho',
-    text: 'Escarcha del Deshecho (6), un hechizo: congela a cada aliado enemigo. Cuando se juega un hechizo propio, hace 1 de daño de sombra al héroe enemigo.',
+    text: 'Escarcha del Deshecho (5), un hechizo: congela a cada aliado enemigo. Cuando se juega un hechizo propio, hace 1 de daño de sombra al héroe enemigo.',
     flavor: 'Se deshizo a sí mismo para ver qué hay más allá del tiempo.',
     ability: {
       name: 'Escarcha del Deshecho',
@@ -2294,9 +2294,9 @@ export const CARDS_ES: Record<string, CardTranslation> = {
   'nysas-bow': { name: 'Arco de Nysa', text: 'Cuando el héroe ataca a una Presa con él: el héroe se cura 3.' },
   'nyx-hollowsong': {
     name: 'Nyx Hollowsong',
-    text: 'Debilitación Total (5): todos los aliados enemigos tienen -2 de ataque. Cuando muere un aliado enemigo con una maldición, el héroe se cura 3.',
+    text: 'Debilitación Total (5): todos los aliados enemigos tienen -3 de ataque. Cuando muere un aliado enemigo con una maldición, el héroe se cura 3.',
     flavor: 'Su canto llega a los muertos. Siempre vuelven a escuchar.',
-    ability: { name: 'Debilitación Total', text: 'Todos los aliados enemigos tienen -2 de ataque.' }
+    ability: { name: 'Debilitación Total', text: 'Todos los aliados enemigos tienen -3 de ataque.' }
   },
   'nyxs-idol': { name: 'Ídolo de Nyx', text: 'Al empezar cada fase: el héroe se cura 3 y los aliados se curan 2.' },
 

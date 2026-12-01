@@ -83,11 +83,14 @@ describe("the heroes' abilities", () => {
     expect(third.events.some((event) => event.type === 'attack')).toBe(true)
   })
 
-  it('Malachar needs 6 energy for Unmaking Frost', () => {
+  it('Malachar needs 5 energy for Unmaking Frost', () => {
     const state = match('malachar-the-unmade', { b: ['faithful-wanderer'] })
 
-    state.players.a.energy = 5
+    state.players.a.energy = 4
     expect(run(state, plan(ability())).fails).not.toEqual([])
+
+    state.players.a.energy = 5
+    expect(run(state, plan(ability())).fails).toEqual([])
   })
 
   it('Kora marks the ally she hits as Prey, and gains 1 energy when a trap of hers goes off', () => {
@@ -340,14 +343,14 @@ describe("the heroes' abilities", () => {
     expect(attackWith(true)).toBe(2)
   })
 
-  it('Nyx gives every enemy ally -2 attack', () => {
+  it('Nyx gives every enemy ally -3 attack', () => {
     const state = match('nyx-hollowsong', { b: ['faithful-wanderer', 'lost-chrononaut'] })
     const attacks = state.players.b.allies.slice(0, 2).map((unit) => unit!.attack)
     const { state: next, fails } = run(state, plan(ability()))
 
     expect(fails).toEqual([])
     expect(next.players.b.allies.slice(0, 2).map((unit) => unit!.attack)).toEqual(
-      attacks.map((attack) => Math.max(0, attack - 2))
+      attacks.map((attack) => Math.max(0, attack - 3))
     )
   })
 

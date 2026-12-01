@@ -5,7 +5,7 @@ export default defineCard({
   id: 'nyx-hollowsong',
   type: 'hero',
   name: 'Nyx Hollowsong',
-  text: 'Total Weakening (5): every enemy ally gets -2 attack. When an enemy ally with a curse dies, your hero heals 3.',
+  text: 'Total Weakening (5): every enemy ally gets -3 attack. When an enemy ally with a curse dies, your hero heals 3.',
   flavor: 'Her song reaches the dead. They always come back to listen.',
   faction: 'void',
   side: 'dawn',
@@ -15,11 +15,11 @@ export default defineCard({
   health: 43,
   ability: {
     name: 'Total Weakening',
-    text: 'Every enemy ally gets -2 attack.',
+    text: 'Every enemy ally gets -3 attack.',
     cost: 5,
     ai: { tags: ['removal'] },
     activate(ctx) {
-      weakenAllAllies(ctx, ctx.opponent, 2)
+      weakenAllAllies(ctx, ctx.opponent, 3)
     }
   },
   onEnemyAllyDeath(ctx, unit) {
