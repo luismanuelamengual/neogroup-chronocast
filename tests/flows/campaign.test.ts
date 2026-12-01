@@ -1,5 +1,5 @@
 import { DB } from '@neogroup/neorm'
-import { beforeEach, describe, expect, it } from 'vitest'
+import { beforeEach, describe, expect, it, vi } from 'vitest'
 import { CAMPAIGNS, findStage } from '@/app/(protected)/(campaign)/data/campaigns'
 import { BattleTicket } from '@/app/(protected)/(campaign)/models/CampaignDto'
 import { finishBattle, listCampaigns, startBattle } from '@/app/(protected)/(campaign)/services/campaigns'
@@ -11,6 +11,14 @@ import { chooseTimeline } from '@/app/(protected)/(engine)/ai/chooseTimeline'
 import { mulligan } from '@/app/(protected)/(engine)/utils/createMatch'
 import { resolvePhase } from '@/app/(protected)/(engine)/utils/resolvePhase'
 import { createUser, resetDatabase } from '@/tests/setup/database'
+
+// These tests check the flow (tickets, replays, rewards), not the difficulty: the computer plays the rivals'
+// basic decks, which the player can beat, instead of their campaign decks (data/cpuDecks.ts).
+vi.mock('@/app/(protected)/(campaign)/data/cpuDecks', async () => {
+  const { basicDeck } = await import('@/app/(protected)/(cards)/data/heroDecks')
+
+  return { cpuDeck: basicDeck }
+})
 
 const HERO = 'kora-wildfang'
 const T0 = Date.UTC(2026, 10, 20, 12, 0, 0)

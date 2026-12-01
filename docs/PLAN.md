@@ -699,14 +699,16 @@ Módulo `(campaign)`.
 
 ### 13.2 Dificultad creciente
 
-| Combate   | Mazo de la CPU                   | Sinergia                    | IA                             | Situación adversa (ejemplos)                                   |
-| --------- | -------------------------------- | --------------------------- | ------------------------------ | -------------------------------------------------------------- |
-| 1–2       | Comunes                          | Al azar dentro de lo usable | Codiciosa                      | Ninguna                                                        |
-| 3–4       | Comunes y poco comunes           | Una sinergia simple         | Codiciosa + defensa            | La CPU empieza con 2 de capacidad de Cronos                    |
-| 5–6       | Hasta raras                      | Mazo temático               | Mira 1 fase                    | Empieza con 1 aliado desplegado y +15 de vida                  |
-| 7–8       | Hasta épicas                     | Mazo armado a mano          | Mira 1 fase con más candidatos | Empieza con 2 aliados, 3 Cronos y una ubicación en juego       |
-| 9         | Hasta legendarias                | Mazo armado a mano          | Mira 2 fases                   | Vos empezás con 5 cartas en la mano; ella con 3 aliados y arma |
-| 10 (jefe) | Mazo del jefe con cartas propias | Máxima                      | La mejor                       | Héroe jefe con más vida, poder único y reglas especiales       |
+| Combate   | IA                             | Situación adversa (ejemplos)                                   |
+| --------- | ------------------------------ | -------------------------------------------------------------- |
+| 1–2       | Codiciosa                      | Ninguna                                                        |
+| 3–4       | Codiciosa + defensa            | La CPU empieza con 2 de capacidad de Cronos                    |
+| 5–6       | Mira 1 fase                    | Empieza con 1 aliado desplegado y +15 de vida                  |
+| 7–8       | Mira 1 fase con más candidatos | Empieza con 2 aliados, 3 Cronos y una ubicación en juego       |
+| 9         | Mira 2 fases                   | Vos empezás con 5 cartas en la mano; ella con 3 aliados y arma |
+| 10 (jefe) | La mejor                       | Héroe jefe con más vida, poder único y reglas especiales       |
+
+En todos los combates la CPU juega el **mazo de campaña del rival** (`(campaign)/data/cpuDecks.ts`): 39 cartas de todo lo que su héroe puede usar, de cualquier rareza (sin recompensas de campaña ni cartas de otros jefes), armado buscando con partidas IA contra IA el mazo que más gana contra los mazos básicos de todos los héroes. Un combate puede traer su propio mazo (`deck`), que lo reemplaza.
 
 Cada combate se define con datos: `{ cpuDeck, aiLevel, cpuSetup: { allies, chronos, location, weapon, armor, extraHealth, hand }, playerSetup, rules }`. Los mazos de la CPU también respetan las restricciones de su héroe.
 

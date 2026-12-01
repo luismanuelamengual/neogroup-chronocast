@@ -187,11 +187,6 @@ const HERO_DECK_LISTS: Record<string, [string, number][]> = {
   ]
 }
 
-/** Whether a hero has a basic deck (the starters and every hero above). */
-export function hasBasicDeck(heroId: string): boolean {
-  return STARTER_HERO_IDS.includes(heroId) || heroId in HERO_DECK_LISTS
-}
-
 /** A hero's basic deck: the starter deck for the starter heroes. */
 export function basicDeck(heroId: string): DeckList {
   if (STARTER_HERO_IDS.includes(heroId)) {

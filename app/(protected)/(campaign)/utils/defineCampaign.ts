@@ -1,13 +1,13 @@
+import { cpuDeck } from '@/app/(protected)/(campaign)/data/cpuDecks'
 import { STAGE_RULES, STAGES_PER_CAMPAIGN } from '@/app/(protected)/(campaign)/data/difficulty'
 import { Campaign, StageDefinition } from '@/app/(protected)/(campaign)/models/Campaign'
-import { listDeck, poolDeck } from '@/app/(protected)/(campaign)/utils/cpuDeck'
-import { basicDeck, hasBasicDeck } from '@/app/(protected)/(cards)/data/heroDecks'
+import { listDeck } from '@/app/(protected)/(campaign)/utils/cpuDeck'
 
 /**
  * Declares a hero's campaign (one file per hero in data/campaigns/): its 10
  * battles get the rules of data/difficulty.ts. A battle without its own deck
- * gets one: up to battle 4 at random within the stage's rarity, from battle 5
- * the rival's basic deck (data/heroDecks.ts: its starter, or a themed one).
+ * gets the rival's campaign deck (data/cpuDecks.ts: its strongest, with any
+ * card it can use), in every battle.
  */
 export function defineCampaign(definition: {
   heroId: string
@@ -24,16 +24,11 @@ export function defineCampaign(definition: {
     stages: definition.stages.map((stage, index) => {
       const rules = STAGE_RULES[index]
       const number = index + 1
-      const cpuDeck = stage.deck
-        ? listDeck(stage.rival, stage.deck)
-        : number <= 4 || !hasBasicDeck(stage.rival)
-          ? poolDeck(stage.rival, rules.maxRarity, number * 101 + definition.heroId.length)
-          : basicDeck(stage.rival)
 
       return {
         number,
         rival: stage.rival,
-        cpuDeck,
+        cpuDeck: stage.deck ? listDeck(stage.rival, stage.deck) : cpuDeck(stage.rival),
         aiLevel: rules.aiLevel,
         cpuSetup: stage.cpuSetup ?? {},
         playerSetup: stage.playerSetup ?? {},

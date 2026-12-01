@@ -1,7 +1,7 @@
 import { describe, expect, it } from 'vitest'
 import { CAMPAIGNS } from '@/app/(protected)/(campaign)/data/campaigns'
+import { CPU_DECK_LISTS, cpuDeck } from '@/app/(protected)/(campaign)/data/cpuDecks'
 import { STAGES_PER_CAMPAIGN } from '@/app/(protected)/(campaign)/data/difficulty'
-import { poolDeck } from '@/app/(protected)/(campaign)/utils/cpuDeck'
 import { BattleRecord, createCampaignMatch, replayCampaign } from '@/app/(protected)/(campaign)/utils/playCampaign'
 import { stageKey, storyKey } from '@/app/(protected)/(campaign)/utils/storyKey'
 import { STARTER_HERO_IDS, starterDeck } from '@/app/(protected)/(cards)/data/starters'
@@ -140,9 +140,36 @@ describe('the campaigns', () => {
     }
   })
 
-  it('a random deck is the same for the same seed', () => {
-    expect(poolDeck('kora-wildfang', 'common', 7)).toEqual(poolDeck('kora-wildfang', 'common', 7))
-    expect(validateDeck(poolDeck('kora-wildfang', 'common', 7))).toEqual([])
+  it("every rival has its campaign deck: 39 cards and the hero, legal, without rewards nor other bosses' cards", () => {
+    const rivals = new Set(CAMPAIGNS.flatMap((campaign) => campaign.stages.map((stage) => stage.rival)))
+
+    for (const rival of rivals) {
+      expect(CPU_DECK_LISTS[rival], rival).toBeDefined()
+    }
+
+    for (const heroId of Object.keys(CPU_DECK_LISTS)) {
+      const deck = cpuDeck(heroId)
+      const hero = getCard(heroId)
+
+      expect(deck.cards, heroId).toHaveLength(39)
+      expect(validateDeck(deck), heroId).toEqual([])
+
+      for (const id of deck.cards) {
+        const card = getCard(id)
+
+        expect(canUseCard(hero, card), `${heroId}: ${id}`).toBe(true)
+        expect(card.reward || card.token, `${heroId}: ${id}`).toBeFalsy()
+        expect(!card.boss || hero.boss, `${heroId}: ${id}`).toBe(true)
+      }
+    }
+  })
+
+  it("every battle without its own deck plays the rival's campaign deck", () => {
+    for (const campaign of CAMPAIGNS) {
+      for (const stage of campaign.stages) {
+        expect(stage.cpuDeck, `${campaign.heroId} ${stage.number}`).toEqual(cpuDeck(stage.rival))
+      }
+    }
   })
 
   it('the replay of a battle ends exactly as it was played, and a changed record does not', () => {
