@@ -8,7 +8,7 @@ export default defineCard({
   text: 'Every damage the allies next to it take is 2 lower.',
   flavor: 'The sun rises when he says so.',
   faction: 'bronze',
-  restriction: { factions: ['bronze'] },
+  restriction: { sides: ['dawn'] },
   rarity: 'legendary',
   element: 'light',
   resist: ['light'],

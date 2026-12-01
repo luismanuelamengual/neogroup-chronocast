@@ -8,7 +8,7 @@ export default defineCard({
   name: 'Emergency Reboot',
   text: 'An ally of yours that has an attachment heals 8 and gains Stealth. Fast.',
   faction: 'neon',
-  restriction: { factions: ['neon'] },
+  restriction: { sides: ['dawn'] },
   rarity: 'common',
   price: 60,
   cost: 2,

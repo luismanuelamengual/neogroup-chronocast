@@ -8,7 +8,7 @@ export default defineCard({
   name: 'Bold Rust',
   text: 'The enemy weapon and armor lose 2 durability each. Your hero takes 3 shadow damage. Fast.',
   faction: 'neutral',
-  restriction: { sides: ['eclipse'] },
+  restriction: {},
   rarity: 'common',
   price: 40,
   cost: 2,

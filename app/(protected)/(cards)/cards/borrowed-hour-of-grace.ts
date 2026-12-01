@@ -9,7 +9,7 @@ export default defineCard({
   text: 'Your hero gains 1 energy for each artifact of yours. Instant.',
   flavor: 'An hour you did not have, given freely.',
   faction: 'clockwork',
-  restriction: { factions: ['clockwork'] },
+  restriction: { sides: ['dawn'] },
   rarity: 'common',
   price: 50,
   cost: 2,

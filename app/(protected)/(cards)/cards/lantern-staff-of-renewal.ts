@@ -9,7 +9,7 @@ export default defineCard({
   text: 'When your hero attacks with it: your Guardian allies heal 2.',
   flavor: 'Its light remembers how things used to be.',
   faction: 'neutral',
-  restriction: { sides: ['dawn'] },
+  restriction: {},
   rarity: 'common',
   price: 40,
   cost: 2,

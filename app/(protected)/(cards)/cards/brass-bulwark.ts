@@ -8,7 +8,7 @@ export default defineCard({
   name: 'Brass Bulwark',
   text: 'At the start of each phase: if you have 3 or more artifacts, it gains +1 durability.',
   faction: 'clockwork',
-  restriction: { factions: ['clockwork'] },
+  restriction: { sides: ['dawn'] },
   rarity: 'common',
   price: 60,
   cost: 2,

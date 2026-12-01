@@ -9,7 +9,7 @@ export default defineCard({
   text: 'Deal 2 damage to an enemy slot for each durability point of your armor (up to 10).',
   flavor: 'The forest throws back.',
   faction: 'bronze',
-  restriction: { factions: ['bronze'] },
+  restriction: { sides: ['eclipse'] },
   rarity: 'epic',
   price: 1100,
   cost: 3,

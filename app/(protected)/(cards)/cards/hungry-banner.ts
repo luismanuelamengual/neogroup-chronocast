@@ -7,7 +7,7 @@ export default defineCard({
   name: 'Hungry Banner',
   text: 'At the start of each phase: deal 3 ice damage to a random enemy ally. (3 uses)',
   faction: 'primal',
-  restriction: { factions: ['primal'] },
+  restriction: { sides: ['dawn'] },
   rarity: 'rare',
   element: 'ice',
   price: 420,

@@ -8,7 +8,7 @@ export default defineCard({
   text: 'When it enters: freeze the 2 enemy allies with the most attack.',
   flavor: 'Quick as moonlight, twice as nosy.',
   faction: 'arcane',
-  restriction: { factions: ['arcane'] },
+  restriction: { sides: ['eclipse'] },
   rarity: 'rare',
   resist: ['arcane'],
   weak: ['shadow'],

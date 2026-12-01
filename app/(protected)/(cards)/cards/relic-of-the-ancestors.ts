@@ -7,7 +7,7 @@ export default defineCard({
   name: 'Relic of the Ancestors',
   text: 'At the start of each phase: your hero heals 1 and deal 1 light damage to the enemy hero.',
   faction: 'neutral',
-  restriction: { sides: ['dawn'] },
+  restriction: {},
   rarity: 'uncommon',
   element: 'light',
   price: 120,

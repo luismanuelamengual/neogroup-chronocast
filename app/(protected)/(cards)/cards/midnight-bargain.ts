@@ -7,7 +7,7 @@ export default defineCard({
   name: 'Midnight Bargain',
   text: 'Your hero takes 3 shadow damage. Draw the first ally of your deck.',
   faction: 'neutral',
-  restriction: { sides: ['eclipse'] },
+  restriction: {},
   rarity: 'common',
   price: 40,
   cost: 1,

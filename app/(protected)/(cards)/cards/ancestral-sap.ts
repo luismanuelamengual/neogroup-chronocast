@@ -9,7 +9,7 @@ export default defineCard({
   text: 'An ally of yours gains +10 health.',
   flavor: 'The oldest trees still share.',
   faction: 'primal',
-  restriction: { factions: ['primal'] },
+  restriction: { sides: ['dawn'] },
   rarity: 'rare',
   price: 450,
   cost: 3,

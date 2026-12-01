@@ -8,7 +8,7 @@ export default defineCard({
   text: 'At the end of each phase: freeze a random enemy ally.',
   flavor: 'Follow it, and you may never come back.',
   faction: 'arcane',
-  restriction: { factions: ['arcane'] },
+  restriction: { sides: ['eclipse'] },
   rarity: 'legendary',
   resist: ['arcane'],
   weak: ['shadow'],

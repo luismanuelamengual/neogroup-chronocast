@@ -9,7 +9,7 @@ export default defineCard({
   text: 'When your hero attacks an ally with it: each ally next to that one takes 2 damage.',
   flavor: 'The first to swing, the last to dull.',
   faction: 'bronze',
-  restriction: { factions: ['bronze'] },
+  restriction: { sides: ['dawn'] },
   rarity: 'epic',
   price: 1210,
   cost: 4,

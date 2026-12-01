@@ -9,7 +9,7 @@ export default defineCard({
   text: 'When your hero attacks a Prey with it: it gains +1 durability.',
   flavor: 'It sees farther than its archer.',
   faction: 'primal',
-  restriction: { factions: ['primal'] },
+  restriction: { sides: ['dawn'] },
   rarity: 'common',
   element: 'wind',
   price: 50,

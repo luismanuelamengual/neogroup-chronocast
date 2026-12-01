@@ -8,7 +8,7 @@ export default defineCard({
   name: 'Acolyte of Spirits',
   text: 'When it enters: your other allies gain +1 health for each ally in your discard pile (up to +6).',
   faction: 'neutral',
-  restriction: { sides: ['dawn'] },
+  restriction: {},
   rarity: 'epic',
   resist: ['light'],
   price: 1400,

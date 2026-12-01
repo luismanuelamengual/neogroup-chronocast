@@ -7,7 +7,7 @@ export default defineCard({
   name: 'Great Cog',
   text: 'While you have 3 or more artifacts: the attacks of your allies deal 1 more damage.',
   faction: 'clockwork',
-  restriction: { factions: ['clockwork'] },
+  restriction: { sides: ['eclipse'] },
   rarity: 'common',
   price: 60,
   cost: 2,

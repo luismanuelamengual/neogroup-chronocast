@@ -9,7 +9,7 @@ export default defineCard({
   text: 'An ally of yours gains +4 attack this phase and Quick. Instant.',
   flavor: 'The mountain roars and the tribe answers.',
   faction: 'neutral',
-  restriction: { sides: ['eclipse'] },
+  restriction: {},
   rarity: 'uncommon',
   price: 120,
   cost: 2,

@@ -8,7 +8,7 @@ export default defineCard({
   text: 'When it enters: a random artifact of yours with uses gains 2 uses.',
   flavor: 'Mostly flies. Occasionally lands on purpose.',
   faction: 'clockwork',
-  restriction: { factions: ['clockwork'] },
+  restriction: { sides: ['eclipse'] },
   rarity: 'common',
   weak: ['wind'],
   price: 50,

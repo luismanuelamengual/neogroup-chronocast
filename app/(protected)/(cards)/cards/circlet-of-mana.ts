@@ -9,7 +9,7 @@ export default defineCard({
   text: 'Spell power +1. Channel: when you cast a spell, your hero heals 2.',
   flavor: 'It hums when spells are near.',
   faction: 'arcane',
-  restriction: { factions: ['arcane'] },
+  restriction: { sides: ['dawn'] },
   rarity: 'epic',
   price: 1280,
   cost: 4,

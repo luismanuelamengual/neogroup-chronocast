@@ -8,7 +8,7 @@ export default defineCard({
   name: 'Curse of Frailty',
   text: 'Attach to an enemy ally: it loses all its keywords.',
   faction: 'void',
-  restriction: { factions: ['void'] },
+  restriction: { sides: ['dawn'] },
   rarity: 'common',
   price: 60,
   cost: 1,

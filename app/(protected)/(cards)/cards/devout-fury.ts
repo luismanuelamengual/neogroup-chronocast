@@ -9,7 +9,7 @@ export default defineCard({
   text: 'Your weapon gains +1 attack.',
   flavor: 'The faithful hit hardest.',
   faction: 'primal',
-  restriction: { factions: ['primal'] },
+  restriction: { sides: ['dawn'] },
   rarity: 'common',
   price: 40,
   cost: 1,

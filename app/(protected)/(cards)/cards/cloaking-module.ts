@@ -8,7 +8,7 @@ export default defineCard({
   name: 'Cloaking Module',
   text: 'Attach to an ally of yours: it gains Stealth, and it gets it back at the start of each phase.',
   faction: 'neon',
-  restriction: { factions: ['neon'] },
+  restriction: { sides: ['dawn'] },
   rarity: 'uncommon',
   price: 160,
   cost: 2,

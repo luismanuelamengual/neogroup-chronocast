@@ -13,7 +13,7 @@ export default defineCard({
   text: 'Draw a card for each pair of allies of yours next to each other (up to 2).',
   flavor: 'Shoulder to shoulder, the legion thinks as one.',
   faction: 'bronze',
-  restriction: { factions: ['bronze'] },
+  restriction: { sides: ['dawn'] },
   rarity: 'common',
   price: 60,
   cost: 2,

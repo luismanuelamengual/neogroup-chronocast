@@ -8,7 +8,7 @@ export default defineCard({
   name: 'Curse of Binding',
   text: 'Attach to an enemy ally: at the start of each phase, if your discard pile has 10 or more cards, stun it.',
   faction: 'void',
-  restriction: { factions: ['void'] },
+  restriction: { sides: ['dawn'] },
   rarity: 'rare',
   price: 420,
   cost: 3,

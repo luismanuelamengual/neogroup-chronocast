@@ -7,7 +7,7 @@ export default defineCard({
   name: 'Bounty Hunter of the Rift',
   text: 'When it enters: deal 3 time damage to the enemy hero. Its ability is paid with energy (⚡).',
   faction: 'neutral',
-  restriction: { sides: ['dawn'] },
+  restriction: {},
   rarity: 'epic',
   element: 'time',
   price: 1100,

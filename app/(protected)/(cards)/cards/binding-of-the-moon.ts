@@ -9,7 +9,7 @@ export default defineCard({
   text: 'Stun every frozen enemy ally. Fast.',
   flavor: 'Moonlight is softer than chains, and stronger.',
   faction: 'arcane',
-  restriction: { factions: ['arcane'] },
+  restriction: { sides: ['dawn'] },
   rarity: 'uncommon',
   price: 140,
   cost: 2,

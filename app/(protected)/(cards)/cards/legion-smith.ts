@@ -7,7 +7,7 @@ export default defineCard({
   name: 'Legion Smith',
   text: 'When it enters: your weapon and armor gain +1 durability each.',
   faction: 'bronze',
-  restriction: { factions: ['bronze'] },
+  restriction: { sides: ['dawn'] },
   rarity: 'common',
   price: 60,
   cost: 3,

@@ -7,7 +7,7 @@ export default defineCard({
   name: 'Chrome Medic',
   text: 'When it enters: your Enhanced allies gain Retaliate.',
   faction: 'neon',
-  restriction: { factions: ['neon'] },
+  restriction: { sides: ['eclipse'] },
   rarity: 'common',
   price: 60,
   cost: 2,

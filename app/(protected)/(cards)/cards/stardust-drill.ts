@@ -8,7 +8,7 @@ export default defineCard({
   text: 'Its ability is paid with energy (⚡).',
   flavor: 'It drills the sky for sparkles.',
   faction: 'clockwork',
-  restriction: { factions: ['clockwork'] },
+  restriction: { sides: ['eclipse'] },
   rarity: 'uncommon',
   price: 170,
   cost: 4,

@@ -8,7 +8,7 @@ export default defineCard({
   text: "Your hero's attacks with it deal 3 more damage to allies.",
   flavor: 'Long reach, longer legend.',
   faction: 'bronze',
-  restriction: { factions: ['bronze'] },
+  restriction: { sides: ['dawn'] },
   rarity: 'uncommon',
   price: 120,
   cost: 3,

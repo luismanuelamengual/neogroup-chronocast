@@ -9,7 +9,7 @@ export default defineCard({
   text: 'Your hero heals 10. Your Guardian allies gain +2 health.',
   flavor: 'Fortune favors the loud.',
   faction: 'neutral',
-  restriction: { sides: ['dawn'] },
+  restriction: {},
   rarity: 'epic',
   price: 1200,
   cost: 3,

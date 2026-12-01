@@ -8,7 +8,7 @@ export default defineCard({
   text: 'At the start of each phase: your allies gain +1 health. (3 uses)',
   flavor: 'Touched by a thousand pilgrims.',
   faction: 'neutral',
-  restriction: { sides: ['dawn'] },
+  restriction: {},
   rarity: 'uncommon',
   price: 140,
   cost: 2,

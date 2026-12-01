@@ -9,7 +9,7 @@ export default defineCard({
   text: 'When it is equipped: both players lose 1 Chronos capacity, and you draw a card.',
   flavor: 'The venom is in the weave.',
   faction: 'void',
-  restriction: { factions: ['void'] },
+  restriction: { sides: ['dawn'] },
   rarity: 'uncommon',
   price: 160,
   cost: 3,

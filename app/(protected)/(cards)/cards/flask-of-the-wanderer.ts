@@ -8,7 +8,7 @@ export default defineCard({
   text: 'Your hero heals 6. Draw the first artifact of your deck.',
   flavor: 'Never empty, never the same drink twice.',
   faction: 'neutral',
-  restriction: { sides: ['eclipse'] },
+  restriction: {},
   rarity: 'uncommon',
   price: 160,
   cost: 3,

@@ -7,7 +7,7 @@ export default defineCard({
   name: 'Whisper of the Pit',
   text: 'When it dies: poison every enemy ally (1).',
   faction: 'void',
-  restriction: { factions: ['void'] },
+  restriction: { sides: ['eclipse'] },
   rarity: 'common',
   price: 60,
   cost: 3,

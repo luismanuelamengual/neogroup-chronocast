@@ -8,7 +8,7 @@ export default defineCard({
   text: 'When it enters: your weapon gains +2 attack.',
   flavor: 'Too young to know fear, old enough to fight it.',
   faction: 'neutral',
-  restriction: { sides: ['dawn'] },
+  restriction: {},
   rarity: 'rare',
   price: 600,
   cost: 4,

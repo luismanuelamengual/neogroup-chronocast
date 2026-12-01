@@ -8,7 +8,7 @@ export default defineCard({
   name: 'Blood Pact',
   text: 'Your hero takes 5 shadow damage. You gain 3 Chronos this phase. Instant.',
   faction: 'neutral',
-  restriction: { sides: ['eclipse'] },
+  restriction: {},
   rarity: 'rare',
   price: 360,
   cost: 3,

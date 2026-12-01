@@ -7,7 +7,7 @@ export default defineCard({
   name: 'Decoy of the Undercity',
   text: 'When the enemy uses an ability: summon a Sabertooth Cub.',
   faction: 'primal',
-  restriction: { factions: ['primal'] },
+  restriction: { sides: ['dawn'] },
   rarity: 'common',
   price: 60,
   cost: 1,

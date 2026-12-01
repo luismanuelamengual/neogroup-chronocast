@@ -8,7 +8,7 @@ export default defineCard({
   name: 'Crook of the Ancestors',
   text: 'When your hero attacks with it: your hero heals 2 for each frozen enemy ally.',
   faction: 'arcane',
-  restriction: { factions: ['arcane'] },
+  restriction: { sides: ['eclipse'] },
   rarity: 'epic',
   price: 1100,
   cost: 4,

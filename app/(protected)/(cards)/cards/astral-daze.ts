@@ -8,7 +8,7 @@ export default defineCard({
   name: 'Astral Daze',
   text: 'Freeze every enemy ally that has 5 attack or more.',
   faction: 'arcane',
-  restriction: { factions: ['arcane'] },
+  restriction: { sides: ['dawn'] },
   rarity: 'common',
   price: 70,
   cost: 2,

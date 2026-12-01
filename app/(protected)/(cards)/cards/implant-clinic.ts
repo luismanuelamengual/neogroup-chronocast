@@ -7,7 +7,7 @@ export default defineCard({
   name: 'Implant Clinic',
   text: 'At the start of each phase: a random Enhanced ally of yours heals 4 and gains +1 attack. (3 uses)',
   faction: 'neon',
-  restriction: { factions: ['neon'] },
+  restriction: { sides: ['dawn'] },
   rarity: 'rare',
   price: 420,
   cost: 3,

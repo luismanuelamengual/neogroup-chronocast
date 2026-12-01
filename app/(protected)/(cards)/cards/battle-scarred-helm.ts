@@ -8,7 +8,7 @@ export default defineCard({
   text: 'Every damage your hero takes is 1 lower, but your allies take 1 more.',
   flavor: 'Every dent is a story it survived.',
   faction: 'neutral',
-  restriction: { sides: ['eclipse'] },
+  restriction: {},
   rarity: 'rare',
   price: 410,
   cost: 3,

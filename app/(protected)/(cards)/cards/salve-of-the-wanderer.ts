@@ -8,7 +8,7 @@ export default defineCard({
   text: 'An ally of yours heals 6 and loses its poison and burn.',
   flavor: 'Smells like five centuries of herbs.',
   faction: 'neutral',
-  restriction: { sides: ['dawn'] },
+  restriction: {},
   rarity: 'common',
   price: 40,
   cost: 2,

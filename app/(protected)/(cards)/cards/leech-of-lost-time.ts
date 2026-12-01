@@ -8,7 +8,7 @@ export default defineCard({
   name: 'Leech of Lost Time',
   text: 'Attach to an enemy ally: it has -1 attack. At the start of each phase: it takes 1 shadow damage and your hero heals 1.',
   faction: 'neutral',
-  restriction: { sides: ['eclipse'] },
+  restriction: {},
   rarity: 'rare',
   price: 300,
   cost: 3,

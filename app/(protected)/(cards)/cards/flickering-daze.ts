@@ -8,7 +8,7 @@ export default defineCard({
   name: 'Flickering Daze',
   text: 'Freeze an enemy ally. If it was already frozen, destroy it.',
   faction: 'arcane',
-  restriction: { factions: ['arcane'] },
+  restriction: { sides: ['eclipse'] },
   rarity: 'rare',
   price: 360,
   cost: 3,

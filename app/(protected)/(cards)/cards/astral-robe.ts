@@ -9,7 +9,7 @@ export default defineCard({
   text: "When it is equipped: return a random enemy ally to its owner's hand.",
   flavor: 'Woven from the night sky, stitched with stars.',
   faction: 'arcane',
-  restriction: { factions: ['arcane'] },
+  restriction: { sides: ['dawn'] },
   rarity: 'epic',
   price: 1100,
   cost: 4,

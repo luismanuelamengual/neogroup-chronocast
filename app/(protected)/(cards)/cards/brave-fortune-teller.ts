@@ -8,7 +8,7 @@ export default defineCard({
   text: 'After it takes damage: your allies heal 2.',
   flavor: 'He read his own death and laughed at it.',
   faction: 'neutral',
-  restriction: { sides: ['dawn'] },
+  restriction: {},
   rarity: 'uncommon',
   price: 160,
   cost: 4,

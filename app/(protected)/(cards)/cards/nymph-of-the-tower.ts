@@ -8,7 +8,7 @@ export default defineCard({
   text: 'Channel: when you cast a spell, it heals 3.',
   flavor: 'She sings to the moss on the old stones.',
   faction: 'arcane',
-  restriction: { factions: ['arcane'] },
+  restriction: { sides: ['eclipse'] },
   rarity: 'rare',
   resist: ['arcane'],
   weak: ['shadow'],

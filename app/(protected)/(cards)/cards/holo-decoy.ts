@@ -8,7 +8,7 @@ export default defineCard({
   text: '',
   flavor: 'Shoot it. It does not mind.',
   faction: 'neon',
-  restriction: { factions: ['neon'] },
+  restriction: { sides: ['eclipse'] },
   rarity: 'common',
   weak: ['lightning'],
   cost: 1,

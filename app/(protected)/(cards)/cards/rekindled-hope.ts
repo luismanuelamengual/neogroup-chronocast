@@ -8,7 +8,7 @@ export default defineCard({
   name: 'Rekindled Hope',
   text: 'The last ally of yours that died returns to play.',
   faction: 'neutral',
-  restriction: { sides: ['eclipse'] },
+  restriction: {},
   rarity: 'rare',
   price: 380,
   cost: 4,

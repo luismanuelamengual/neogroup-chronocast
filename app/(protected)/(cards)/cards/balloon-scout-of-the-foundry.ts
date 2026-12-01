@@ -7,7 +7,7 @@ export default defineCard({
   name: 'Balloon Scout of the Foundry',
   text: 'When it enters: deal 5 damage to a random enemy ally. Its ability is paid with energy (⚡).',
   faction: 'clockwork',
-  restriction: { factions: ['clockwork'] },
+  restriction: { sides: ['eclipse'] },
   rarity: 'exotic',
   weak: ['wind'],
   price: 3400,

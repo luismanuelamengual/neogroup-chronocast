@@ -8,7 +8,7 @@ export default defineCard({
   name: 'Data Siphon',
   text: 'Attach to an ally of yours: each time it attacks, steal 1 energy from the enemy hero.',
   faction: 'neon',
-  restriction: { factions: ['neon'] },
+  restriction: { sides: ['dawn'] },
   rarity: 'uncommon',
   price: 160,
   cost: 2,

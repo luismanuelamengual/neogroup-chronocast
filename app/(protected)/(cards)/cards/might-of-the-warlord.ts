@@ -9,7 +9,7 @@ export default defineCard({
   text: 'An ally of yours gains +5 attack this phase and takes 2 shadow damage. Instant.',
   flavor: 'His strength flows into every soldier.',
   faction: 'neutral',
-  restriction: { sides: ['eclipse'] },
+  restriction: {},
   rarity: 'common',
   price: 40,
   cost: 2,

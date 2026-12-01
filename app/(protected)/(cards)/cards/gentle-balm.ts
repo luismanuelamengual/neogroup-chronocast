@@ -9,7 +9,7 @@ export default defineCard({
   text: 'Your hero heals 16 and your allies gain +2 health.',
   flavor: 'For scraped knees and broken hearts.',
   faction: 'neutral',
-  restriction: { sides: ['dawn'] },
+  restriction: {},
   rarity: 'legendary',
   price: 2240,
   cost: 5,

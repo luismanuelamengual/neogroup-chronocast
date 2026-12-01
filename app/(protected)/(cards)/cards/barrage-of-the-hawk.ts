@@ -9,7 +9,7 @@ export default defineCard({
   text: 'Deal 6 wind damage to an enemy ally. Fast. If it dies, your hero gains 1 energy.',
   flavor: 'The hawk calls, and the arrows follow.',
   faction: 'arcane',
-  restriction: { factions: ['arcane'] },
+  restriction: { sides: ['dawn'] },
   rarity: 'rare',
   element: 'wind',
   price: 380,

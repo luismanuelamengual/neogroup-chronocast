@@ -7,7 +7,7 @@ export default defineCard({
   name: 'Fae Channeler',
   text: 'Channel: when you cast a spell, it gains +1 attack and +1 health.',
   faction: 'arcane',
-  restriction: { factions: ['arcane'] },
+  restriction: { sides: ['eclipse'] },
   rarity: 'common',
   price: 50,
   cost: 3,

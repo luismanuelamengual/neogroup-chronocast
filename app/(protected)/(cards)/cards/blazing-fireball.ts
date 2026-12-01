@@ -9,7 +9,7 @@ export default defineCard({
   text: 'Burn an enemy slot (4).',
   flavor: 'Subtlety was never the point.',
   faction: 'arcane',
-  restriction: { factions: ['arcane'] },
+  restriction: { sides: ['dawn'] },
   rarity: 'epic',
   price: 1100,
   cost: 4,

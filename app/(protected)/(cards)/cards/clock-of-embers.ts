@@ -7,7 +7,7 @@ export default defineCard({
   name: 'Clock of Embers',
   text: 'At the start of each phase: the enemy weapon and armor lose 1 durability each. (3 uses)',
   faction: 'clockwork',
-  restriction: { factions: ['clockwork'] },
+  restriction: { sides: ['dawn'] },
   rarity: 'uncommon',
   price: 140,
   cost: 2,

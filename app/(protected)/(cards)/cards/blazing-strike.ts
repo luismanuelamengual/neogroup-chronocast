@@ -9,7 +9,7 @@ export default defineCard({
   text: 'Deal 4 fire damage to an enemy slot and burn it (2).',
   flavor: 'Heat first, questions never.',
   faction: 'arcane',
-  restriction: { factions: ['arcane'] },
+  restriction: { sides: ['eclipse'] },
   rarity: 'epic',
   element: 'fire',
   price: 1100,

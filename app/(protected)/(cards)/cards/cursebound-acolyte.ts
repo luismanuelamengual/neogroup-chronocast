@@ -7,7 +7,7 @@ export default defineCard({
   name: 'Cursebound Acolyte',
   text: 'When it enters: put the first curse of your deck on top of it.',
   faction: 'void',
-  restriction: { factions: ['void'] },
+  restriction: { sides: ['dawn'] },
   rarity: 'common',
   price: 60,
   cost: 2,

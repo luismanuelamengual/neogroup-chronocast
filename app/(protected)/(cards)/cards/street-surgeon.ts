@@ -7,7 +7,7 @@ export default defineCard({
   name: 'Street Surgeon',
   text: 'When it enters: the last implant of your discard pile returns to your hand.',
   faction: 'neon',
-  restriction: { factions: ['neon'] },
+  restriction: { sides: ['eclipse'] },
   rarity: 'common',
   price: 50,
   cost: 3,

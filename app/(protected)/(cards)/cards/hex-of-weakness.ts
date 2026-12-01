@@ -8,7 +8,7 @@ export default defineCard({
   name: 'Hex of Weakness',
   text: "An enemy ally can't attack next phase. Your hero takes 1 shadow damage. Fast.",
   faction: 'neutral',
-  restriction: { sides: ['eclipse'] },
+  restriction: {},
   rarity: 'common',
   price: 40,
   cost: 2,

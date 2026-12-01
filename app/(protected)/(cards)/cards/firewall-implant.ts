@@ -8,7 +8,7 @@ export default defineCard({
   name: 'Firewall Implant',
   text: 'Attach to an ally of yours: it gains +2 health, and the damage it takes from anything but attacks is halved.',
   faction: 'neon',
-  restriction: { factions: ['neon'] },
+  restriction: { sides: ['dawn'] },
   rarity: 'common',
   price: 60,
   cost: 2,

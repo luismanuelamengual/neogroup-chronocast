@@ -9,7 +9,7 @@ export default defineCard({
   text: 'Your hero and your allies heal 5.',
   flavor: 'Mercy heals the giver too.',
   faction: 'neutral',
-  restriction: { sides: ['dawn'] },
+  restriction: {},
   rarity: 'uncommon',
   price: 160,
   cost: 3,

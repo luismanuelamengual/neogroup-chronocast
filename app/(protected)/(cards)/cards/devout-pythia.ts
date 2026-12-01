@@ -7,7 +7,7 @@ export default defineCard({
   name: 'Devout Pythia',
   text: 'When it enters: your allies heal 4.',
   faction: 'neutral',
-  restriction: { sides: ['dawn'] },
+  restriction: {},
   rarity: 'rare',
   resist: ['light'],
   price: 520,

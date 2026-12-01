@@ -8,7 +8,7 @@ export default defineCard({
   name: 'Bone Shards',
   text: 'Consume 3 (banish 3 cards of your discard pile). Deal 6 shadow damage to an enemy slot.',
   faction: 'void',
-  restriction: { factions: ['void'] },
+  restriction: { sides: ['dawn'] },
   rarity: 'uncommon',
   price: 170,
   cost: 3,

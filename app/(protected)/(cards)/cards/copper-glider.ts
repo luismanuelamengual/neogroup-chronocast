@@ -7,7 +7,7 @@ export default defineCard({
   name: 'Copper Glider',
   text: 'When it enters: summon a Cog Drone. When it dies: summon a Cog Drone.',
   faction: 'clockwork',
-  restriction: { factions: ['clockwork'] },
+  restriction: { sides: ['eclipse'] },
   rarity: 'rare',
   weak: ['wind'],
   price: 600,

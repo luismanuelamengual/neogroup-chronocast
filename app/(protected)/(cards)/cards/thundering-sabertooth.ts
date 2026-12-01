@@ -8,7 +8,7 @@ export default defineCard({
   text: 'When it enters: summon a Sabertooth Cub for each trap you have set.',
   flavor: 'You hear it before the end.',
   faction: 'primal',
-  restriction: { factions: ['primal'] },
+  restriction: { sides: ['eclipse'] },
   rarity: 'uncommon',
   price: 200,
   cost: 4,

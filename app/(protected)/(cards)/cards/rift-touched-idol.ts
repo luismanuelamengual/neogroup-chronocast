@@ -8,7 +8,7 @@ export default defineCard({
   text: 'At the start of each phase: your hero heals 2 for each Guardian ally of yours. (3 uses)',
   flavor: 'Worshipped in seven eras at once.',
   faction: 'neutral',
-  restriction: { sides: ['dawn'] },
+  restriction: {},
   rarity: 'rare',
   price: 490,
   cost: 3,

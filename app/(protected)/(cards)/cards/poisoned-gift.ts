@@ -9,7 +9,7 @@ export default defineCard({
   text: 'Each player draws 3 cards.',
   flavor: 'Everyone gets a present. Not everyone wants it.',
   faction: 'neutral',
-  restriction: { sides: ['eclipse'] },
+  restriction: {},
   rarity: 'epic',
   price: 1100,
   cost: 4,

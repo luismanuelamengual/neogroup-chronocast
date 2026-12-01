@@ -8,7 +8,7 @@ export default defineCard({
   text: 'When it enters, with Panoply (your hero has a weapon and an armor): it gains +3 attack, +3 health and Retaliate.',
   flavor: 'Every scar is a battle he won.',
   faction: 'bronze',
-  restriction: { factions: ['bronze'] },
+  restriction: { sides: ['eclipse'] },
   rarity: 'rare',
   price: 450,
   cost: 5,

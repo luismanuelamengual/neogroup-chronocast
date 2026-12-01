@@ -7,7 +7,7 @@ export default defineCard({
   name: 'Scrap Collector',
   text: 'Scrap: when an artifact of yours leaves play, you gain 1 Chronos this phase.',
   faction: 'clockwork',
-  restriction: { factions: ['clockwork'] },
+  restriction: { sides: ['eclipse'] },
   rarity: 'common',
   price: 60,
   cost: 4,

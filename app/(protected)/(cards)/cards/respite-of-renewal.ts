@@ -9,7 +9,7 @@ export default defineCard({
   text: 'Your hero heals 9, or 18 if it has less than half its health.',
   flavor: 'Rest now. The war will wait.',
   faction: 'neutral',
-  restriction: { sides: ['dawn'] },
+  restriction: {},
   rarity: 'epic',
   price: 1000,
   cost: 4,

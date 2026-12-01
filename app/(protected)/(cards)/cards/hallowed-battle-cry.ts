@@ -9,7 +9,7 @@ export default defineCard({
   text: 'An ally of yours gains +2 attack, +2 health and Retaliate.',
   flavor: 'Heard by the living and the dead.',
   faction: 'bronze',
-  restriction: { factions: ['bronze'] },
+  restriction: { sides: ['eclipse'] },
   rarity: 'uncommon',
   price: 160,
   cost: 3,

@@ -7,7 +7,7 @@ export default defineCard({
   name: 'Bounty Hunter of the Silent Trail',
   text: 'When it dies: poison a random enemy ally (3).',
   faction: 'neutral',
-  restriction: { sides: ['dawn'] },
+  restriction: {},
   rarity: 'uncommon',
   price: 140,
   cost: 4,

@@ -9,7 +9,7 @@ export default defineCard({
   text: 'Your hero heals 12. If you have a trap set, your hero gains 2 energy.',
   flavor: 'Luck is a skill, if you ask the lucky.',
   faction: 'primal',
-  restriction: { factions: ['primal'] },
+  restriction: { sides: ['eclipse'] },
   rarity: 'epic',
   price: 1090,
   cost: 4,

@@ -8,7 +8,7 @@ export default defineCard({
   text: 'Its attacks against a Prey deal 4 more damage.',
   flavor: 'It wakes only under the hunting moon.',
   faction: 'primal',
-  restriction: { factions: ['primal'] },
+  restriction: { sides: ['eclipse'] },
   rarity: 'epic',
   price: 1100,
   cost: 5,

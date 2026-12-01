@@ -9,7 +9,7 @@ export default defineCard({
   text: 'An enemy ally loses Stealth, Quick and Retaliate for two phases.',
   flavor: 'Wolves run faster on frozen ground.',
   faction: 'neon',
-  restriction: { factions: ['neon'] },
+  restriction: { sides: ['dawn'] },
   rarity: 'uncommon',
   price: 160,
   cost: 3,

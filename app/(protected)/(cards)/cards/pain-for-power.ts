@@ -8,7 +8,7 @@ export default defineCard({
   name: 'Pain for Power',
   text: 'Destroy an ally of yours. Draw 2 cards and your hero gains 2 energy.',
   faction: 'neutral',
-  restriction: { sides: ['eclipse'] },
+  restriction: {},
   rarity: 'rare',
   price: 330,
   cost: 3,

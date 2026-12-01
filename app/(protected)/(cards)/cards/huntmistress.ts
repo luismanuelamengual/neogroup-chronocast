@@ -8,7 +8,7 @@ export default defineCard({
   text: 'When it enters: put the first trap of your deck on top of it.',
   flavor: 'She knows where every snare in the jungle lies.',
   faction: 'primal',
-  restriction: { factions: ['primal'] },
+  restriction: { sides: ['eclipse'] },
   rarity: 'common',
   price: 50,
   cost: 3,

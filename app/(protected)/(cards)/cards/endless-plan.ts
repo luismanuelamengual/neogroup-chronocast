@@ -9,7 +9,7 @@ export default defineCard({
   text: 'Deal 2 shadow damage to the enemy hero, or 5 if your discard pile has 10 or more cards.',
   flavor: 'Step one: wait. Step two: wait longer.',
   faction: 'void',
-  restriction: { factions: ['void'] },
+  restriction: { sides: ['dawn'] },
   rarity: 'common',
   price: 40,
   cost: 1,

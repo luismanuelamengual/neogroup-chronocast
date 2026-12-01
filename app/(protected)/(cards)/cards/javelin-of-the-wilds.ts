@@ -9,7 +9,7 @@ export default defineCard({
   text: 'When your hero attacks with it: the ally it hits becomes your Prey.',
   flavor: 'Thrown by the jungle, caught by nobody.',
   faction: 'primal',
-  restriction: { factions: ['primal'] },
+  restriction: { sides: ['eclipse'] },
   rarity: 'common',
   price: 50,
   cost: 2,

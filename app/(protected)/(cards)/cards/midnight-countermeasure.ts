@@ -7,7 +7,7 @@ export default defineCard({
   name: 'Midnight Countermeasure',
   text: 'When the enemy uses an ability: deal 4 shadow damage to the enemy hero.',
   faction: 'neutral',
-  restriction: { sides: ['eclipse'] },
+  restriction: {},
   rarity: 'common',
   element: 'shadow',
   price: 50,

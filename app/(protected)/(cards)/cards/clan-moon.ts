@@ -9,7 +9,7 @@ export default defineCard({
   text: 'Until the end of the next phase: you deal 3 more damage to the enemy hero and allies, and your allies take 3 less damage.',
   flavor: 'When the moon is full, the clan hunts as one.',
   faction: 'primal',
-  restriction: { factions: ['primal'] },
+  restriction: { sides: ['eclipse'] },
   rarity: 'epic',
   price: 1100,
   cost: 4,

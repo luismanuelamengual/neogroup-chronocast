@@ -7,7 +7,7 @@ export default defineCard({
   name: 'Blessed Deserter',
   text: 'At the start of each phase: the allies next to it gain +1 health.',
   faction: 'neutral',
-  restriction: { sides: ['dawn'] },
+  restriction: {},
   rarity: 'uncommon',
   element: 'light',
   price: 160,

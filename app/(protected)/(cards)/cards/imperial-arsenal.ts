@@ -8,7 +8,7 @@ export default defineCard({
   name: 'Imperial Arsenal',
   text: 'Draw the first weapon or armor of your deck.',
   faction: 'bronze',
-  restriction: { factions: ['bronze'] },
+  restriction: { sides: ['dawn'] },
   rarity: 'common',
   price: 50,
   cost: 2,

@@ -9,7 +9,7 @@ export default defineCard({
   text: 'Your hero heals 3 for each ally of yours.',
   flavor: 'The old spirits watch through amber eyes.',
   faction: 'neutral',
-  restriction: { sides: ['dawn'] },
+  restriction: {},
   rarity: 'common',
   price: 60,
   cost: 2,

@@ -8,7 +8,7 @@ export default defineCard({
   text: 'When it dies: summon two Sabertooth Cubs.',
   flavor: 'A walking fortress with a warm heart.',
   faction: 'primal',
-  restriction: { factions: ['primal'] },
+  restriction: { sides: ['eclipse'] },
   rarity: 'rare',
   element: 'fire',
   price: 600,

@@ -9,7 +9,7 @@ export default defineCard({
   text: 'When it is equipped: freeze the enemy ally with the most attack.',
   flavor: 'Each toll is a vow kept.',
   faction: 'arcane',
-  restriction: { factions: ['arcane'] },
+  restriction: { sides: ['dawn'] },
   rarity: 'uncommon',
   element: 'sonic',
   price: 140,

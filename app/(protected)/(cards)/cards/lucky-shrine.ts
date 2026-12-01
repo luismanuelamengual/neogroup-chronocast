@@ -7,7 +7,7 @@ export default defineCard({
   name: 'Lucky Shrine',
   text: 'At the start of each phase: deal 3 shadow damage to the enemy hero and 1 to yours. (3 uses)',
   faction: 'neutral',
-  restriction: { sides: ['eclipse'] },
+  restriction: {},
   rarity: 'rare',
   price: 540,
   cost: 3,

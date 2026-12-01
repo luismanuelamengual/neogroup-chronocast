@@ -9,7 +9,7 @@ export default defineCard({
   text: 'Your allies heal 4 and your hero heals 4.',
   flavor: 'Every scar has a story worth telling.',
   faction: 'primal',
-  restriction: { factions: ['primal'] },
+  restriction: { sides: ['dawn'] },
   rarity: 'rare',
   price: 450,
   cost: 3,

@@ -7,7 +7,7 @@ export default defineCard({
   name: 'Beacon of Mercy',
   text: 'When an ally of yours dies: your other allies heal 3. (4 uses)',
   faction: 'neutral',
-  restriction: { sides: ['dawn'] },
+  restriction: {},
   rarity: 'uncommon',
   price: 150,
   cost: 2,

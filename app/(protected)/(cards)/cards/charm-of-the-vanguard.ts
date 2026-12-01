@@ -8,7 +8,7 @@ export default defineCard({
   name: 'Charm of the Vanguard',
   text: 'Attach to an ally of yours: it gains +1 attack, +4 health and Guardian. When it dies, your allies gain +1 health.',
   faction: 'bronze',
-  restriction: { factions: ['bronze'] },
+  restriction: { sides: ['dawn'] },
   rarity: 'uncommon',
   price: 160,
   cost: 2,

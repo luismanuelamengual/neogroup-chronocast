@@ -7,7 +7,7 @@ export default defineCard({
   name: 'Sanctuary Bell',
   text: 'At the start of each phase: if your hero has more health than the enemy hero, your allies heal 2. (4 uses)',
   faction: 'neutral',
-  restriction: { sides: ['dawn'] },
+  restriction: {},
   rarity: 'uncommon',
   price: 130,
   cost: 2,

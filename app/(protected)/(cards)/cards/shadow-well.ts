@@ -9,7 +9,7 @@ export default defineCard({
   text: 'Your hero takes 4 shadow damage and gains 4 energy. Instant.',
   flavor: 'Drink deep. Pay later.',
   faction: 'neutral',
-  restriction: { sides: ['eclipse'] },
+  restriction: {},
   rarity: 'uncommon',
   price: 160,
   cost: 2,

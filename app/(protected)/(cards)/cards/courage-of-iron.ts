@@ -9,7 +9,7 @@ export default defineCard({
   text: 'An ally of yours gains +5 attack and takes 3 shadow damage.',
   flavor: 'Iron does not bend. Neither will you.',
   faction: 'neutral',
-  restriction: { sides: ['eclipse'] },
+  restriction: {},
   rarity: 'uncommon',
   price: 140,
   cost: 3,

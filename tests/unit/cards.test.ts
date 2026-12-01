@@ -31,10 +31,12 @@ const INDEX_FILE = path.join(process.cwd(), 'app', '(protected)', '(cards)', 'ca
 /**
  * The faction of a card agrees with its restriction (docs/PLAN.md, section
  * 4.2): a card of a faction (not neutral) is only for heroes of that faction,
- * through `factions` or through the heroes it lists. A hero must exist.
+ * through `factions` or through the heroes it lists. A hero must exist. The
+ * exception are the borrowed cards (section 4.3): a faction card that only asks
+ * for one side, usable by every hero of that side, keeping its faction's look.
  */
 function consistentRestriction(card: CardDefinition): boolean {
-  const { factions = [], heroes = [] } = card.restriction
+  const { factions = [], sides = [], heroes = [] } = card.restriction
   const owners = heroes.map((heroId) => ALL_CARDS.find((candidate) => candidate.id === heroId))
 
   if (owners.some((hero) => hero?.type !== 'hero')) {
@@ -44,7 +46,8 @@ function consistentRestriction(card: CardDefinition): boolean {
   return (
     card.faction === 'neutral' ||
     (factions.length > 0 ? factions.every((faction) => faction === card.faction) : false) ||
-    (owners.length > 0 && owners.every((hero) => hero!.faction === card.faction))
+    (owners.length > 0 && owners.every((hero) => hero!.faction === card.faction)) ||
+    (factions.length === 0 && heroes.length === 0 && sides.length === 1)
   )
 }
 

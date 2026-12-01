@@ -8,7 +8,7 @@ export default defineCard({
   name: 'Flickering Rust',
   text: 'Attach to an enemy ally: each time it attacks, it takes 3 acid damage.',
   faction: 'void',
-  restriction: { factions: ['void'] },
+  restriction: { sides: ['eclipse'] },
   rarity: 'rare',
   element: 'acid',
   price: 360,

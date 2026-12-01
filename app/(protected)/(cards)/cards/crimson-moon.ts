@@ -8,7 +8,7 @@ export default defineCard({
   text: 'At the end of each phase: draw a card. (3 uses)',
   flavor: 'Under a red moon, secrets bleed out on their own.',
   faction: 'neutral',
-  restriction: { sides: ['eclipse'] },
+  restriction: {},
   rarity: 'epic',
   price: 1100,
   cost: 3,

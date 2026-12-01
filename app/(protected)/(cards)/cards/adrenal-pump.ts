@@ -8,7 +8,7 @@ export default defineCard({
   name: 'Adrenal Pump',
   text: 'Attach to an ally of yours: it gains +2 attack. When it dies, your hero gains 2 energy.',
   faction: 'neon',
-  restriction: { factions: ['neon'] },
+  restriction: { sides: ['dawn'] },
   rarity: 'uncommon',
   price: 170,
   cost: 2,

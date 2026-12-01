@@ -7,7 +7,7 @@ export default defineCard({
   name: 'Lich Apprentice',
   text: 'When it enters: if your discard pile has 10 or more cards, deal 4 shadow damage to the enemy hero.',
   faction: 'void',
-  restriction: { factions: ['void'] },
+  restriction: { sides: ['eclipse'] },
   rarity: 'common',
   price: 60,
   cost: 3,

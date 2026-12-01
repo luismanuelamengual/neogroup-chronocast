@@ -8,7 +8,7 @@ export default defineCard({
   name: 'Firmware Update',
   text: 'Your Enhanced allies gain +1 attack and +2 health.',
   faction: 'neon',
-  restriction: { factions: ['neon'] },
+  restriction: { sides: ['dawn'] },
   rarity: 'common',
   price: 60,
   cost: 2,

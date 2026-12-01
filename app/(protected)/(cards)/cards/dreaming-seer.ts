@@ -7,7 +7,7 @@ export default defineCard({
   name: 'Dreaming Seer',
   text: 'At the start of each phase: if you have fewer cards in hand than the enemy, your hero heals 2.',
   faction: 'neutral',
-  restriction: { sides: ['dawn'] },
+  restriction: {},
   rarity: 'uncommon',
   resist: ['light'],
   price: 160,

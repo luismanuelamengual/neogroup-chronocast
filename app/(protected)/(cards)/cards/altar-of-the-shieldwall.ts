@@ -7,7 +7,7 @@ export default defineCard({
   name: 'Altar of the Shieldwall',
   text: "When an enemy ally's attack hits your hero: that ally takes 3 damage. (3 uses)",
   faction: 'clockwork',
-  restriction: { factions: ['clockwork'] },
+  restriction: { sides: ['dawn'] },
   rarity: 'uncommon',
   price: 160,
   cost: 2,

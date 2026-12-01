@@ -9,7 +9,7 @@ export default defineCard({
   text: 'You gain 1 Chronos this phase for each artifact of yours. Instant.',
   flavor: 'One second, kept forever.',
   faction: 'clockwork',
-  restriction: { factions: ['clockwork'] },
+  restriction: { sides: ['dawn'] },
   rarity: 'uncommon',
   price: 140,
   cost: 3,

@@ -8,7 +8,7 @@ export default defineCard({
   text: 'At the start of each phase: if you have 3 or more artifacts, your hero gains 2 energy.',
   flavor: 'Offerings of oil to the god of machines.',
   faction: 'clockwork',
-  restriction: { factions: ['clockwork'] },
+  restriction: { sides: ['dawn'] },
   rarity: 'uncommon',
   price: 120,
   cost: 2,

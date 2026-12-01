@@ -9,7 +9,7 @@ export default defineCard({
   text: 'Every damage your allies with Guardian take is 1 lower.',
   flavor: 'A wall you can carry.',
   faction: 'bronze',
-  restriction: { factions: ['bronze'] },
+  restriction: { sides: ['eclipse'] },
   rarity: 'rare',
   price: 360,
   cost: 3,

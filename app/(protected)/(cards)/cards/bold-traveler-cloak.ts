@@ -9,7 +9,7 @@ export default defineCard({
   text: 'When a trap of yours goes off: your hero heals 4.',
   flavor: 'It has seen every era and complained in each one.',
   faction: 'primal',
-  restriction: { factions: ['primal'] },
+  restriction: { sides: ['dawn'] },
   rarity: 'rare',
   price: 480,
   cost: 3,

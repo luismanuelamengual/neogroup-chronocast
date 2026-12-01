@@ -7,7 +7,7 @@ export default defineCard({
   name: 'Soul Harvester',
   text: 'When it enters: Consume 4; if you do, destroy a random enemy ally.',
   faction: 'void',
-  restriction: { factions: ['void'] },
+  restriction: { sides: ['dawn'] },
   rarity: 'rare',
   price: 420,
   cost: 5,

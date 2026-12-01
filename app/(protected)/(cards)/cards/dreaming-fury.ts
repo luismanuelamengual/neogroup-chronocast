@@ -9,7 +9,7 @@ export default defineCard({
   text: 'An ally of yours gains +5 attack and +7 health. Your hero takes 5 shadow damage.',
   flavor: 'A rage born in a nightmare.',
   faction: 'neutral',
-  restriction: { sides: ['eclipse'] },
+  restriction: {},
   rarity: 'epic',
   price: 1210,
   cost: 4,

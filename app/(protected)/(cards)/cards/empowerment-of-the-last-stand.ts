@@ -9,7 +9,7 @@ export default defineCard({
   text: 'An ally of yours gains Cleave, and +2 attack this phase. Instant.',
   flavor: 'When all seems lost, strength arrives.',
   faction: 'bronze',
-  restriction: { factions: ['bronze'] },
+  restriction: { sides: ['dawn'] },
   rarity: 'common',
   price: 60,
   cost: 2,

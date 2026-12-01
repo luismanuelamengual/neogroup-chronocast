@@ -6,7 +6,7 @@ export default defineCard({
   name: 'Jetpack Courier',
   text: 'While it has 2 or more attachments, it has Flying.',
   faction: 'neon',
-  restriction: { factions: ['neon'] },
+  restriction: { sides: ['eclipse'] },
   rarity: 'common',
   price: 60,
   cost: 3,

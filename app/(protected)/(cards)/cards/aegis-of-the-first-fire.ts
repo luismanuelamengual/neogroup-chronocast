@@ -9,7 +9,7 @@ export default defineCard({
   text: 'Your weapon gains +3 durability.',
   flavor: 'The first fire still protects its children.',
   faction: 'primal',
-  restriction: { factions: ['primal'] },
+  restriction: { sides: ['dawn'] },
   rarity: 'common',
   price: 60,
   cost: 2,

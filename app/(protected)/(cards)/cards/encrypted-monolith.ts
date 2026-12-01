@@ -7,7 +7,7 @@ export default defineCard({
   name: 'Encrypted Monolith',
   text: 'At the start of each phase: put the first implant of your deck on top of it. (2 uses)',
   faction: 'neon',
-  restriction: { factions: ['neon'] },
+  restriction: { sides: ['dawn'] },
   rarity: 'common',
   price: 60,
   cost: 1,

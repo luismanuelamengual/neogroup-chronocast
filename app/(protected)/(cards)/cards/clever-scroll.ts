@@ -8,7 +8,7 @@ export default defineCard({
   text: 'Destroy the enemy weapon or armor, your choice. Fast.',
   flavor: 'Read it backwards for the real spell.',
   faction: 'neutral',
-  restriction: { sides: ['eclipse'] },
+  restriction: {},
   rarity: 'common',
   price: 60,
   cost: 2,

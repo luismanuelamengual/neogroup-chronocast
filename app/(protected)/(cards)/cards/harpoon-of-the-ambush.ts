@@ -9,7 +9,7 @@ export default defineCard({
   text: "When your hero attacks an ally with it: that ally can't attack next phase.",
   flavor: 'Thrown from the reeds, felt in the bones.',
   faction: 'neutral',
-  restriction: { sides: ['eclipse'] },
+  restriction: {},
   rarity: 'epic',
   price: 1210,
   cost: 4,

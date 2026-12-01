@@ -7,7 +7,7 @@ export default defineCard({
   name: 'Cyber Surgeon',
   text: 'When it enters: it gains +2 attack and +2 health for each Enhanced ally of yours.',
   faction: 'neon',
-  restriction: { factions: ['neon'] },
+  restriction: { sides: ['eclipse'] },
   rarity: 'rare',
   price: 420,
   cost: 5,

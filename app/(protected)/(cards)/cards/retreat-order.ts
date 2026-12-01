@@ -9,7 +9,7 @@ export default defineCard({
   text: "Return an enemy ally to its owner's hand. Fast.",
   flavor: 'Live to fight another hour.',
   faction: 'neutral',
-  restriction: { sides: ['eclipse'] },
+  restriction: {},
   rarity: 'uncommon',
   price: 170,
   cost: 2,

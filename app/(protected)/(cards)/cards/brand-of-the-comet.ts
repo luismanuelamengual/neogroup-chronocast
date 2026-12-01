@@ -7,7 +7,7 @@ export default defineCard({
   name: 'Brand of the Comet',
   text: "Attach to an enemy ally: it can't use its ability and has -1 attack.",
   faction: 'void',
-  restriction: { factions: ['void'] },
+  restriction: { sides: ['dawn'] },
   rarity: 'common',
   price: 60,
   cost: 2,

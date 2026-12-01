@@ -8,7 +8,7 @@ export default defineCard({
   name: 'Curse of Ruin',
   text: 'Attach to an enemy ally: when it dies, the rival discards a random card.',
   faction: 'void',
-  restriction: { factions: ['void'] },
+  restriction: { sides: ['eclipse'] },
   rarity: 'common',
   price: 60,
   cost: 1,

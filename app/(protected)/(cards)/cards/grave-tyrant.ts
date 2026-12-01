@@ -7,7 +7,7 @@ export default defineCard({
   name: 'Grave Tyrant',
   text: 'When it enters: it gains +1 attack for every 2 cards in your discard pile (up to +8).',
   faction: 'void',
-  restriction: { factions: ['void'] },
+  restriction: { sides: ['eclipse'] },
   rarity: 'rare',
   price: 450,
   cost: 4,

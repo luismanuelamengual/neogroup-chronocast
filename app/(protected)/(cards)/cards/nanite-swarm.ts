@@ -8,7 +8,7 @@ export default defineCard({
   name: 'Nanite Swarm',
   text: 'Attach to an ally of yours: at the start of each phase, it heals 3.',
   faction: 'neon',
-  restriction: { factions: ['neon'] },
+  restriction: { sides: ['eclipse'] },
   rarity: 'uncommon',
   price: 160,
   cost: 2,

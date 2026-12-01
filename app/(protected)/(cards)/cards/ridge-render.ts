@@ -8,7 +8,7 @@ export default defineCard({
   text: 'When it attacks an ally and the ally survives: that ally loses all its attack.',
   flavor: 'She does not kill the beast. She breaks it.',
   faction: 'primal',
-  restriction: { factions: ['primal'] },
+  restriction: { sides: ['dawn'] },
   rarity: 'legendary',
   price: 2160,
   cost: 4,

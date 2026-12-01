@@ -7,7 +7,7 @@ export default defineCard({
   name: 'Gear Reliquary',
   text: 'When another artifact of yours leaves play: draw a card. (3 uses)',
   faction: 'clockwork',
-  restriction: { factions: ['clockwork'] },
+  restriction: { sides: ['dawn'] },
   rarity: 'uncommon',
   price: 160,
   cost: 3,

@@ -9,7 +9,7 @@ export default defineCard({
   text: "With Panoply, your hero's attacks with it stun the ally they hit.",
   flavor: 'Subtle it is not.',
   faction: 'bronze',
-  restriction: { factions: ['bronze'] },
+  restriction: { sides: ['eclipse'] },
   rarity: 'rare',
   price: 520,
   cost: 3,

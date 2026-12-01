@@ -8,7 +8,7 @@ export default defineCard({
   text: 'When it enters: your hero takes 4 shadow damage and it gains +4 attack.',
   flavor: 'He prices by the scar.',
   faction: 'neutral',
-  restriction: { sides: ['dawn'] },
+  restriction: {},
   rarity: 'uncommon',
   price: 200,
   cost: 4,

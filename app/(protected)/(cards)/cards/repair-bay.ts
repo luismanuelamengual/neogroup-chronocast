@@ -7,7 +7,7 @@ export default defineCard({
   name: 'Repair Bay',
   text: 'At the start of each phase: your allies heal 2. (3 uses)',
   faction: 'clockwork',
-  restriction: { factions: ['clockwork'] },
+  restriction: { sides: ['eclipse'] },
   rarity: 'rare',
   price: 450,
   cost: 3,

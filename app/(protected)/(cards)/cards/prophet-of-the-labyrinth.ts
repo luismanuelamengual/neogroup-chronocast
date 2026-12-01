@@ -7,7 +7,7 @@ export default defineCard({
   name: 'Prophet of the Labyrinth',
   text: 'At the start of each phase: your hero gains 1 energy. Its ability is paid with energy (⚡).',
   faction: 'bronze',
-  restriction: { factions: ['bronze'] },
+  restriction: { sides: ['dawn'] },
   rarity: 'legendary',
   resist: ['light'],
   price: 2240,

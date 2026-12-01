@@ -9,7 +9,7 @@ export default defineCard({
   text: 'An ally of yours gains +2 attack and Stealth.',
   flavor: 'Strength from the deep black earth.',
   faction: 'neutral',
-  restriction: { sides: ['eclipse'] },
+  restriction: {},
   rarity: 'common',
   price: 50,
   cost: 2,

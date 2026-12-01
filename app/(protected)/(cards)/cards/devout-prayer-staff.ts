@@ -9,7 +9,7 @@ export default defineCard({
   text: "When your hero attacks with it: return a random frozen enemy ally to its owner's hand.",
   flavor: 'Faith with a heavy end.',
   faction: 'arcane',
-  restriction: { factions: ['arcane'] },
+  restriction: { sides: ['eclipse'] },
   rarity: 'mythic',
   price: 4320,
   cost: 6,

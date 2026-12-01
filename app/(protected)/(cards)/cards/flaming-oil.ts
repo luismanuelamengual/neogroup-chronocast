@@ -7,7 +7,7 @@ export default defineCard({
   name: 'Flaming Oil',
   text: 'Burn an enemy ally (4). Fast.',
   faction: 'neutral',
-  restriction: { sides: ['eclipse'] },
+  restriction: {},
   rarity: 'exotic',
   element: 'fire',
   price: 3100,

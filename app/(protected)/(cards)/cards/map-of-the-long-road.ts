@@ -8,7 +8,7 @@ export default defineCard({
   text: 'Destroy the enemy weapon. Your hero gains 1 energy for each point of attack it had. Fast.',
   flavor: 'The roads move. The map moves with them.',
   faction: 'neutral',
-  restriction: { sides: ['eclipse'] },
+  restriction: {},
   rarity: 'rare',
   price: 520,
   cost: 3,

@@ -9,7 +9,7 @@ export default defineCard({
   text: 'Freeze an enemy ally and deal 2 ice damage to it.',
   flavor: 'Chains that burn as they hold.',
   faction: 'arcane',
-  restriction: { factions: ['arcane'] },
+  restriction: { sides: ['dawn'] },
   rarity: 'uncommon',
   price: 120,
   cost: 3,

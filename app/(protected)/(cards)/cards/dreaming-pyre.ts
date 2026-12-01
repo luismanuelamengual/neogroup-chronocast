@@ -9,7 +9,7 @@ export default defineCard({
   text: 'Burn every enemy ally (1) for 3 phases.',
   flavor: 'It burns with the colors of dreams.',
   faction: 'arcane',
-  restriction: { factions: ['arcane'] },
+  restriction: { sides: ['dawn'] },
   rarity: 'rare',
   price: 360,
   cost: 3,

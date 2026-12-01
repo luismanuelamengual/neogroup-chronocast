@@ -7,7 +7,7 @@ export default defineCard({
   name: 'Furious Banner',
   text: 'At the start of each phase: your allies with Guardian gain +1 attack. (3 uses)',
   faction: 'bronze',
-  restriction: { factions: ['bronze'] },
+  restriction: { sides: ['eclipse'] },
   rarity: 'uncommon',
   price: 180,
   cost: 2,

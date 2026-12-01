@@ -8,7 +8,7 @@ export default defineCard({
   name: 'Prayer of Renewal',
   text: 'Your allies heal completely.',
   faction: 'neutral',
-  restriction: { sides: ['dawn'] },
+  restriction: {},
   rarity: 'common',
   price: 50,
   cost: 2,

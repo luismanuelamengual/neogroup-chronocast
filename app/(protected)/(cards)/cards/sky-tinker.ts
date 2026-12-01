@@ -7,7 +7,7 @@ export default defineCard({
   name: 'Sky Tinker',
   text: 'When it enters: put the first artifact of your deck that costs 2 or less on top of it.',
   faction: 'clockwork',
-  restriction: { factions: ['clockwork'] },
+  restriction: { sides: ['eclipse'] },
   rarity: 'common',
   price: 60,
   cost: 2,

@@ -7,7 +7,7 @@ export default defineCard({
   name: 'Upgrade Broker',
   text: 'At the end of each phase: if you have 2 or more Enhanced allies, they heal 3.',
   faction: 'neon',
-  restriction: { factions: ['neon'] },
+  restriction: { sides: ['eclipse'] },
   rarity: 'uncommon',
   price: 160,
   cost: 4,

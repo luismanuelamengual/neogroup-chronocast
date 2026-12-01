@@ -9,7 +9,7 @@ export default defineCard({
   text: 'An ally of yours gains Guardian and +3 health. Instant.',
   flavor: 'Still as a mountain, soft as a breeze.',
   faction: 'neutral',
-  restriction: { sides: ['dawn'] },
+  restriction: {},
   rarity: 'common',
   price: 40,
   cost: 2,

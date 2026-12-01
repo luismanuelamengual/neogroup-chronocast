@@ -9,7 +9,7 @@ export default defineCard({
   text: 'When an ally of yours dies: draw a card.',
   flavor: 'The forest grieves, and remembers.',
   faction: 'primal',
-  restriction: { factions: ['primal'] },
+  restriction: { sides: ['eclipse'] },
   rarity: 'legendary',
   price: 2160,
   cost: 3,

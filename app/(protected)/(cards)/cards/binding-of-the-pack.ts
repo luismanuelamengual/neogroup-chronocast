@@ -8,7 +8,7 @@ export default defineCard({
   name: 'Binding of the Pack',
   text: 'Freeze an enemy ally for 3 phases.',
   faction: 'arcane',
-  restriction: { factions: ['arcane'] },
+  restriction: { sides: ['eclipse'] },
   rarity: 'uncommon',
   price: 200,
   cost: 3,

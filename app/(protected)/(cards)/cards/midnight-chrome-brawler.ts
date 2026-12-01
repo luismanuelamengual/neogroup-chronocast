@@ -7,7 +7,7 @@ export default defineCard({
   name: 'Midnight Chrome Brawler',
   text: 'After it takes damage: if it is Enhanced, it gains +2 attack.',
   faction: 'neon',
-  restriction: { factions: ['neon'] },
+  restriction: { sides: ['eclipse'] },
   rarity: 'uncommon',
   element: 'shadow',
   weak: ['lightning'],

@@ -9,7 +9,7 @@ export default defineCard({
   text: 'Return an ally of yours to your hand. Fast.',
   flavor: 'Chains forged from broken things.',
   faction: 'arcane',
-  restriction: { factions: ['arcane'] },
+  restriction: { sides: ['eclipse'] },
   rarity: 'common',
   price: 50,
   cost: 1,

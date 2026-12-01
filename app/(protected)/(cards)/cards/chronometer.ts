@@ -7,7 +7,7 @@ export default defineCard({
   name: 'Chronometer',
   text: 'At the start of each phase: if you have 4 or more artifacts, deal 2 damage to the enemy hero and your hero heals 2.',
   faction: 'clockwork',
-  restriction: { factions: ['clockwork'] },
+  restriction: { sides: ['dawn'] },
   rarity: 'uncommon',
   price: 160,
   cost: 3,

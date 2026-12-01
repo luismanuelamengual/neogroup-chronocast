@@ -7,7 +7,7 @@ export default defineCard({
   name: 'Back-Alley Ripper',
   text: 'When it attacks an ally that has an attachment: destroy that attachment.',
   faction: 'neon',
-  restriction: { factions: ['neon'] },
+  restriction: { sides: ['eclipse'] },
   rarity: 'rare',
   price: 420,
   cost: 4,

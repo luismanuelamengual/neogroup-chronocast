@@ -9,7 +9,7 @@ export default defineCard({
   text: 'An ally of yours heals 12 and gains Retaliate.',
   flavor: 'A breath between battles is a gift.',
   faction: 'neutral',
-  restriction: { sides: ['dawn'] },
+  restriction: {},
   rarity: 'uncommon',
   price: 140,
   cost: 3,

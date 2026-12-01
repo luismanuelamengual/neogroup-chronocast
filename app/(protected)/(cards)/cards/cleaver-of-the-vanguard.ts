@@ -9,7 +9,7 @@ export default defineCard({
   text: 'When your hero attacks with it: your armor gains +1 durability.',
   flavor: 'First into the fray, first out of it with trophies.',
   faction: 'bronze',
-  restriction: { factions: ['bronze'] },
+  restriction: { sides: ['eclipse'] },
   rarity: 'uncommon',
   price: 160,
   cost: 3,

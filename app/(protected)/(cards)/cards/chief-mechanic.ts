@@ -7,7 +7,7 @@ export default defineCard({
   name: 'Chief Mechanic',
   text: 'When it enters: your artifacts with uses gain 1 use.',
   faction: 'clockwork',
-  restriction: { factions: ['clockwork'] },
+  restriction: { sides: ['dawn'] },
   rarity: 'common',
   price: 50,
   cost: 2,

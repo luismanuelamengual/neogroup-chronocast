@@ -8,7 +8,7 @@ export default defineCard({
   text: 'At the start of each phase, if you have no allies: your hero heals 4. (6 uses)',
   flavor: 'Alone, but never quiet.',
   faction: 'primal',
-  restriction: { factions: ['primal'] },
+  restriction: { sides: ['eclipse'] },
   rarity: 'epic',
   price: 1100,
   cost: 3,

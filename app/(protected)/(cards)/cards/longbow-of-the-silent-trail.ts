@@ -9,7 +9,7 @@ export default defineCard({
   text: 'When it is equipped: poison a random enemy ally (2).',
   flavor: 'The arrow arrives before the sound.',
   faction: 'neutral',
-  restriction: { sides: ['eclipse'] },
+  restriction: {},
   rarity: 'common',
   price: 40,
   cost: 2,

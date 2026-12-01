@@ -8,7 +8,7 @@ export default defineCard({
   text: 'Your attacks against a Prey deal 3 more damage.',
   flavor: 'Carved from the rib of the beast it was made to hunt.',
   faction: 'primal',
-  restriction: { factions: ['primal'] },
+  restriction: { sides: ['eclipse'] },
   rarity: 'rare',
   price: 400,
   cost: 4,

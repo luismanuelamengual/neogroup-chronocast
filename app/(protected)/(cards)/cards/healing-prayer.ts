@@ -9,7 +9,7 @@ export default defineCard({
   text: 'Your hero heals 10 and gains 1 energy.',
   flavor: 'Spoken softly, heard everywhere.',
   faction: 'neutral',
-  restriction: { sides: ['dawn'] },
+  restriction: {},
   rarity: 'rare',
   price: 360,
   cost: 4,

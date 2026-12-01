@@ -8,7 +8,7 @@ export default defineCard({
   name: "Archmage's Staff",
   text: 'Spell power +2. When it is equipped: draw the first spell of your deck.',
   faction: 'arcane',
-  restriction: { factions: ['arcane'] },
+  restriction: { sides: ['dawn'] },
   rarity: 'uncommon',
   price: 160,
   cost: 3,

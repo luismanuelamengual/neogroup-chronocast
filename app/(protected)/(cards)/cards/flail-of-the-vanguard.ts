@@ -9,7 +9,7 @@ export default defineCard({
   text: 'When your hero attacks an ally with it: that ally loses Guardian this phase.',
   flavor: 'Chains, spikes and good intentions.',
   faction: 'bronze',
-  restriction: { factions: ['bronze'] },
+  restriction: { sides: ['eclipse'] },
   rarity: 'common',
   price: 50,
   cost: 2,

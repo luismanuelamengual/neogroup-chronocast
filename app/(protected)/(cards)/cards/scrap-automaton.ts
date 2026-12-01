@@ -8,7 +8,7 @@ export default defineCard({
   text: 'Scrap: when an artifact of yours leaves play, it gains +2 attack and +2 health.',
   flavor: 'Built from what the others threw away.',
   faction: 'clockwork',
-  restriction: { factions: ['clockwork'] },
+  restriction: { sides: ['eclipse'] },
   rarity: 'common',
   price: 60,
   cost: 3,

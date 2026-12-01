@@ -9,7 +9,7 @@ export default defineCard({
   text: 'Your hero heals 4, or 8 if you have no allies.',
   flavor: 'Calm water shows the clearest future.',
   faction: 'neutral',
-  restriction: { sides: ['dawn'] },
+  restriction: {},
   rarity: 'common',
   price: 40,
   cost: 2,

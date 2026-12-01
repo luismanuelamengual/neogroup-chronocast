@@ -9,7 +9,7 @@ export default defineCard({
   text: 'Your hero heals 6 and loses its poison and burn.',
   flavor: 'Every road ends at a campfire.',
   faction: 'neutral',
-  restriction: { sides: ['dawn'] },
+  restriction: {},
   rarity: 'common',
   price: 40,
   cost: 2,

@@ -7,7 +7,7 @@ export default defineCard({
   name: 'Chrome Skeleton',
   text: 'Attach to an ally of yours: it gains +3 attack, +6 health and Guardian.',
   faction: 'neon',
-  restriction: { factions: ['neon'] },
+  restriction: { sides: ['eclipse'] },
   rarity: 'rare',
   price: 420,
   cost: 3,

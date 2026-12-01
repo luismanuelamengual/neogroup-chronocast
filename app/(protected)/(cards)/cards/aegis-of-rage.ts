@@ -9,7 +9,7 @@ export default defineCard({
   text: 'Your hero heals 3 for each enemy ally. Instant.',
   flavor: 'The angrier the blow, the stronger the shield.',
   faction: 'neutral',
-  restriction: { sides: ['eclipse'] },
+  restriction: {},
   rarity: 'uncommon',
   price: 140,
   cost: 2,

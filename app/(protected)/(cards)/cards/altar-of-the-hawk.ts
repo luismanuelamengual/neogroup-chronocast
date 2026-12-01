@@ -8,7 +8,7 @@ export default defineCard({
   text: 'At the start of each phase: your hero gains 1 energy.',
   flavor: 'Feathers left here are never wasted.',
   faction: 'clockwork',
-  restriction: { factions: ['clockwork'] },
+  restriction: { sides: ['dawn'] },
   rarity: 'uncommon',
   price: 140,
   cost: 2,

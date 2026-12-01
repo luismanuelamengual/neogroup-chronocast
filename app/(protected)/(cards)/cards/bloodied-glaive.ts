@@ -9,7 +9,7 @@ export default defineCard({
   text: 'When your hero attacks with it: if your discard pile has 10 or more cards, your hero heals 3.',
   flavor: 'Cleaned once. Never again.',
   faction: 'void',
-  restriction: { factions: ['void'] },
+  restriction: { sides: ['dawn'] },
   rarity: 'common',
   price: 50,
   cost: 2,

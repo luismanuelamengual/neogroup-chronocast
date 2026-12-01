@@ -7,7 +7,7 @@ export default defineCard({
   name: 'Imperial Haruspex',
   text: 'When it attacks: the allies next to it gain +1 attack this phase.',
   faction: 'bronze',
-  restriction: { factions: ['bronze'] },
+  restriction: { sides: ['dawn'] },
   rarity: 'uncommon',
   resist: ['light'],
   price: 200,

@@ -7,7 +7,7 @@ export default defineCard({
   name: 'Cursed Idol',
   text: 'At the start of each phase: each hero takes 2 shadow damage. (5 uses)',
   faction: 'neutral',
-  restriction: { sides: ['eclipse'] },
+  restriction: {},
   rarity: 'common',
   price: 50,
   cost: 0,

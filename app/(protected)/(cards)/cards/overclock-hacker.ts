@@ -7,7 +7,7 @@ export default defineCard({
   name: 'Overclock Hacker',
   text: 'Your Enhanced allies (with an implant) have Stealth until they attack.',
   faction: 'neon',
-  restriction: { factions: ['neon'] },
+  restriction: { sides: ['dawn'] },
   rarity: 'common',
   price: 60,
   cost: 3,
