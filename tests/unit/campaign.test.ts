@@ -58,7 +58,8 @@ describe('the computer player by levels', () => {
     }
 
     expect(wins).toBeGreaterThan(matches * 0.6)
-  })
+    // 72 full matches with a two-phase search: ~8 s on a laptop, 2-3x that on the Vercel build machine.
+  }, 90_000)
 })
 
 describe('the campaigns', () => {
