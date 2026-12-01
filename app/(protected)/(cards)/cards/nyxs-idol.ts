@@ -8,9 +8,9 @@ export default defineCard({
   text: 'At the start of each phase: your hero heals 3 and your allies heal 2.',
   faction: 'void',
   restriction: { heroes: ['nyx-hollowsong'] },
-  rarity: 'epic',
-  price: 1100,
-  cost: 3,
+  rarity: 'legendary',
+  price: 2160,
+  cost: 4,
   keywords: ['unique'],
   onPhaseStart(ctx) {
     healHero(ctx, 3)

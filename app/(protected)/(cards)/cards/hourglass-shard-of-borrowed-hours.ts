@@ -9,9 +9,9 @@ export default defineCard({
   flavor: 'A splinter of time, sharp at both ends.',
   faction: 'neutral',
   restriction: {},
-  rarity: 'common',
-  price: 50,
-  cost: 2,
+  rarity: 'uncommon',
+  price: 140,
+  cost: 3,
   speed: 'instant',
   onPlay(ctx) {
     gainChronos(ctx, ctx.owner, Math.min(4, ctx.engine.player(ctx.owner).hand.length))

@@ -9,9 +9,9 @@ export default defineCard({
   text: 'Attach to an ally of yours: it gains +5 health, and every damage it takes is 2 lower.',
   faction: 'neon',
   restriction: { factions: ['neon'] },
-  rarity: 'uncommon',
-  price: 180,
-  cost: 4,
+  rarity: 'rare',
+  price: 480,
+  cost: 3,
   health: 5,
   targets: ['friendlyAlly'],
   modifyDamage(ctx, target, amount) {

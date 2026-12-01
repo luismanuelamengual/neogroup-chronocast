@@ -9,9 +9,9 @@ export default defineCard({
   flavor: 'Infinite power, finite patience.',
   faction: 'clockwork',
   restriction: { factions: ['clockwork'] },
-  rarity: 'rare',
-  price: 420,
-  cost: 3,
+  rarity: 'common',
+  price: 60,
+  cost: 2,
   attackBonus(ctx, attacker) {
     return attacker.player === ctx.owner && attacker.slot !== 'hero' ? 3 : 0
   },

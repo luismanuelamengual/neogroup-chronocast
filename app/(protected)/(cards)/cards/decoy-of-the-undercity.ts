@@ -8,9 +8,9 @@ export default defineCard({
   text: 'When the enemy uses an ability: summon a Sabertooth Cub.',
   faction: 'primal',
   restriction: { factions: ['primal'] },
-  rarity: 'rare',
-  price: 420,
-  cost: 3,
+  rarity: 'common',
+  price: 60,
+  cost: 1,
   speed: 'instant',
   trigger: 'enemyAbility',
   onTrigger(ctx) {

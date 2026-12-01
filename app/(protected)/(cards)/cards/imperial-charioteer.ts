@@ -10,7 +10,7 @@ export default defineCard({
   restriction: { factions: ['bronze'], sides: ['dawn'] },
   rarity: 'uncommon',
   price: 160,
-  cost: 3,
+  cost: 4,
   tribe: 'legionnaire',
   keywords: ['guardian', 'retaliate'],
   attack: 2,

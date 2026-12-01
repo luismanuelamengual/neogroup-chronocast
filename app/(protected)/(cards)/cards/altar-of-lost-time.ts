@@ -9,8 +9,8 @@ export default defineCard({
   flavor: 'Offerings to hours that never happened.',
   faction: 'clockwork',
   restriction: { factions: ['clockwork'] },
-  rarity: 'common',
-  price: 55,
+  rarity: 'uncommon',
+  price: 160,
   cost: 3,
   modifyDamage(ctx, target, amount) {
     const unit = target.slot !== 'hero' && isAllyOf(ctx, target, ctx.owner) ? unitAt(ctx, target) : null

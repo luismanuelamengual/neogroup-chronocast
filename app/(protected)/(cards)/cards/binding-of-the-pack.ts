@@ -11,7 +11,7 @@ export default defineCard({
   restriction: { factions: ['arcane'] },
   rarity: 'uncommon',
   price: 200,
-  cost: 5,
+  cost: 3,
   targets: ['enemyAlly'],
   onPlay(ctx) {
     freeze(ctx, ctx.targets[0], 3)

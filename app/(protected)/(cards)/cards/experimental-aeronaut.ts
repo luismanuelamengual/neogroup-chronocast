@@ -10,7 +10,7 @@ export default defineCard({
   restriction: { factions: ['clockwork'] },
   rarity: 'common',
   weak: ['wind'],
-  price: 55,
+  price: 60,
   cost: 3,
   tribe: 'skyship',
   keywords: ['shield'],

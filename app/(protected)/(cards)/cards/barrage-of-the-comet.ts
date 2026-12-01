@@ -10,9 +10,9 @@ export default defineCard({
   flavor: 'Wishes on falling stars rarely end like this.',
   faction: 'arcane',
   restriction: { factions: ['arcane'] },
-  rarity: 'common',
+  rarity: 'rare',
   element: 'arcane',
-  price: 55,
+  price: 410,
   cost: 3,
   targets: ['enemySlot'],
   onPlay(ctx) {

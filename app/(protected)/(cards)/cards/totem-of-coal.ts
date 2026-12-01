@@ -8,9 +8,9 @@ export default defineCard({
   text: 'When a Skyship of yours enters: it gains +1 attack and +2 health. (3 uses)',
   faction: 'clockwork',
   restriction: { factions: ['clockwork'] },
-  rarity: 'common',
-  price: 65,
-  cost: 3,
+  rarity: 'uncommon',
+  price: 180,
+  cost: 2,
   onAllyEnter(ctx, ally) {
     if (isTribe(ally, 'skyship')) {
       buff(ctx, ally, 1, 2)

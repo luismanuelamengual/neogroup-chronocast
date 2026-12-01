@@ -12,7 +12,7 @@ export default defineCard({
   restriction: { factions: ['arcane'] },
   rarity: 'common',
   price: 40,
-  cost: 0,
+  cost: 2,
   onPlay(ctx) {
     const unit = randomAlly(ctx, ctx.opponent)
 

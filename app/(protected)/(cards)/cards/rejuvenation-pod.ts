@@ -9,9 +9,9 @@ export default defineCard({
   flavor: 'Broken in, good as new out.',
   faction: 'clockwork',
   restriction: { factions: ['clockwork'] },
-  rarity: 'uncommon',
-  price: 160,
-  cost: 4,
+  rarity: 'common',
+  price: 60,
+  cost: 2,
   ability: {
     name: 'Rebuild',
     text: 'Shuffle the last Automaton of your discard pile into your deck.',

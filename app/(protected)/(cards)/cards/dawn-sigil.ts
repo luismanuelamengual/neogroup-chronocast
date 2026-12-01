@@ -12,9 +12,9 @@ export default defineCard({
   flavor: 'No night has ever won. This sigil makes sure of it.',
   faction: 'neutral',
   restriction: { sides: ['dawn'] },
-  rarity: 'common',
-  price: 75,
-  cost: 3,
+  rarity: 'legendary',
+  price: 2350,
+  cost: 5,
   onPhaseStart(ctx) {
     healAllAllies(ctx, ctx.owner, 4)
   },

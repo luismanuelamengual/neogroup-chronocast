@@ -10,9 +10,9 @@ export default defineCard({
   flavor: 'For scraped knees and broken hearts.',
   faction: 'neutral',
   restriction: { sides: ['dawn'] },
-  rarity: 'epic',
-  price: 1200,
-  cost: 4,
+  rarity: 'legendary',
+  price: 2240,
+  cost: 5,
   onPlay(ctx) {
     healHero(ctx, 16)
     buffAllies(ctx, ctx.owner, 0, 2)

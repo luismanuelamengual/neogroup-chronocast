@@ -9,9 +9,9 @@ export default defineCard({
   flavor: 'Step lightly. Read the runes. Too late.',
   faction: 'arcane',
   restriction: { factions: ['arcane'] },
-  rarity: 'uncommon',
-  price: 140,
-  cost: 2,
+  rarity: 'rare',
+  price: 360,
+  cost: 3,
   speed: 'instant',
   trigger: 'enemySummon',
   onTrigger(ctx, event) {

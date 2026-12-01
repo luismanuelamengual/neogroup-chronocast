@@ -10,8 +10,8 @@ export default defineCard({
   flavor: 'You will not hear it. You will feel it.',
   faction: 'void',
   restriction: { factions: ['void'] },
-  rarity: 'mythic',
-  price: 4080,
+  rarity: 'common',
+  price: 50,
   cost: 2,
   onPlay(ctx) {
     for (const unit of alliesOf(ctx, ctx.opponent)) {

@@ -10,9 +10,9 @@ export default defineCard({
   flavor: 'Even time needs to rest.',
   faction: 'arcane',
   restriction: { factions: ['arcane'] },
-  rarity: 'uncommon',
-  price: 120,
-  cost: 0,
+  rarity: 'common',
+  price: 40,
+  cost: 2,
   targets: ['enemyAlly'],
   onPlay(ctx) {
     const unit = unitAt(ctx, ctx.targets[0])

@@ -9,9 +9,9 @@ export default defineCard({
   text: 'Attach to an enemy ally: it has -2 attack, and its hero loses 1 energy at the start of each phase.',
   faction: 'neon',
   restriction: { factions: ['neon'] },
-  rarity: 'rare',
-  price: 420,
-  cost: 3,
+  rarity: 'uncommon',
+  price: 160,
+  cost: 2,
   attack: -2,
   targets: ['enemyAlly'],
   onPhaseStart(ctx) {

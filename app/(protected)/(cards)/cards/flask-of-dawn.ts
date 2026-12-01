@@ -8,9 +8,9 @@ export default defineCard({
   text: 'Draw the first Elemental of your deck.',
   faction: 'neutral',
   restriction: { sides: ['dawn'] },
-  rarity: 'uncommon',
-  price: 160,
-  cost: 3,
+  rarity: 'common',
+  price: 60,
+  cost: 2,
   onPlay(ctx) {
     seekTribe(ctx, ctx.owner, 'elemental')
   },

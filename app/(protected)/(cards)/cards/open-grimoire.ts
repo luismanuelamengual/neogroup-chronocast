@@ -9,8 +9,8 @@ export default defineCard({
   text: 'Draw the first spell of your deck.',
   faction: 'arcane',
   restriction: { factions: ['arcane'] },
-  rarity: 'uncommon',
-  price: 140,
+  rarity: 'common',
+  price: 50,
   cost: 2,
   onPlay(ctx) {
     seek(ctx, ctx.owner, isSpell)

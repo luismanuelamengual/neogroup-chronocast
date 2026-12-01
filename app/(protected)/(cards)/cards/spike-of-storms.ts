@@ -10,10 +10,10 @@ export default defineCard({
   flavor: 'Lightning that decided to stay.',
   faction: 'neutral',
   restriction: {},
-  rarity: 'common',
+  rarity: 'epic',
   element: 'lightning',
-  price: 65,
-  cost: 4,
+  price: 1210,
+  cost: 5,
   targets: ['enemyAlly'],
   onPlay(ctx) {
     damage(ctx, ctx.targets[0], 11)

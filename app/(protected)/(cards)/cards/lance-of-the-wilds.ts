@@ -11,8 +11,8 @@ export default defineCard({
   faction: 'bronze',
   restriction: { factions: ['bronze'] },
   rarity: 'common',
-  price: 65,
-  cost: 4,
+  price: 60,
+  cost: 2,
   targets: ['enemySlot'],
   onPlay(ctx) {
     damage(ctx, ctx.targets[0], hasPanoply(ctx) ? 9 : 4)

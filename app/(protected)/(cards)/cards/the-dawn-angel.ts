@@ -12,7 +12,7 @@ export default defineCard({
   price: 2320,
   resist: ['arcane'],
   weak: ['shadow'],
-  cost: 6,
+  cost: 5,
   tribe: 'fae',
   keywords: ['flying', 'shield', 'unique'],
   attack: 7,

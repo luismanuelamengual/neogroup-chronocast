@@ -9,9 +9,9 @@ export default defineCard({
   flavor: 'Every dawn starts with his small flame.',
   faction: 'neutral',
   restriction: { sides: ['dawn'] },
-  rarity: 'common',
-  price: 55,
-  cost: 3,
+  rarity: 'rare',
+  price: 410,
+  cost: 4,
   attack: 5,
   health: 8,
   onEnter(ctx) {

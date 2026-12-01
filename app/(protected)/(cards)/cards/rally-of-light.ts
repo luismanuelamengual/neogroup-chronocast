@@ -10,9 +10,9 @@ export default defineCard({
   flavor: 'Gather, children of the dawn.',
   faction: 'bronze',
   restriction: { factions: ['bronze'] },
-  rarity: 'uncommon',
-  price: 180,
-  cost: 4,
+  rarity: 'common',
+  price: 60,
+  cost: 2,
   speed: 'instant',
   onPlay(ctx) {
     for (const unit of tribeAllies(ctx, ctx.owner, 'legionnaire')) {

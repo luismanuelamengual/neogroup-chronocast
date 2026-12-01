@@ -9,9 +9,9 @@ export default defineCard({
   text: 'Freeze every enemy ally that has 5 attack or more.',
   faction: 'arcane',
   restriction: { factions: ['arcane'] },
-  rarity: 'uncommon',
-  price: 200,
-  cost: 5,
+  rarity: 'common',
+  price: 70,
+  cost: 2,
   onPlay(ctx) {
     for (const unit of alliesOf(ctx, ctx.opponent)) {
       if (ctx.engine.attackOf(unit) >= 5) {

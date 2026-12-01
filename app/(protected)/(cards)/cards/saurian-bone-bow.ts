@@ -11,7 +11,7 @@ export default defineCard({
   restriction: { factions: ['primal'] },
   rarity: 'rare',
   price: 400,
-  cost: 3,
+  cost: 4,
   attack: 4,
   durability: 3,
   preyBonus: 3,

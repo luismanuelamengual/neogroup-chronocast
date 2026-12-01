@@ -10,9 +10,9 @@ export default defineCard({
   flavor: 'Worn by healers who never sleep.',
   faction: 'arcane',
   restriction: { factions: ['arcane'], sides: ['dawn'] },
-  rarity: 'epic',
-  price: 900,
-  cost: 1,
+  rarity: 'uncommon',
+  price: 120,
+  cost: 3,
   armor: 1,
   durability: 4,
   onPlay(ctx) {

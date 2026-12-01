@@ -10,8 +10,8 @@ export default defineCard({
   flavor: 'The angrier the blow, the stronger the shield.',
   faction: 'neutral',
   restriction: { sides: ['eclipse'] },
-  rarity: 'common',
-  price: 50,
+  rarity: 'uncommon',
+  price: 140,
   cost: 2,
   speed: 'instant',
   onPlay(ctx) {

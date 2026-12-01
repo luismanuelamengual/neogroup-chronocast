@@ -10,8 +10,8 @@ export default defineCard({
   flavor: 'The first fire still protects its children.',
   faction: 'primal',
   restriction: { factions: ['primal'] },
-  rarity: 'uncommon',
-  price: 160,
+  rarity: 'common',
+  price: 60,
   cost: 2,
   onPlay(ctx) {
     repairWeapon(ctx, ctx.owner, 3)

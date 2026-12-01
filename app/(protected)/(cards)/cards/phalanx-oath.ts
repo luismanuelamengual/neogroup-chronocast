@@ -11,7 +11,7 @@ export default defineCard({
   restriction: { factions: ['bronze'] },
   rarity: 'common',
   price: 60,
-  cost: 3,
+  cost: 2,
   onPhaseStart(ctx) {
     if (alliesOf(ctx, ctx.owner).length > 0) {
       healHero(ctx, 2)

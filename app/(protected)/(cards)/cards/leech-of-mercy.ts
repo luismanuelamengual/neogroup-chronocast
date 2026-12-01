@@ -10,9 +10,9 @@ export default defineCard({
   flavor: 'It takes the pain away. And a little more.',
   faction: 'void',
   restriction: { factions: ['void'], sides: ['dawn'] },
-  rarity: 'mythic',
-  price: 4080,
-  cost: 2,
+  rarity: 'uncommon',
+  price: 140,
+  cost: 3,
   targets: ['enemyAlly'],
   modifyDamage(ctx, target, amount) {
     return isHost(ctx, target) ? amount + 3 : amount

@@ -10,8 +10,8 @@ export default defineCard({
   flavor: 'Lock shields, breathe together, stand together.',
   faction: 'primal',
   restriction: { factions: ['primal'] },
-  rarity: 'uncommon',
-  price: 180,
+  rarity: 'rare',
+  price: 480,
   cost: 3,
   onPlay(ctx) {
     buffAllies(ctx, ctx.owner, 1, 2)

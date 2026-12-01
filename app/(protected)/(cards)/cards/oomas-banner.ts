@@ -8,9 +8,9 @@ export default defineCard({
   text: 'At the start of each phase: a random enemy ally becomes your Prey.',
   faction: 'primal',
   restriction: { heroes: ['ooma-bonewhisper'] },
-  rarity: 'epic',
-  price: 1100,
-  cost: 3,
+  rarity: 'common',
+  price: 60,
+  cost: 1,
   keywords: ['unique'],
   onPhaseStart(ctx) {
     const prey = randomAlly(ctx, ctx.opponent)

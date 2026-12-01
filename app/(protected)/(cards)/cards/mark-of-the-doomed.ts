@@ -9,10 +9,10 @@ export default defineCard({
   text: 'Attach to an enemy ally: at the start of each phase, deal 2 shadow damage to it. When it dies: summon a Risen Skeleton.',
   faction: 'void',
   restriction: { factions: ['void'] },
-  rarity: 'uncommon',
+  rarity: 'epic',
   element: 'shadow',
-  price: 150,
-  cost: 2,
+  price: 1050,
+  cost: 3,
   targets: ['enemyAlly'],
   onPhaseStart(ctx) {
     const found = host(ctx)

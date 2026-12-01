@@ -10,10 +10,10 @@ export default defineCard({
   flavor: 'The arrow knows the way.',
   faction: 'arcane',
   restriction: { factions: ['arcane'] },
-  rarity: 'rare',
+  rarity: 'legendary',
   element: 'arcane',
-  price: 480,
-  cost: 4,
+  price: 2240,
+  cost: 5,
   targets: ['enemyAlly'],
   onPlay(ctx) {
     damage(ctx, ctx.targets[0], 12)

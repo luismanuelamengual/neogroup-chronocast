@@ -12,7 +12,7 @@ export default defineCard({
   rarity: 'legendary',
   price: 2320,
   element: 'lightning',
-  cost: 4,
+  cost: 3,
   keywords: ['unique'],
   armor: 3,
   durability: 4,

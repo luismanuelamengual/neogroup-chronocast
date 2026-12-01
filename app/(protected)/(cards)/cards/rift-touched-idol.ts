@@ -9,9 +9,9 @@ export default defineCard({
   flavor: 'Worshipped in seven eras at once.',
   faction: 'neutral',
   restriction: { sides: ['dawn'] },
-  rarity: 'common',
-  price: 65,
-  cost: 4,
+  rarity: 'rare',
+  price: 490,
+  cost: 3,
   charges: 3,
   onPhaseStart(ctx) {
     healHero(ctx, 2 * alliesOf(ctx, ctx.owner).filter((unit) => unit.keywords.includes('guardian')).length)

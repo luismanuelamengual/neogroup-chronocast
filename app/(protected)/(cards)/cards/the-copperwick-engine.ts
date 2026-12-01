@@ -9,8 +9,8 @@ export default defineCard({
   text: 'You gain 2 Chronos this phase and summon a Cog Drone.',
   faction: 'clockwork',
   restriction: { heroes: ['ada-copperwick'] },
-  rarity: 'exotic',
-  cost: 2,
+  rarity: 'legendary',
+  cost: 3,
   keywords: ['unique'],
   onPlay(ctx) {
     gainChronos(ctx, ctx.owner, 2)

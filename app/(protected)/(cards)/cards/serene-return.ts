@@ -9,9 +9,9 @@ export default defineCard({
   text: 'Consume 5 (banish 5 cards of your discard pile). The last 2 allies of your discard pile return to play. Slow.',
   faction: 'void',
   restriction: { factions: ['void'], sides: ['dawn'] },
-  rarity: 'epic',
-  price: 1300,
-  cost: 5,
+  rarity: 'rare',
+  price: 540,
+  cost: 3,
   speed: 'slow',
   onPlay(ctx) {
     reviveTopAlly(ctx, ctx.owner)

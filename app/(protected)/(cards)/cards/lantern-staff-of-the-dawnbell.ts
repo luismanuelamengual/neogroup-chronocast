@@ -12,7 +12,7 @@ export default defineCard({
   restriction: { factions: ['arcane'], sides: ['dawn'] },
   rarity: 'uncommon',
   price: 180,
-  cost: 4,
+  cost: 3,
   keywords: ['lifesteal'],
   attack: 4,
   durability: 3,

@@ -10,9 +10,9 @@ export default defineCard({
   flavor: 'Too many lights, too little time.',
   faction: 'neon',
   restriction: { factions: ['neon'] },
-  rarity: 'rare',
-  price: 300,
-  cost: 1,
+  rarity: 'uncommon',
+  price: 120,
+  cost: 3,
   speed: 'fast',
   targets: ['enemyAlly'],
   onPlay(ctx) {

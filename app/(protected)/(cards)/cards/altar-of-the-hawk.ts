@@ -9,8 +9,8 @@ export default defineCard({
   flavor: 'Feathers left here are never wasted.',
   faction: 'clockwork',
   restriction: { factions: ['clockwork'] },
-  rarity: 'legendary',
-  price: 2080,
+  rarity: 'uncommon',
+  price: 140,
   cost: 2,
   onPhaseStart(ctx) {
     gainEnergy(ctx, ctx.owner, 1)

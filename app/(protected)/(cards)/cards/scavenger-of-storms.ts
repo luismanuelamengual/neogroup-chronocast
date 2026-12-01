@@ -10,7 +10,7 @@ export default defineCard({
   restriction: {},
   rarity: 'common',
   element: 'lightning',
-  price: 55,
+  price: 60,
   cost: 3,
   keywords: ['ranged'],
   attack: 3,

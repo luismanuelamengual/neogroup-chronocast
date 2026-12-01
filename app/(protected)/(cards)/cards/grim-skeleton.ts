@@ -12,7 +12,7 @@ export default defineCard({
   rarity: 'rare',
   resist: ['shadow', 'ice'],
   price: 540,
-  cost: 5,
+  cost: 4,
   tribe: 'undead',
   attack: 7,
   health: 9,

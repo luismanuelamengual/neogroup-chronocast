@@ -10,10 +10,10 @@ export default defineCard({
   flavor: 'It stops the target, then the heart.',
   faction: 'neutral',
   restriction: {},
-  rarity: 'common',
+  rarity: 'epic',
   element: 'ice',
-  price: 65,
-  cost: 4,
+  price: 1210,
+  cost: 5,
   targets: ['enemySlot'],
   onPlay(ctx) {
     damage(ctx, ctx.targets[0], 11)

@@ -9,8 +9,8 @@ export default defineCard({
   text: 'Attach to an ally of yours: each time it attacks, it gains +2 attack this phase.',
   faction: 'neon',
   restriction: { factions: ['neon'] },
-  rarity: 'uncommon',
-  price: 160,
+  rarity: 'common',
+  price: 60,
   cost: 2,
   targets: ['friendlyAlly'],
   onHostAttack(ctx, host) {

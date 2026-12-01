@@ -9,8 +9,8 @@ export default defineCard({
   flavor: 'The herd remembers where it stands.',
   faction: 'primal',
   restriction: { factions: ['primal'] },
-  rarity: 'epic',
-  price: 1000,
+  rarity: 'uncommon',
+  price: 140,
   cost: 2,
   onPhaseStart(ctx) {
     for (const unit of tribeAllies(ctx, ctx.owner, 'beast')) {

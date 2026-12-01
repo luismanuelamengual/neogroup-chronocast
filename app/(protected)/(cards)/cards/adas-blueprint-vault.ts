@@ -8,8 +8,8 @@ export default defineCard({
   text: 'At the start of each phase: your artifacts with uses gain 1 use.',
   faction: 'clockwork',
   restriction: { heroes: ['ada-copperwick'] },
-  rarity: 'legendary',
-  price: 2200,
+  rarity: 'rare',
+  price: 450,
   cost: 3,
   keywords: ['unique'],
   onPhaseStart(ctx) {

@@ -10,9 +10,9 @@ export default defineCard({
   flavor: 'The clock that ticks for no one.',
   faction: 'clockwork',
   restriction: { factions: ['clockwork'] },
-  rarity: 'uncommon',
-  price: 120,
-  cost: 1,
+  rarity: 'common',
+  price: 40,
+  cost: 2,
   speed: 'instant',
   onPlay(ctx) {
     gainChronos(ctx, ctx.owner, artifactCount(ctx) >= 3 ? 4 : 2)

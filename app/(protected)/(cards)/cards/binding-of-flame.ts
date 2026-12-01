@@ -10,9 +10,9 @@ export default defineCard({
   flavor: 'Chains that burn as they hold.',
   faction: 'arcane',
   restriction: { factions: ['arcane'] },
-  rarity: 'common',
-  price: 40,
-  cost: 1,
+  rarity: 'uncommon',
+  price: 120,
+  cost: 3,
   targets: ['enemyAlly'],
   onPlay(ctx) {
     freeze(ctx, ctx.targets[0])

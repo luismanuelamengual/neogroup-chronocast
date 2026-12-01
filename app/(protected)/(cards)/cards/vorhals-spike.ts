@@ -9,10 +9,10 @@ export default defineCard({
   text: 'Deal 10 time damage to an enemy slot. Consume 2; if you do, you gain 2 Chronos this phase.',
   faction: 'void',
   restriction: { factions: ['void'] },
-  rarity: 'epic',
+  rarity: 'mythic',
   element: 'time',
-  price: 1200,
-  cost: 4,
+  price: 4240,
+  cost: 5,
   keywords: ['unique'],
   targets: ['enemySlot'],
   onPlay(ctx) {

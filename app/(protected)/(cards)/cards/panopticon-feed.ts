@@ -9,9 +9,9 @@ export default defineCard({
   flavor: 'Smile. You are always on camera.',
   faction: 'neon',
   restriction: { factions: ['neon'], sides: ['eclipse'] },
-  rarity: 'legendary',
-  price: 2320,
-  cost: 1,
+  rarity: 'common',
+  price: 70,
+  cost: 2,
   speed: 'fast',
   keywords: ['unique'],
   onPlay(ctx) {

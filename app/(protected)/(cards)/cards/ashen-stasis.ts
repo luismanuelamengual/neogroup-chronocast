@@ -10,9 +10,9 @@ export default defineCard({
   flavor: 'Frozen in ash, like the cities of old.',
   faction: 'void',
   restriction: { factions: ['void'] },
-  rarity: 'common',
-  price: 50,
-  cost: 2,
+  rarity: 'rare',
+  price: 380,
+  cost: 3,
   speed: 'fast',
   targets: ['enemyAlly'],
   onPlay(ctx) {

@@ -9,8 +9,8 @@ export default defineCard({
   text: 'Your Enhanced allies gain +1 attack and +2 health.',
   faction: 'neon',
   restriction: { factions: ['neon'] },
-  rarity: 'uncommon',
-  price: 160,
+  rarity: 'common',
+  price: 60,
   cost: 2,
   onPlay(ctx) {
     for (const unit of enhancedAllies(ctx, ctx.owner)) {

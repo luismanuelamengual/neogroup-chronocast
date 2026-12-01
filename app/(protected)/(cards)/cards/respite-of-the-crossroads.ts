@@ -12,7 +12,7 @@ export default defineCard({
   restriction: { sides: ['dawn'] },
   rarity: 'common',
   price: 40,
-  cost: 1,
+  cost: 2,
   onPlay(ctx) {
     cleanse(ctx, { player: ctx.owner, slot: 'hero' })
     healHero(ctx, 6)

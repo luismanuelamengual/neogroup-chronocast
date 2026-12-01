@@ -10,9 +10,9 @@ export default defineCard({
   flavor: 'Subtle it is not.',
   faction: 'bronze',
   restriction: { factions: ['bronze'] },
-  rarity: 'common',
-  price: 70,
-  cost: 5,
+  rarity: 'rare',
+  price: 520,
+  cost: 3,
   attack: 6,
   durability: 4,
   onAttack(ctx, target) {

@@ -12,7 +12,7 @@ export default defineCard({
   restriction: { sides: ['dawn'] },
   rarity: 'common',
   price: 40,
-  cost: 1,
+  cost: 2,
   speed: 'instant',
   onPlay(ctx) {
     const unit = unitAt(ctx, ctx.targets[0])

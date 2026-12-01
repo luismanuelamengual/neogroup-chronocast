@@ -9,9 +9,9 @@ export default defineCard({
   text: 'Attach to an enemy ally: it loses all its keywords.',
   faction: 'void',
   restriction: { factions: ['void'] },
-  rarity: 'uncommon',
-  price: 160,
-  cost: 2,
+  rarity: 'common',
+  price: 60,
+  cost: 1,
   targets: ['enemyAlly'],
   onPlay(ctx) {
     const unit = unitAt(ctx, ctx.targets[0])

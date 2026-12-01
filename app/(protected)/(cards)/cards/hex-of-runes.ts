@@ -9,9 +9,9 @@ export default defineCard({
   text: "Return an enemy ally to its owner's hand and stun a random enemy ally. Fast.",
   faction: 'arcane',
   restriction: { factions: ['arcane'] },
-  rarity: 'epic',
-  price: 1300,
-  cost: 5,
+  rarity: 'rare',
+  price: 540,
+  cost: 3,
   speed: 'fast',
   targets: ['enemyAlly'],
   onPlay(ctx) {

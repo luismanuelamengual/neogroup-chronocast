@@ -10,9 +10,9 @@ export default defineCard({
   flavor: 'Every scar has a story worth telling.',
   faction: 'primal',
   restriction: { factions: ['primal'] },
-  rarity: 'common',
-  price: 60,
-  cost: 2,
+  rarity: 'rare',
+  price: 450,
+  cost: 3,
   onPlay(ctx) {
     healAllAllies(ctx, ctx.owner, 4)
     healHero(ctx, 4)

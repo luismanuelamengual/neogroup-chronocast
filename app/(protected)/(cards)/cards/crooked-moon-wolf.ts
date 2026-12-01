@@ -11,7 +11,7 @@ export default defineCard({
   restriction: { factions: ['primal'] },
   rarity: 'common',
   price: 60,
-  cost: 3,
+  cost: 4,
   tribe: 'beast',
   attack: 5,
   health: 8,

@@ -10,8 +10,8 @@ export default defineCard({
   flavor: 'The plan changes every era.',
   faction: 'neutral',
   restriction: {},
-  rarity: 'common',
-  price: 55,
+  rarity: 'uncommon',
+  price: 160,
   cost: 3,
   onPlay(ctx) {
     damageAllAllies(ctx, ctx.opponent, 2)

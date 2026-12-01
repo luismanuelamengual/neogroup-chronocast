@@ -9,9 +9,9 @@ export default defineCard({
   text: 'The enemy weapon and armor lose 2 durability each. Your hero takes 3 shadow damage. Fast.',
   faction: 'neutral',
   restriction: { sides: ['eclipse'] },
-  rarity: 'uncommon',
-  price: 120,
-  cost: 1,
+  rarity: 'common',
+  price: 40,
+  cost: 2,
   speed: 'fast',
   onPlay(ctx) {
     wearWeapon(ctx, ctx.opponent, 2)

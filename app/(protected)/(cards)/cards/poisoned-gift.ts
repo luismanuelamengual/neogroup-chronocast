@@ -10,9 +10,9 @@ export default defineCard({
   flavor: 'Everyone gets a present. Not everyone wants it.',
   faction: 'neutral',
   restriction: { sides: ['eclipse'] },
-  rarity: 'uncommon',
-  price: 160,
-  cost: 2,
+  rarity: 'epic',
+  price: 1100,
+  cost: 4,
   onPlay(ctx) {
     draw(ctx, ctx.owner, 3)
     draw(ctx, ctx.opponent, 3)

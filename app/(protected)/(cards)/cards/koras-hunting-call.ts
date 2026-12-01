@@ -9,9 +9,9 @@ export default defineCard({
   text: 'Every enemy ally becomes your Prey. Your Beasts gain +2 attack this phase. Instant.',
   faction: 'primal',
   restriction: { heroes: ['kora-wildfang'] },
-  rarity: 'epic',
-  price: 900,
-  cost: 3,
+  rarity: 'common',
+  price: 40,
+  cost: 2,
   speed: 'instant',
   onPlay(ctx) {
     for (const unit of alliesOf(ctx, ctx.opponent)) {

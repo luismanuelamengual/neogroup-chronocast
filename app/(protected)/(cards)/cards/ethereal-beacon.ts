@@ -11,7 +11,7 @@ export default defineCard({
   rarity: 'rare',
   element: 'arcane',
   price: 300,
-  cost: 1,
+  cost: 3,
   charges: 4,
   onPhaseStart(ctx) {
     damageRandomAlly(ctx, ctx.opponent, 2 + spellPowerOf(ctx, ctx.owner))

@@ -12,7 +12,7 @@ export default defineCard({
   restriction: { sides: ['eclipse'] },
   rarity: 'uncommon',
   price: 140,
-  cost: 2,
+  cost: 3,
   targets: ['friendlyAlly'],
   onPlay(ctx) {
     buffAt(ctx, ctx.targets[0], 5, 0)

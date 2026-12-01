@@ -9,9 +9,9 @@ export default defineCard({
   text: 'Attach to an ally of yours: its attacks deal 3 more damage to stunned allies.',
   faction: 'neon',
   restriction: { factions: ['neon'] },
-  rarity: 'uncommon',
-  price: 160,
-  cost: 2,
+  rarity: 'epic',
+  price: 1100,
+  cost: 3,
   targets: ['friendlyAlly'],
   modifyDamage(ctx, target, amount, source) {
     const found = host(ctx)

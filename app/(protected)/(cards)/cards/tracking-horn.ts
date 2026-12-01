@@ -10,9 +10,9 @@ export default defineCard({
   flavor: 'One blast and the pack knows the way.',
   faction: 'primal',
   restriction: { factions: ['primal'] },
-  rarity: 'uncommon',
-  price: 160,
-  cost: 3,
+  rarity: 'common',
+  price: 60,
+  cost: 2,
   onPlay(ctx) {
     summonCard(ctx, ctx.owner, 'sabertooth-cub')
     summonCard(ctx, ctx.owner, 'raptor-hatchling')

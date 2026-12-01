@@ -10,9 +10,9 @@ export default defineCard({
   flavor: 'Every rivet, a second saved.',
   faction: 'clockwork',
   restriction: { factions: ['clockwork'] },
-  rarity: 'epic',
-  price: 1000,
-  cost: 2,
+  rarity: 'legendary',
+  price: 2080,
+  cost: 4,
   speed: 'instant',
   onPlay(ctx) {
     gainChronos(ctx, ctx.owner, 4)

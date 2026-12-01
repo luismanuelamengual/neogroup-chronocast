@@ -10,8 +10,8 @@ export default defineCard({
   flavor: 'When the moon is full, the clan hunts as one.',
   faction: 'primal',
   restriction: { factions: ['primal'] },
-  rarity: 'rare',
-  price: 420,
+  rarity: 'epic',
+  price: 1100,
   cost: 4,
   onPlay(ctx) {
     addBoon(ctx, ctx.owner, 'empower', 3)

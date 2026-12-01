@@ -10,10 +10,10 @@ export default defineCard({
   flavor: 'It digs through time instead of stone.',
   faction: 'clockwork',
   restriction: { factions: ['clockwork'] },
-  rarity: 'exotic',
+  rarity: 'epic',
   element: 'time',
-  price: 3080,
-  cost: 2,
+  price: 1000,
+  cost: 4,
   attack: 3,
   durability: 3,
   onAttack(ctx) {

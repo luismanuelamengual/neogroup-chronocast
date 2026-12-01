@@ -13,7 +13,7 @@ export default defineCard({
   restriction: { factions: ['arcane'] },
   rarity: 'uncommon',
   price: 140,
-  cost: 1,
+  cost: 2,
   speed: 'fast',
   targets: ['enemyAlly'],
   onPlay(ctx) {

@@ -9,9 +9,9 @@ export default defineCard({
   text: 'When your hero attacks with it: your hero heals 2 for each frozen enemy ally.',
   faction: 'arcane',
   restriction: { factions: ['arcane'] },
-  rarity: 'rare',
-  price: 420,
-  cost: 3,
+  rarity: 'epic',
+  price: 1100,
+  cost: 4,
   attack: 4,
   durability: 4,
   onAttack(ctx) {

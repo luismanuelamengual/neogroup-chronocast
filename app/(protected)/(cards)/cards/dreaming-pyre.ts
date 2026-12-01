@@ -10,9 +10,9 @@ export default defineCard({
   flavor: 'It burns with the colors of dreams.',
   faction: 'arcane',
   restriction: { factions: ['arcane'] },
-  rarity: 'legendary',
-  price: 2080,
-  cost: 2,
+  rarity: 'rare',
+  price: 360,
+  cost: 3,
   onPlay(ctx) {
     for (const ref of allyRefs(ctx, ctx.opponent)) {
       burn(ctx, ref, 1, 3)

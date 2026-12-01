@@ -9,10 +9,10 @@ export default defineCard({
   text: 'Deal 10 shadow damage to an enemy slot; if it kills an ally, draw 2 cards.',
   faction: 'arcane',
   restriction: { heroes: ['malachar-the-unmade'] },
-  rarity: 'epic',
+  rarity: 'legendary',
   element: 'shadow',
-  price: 1200,
-  cost: 4,
+  price: 2240,
+  cost: 5,
   keywords: ['unique'],
   targets: ['enemySlot'],
   onPlay(ctx) {

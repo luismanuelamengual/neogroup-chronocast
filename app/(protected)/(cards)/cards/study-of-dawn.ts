@@ -10,8 +10,8 @@ export default defineCard({
   flavor: 'Learn from the light before it rises.',
   faction: 'neutral',
   restriction: { sides: ['dawn'] },
-  rarity: 'common',
-  price: 50,
+  rarity: 'uncommon',
+  price: 140,
   cost: 2,
   onPlay(ctx) {
     healAllAllies(ctx, ctx.owner, 3)

@@ -10,9 +10,9 @@ export default defineCard({
   flavor: 'Cold enough to stop a sword mid-swing.',
   faction: 'arcane',
   restriction: { factions: ['arcane'] },
-  rarity: 'uncommon',
-  price: 120,
-  cost: 1,
+  rarity: 'common',
+  price: 40,
+  cost: 2,
   armor: 1,
   durability: 3,
   onPlay(ctx) {

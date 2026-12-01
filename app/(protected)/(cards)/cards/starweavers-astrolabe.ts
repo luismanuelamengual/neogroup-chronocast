@@ -10,8 +10,8 @@ export default defineCard({
   flavor: 'Ilyra charts the stars that charted her.',
   faction: 'arcane',
   restriction: { heroes: ['ilyra-starweaver'] },
-  rarity: 'legendary',
-  cost: 2,
+  rarity: 'exotic',
+  cost: 4,
   speed: 'fast',
   keywords: ['unique'],
   onPlay(ctx) {

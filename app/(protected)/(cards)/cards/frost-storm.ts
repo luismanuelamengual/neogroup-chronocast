@@ -9,10 +9,10 @@ export default defineCard({
   text: 'Deal 2 ice damage to every enemy ally and freeze them.',
   faction: 'arcane',
   restriction: { factions: ['arcane'] },
-  rarity: 'rare',
+  rarity: 'legendary',
   element: 'ice',
-  price: 420,
-  cost: 4,
+  price: 2160,
+  cost: 5,
   onPlay(ctx) {
     const refs = allyRefs(ctx, ctx.opponent)
 

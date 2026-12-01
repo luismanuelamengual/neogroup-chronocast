@@ -12,7 +12,7 @@ export default defineCard({
   rarity: 'common',
   weak: ['lightning'],
   price: 50,
-  cost: 2,
+  cost: 3,
   tribe: 'cyborg',
   keywords: ['quick'],
   attack: 3,

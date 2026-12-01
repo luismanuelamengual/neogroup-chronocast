@@ -9,8 +9,8 @@ export default defineCard({
   text: 'The enemy armor loses 2 durability and the enemy hero takes 3 damage. Fast.',
   faction: 'clockwork',
   restriction: { factions: ['clockwork'], sides: ['eclipse'] },
-  rarity: 'rare',
-  price: 360,
+  rarity: 'common',
+  price: 50,
   cost: 2,
   speed: 'fast',
   onPlay(ctx) {

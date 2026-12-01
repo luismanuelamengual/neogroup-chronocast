@@ -11,7 +11,7 @@ export default defineCard({
   rarity: 'common',
   element: 'sonic',
   resist: ['shadow', 'ice'],
-  price: 65,
+  price: 60,
   cost: 4,
   tribe: 'undead',
   attack: 6,

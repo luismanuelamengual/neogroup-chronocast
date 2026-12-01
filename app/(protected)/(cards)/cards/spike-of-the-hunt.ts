@@ -10,9 +10,9 @@ export default defineCard({
   flavor: 'The ground itself joins the hunt.',
   faction: 'primal',
   restriction: { factions: ['primal'] },
-  rarity: 'common',
-  price: 40,
-  cost: 1,
+  rarity: 'uncommon',
+  price: 120,
+  cost: 2,
   speed: 'fast',
   targets: ['enemyAlly'],
   onPlay(ctx) {

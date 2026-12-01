@@ -10,9 +10,9 @@ export default defineCard({
   flavor: 'Faith with a heavy end.',
   faction: 'arcane',
   restriction: { factions: ['arcane'] },
-  rarity: 'rare',
-  price: 540,
-  cost: 5,
+  rarity: 'mythic',
+  price: 4320,
+  cost: 6,
   attack: 6,
   durability: 5,
   onAttack(ctx) {

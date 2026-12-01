@@ -10,9 +10,9 @@ export default defineCard({
   flavor: 'Every armor has a loose strap.',
   faction: 'clockwork',
   restriction: { factions: ['clockwork'] },
-  rarity: 'rare',
-  price: 540,
-  cost: 5,
+  rarity: 'common',
+  price: 70,
+  cost: 2,
   speed: 'fast',
   targets: ['enemyAttachment'],
   onPlay(ctx) {

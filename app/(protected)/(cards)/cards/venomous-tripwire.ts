@@ -9,10 +9,10 @@ export default defineCard({
   flavor: 'Snap, sting, sleep.',
   faction: 'primal',
   restriction: { factions: ['primal'] },
-  rarity: 'common',
+  rarity: 'legendary',
   element: 'acid',
-  price: 50,
-  cost: 2,
+  price: 2100,
+  cost: 3,
   speed: 'instant',
   trigger: 'enemySummon',
   onTrigger(ctx, event) {

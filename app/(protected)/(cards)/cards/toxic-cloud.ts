@@ -9,9 +9,9 @@ export default defineCard({
   text: 'Poison every ally, yours too (3).',
   faction: 'neutral',
   restriction: { sides: ['eclipse'] },
-  rarity: 'rare',
-  price: 360,
-  cost: 3,
+  rarity: 'common',
+  price: 50,
+  cost: 2,
   onPlay(ctx) {
     poisonAllAllies(ctx, ctx.opponent, 3)
     poisonAllAllies(ctx, ctx.owner, 3)

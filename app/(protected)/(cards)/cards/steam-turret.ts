@@ -8,8 +8,8 @@ export default defineCard({
   text: 'At the start of each phase: deal 2 damage to the enemy ally with the most attack. (4 uses)',
   faction: 'clockwork',
   restriction: { factions: ['clockwork'] },
-  rarity: 'uncommon',
-  price: 160,
+  rarity: 'rare',
+  price: 420,
   cost: 3,
   charges: 4,
   onPhaseStart(ctx) {

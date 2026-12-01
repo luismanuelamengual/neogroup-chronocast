@@ -9,9 +9,9 @@ export default defineCard({
   flavor: 'Offerings of oil to the god of machines.',
   faction: 'clockwork',
   restriction: { factions: ['clockwork'] },
-  rarity: 'epic',
-  price: 900,
-  cost: 1,
+  rarity: 'uncommon',
+  price: 120,
+  cost: 2,
   onPhaseStart(ctx) {
     if (artifactCount(ctx) >= 3) {
       gainEnergy(ctx, ctx.owner, 2)

@@ -11,7 +11,7 @@ export default defineCard({
   restriction: { factions: ['neon'] },
   rarity: 'uncommon',
   price: 160,
-  cost: 2,
+  cost: 3,
   targets: ['friendlyAlly'],
   onHostDeath(ctx) {
     draw(ctx, ctx.owner, 2)

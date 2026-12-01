@@ -9,8 +9,8 @@ export default defineCard({
   text: 'Consume 4 (banish 4 cards of your discard pile). The last ally of your discard pile returns to play with +2 attack and +2 health.',
   faction: 'void',
   restriction: { factions: ['void'] },
-  rarity: 'uncommon',
-  price: 160,
+  rarity: 'rare',
+  price: 420,
   cost: 3,
   consume: 4,
   onPlay(ctx) {

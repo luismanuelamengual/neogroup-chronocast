@@ -10,9 +10,9 @@ export default defineCard({
   flavor: 'She saw your weakness long ago.',
   faction: 'void',
   restriction: { factions: ['void'] },
-  rarity: 'rare',
-  price: 360,
-  cost: 2,
+  rarity: 'uncommon',
+  price: 140,
+  cost: 3,
   targets: ['enemyAlly'],
   onHostDeath(ctx) {
     reviveFromDiscard(ctx, ctx.owner)

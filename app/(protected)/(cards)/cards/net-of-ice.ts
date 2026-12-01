@@ -11,7 +11,7 @@ export default defineCard({
   restriction: { factions: ['primal'] },
   rarity: 'legendary',
   price: 2080,
-  cost: 2,
+  cost: 3,
   speed: 'instant',
   trigger: 'enemySummon',
   onTrigger(ctx, event) {

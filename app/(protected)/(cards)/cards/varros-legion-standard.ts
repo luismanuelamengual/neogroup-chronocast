@@ -8,9 +8,9 @@ export default defineCard({
   text: 'The attacks of your Legionnaires that have an ally next to them deal 2 more damage.',
   faction: 'bronze',
   restriction: { heroes: ['legate-varro'] },
-  rarity: 'legendary',
-  price: 2200,
-  cost: 3,
+  rarity: 'uncommon',
+  price: 170,
+  cost: 2,
   keywords: ['unique'],
   attackBonus(ctx, attacker) {
     const unit = attacker.player === ctx.owner ? unitAt(ctx, attacker) : null

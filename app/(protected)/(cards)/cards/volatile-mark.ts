@@ -9,9 +9,9 @@ export default defineCard({
   text: 'Attach to an enemy ally: when it dies, deal 4 shadow damage to the enemy hero.',
   faction: 'void',
   restriction: { factions: ['void'] },
-  rarity: 'uncommon',
-  price: 120,
-  cost: 1,
+  rarity: 'common',
+  price: 40,
+  cost: 2,
   targets: ['enemyAlly'],
   onHostDeath(ctx) {
     damageEnemyHero(ctx, 4, 'shadow')

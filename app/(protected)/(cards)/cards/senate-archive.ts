@@ -11,7 +11,7 @@ export default defineCard({
   restriction: { factions: ['bronze'] },
   rarity: 'common',
   price: 60,
-  cost: 1,
+  cost: 2,
   ability: {
     name: 'Consult',
     text: 'An ally of yours next to another ally gains +1 attack and +1 health.',

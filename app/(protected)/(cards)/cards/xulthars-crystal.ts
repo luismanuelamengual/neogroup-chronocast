@@ -8,9 +8,9 @@ export default defineCard({
   text: 'At the start of each phase: Consume 2; if you do, your allies gain +1 attack and +1 health.',
   faction: 'void',
   restriction: { factions: ['void'] },
-  rarity: 'epic',
-  price: 1100,
-  cost: 3,
+  rarity: 'legendary',
+  price: 2160,
+  cost: 5,
   keywords: ['unique'],
   onPhaseStart(ctx) {
     if (consume(ctx, 2)) {

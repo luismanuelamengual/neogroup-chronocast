@@ -8,9 +8,9 @@ export default defineCard({
   text: 'At the start of each phase: deal 3 damage to a random enemy ally. (3 uses)',
   faction: 'bronze',
   restriction: { factions: ['bronze'] },
-  rarity: 'uncommon',
-  price: 140,
-  cost: 2,
+  rarity: 'rare',
+  price: 360,
+  cost: 3,
   charges: 3,
   onPhaseStart(ctx) {
     damageRandomAlly(ctx, ctx.opponent, 3)

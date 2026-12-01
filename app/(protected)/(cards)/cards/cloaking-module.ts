@@ -9,9 +9,9 @@ export default defineCard({
   text: 'Attach to an ally of yours: it gains Stealth, and it gets it back at the start of each phase.',
   faction: 'neon',
   restriction: { factions: ['neon'] },
-  rarity: 'rare',
-  price: 420,
-  cost: 3,
+  rarity: 'uncommon',
+  price: 160,
+  cost: 2,
   keywords: ['stealth'],
   targets: ['friendlyAlly'],
   onPhaseStart(ctx) {

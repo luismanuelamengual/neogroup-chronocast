@@ -8,9 +8,9 @@ export default defineCard({
   text: 'At the start of each phase: deal 3 ice damage to a random enemy ally. (3 uses)',
   faction: 'primal',
   restriction: { factions: ['primal'] },
-  rarity: 'uncommon',
+  rarity: 'rare',
   element: 'ice',
-  price: 160,
+  price: 420,
   cost: 3,
   charges: 3,
   onPhaseStart(ctx) {

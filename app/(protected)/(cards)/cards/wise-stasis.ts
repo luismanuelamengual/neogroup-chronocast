@@ -10,9 +10,9 @@ export default defineCard({
   flavor: 'The wise know when to stop the clock.',
   faction: 'arcane',
   restriction: { factions: ['arcane'] },
-  rarity: 'common',
-  price: 40,
-  cost: 1,
+  rarity: 'uncommon',
+  price: 120,
+  cost: 3,
   targets: ['enemyAlly'],
   onPlay(ctx) {
     const unit = unitAt(ctx, ctx.targets[0])

@@ -10,9 +10,9 @@ export default defineCard({
   flavor: 'Power borrowed from forgotten heroes.',
   faction: 'bronze',
   restriction: { factions: ['bronze'] },
-  rarity: 'common',
-  price: 70,
-  cost: 5,
+  rarity: 'uncommon',
+  price: 200,
+  cost: 3,
   speed: 'instant',
   onPlay(ctx) {
     for (const unit of alliesOf(ctx, ctx.owner)) {

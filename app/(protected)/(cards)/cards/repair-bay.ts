@@ -8,9 +8,9 @@ export default defineCard({
   text: 'At the start of each phase: your allies heal 2. (3 uses)',
   faction: 'clockwork',
   restriction: { factions: ['clockwork'] },
-  rarity: 'common',
-  price: 60,
-  cost: 2,
+  rarity: 'rare',
+  price: 450,
+  cost: 3,
   charges: 3,
   onPhaseStart(ctx) {
     healAllAllies(ctx, ctx.owner, 2)

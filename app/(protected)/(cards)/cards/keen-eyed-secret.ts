@@ -10,9 +10,9 @@ export default defineCard({
   flavor: 'The best hunters say nothing.',
   faction: 'neon',
   restriction: { factions: ['neon'] },
-  rarity: 'rare',
-  price: 300,
-  cost: 1,
+  rarity: 'common',
+  price: 40,
+  cost: 2,
   speed: 'fast',
   targets: ['enemyAlly'],
   onPlay(ctx) {

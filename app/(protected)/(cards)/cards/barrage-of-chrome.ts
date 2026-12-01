@@ -10,9 +10,9 @@ export default defineCard({
   flavor: 'Bullets cost money. Chrome costs more.',
   faction: 'neon',
   restriction: { factions: ['neon'] },
-  rarity: 'common',
+  rarity: 'uncommon',
   element: 'lightning',
-  price: 55,
+  price: 160,
   cost: 3,
   targets: ['enemySlot'],
   onPlay(ctx) {

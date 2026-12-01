@@ -12,7 +12,7 @@ export default defineCard({
   restriction: { factions: ['arcane'], sides: ['dawn'] },
   rarity: 'rare',
   price: 480,
-  cost: 4,
+  cost: 3,
   onPlay(ctx) {
     buffTribe(ctx, ctx.owner, 'fae', 2, 3)
   },

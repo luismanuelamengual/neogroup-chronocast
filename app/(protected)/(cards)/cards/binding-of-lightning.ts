@@ -10,9 +10,9 @@ export default defineCard({
   flavor: 'Chains that spark and sting.',
   faction: 'neon',
   restriction: { factions: ['neon'] },
-  rarity: 'rare',
-  price: 420,
-  cost: 2,
+  rarity: 'uncommon',
+  price: 160,
+  cost: 3,
   speed: 'fast',
   targets: ['enemyAlly'],
   onPlay(ctx) {

@@ -9,9 +9,9 @@ export default defineCard({
   text: 'Attach to an ally of yours: it gains +2 attack, and +4 health with Panoply.',
   faction: 'bronze',
   restriction: { factions: ['bronze'] },
-  rarity: 'uncommon',
-  price: 140,
-  cost: 2,
+  rarity: 'common',
+  price: 50,
+  cost: 1,
   attack: 2,
   targets: ['friendlyAlly'],
   onPlay(ctx) {

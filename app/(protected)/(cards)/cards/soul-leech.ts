@@ -9,9 +9,9 @@ export default defineCard({
   text: 'Deal 4 shadow damage to an enemy ally and your hero heals 4.',
   faction: 'neutral',
   restriction: { sides: ['eclipse'] },
-  rarity: 'common',
-  price: 60,
-  cost: 2,
+  rarity: 'rare',
+  price: 450,
+  cost: 3,
   targets: ['enemyAlly'],
   onPlay(ctx) {
     damage(ctx, ctx.targets[0], 4, 'shadow')

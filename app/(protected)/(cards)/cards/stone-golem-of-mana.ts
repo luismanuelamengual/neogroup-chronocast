@@ -13,7 +13,7 @@ export default defineCard({
   resist: ['earth'],
   weak: ['wind'],
   price: 50,
-  cost: 2,
+  cost: 3,
   tribe: 'elemental',
   keywords: ['shield'],
   attack: 1,

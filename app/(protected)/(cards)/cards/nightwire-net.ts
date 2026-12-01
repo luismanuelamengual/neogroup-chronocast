@@ -9,7 +9,7 @@ export default defineCard({
   text: 'When an enemy ally attacks: cancel the attack and destroy it.',
   faction: 'neon',
   restriction: { heroes: ['vex-nightwire'] },
-  rarity: 'legendary',
+  rarity: 'rare',
   cost: 3,
   speed: 'instant',
   keywords: ['unique'],

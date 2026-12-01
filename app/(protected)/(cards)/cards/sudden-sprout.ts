@@ -10,9 +10,9 @@ export default defineCard({
   flavor: 'Overnight, the jungle doubles.',
   faction: 'primal',
   restriction: { factions: ['primal'] },
-  rarity: 'common',
-  price: 60,
-  cost: 1,
+  rarity: 'rare',
+  price: 450,
+  cost: 3,
   targets: ['friendlyAlly'],
   onPlay(ctx) {
     const unit = unitAt(ctx, ctx.targets[0])

@@ -9,10 +9,10 @@ export default defineCard({
   text: 'Deal 5 shadow damage to an enemy slot, +2 for each Drifter of yours.',
   faction: 'neutral',
   restriction: { sides: ['eclipse'] },
-  rarity: 'exotic',
+  rarity: 'epic',
   element: 'shadow',
-  price: 3160,
-  cost: 3,
+  price: 1100,
+  cost: 4,
   targets: ['enemySlot'],
   onPlay(ctx) {
     damage(ctx, ctx.targets[0], 5 + 2 * tribeAllies(ctx, ctx.owner, 'drifter').length)

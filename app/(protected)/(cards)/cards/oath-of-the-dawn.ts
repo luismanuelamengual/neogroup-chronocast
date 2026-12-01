@@ -8,9 +8,9 @@ export default defineCard({
   text: 'Your allies gain Retaliate.',
   faction: 'neutral',
   restriction: { sides: ['dawn'] },
-  rarity: 'uncommon',
-  price: 170,
-  cost: 3,
+  rarity: 'common',
+  price: 60,
+  cost: 2,
   onPlay(ctx) {
     for (const unit of alliesOf(ctx, ctx.owner)) {
       grantKeyword(ctx, unit, 'retaliate')

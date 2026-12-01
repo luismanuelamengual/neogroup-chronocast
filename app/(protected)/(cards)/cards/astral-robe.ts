@@ -10,9 +10,9 @@ export default defineCard({
   flavor: 'Woven from the night sky, stitched with stars.',
   faction: 'arcane',
   restriction: { factions: ['arcane'] },
-  rarity: 'exotic',
-  price: 3160,
-  cost: 3,
+  rarity: 'epic',
+  price: 1100,
+  cost: 4,
   armor: 3,
   durability: 4,
   onPlay(ctx) {

@@ -9,9 +9,9 @@ export default defineCard({
   text: 'Attach to an enemy ally: it has -1 attack. At the start of each phase: it takes 1 shadow damage and your hero heals 1.',
   faction: 'neutral',
   restriction: { sides: ['eclipse'] },
-  rarity: 'common',
-  price: 40,
-  cost: 1,
+  rarity: 'rare',
+  price: 300,
+  cost: 3,
   attack: -1,
   targets: ['enemyAlly'],
   onPhaseStart(ctx) {

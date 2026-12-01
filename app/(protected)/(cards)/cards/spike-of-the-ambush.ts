@@ -11,7 +11,7 @@ export default defineCard({
   restriction: { factions: ['neon'], sides: ['eclipse'] },
   rarity: 'rare',
   price: 360,
-  cost: 2,
+  cost: 3,
   targets: ['enemySlot'],
   onPlay(ctx) {
     damage(ctx, ctx.targets[0], 3 + 2 * tribeAllies(ctx, ctx.owner, 'enforcer').length)

@@ -9,10 +9,10 @@ export default defineCard({
   text: 'Deal 2 lightning damage to an enemy slot, +2 for each Inventor of yours.',
   faction: 'clockwork',
   restriction: { factions: ['clockwork'] },
-  rarity: 'common',
+  rarity: 'rare',
   element: 'lightning',
-  price: 50,
-  cost: 2,
+  price: 380,
+  cost: 3,
   targets: ['enemySlot'],
   onPlay(ctx) {
     damage(ctx, ctx.targets[0], 2 + 2 * tribeAllies(ctx, ctx.owner, 'inventor').length)

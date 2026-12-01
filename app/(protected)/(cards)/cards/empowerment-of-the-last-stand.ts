@@ -10,9 +10,9 @@ export default defineCard({
   flavor: 'When all seems lost, strength arrives.',
   faction: 'bronze',
   restriction: { factions: ['bronze'] },
-  rarity: 'epic',
-  price: 1200,
-  cost: 4,
+  rarity: 'common',
+  price: 60,
+  cost: 2,
   speed: 'instant',
   targets: ['friendlyAlly'],
   onPlay(ctx) {

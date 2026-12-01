@@ -8,10 +8,10 @@ export default defineCard({
   text: 'When it enters: burn a random enemy ally (3). When it dies: deal 1 fire damage to every enemy ally.',
   faction: 'neutral',
   restriction: { sides: ['eclipse'] },
-  rarity: 'epic',
+  rarity: 'legendary',
   element: 'fire',
-  price: 1200,
-  cost: 4,
+  price: 2240,
+  cost: 5,
   attack: 3,
   health: 11,
   onEnter(ctx) {

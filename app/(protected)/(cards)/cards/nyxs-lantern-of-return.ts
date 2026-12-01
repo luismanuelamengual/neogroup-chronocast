@@ -10,7 +10,7 @@ export default defineCard({
   restriction: { heroes: ['nyx-hollowsong'] },
   rarity: 'legendary',
   price: 2200,
-  cost: 4,
+  cost: 6,
   keywords: ['unique'],
   onPhaseStart(ctx) {
     if (consume(ctx, 3)) {

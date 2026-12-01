@@ -9,8 +9,8 @@ export default defineCard({
   flavor: 'Every sunrise adds a page.',
   faction: 'neutral',
   restriction: { sides: ['dawn'] },
-  rarity: 'rare',
-  price: 420,
+  rarity: 'common',
+  price: 60,
   cost: 1,
   ability: {
     name: 'Study',

@@ -10,9 +10,9 @@ export default defineCard({
   flavor: 'Curse the sky, and it curses back.',
   faction: 'neutral',
   restriction: {},
-  rarity: 'common',
-  price: 40,
-  cost: 1,
+  rarity: 'uncommon',
+  price: 120,
+  cost: 3,
   speed: 'fast',
   targets: ['enemyAlly'],
   onPlay(ctx) {

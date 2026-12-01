@@ -12,7 +12,7 @@ export default defineCard({
   restriction: { factions: ['bronze'], sides: ['dawn'] },
   rarity: 'uncommon',
   price: 180,
-  cost: 4,
+  cost: 2,
   onPlay(ctx) {
     summonCard(ctx, ctx.owner, 'hoplite-conscript')
     summonCard(ctx, ctx.owner, 'hoplite-conscript')

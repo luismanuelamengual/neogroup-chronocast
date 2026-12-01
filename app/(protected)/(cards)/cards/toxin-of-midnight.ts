@@ -10,9 +10,9 @@ export default defineCard({
   flavor: 'Brewed in neon, served cold.',
   faction: 'neon',
   restriction: { factions: ['neon'], sides: ['eclipse'] },
-  rarity: 'common',
-  price: 50,
-  cost: 2,
+  rarity: 'rare',
+  price: 380,
+  cost: 3,
   targets: ['enemyAlly'],
   onPlay(ctx) {
     poison(ctx, ctx.targets[0], 2 + 2 * tribeAllies(ctx, ctx.owner, 'enforcer').length)

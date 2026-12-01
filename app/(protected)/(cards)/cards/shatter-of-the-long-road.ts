@@ -9,8 +9,8 @@ export default defineCard({
   text: 'If the enemy armor has 2 durability or less, destroy it; otherwise it loses 2. Fast.',
   faction: 'clockwork',
   restriction: { factions: ['clockwork'] },
-  rarity: 'uncommon',
-  price: 140,
+  rarity: 'common',
+  price: 50,
   cost: 2,
   speed: 'fast',
   onPlay(ctx) {

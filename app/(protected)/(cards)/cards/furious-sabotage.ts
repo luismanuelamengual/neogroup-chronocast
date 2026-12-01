@@ -11,8 +11,8 @@ export default defineCard({
   faction: 'clockwork',
   restriction: { factions: ['clockwork'], sides: ['eclipse'] },
   rarity: 'common',
-  price: 65,
-  cost: 4,
+  price: 60,
+  cost: 2,
   speed: 'fast',
   onPlay(ctx) {
     destroyWeapon(ctx, ctx.opponent)

@@ -10,10 +10,10 @@ export default defineCard({
   flavor: 'The library had a strict silence policy.',
   faction: 'arcane',
   restriction: { factions: ['arcane'] },
-  rarity: 'rare',
+  rarity: 'legendary',
   element: 'arcane',
-  price: 420,
-  cost: 3,
+  price: 2160,
+  cost: 4,
   targets: ['enemySlot'],
   onPlay(ctx) {
     const unit = unitAt(ctx, ctx.targets[0])

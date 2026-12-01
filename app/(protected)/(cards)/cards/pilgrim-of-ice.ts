@@ -11,7 +11,7 @@ export default defineCard({
   rarity: 'rare',
   element: 'ice',
   price: 420,
-  cost: 3,
+  cost: 5,
   attack: 4,
   health: 9,
   ability: {

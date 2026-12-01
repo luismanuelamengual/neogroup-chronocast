@@ -10,9 +10,9 @@ export default defineCard({
   flavor: 'Rest now. The war will wait.',
   faction: 'neutral',
   restriction: { sides: ['dawn'] },
-  rarity: 'uncommon',
-  price: 140,
-  cost: 2,
+  rarity: 'epic',
+  price: 1000,
+  cost: 4,
   onPlay(ctx) {
     const hero = ctx.engine.player(ctx.owner).hero
 

@@ -10,9 +10,9 @@ export default defineCard({
   flavor: 'Anger is the best rivet.',
   faction: 'bronze',
   restriction: { factions: ['bronze'], sides: ['eclipse'] },
-  rarity: 'rare',
-  price: 300,
-  cost: 1,
+  rarity: 'common',
+  price: 40,
+  cost: 2,
   armor: 1,
   durability: 4,
   onPhaseStart(ctx) {

@@ -10,9 +10,9 @@ export default defineCard({
   flavor: 'Worn by those who will not take a step back.',
   faction: 'bronze',
   restriction: { factions: ['bronze'] },
-  rarity: 'rare',
-  price: 540,
-  cost: 5,
+  rarity: 'legendary',
+  price: 2320,
+  cost: 4,
   armor: 4,
   durability: 4,
   onPlay(ctx) {

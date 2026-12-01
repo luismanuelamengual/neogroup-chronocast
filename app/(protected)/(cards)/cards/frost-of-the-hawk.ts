@@ -9,10 +9,10 @@ export default defineCard({
   text: 'Freeze an enemy ally and deal 3 ice damage to the enemy hero.',
   faction: 'arcane',
   restriction: { factions: ['arcane'] },
-  rarity: 'common',
+  rarity: 'uncommon',
   element: 'ice',
-  price: 55,
-  cost: 3,
+  price: 160,
+  cost: 2,
   targets: ['enemyAlly'],
   onPlay(ctx) {
     freeze(ctx, ctx.targets[0])

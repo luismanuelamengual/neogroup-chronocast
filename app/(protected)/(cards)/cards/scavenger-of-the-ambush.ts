@@ -10,8 +10,8 @@ export default defineCard({
   faction: 'neutral',
   restriction: { sides: ['eclipse'] },
   rarity: 'common',
-  price: 55,
-  cost: 3,
+  price: 60,
+  cost: 4,
   attack: 4,
   health: 8,
   onAttack(ctx) {

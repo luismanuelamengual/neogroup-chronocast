@@ -11,7 +11,7 @@ export default defineCard({
   restriction: { factions: ['clockwork'] },
   rarity: 'common',
   price: 50,
-  cost: 2,
+  cost: 1,
   speed: 'fast',
   onPlay(ctx) {
     wearWeapon(ctx, ctx.opponent, 2)

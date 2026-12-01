@@ -12,7 +12,7 @@ export default defineCard({
   rarity: 'rare',
   element: 'fire',
   price: 600,
-  cost: 6,
+  cost: 5,
   tribe: 'beast',
   attack: 8,
   health: 12,

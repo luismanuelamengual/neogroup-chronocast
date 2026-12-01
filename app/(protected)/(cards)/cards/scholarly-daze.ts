@@ -12,7 +12,7 @@ export default defineCard({
   restriction: { factions: ['neon'] },
   rarity: 'uncommon',
   price: 140,
-  cost: 2,
+  cost: 3,
   speed: 'fast',
   targets: ['enemyAttachment'],
   onPlay(ctx) {

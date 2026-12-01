@@ -10,9 +10,9 @@ export default defineCard({
   flavor: 'Time rots for everyone. Some more than others.',
   faction: 'void',
   restriction: { factions: ['void'] },
-  rarity: 'epic',
-  price: 1100,
-  cost: 4,
+  rarity: 'uncommon',
+  price: 160,
+  cost: 3,
   onPlay(ctx) {
     const rival = ctx.engine.player(ctx.opponent)
 

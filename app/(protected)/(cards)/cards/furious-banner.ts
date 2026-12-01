@@ -8,9 +8,9 @@ export default defineCard({
   text: 'At the start of each phase: your allies with Guardian gain +1 attack. (3 uses)',
   faction: 'bronze',
   restriction: { factions: ['bronze'] },
-  rarity: 'common',
-  price: 65,
-  cost: 4,
+  rarity: 'uncommon',
+  price: 180,
+  cost: 2,
   charges: 3,
   onPhaseStart(ctx) {
     for (const unit of alliesOf(ctx, ctx.owner)) {

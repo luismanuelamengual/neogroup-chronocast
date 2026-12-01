@@ -10,9 +10,9 @@ export default defineCard({
   flavor: 'Luck is a skill, if you ask the lucky.',
   faction: 'primal',
   restriction: { factions: ['primal'] },
-  rarity: 'common',
-  price: 55,
-  cost: 3,
+  rarity: 'epic',
+  price: 1090,
+  cost: 4,
   onPlay(ctx) {
     healHero(ctx, 12)
 

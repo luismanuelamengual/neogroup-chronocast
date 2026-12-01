@@ -10,9 +10,9 @@ export default defineCard({
   flavor: 'A cut that crosses three centuries.',
   faction: 'bronze',
   restriction: { factions: ['bronze'] },
-  rarity: 'common',
-  price: 65,
-  cost: 4,
+  rarity: 'uncommon',
+  price: 180,
+  cost: 3,
   targets: ['enemyAlly'],
   onPlay(ctx) {
     damage(ctx, ctx.targets[0], (ctx.engine.player(ctx.owner).hero.weapon?.attack ?? 0) + 3)

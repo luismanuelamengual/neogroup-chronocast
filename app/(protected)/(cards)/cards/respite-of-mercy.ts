@@ -10,9 +10,9 @@ export default defineCard({
   flavor: 'A breath between battles is a gift.',
   faction: 'neutral',
   restriction: { sides: ['dawn'] },
-  rarity: 'common',
-  price: 50,
-  cost: 2,
+  rarity: 'uncommon',
+  price: 140,
+  cost: 3,
   onPlay(ctx) {
     heal(ctx, ctx.targets[0], 12)
 

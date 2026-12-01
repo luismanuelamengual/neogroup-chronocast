@@ -10,9 +10,9 @@ export default defineCard({
   flavor: 'Barbed for the biggest prey.',
   faction: 'primal',
   restriction: { factions: ['primal'], sides: ['eclipse'] },
-  rarity: 'epic',
-  price: 1100,
-  cost: 3,
+  rarity: 'uncommon',
+  price: 160,
+  cost: 4,
   attack: 4,
   durability: 4,
   onPlay(ctx) {

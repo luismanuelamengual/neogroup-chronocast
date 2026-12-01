@@ -10,9 +10,9 @@ export default defineCard({
   flavor: 'The Rift grows thorns of its own.',
   faction: 'neutral',
   restriction: {},
-  rarity: 'common',
-  price: 65,
-  cost: 4,
+  rarity: 'epic',
+  price: 1210,
+  cost: 5,
   targets: ['enemySlot'],
   onPlay(ctx) {
     damage(ctx, ctx.targets[0], 11)

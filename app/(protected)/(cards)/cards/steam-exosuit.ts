@@ -9,9 +9,9 @@ export default defineCard({
   text: 'Every damage your hero takes is 1 lower for each artifact of yours (up to 3).',
   faction: 'clockwork',
   restriction: { factions: ['clockwork'] },
-  rarity: 'rare',
-  price: 400,
-  cost: 4,
+  rarity: 'common',
+  price: 50,
+  cost: 3,
   durability: 4,
   armor: 1,
   modifyDamage(ctx, target, amount) {

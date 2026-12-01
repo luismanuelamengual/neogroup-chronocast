@@ -9,8 +9,8 @@ export default defineCard({
   text: 'The enemy weapon and armor lose 2 durability each. Fast.',
   faction: 'clockwork',
   restriction: { factions: ['clockwork'] },
-  rarity: 'epic',
-  price: 1000,
+  rarity: 'common',
+  price: 50,
   cost: 2,
   speed: 'fast',
   onPlay(ctx) {

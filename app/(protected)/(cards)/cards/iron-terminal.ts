@@ -11,7 +11,7 @@ export default defineCard({
   restriction: { factions: ['clockwork'] },
   rarity: 'rare',
   price: 360,
-  cost: 2,
+  cost: 3,
   charges: 4,
   onPhaseStart(ctx) {
     healHero(ctx, 3)

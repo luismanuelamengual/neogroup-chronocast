@@ -11,7 +11,7 @@ export default defineCard({
   restriction: { factions: ['neon'] },
   rarity: 'uncommon',
   price: 180,
-  cost: 4,
+  cost: 3,
   keywords: ['lifesteal'],
   attack: 2,
   targets: ['friendlyAlly'],

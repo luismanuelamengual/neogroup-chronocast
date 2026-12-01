@@ -10,8 +10,8 @@ export default defineCard({
   flavor: 'The forest answers its own.',
   faction: 'primal',
   restriction: { factions: ['primal'] },
-  rarity: 'rare',
-  price: 360,
+  rarity: 'common',
+  price: 50,
   cost: 2,
   onPlay(ctx) {
     summonCard(ctx, ctx.owner, 'sabertooth-cub')

@@ -10,10 +10,10 @@ export default defineCard({
   flavor: 'The hawk calls, and the arrows follow.',
   faction: 'arcane',
   restriction: { factions: ['arcane'] },
-  rarity: 'common',
+  rarity: 'rare',
   element: 'wind',
-  price: 50,
-  cost: 2,
+  price: 380,
+  cost: 3,
   speed: 'fast',
   targets: ['enemyAlly'],
   onPlay(ctx) {

@@ -19,8 +19,8 @@ export default defineCard({
   flavor: 'For a moment, no hour belongs to anyone.',
   faction: 'neutral',
   restriction: { sides: ['eclipse'] },
-  rarity: 'common',
-  price: 75,
+  rarity: 'rare',
+  price: 560,
   cost: 3,
   element: 'shadow',
   onPhaseStart(ctx) {

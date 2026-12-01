@@ -10,9 +10,9 @@ export default defineCard({
   flavor: 'One drop for the prey, two for the proud.',
   faction: 'void',
   restriction: { factions: ['void'] },
-  rarity: 'common',
-  price: 50,
-  cost: 2,
+  rarity: 'uncommon',
+  price: 140,
+  cost: 3,
   targets: ['enemyAlly'],
   onPlay(ctx) {
     poison(ctx, ctx.targets[0], 3)

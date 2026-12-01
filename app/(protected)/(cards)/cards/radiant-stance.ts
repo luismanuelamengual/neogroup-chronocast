@@ -10,8 +10,8 @@ export default defineCard({
   flavor: 'Stand in the light and do not move.',
   faction: 'clockwork',
   restriction: { factions: ['clockwork'], sides: ['dawn'] },
-  rarity: 'common',
-  price: 55,
+  rarity: 'uncommon',
+  price: 160,
   cost: 3,
   onPlay(ctx) {
     repairArmor(ctx, ctx.owner, 3)

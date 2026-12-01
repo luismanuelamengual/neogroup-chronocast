@@ -10,8 +10,8 @@ export default defineCard({
   flavor: 'Here be monsters. Here be you.',
   faction: 'void',
   restriction: { factions: ['void'] },
-  rarity: 'uncommon',
-  price: 160,
+  rarity: 'common',
+  price: 60,
   cost: 2,
   onPlay(ctx) {
     if (ctx.engine.player(ctx.opponent).chronosCapacity >= ctx.engine.player(ctx.owner).chronosCapacity) {

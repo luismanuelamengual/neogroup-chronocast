@@ -9,9 +9,9 @@ export default defineCard({
   flavor: 'It connects to libraries that no longer exist.',
   faction: 'clockwork',
   restriction: { factions: ['clockwork'] },
-  rarity: 'common',
-  price: 50,
-  cost: 2,
+  rarity: 'uncommon',
+  price: 140,
+  cost: 3,
   charges: 2,
   onPhaseStart(ctx) {
     gainChronos(ctx, ctx.owner, 1)

@@ -12,7 +12,7 @@ export default defineCard({
   restriction: { factions: ['neon'] },
   rarity: 'uncommon',
   price: 180,
-  cost: 4,
+  cost: 2,
   speed: 'fast',
   onPlay(ctx) {
     for (const unit of alliesOf(ctx, ctx.opponent)) {

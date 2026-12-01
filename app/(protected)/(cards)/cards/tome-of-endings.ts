@@ -11,7 +11,7 @@ export default defineCard({
   restriction: { heroes: ['malachar-the-unmade'] },
   rarity: 'mythic',
   element: 'shadow',
-  cost: 3,
+  cost: 5,
   keywords: ['unique'],
   onPlay(ctx) {
     damageAllAllies(ctx, ctx.opponent, 5)

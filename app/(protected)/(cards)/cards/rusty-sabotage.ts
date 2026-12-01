@@ -10,8 +10,8 @@ export default defineCard({
   flavor: 'A little water in the gears goes a long way.',
   faction: 'clockwork',
   restriction: { factions: ['clockwork'], sides: ['eclipse'] },
-  rarity: 'uncommon',
-  price: 180,
+  rarity: 'common',
+  price: 60,
   cost: 2,
   speed: 'fast',
   onPlay(ctx) {

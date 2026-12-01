@@ -9,9 +9,9 @@ export default defineCard({
   flavor: 'Too young to know fear, old enough to fight it.',
   faction: 'neutral',
   restriction: { sides: ['dawn'] },
-  rarity: 'common',
-  price: 80,
-  cost: 6,
+  rarity: 'rare',
+  price: 600,
+  cost: 4,
   attack: 7,
   health: 12,
   onEnter(ctx) {

@@ -9,9 +9,9 @@ export default defineCard({
   flavor: 'His maps are wrong, but they are wrong beautifully.',
   faction: 'neutral',
   restriction: {},
-  rarity: 'rare',
-  price: 300,
-  cost: 1,
+  rarity: 'common',
+  price: 40,
+  cost: 2,
   attack: 2,
   health: 5,
   onEnter(ctx) {

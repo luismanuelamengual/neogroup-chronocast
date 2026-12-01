@@ -9,9 +9,9 @@ export default defineCard({
   flavor: 'The jungle sets its own traps.',
   faction: 'primal',
   restriction: { factions: ['primal'] },
-  rarity: 'rare',
-  price: 420,
-  cost: 3,
+  rarity: 'common',
+  price: 60,
+  cost: 2,
   speed: 'instant',
   trigger: 'enemyAttack',
   onTrigger(ctx, event) {

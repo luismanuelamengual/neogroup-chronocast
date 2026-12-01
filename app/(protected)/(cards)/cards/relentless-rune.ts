@@ -9,9 +9,9 @@ export default defineCard({
   text: 'Attach to an enemy ally: at the start of each phase, freeze it.',
   faction: 'arcane',
   restriction: { factions: ['arcane'] },
-  rarity: 'common',
-  price: 50,
-  cost: 4,
+  rarity: 'mythic',
+  price: 4100,
+  cost: 3,
   targets: ['enemyAlly'],
   onPhaseStart(ctx) {
     const found = host(ctx)

@@ -11,7 +11,7 @@ export default defineCard({
   restriction: { factions: ['void'] },
   rarity: 'common',
   price: 60,
-  cost: 2,
+  cost: 3,
   tribe: 'undead',
   element: 'shadow',
   attack: 3,

@@ -10,9 +10,9 @@ export default defineCard({
   flavor: 'Fallen from the sky, still burning.',
   faction: 'arcane',
   restriction: { factions: ['arcane'] },
-  rarity: 'epic',
+  rarity: 'uncommon',
   element: 'arcane',
-  price: 1100,
+  price: 160,
   cost: 3,
   onPlay(ctx) {
     damageAllAllies(ctx, ctx.opponent, 2, 'arcane')

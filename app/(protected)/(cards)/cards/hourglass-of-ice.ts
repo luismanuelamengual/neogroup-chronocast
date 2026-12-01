@@ -10,9 +10,9 @@ export default defineCard({
   flavor: 'Time freezes, one grain at a time.',
   faction: 'neutral',
   restriction: {},
-  rarity: 'common',
-  price: 50,
-  cost: 2,
+  rarity: 'epic',
+  price: 1020,
+  cost: 4,
   speed: 'instant',
   onPlay(ctx) {
     const unit = randomAlly(ctx, ctx.opponent)

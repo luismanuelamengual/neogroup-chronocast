@@ -10,9 +10,9 @@ export default defineCard({
   flavor: 'It has crossed more borders than maps.',
   faction: 'bronze',
   restriction: { factions: ['bronze'] },
-  rarity: 'rare',
-  price: 420,
-  cost: 3,
+  rarity: 'epic',
+  price: 1100,
+  cost: 4,
   attack: 4,
   durability: 4,
   attackBonus(ctx, attacker, target) {

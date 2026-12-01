@@ -9,8 +9,8 @@ export default defineCard({
   flavor: 'Each tick costs a drop. Each drop buys a secret.',
   faction: 'neutral',
   restriction: {},
-  rarity: 'common',
-  price: 60,
+  rarity: 'epic',
+  price: 1150,
   cost: 3,
   onPhaseStart(ctx) {
     damage(ctx, { player: ctx.owner, slot: 'hero' }, 2, 'shadow')

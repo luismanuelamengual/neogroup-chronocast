@@ -9,9 +9,9 @@ export default defineCard({
   flavor: 'Read it backwards for the real spell.',
   faction: 'neutral',
   restriction: { sides: ['eclipse'] },
-  rarity: 'uncommon',
-  price: 180,
-  cost: 4,
+  rarity: 'common',
+  price: 60,
+  cost: 2,
   speed: 'fast',
   targets: ['enemyGear'],
   onPlay(ctx) {

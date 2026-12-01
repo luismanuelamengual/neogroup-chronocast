@@ -8,9 +8,9 @@ export default defineCard({
   text: "When an enemy ally's attack hits your hero: that ally takes 3 damage. (3 uses)",
   faction: 'clockwork',
   restriction: { factions: ['clockwork'] },
-  rarity: 'common',
-  price: 55,
-  cost: 3,
+  rarity: 'uncommon',
+  price: 160,
+  cost: 2,
   charges: 3,
   modifyDamage(ctx, target, amount, source) {
     if (

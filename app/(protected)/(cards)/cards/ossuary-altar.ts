@@ -8,9 +8,9 @@ export default defineCard({
   text: 'When an enemy ally that has a curse dies: deal 3 shadow damage to the enemy hero. (3 uses)',
   faction: 'void',
   restriction: { factions: ['void'] },
-  rarity: 'rare',
-  price: 420,
-  cost: 3,
+  rarity: 'common',
+  price: 60,
+  cost: 2,
   charges: 3,
   onEnemyAllyDeath(ctx, unit) {
     if (isCursed(unit)) {

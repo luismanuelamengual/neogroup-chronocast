@@ -11,7 +11,7 @@ export default defineCard({
   rarity: 'uncommon',
   weak: ['ice'],
   price: 160,
-  cost: 3,
+  cost: 4,
   tribe: 'saurian',
   keywords: ['charge'],
   attack: 4,

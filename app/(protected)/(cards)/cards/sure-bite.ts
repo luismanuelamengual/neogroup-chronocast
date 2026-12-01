@@ -10,9 +10,9 @@ export default defineCard({
   flavor: 'Small prey, one bite.',
   faction: 'primal',
   restriction: { factions: ['primal'] },
-  rarity: 'uncommon',
-  price: 160,
-  cost: 2,
+  rarity: 'epic',
+  price: 1100,
+  cost: 4,
   speed: 'fast',
   targets: ['enemyAlly'],
   onPlay(ctx) {

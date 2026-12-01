@@ -11,8 +11,8 @@ export default defineCard({
   faction: 'neutral',
   restriction: { sides: ['dawn'] },
   rarity: 'common',
-  price: 65,
-  cost: 4,
+  price: 60,
+  cost: 2,
   onPlay(ctx) {
     healHero(ctx, 3 * alliesOf(ctx, ctx.owner).length)
   },

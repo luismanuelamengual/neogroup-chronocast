@@ -9,10 +9,10 @@ export default defineCard({
   text: 'Attach to an enemy ally: each time it attacks, your hero heals 3.',
   faction: 'void',
   restriction: { factions: ['void'] },
-  rarity: 'common',
+  rarity: 'uncommon',
   element: 'wind',
-  price: 65,
-  cost: 4,
+  price: 180,
+  cost: 2,
   targets: ['enemyAlly'],
   onHostAttack(ctx) {
     healHero(ctx, 3)

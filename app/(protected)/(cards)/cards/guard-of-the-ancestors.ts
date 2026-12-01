@@ -10,9 +10,9 @@ export default defineCard({
   flavor: 'The dead stand guard for the living.',
   faction: 'clockwork',
   restriction: { factions: ['clockwork'], sides: ['dawn'] },
-  rarity: 'exotic',
-  price: 3160,
-  cost: 3,
+  rarity: 'epic',
+  price: 1100,
+  cost: 4,
   onPlay(ctx) {
     repairArmor(ctx, ctx.owner, 4)
     healHero(ctx, 8)

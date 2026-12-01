@@ -10,9 +10,9 @@ export default defineCard({
   flavor: 'Too bright to think.',
   faction: 'neon',
   restriction: { factions: ['neon'] },
-  rarity: 'uncommon',
-  price: 180,
-  cost: 4,
+  rarity: 'rare',
+  price: 480,
+  cost: 3,
   speed: 'fast',
   targets: ['enemyAlly'],
   onPlay(ctx) {

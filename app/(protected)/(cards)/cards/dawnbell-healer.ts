@@ -10,7 +10,7 @@ export default defineCard({
   restriction: { sides: ['dawn'] },
   rarity: 'common',
   price: 60,
-  cost: 2,
+  cost: 3,
   tribe: 'fae',
   keywords: ['lifesteal'],
   attack: 2,

@@ -12,7 +12,7 @@ export default defineCard({
   restriction: { factions: ['primal'] },
   rarity: 'common',
   price: 50,
-  cost: 2,
+  cost: 1,
   onPlay(ctx) {
     summonCard(ctx, ctx.owner, 'sabertooth-cub')
   },

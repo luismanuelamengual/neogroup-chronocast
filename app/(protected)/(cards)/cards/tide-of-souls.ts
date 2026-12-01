@@ -10,9 +10,9 @@ export default defineCard({
   flavor: 'The dead are not gone. They are waiting in line.',
   faction: 'void',
   restriction: { factions: ['void'] },
-  rarity: 'rare',
-  price: 420,
-  cost: 3,
+  rarity: 'common',
+  price: 60,
+  cost: 2,
   onPlay(ctx) {
     alliesToDeck(ctx, ctx.owner, 'all', 'top')
   },

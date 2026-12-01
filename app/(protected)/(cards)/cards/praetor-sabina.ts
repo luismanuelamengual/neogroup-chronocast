@@ -10,7 +10,7 @@ export default defineCard({
   flavor: 'Loyal to the crown, whoever wears it.',
   faction: 'bronze',
   restriction: { heroes: ['caelus-the-usurper'] },
-  rarity: 'legendary',
+  rarity: 'epic',
   cost: 5,
   tribe: 'legionnaire',
   keywords: ['guardian', 'unique'],

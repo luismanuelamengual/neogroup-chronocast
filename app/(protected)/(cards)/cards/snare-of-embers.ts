@@ -10,8 +10,8 @@ export default defineCard({
   flavor: 'Hot coals hide under the leaves.',
   faction: 'arcane',
   restriction: { factions: ['arcane'] },
-  rarity: 'common',
-  price: 50,
+  rarity: 'uncommon',
+  price: 140,
   cost: 2,
   speed: 'slow',
   onPlay(ctx) {

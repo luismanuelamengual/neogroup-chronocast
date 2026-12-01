@@ -9,9 +9,9 @@ export default defineCard({
   text: 'Attach to an ally of yours: it gains +4 health. Channel: when you cast a spell, it gains +1 attack.',
   faction: 'arcane',
   restriction: { factions: ['arcane'] },
-  rarity: 'rare',
-  price: 420,
-  cost: 3,
+  rarity: 'uncommon',
+  price: 160,
+  cost: 2,
   health: 4,
   targets: ['friendlyAlly'],
   onOwnerPlay(ctx, card) {

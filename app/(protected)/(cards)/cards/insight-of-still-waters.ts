@@ -12,7 +12,7 @@ export default defineCard({
   restriction: { sides: ['dawn'] },
   rarity: 'common',
   price: 40,
-  cost: 1,
+  cost: 2,
   onPlay(ctx) {
     healHero(ctx, alliesOf(ctx, ctx.owner).length === 0 ? 8 : 4)
   },

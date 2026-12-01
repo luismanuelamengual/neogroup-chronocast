@@ -8,8 +8,8 @@ export default defineCard({
   text: 'When a Automaton of yours enters: it gains +1 attack and +2 health.',
   faction: 'clockwork',
   restriction: { factions: ['clockwork'], sides: ['eclipse'] },
-  rarity: 'rare',
-  price: 360,
+  rarity: 'uncommon',
+  price: 140,
   cost: 2,
   onAllyEnter(ctx, ally) {
     if (isTribe(ally, 'automaton')) {

@@ -12,7 +12,7 @@ export default defineCard({
   rarity: 'rare',
   element: 'time',
   price: 360,
-  cost: 2,
+  cost: 3,
   targets: ['enemyAlly'],
   onPlay(ctx) {
     freeze(ctx, ctx.targets[0])

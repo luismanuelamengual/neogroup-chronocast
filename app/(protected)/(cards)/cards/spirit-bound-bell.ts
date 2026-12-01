@@ -12,7 +12,7 @@ export default defineCard({
   rarity: 'common',
   element: 'sonic',
   price: 50,
-  cost: 2,
+  cost: 1,
   keywords: ['lifesteal'],
   attack: 2,
   durability: 2,

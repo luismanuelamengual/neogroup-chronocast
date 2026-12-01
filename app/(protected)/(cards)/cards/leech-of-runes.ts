@@ -10,9 +10,9 @@ export default defineCard({
   flavor: 'It feeds on magic, one rune at a time.',
   faction: 'void',
   restriction: { factions: ['void'] },
-  rarity: 'uncommon',
-  price: 140,
-  cost: 2,
+  rarity: 'common',
+  price: 50,
+  cost: 1,
   targets: ['enemyAlly'],
   modifyDamage(ctx, target, amount) {
     if (amount > 0 && isHost(ctx, target)) {

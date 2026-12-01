@@ -12,7 +12,7 @@ export default defineCard({
   restriction: { factions: ['clockwork'] },
   rarity: 'uncommon',
   price: 140,
-  cost: 2,
+  cost: 3,
   speed: 'instant',
   onPlay(ctx) {
     gainChronos(ctx, ctx.owner, artifactCount(ctx))

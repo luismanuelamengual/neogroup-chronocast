@@ -11,7 +11,7 @@ export default defineCard({
   restriction: { sides: ['eclipse'] },
   rarity: 'common',
   price: 50,
-  cost: 2,
+  cost: 3,
   tribe: 'beast',
   attack: 4,
   health: 3,

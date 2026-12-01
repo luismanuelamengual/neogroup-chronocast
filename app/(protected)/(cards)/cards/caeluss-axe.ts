@@ -12,7 +12,7 @@ export default defineCard({
   restriction: { heroes: ['caelus-the-usurper'] },
   rarity: 'epic',
   price: 1100,
-  cost: 3,
+  cost: 4,
   keywords: ['unique'],
   attack: 5,
   durability: 4,

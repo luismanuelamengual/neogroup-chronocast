@@ -10,7 +10,7 @@ export default defineCard({
   restriction: { factions: ['clockwork'] },
   rarity: 'uncommon',
   price: 160,
-  cost: 2,
+  cost: 3,
   charges: 3,
   onArtifactLeave(ctx, artifact) {
     if (artifact.uid !== ctx.self.uid) {

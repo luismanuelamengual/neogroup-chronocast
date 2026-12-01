@@ -10,9 +10,9 @@ export default defineCard({
   flavor: 'When it pours in the Rift, everyone waits.',
   faction: 'neutral',
   restriction: {},
-  rarity: 'rare',
-  price: 420,
-  cost: 2,
+  rarity: 'common',
+  price: 60,
+  cost: 1,
   onPlay(ctx) {
     disarmEveryAlly(ctx, 1)
   },

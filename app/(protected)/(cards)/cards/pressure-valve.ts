@@ -8,9 +8,9 @@ export default defineCard({
   text: 'At the start of each phase: if you have 5 or more artifacts, deal 3 damage to the enemy hero.',
   faction: 'clockwork',
   restriction: { factions: ['clockwork'] },
-  rarity: 'common',
-  price: 60,
-  cost: 1,
+  rarity: 'uncommon',
+  price: 170,
+  cost: 2,
   onPhaseStart(ctx) {
     if (artifactCount(ctx) >= 5) {
       damageEnemyHero(ctx, 3)

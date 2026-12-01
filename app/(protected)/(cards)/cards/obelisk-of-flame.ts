@@ -8,9 +8,9 @@ export default defineCard({
   text: 'At the start of each phase: burn a random enemy ally (2). (3 uses)',
   faction: 'neutral',
   restriction: { sides: ['eclipse'] },
-  rarity: 'common',
+  rarity: 'legendary',
   element: 'fire',
-  price: 65,
+  price: 2250,
   cost: 4,
   charges: 3,
   onPhaseStart(ctx) {

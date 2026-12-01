@@ -10,9 +10,9 @@ export default defineCard({
   flavor: 'Soldiers from every era answer the call.',
   faction: 'bronze',
   restriction: { factions: ['bronze'] },
-  rarity: 'uncommon',
-  price: 120,
-  cost: 1,
+  rarity: 'common',
+  price: 40,
+  cost: 2,
   speed: 'instant',
   targets: ['friendlyAlly'],
   onPlay(ctx) {

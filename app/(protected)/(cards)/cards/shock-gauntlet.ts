@@ -9,9 +9,9 @@ export default defineCard({
   text: 'Attach to an ally of yours: it gains +2 attack. Each time it attacks, deal 1 lightning damage to a random enemy ally.',
   faction: 'neon',
   restriction: { factions: ['neon'] },
-  rarity: 'uncommon',
-  price: 160,
-  cost: 3,
+  rarity: 'common',
+  price: 60,
+  cost: 2,
   attack: 2,
   targets: ['friendlyAlly'],
   onHostAttack(ctx) {

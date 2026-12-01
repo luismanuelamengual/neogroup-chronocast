@@ -12,7 +12,7 @@ export default defineCard({
   restriction: { factions: ['clockwork'], sides: ['dawn'] },
   rarity: 'epic',
   price: 1100,
-  cost: 3,
+  cost: 5,
   keywords: ['unique'],
   attack: 5,
   durability: 4,

@@ -9,9 +9,9 @@ export default defineCard({
   flavor: 'What falls in, stays in.',
   faction: 'primal',
   restriction: { factions: ['primal'] },
-  rarity: 'epic',
-  price: 900,
-  cost: 1,
+  rarity: 'uncommon',
+  price: 120,
+  cost: 2,
   speed: 'instant',
   trigger: 'enemySummon',
   onTrigger(ctx, event) {

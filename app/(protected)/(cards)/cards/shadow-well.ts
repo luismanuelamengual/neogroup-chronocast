@@ -12,7 +12,7 @@ export default defineCard({
   restriction: { sides: ['eclipse'] },
   rarity: 'uncommon',
   price: 160,
-  cost: 3,
+  cost: 2,
   speed: 'instant',
   onPlay(ctx) {
     damage(ctx, { player: ctx.owner, slot: 'hero' }, 4, 'shadow')

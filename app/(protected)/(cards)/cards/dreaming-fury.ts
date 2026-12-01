@@ -10,8 +10,8 @@ export default defineCard({
   flavor: 'A rage born in a nightmare.',
   faction: 'neutral',
   restriction: { sides: ['eclipse'] },
-  rarity: 'common',
-  price: 65,
+  rarity: 'epic',
+  price: 1210,
   cost: 4,
   targets: ['friendlyAlly'],
   onPlay(ctx) {

@@ -8,10 +8,10 @@ export default defineCard({
   text: 'When it dies: deal 2 lightning damage to the enemy hero and to a random enemy ally.',
   faction: 'neutral',
   restriction: { sides: ['eclipse'] },
-  rarity: 'uncommon',
+  rarity: 'common',
   element: 'lightning',
-  price: 140,
-  cost: 2,
+  price: 50,
+  cost: 3,
   attack: 3,
   health: 6,
   onDeath(ctx) {

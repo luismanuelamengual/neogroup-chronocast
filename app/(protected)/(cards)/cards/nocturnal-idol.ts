@@ -8,8 +8,8 @@ export default defineCard({
   text: 'At the start of each phase: Consume 1; if you do, deal 3 shadow damage to the enemy hero.',
   faction: 'void',
   restriction: { factions: ['void'] },
-  rarity: 'uncommon',
-  price: 160,
+  rarity: 'rare',
+  price: 420,
   cost: 3,
   onPhaseStart(ctx) {
     if (consume(ctx, 1)) {

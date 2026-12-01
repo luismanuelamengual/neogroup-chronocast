@@ -9,9 +9,9 @@ export default defineCard({
   text: 'Each player banishes the last 3 cards of their discard pile. Your hero heals 2 for each enemy card banished.',
   faction: 'void',
   restriction: { factions: ['void'] },
-  rarity: 'rare',
-  price: 420,
-  cost: 3,
+  rarity: 'common',
+  price: 60,
+  cost: 2,
   onPlay(ctx) {
     banishFromDiscard(ctx, ctx.owner, 3)
     healHero(ctx, 2 * banishFromDiscard(ctx, ctx.opponent, 3))

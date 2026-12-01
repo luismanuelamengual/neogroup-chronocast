@@ -10,8 +10,8 @@ export default defineCard({
   flavor: 'Aimed at nobody. Hit somebody.',
   faction: 'neutral',
   restriction: {},
-  rarity: 'common',
-  price: 55,
+  rarity: 'epic',
+  price: 1090,
   cost: 3,
   targets: ['enemyAlly'],
   onPlay(ctx) {

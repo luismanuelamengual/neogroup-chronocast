@@ -10,9 +10,9 @@ export default defineCard({
   flavor: 'The trees themselves let fly.',
   faction: 'bronze',
   restriction: { factions: ['bronze'] },
-  rarity: 'legendary',
-  price: 2240,
-  cost: 4,
+  rarity: 'rare',
+  price: 480,
+  cost: 3,
   targets: ['enemyAlly'],
   onPlay(ctx) {
     const target = ctx.targets[0]

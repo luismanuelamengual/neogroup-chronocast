@@ -10,8 +10,8 @@ export default defineCard({
   flavor: 'Gather the wounded. Send back soldiers.',
   faction: 'bronze',
   restriction: { factions: ['bronze'], sides: ['dawn'] },
-  rarity: 'rare',
-  price: 360,
+  rarity: 'common',
+  price: 50,
   cost: 2,
   onPlay(ctx) {
     summonCard(ctx, ctx.owner, 'guardian-spirit')

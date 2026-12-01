@@ -10,9 +10,9 @@ export default defineCard({
   flavor: 'Spellbooks fly open when it blows.',
   faction: 'arcane',
   restriction: { factions: ['arcane'] },
-  rarity: 'rare',
+  rarity: 'exotic',
   element: 'wind',
-  price: 540,
+  price: 3320,
   cost: 5,
   speed: 'slow',
   onPlay(ctx) {

@@ -10,9 +10,9 @@ export default defineCard({
   flavor: 'Light fills the cracks first.',
   faction: 'neutral',
   restriction: { sides: ['dawn'] },
-  rarity: 'common',
-  price: 50,
-  cost: 2,
+  rarity: 'uncommon',
+  price: 140,
+  cost: 3,
   onPlay(ctx) {
     healHero(ctx, 9)
   },

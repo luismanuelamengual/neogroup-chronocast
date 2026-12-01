@@ -9,9 +9,9 @@ export default defineCard({
   text: 'Freeze an enemy ally. If it was already frozen, destroy it.',
   faction: 'arcane',
   restriction: { factions: ['arcane'] },
-  rarity: 'epic',
-  price: 1000,
-  cost: 2,
+  rarity: 'rare',
+  price: 360,
+  cost: 3,
   targets: ['enemyAlly'],
   onPlay(ctx) {
     const unit = unitAt(ctx, ctx.targets[0])

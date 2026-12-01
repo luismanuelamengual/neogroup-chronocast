@@ -10,9 +10,9 @@ export default defineCard({
   flavor: 'Rage, now with plating.',
   faction: 'primal',
   restriction: { factions: ['primal'] },
-  rarity: 'uncommon',
-  price: 140,
-  cost: 1,
+  rarity: 'rare',
+  price: 360,
+  cost: 3,
   speed: 'instant',
   targets: ['friendlyAlly'],
   onPlay(ctx) {

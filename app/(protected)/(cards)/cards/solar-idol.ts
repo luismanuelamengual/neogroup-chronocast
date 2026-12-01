@@ -12,8 +12,8 @@ export default defineCard({
   flavor: 'It drinks the sun and gives back courage.',
   faction: 'bronze',
   restriction: { factions: ['bronze'] },
-  rarity: 'uncommon',
-  price: 140,
+  rarity: 'common',
+  price: 50,
   cost: 2,
   charges: 3,
   onPhaseStart(ctx) {

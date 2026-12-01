@@ -10,10 +10,10 @@ export default defineCard({
   flavor: 'Thunder arrives a little late.',
   faction: 'neutral',
   restriction: {},
-  rarity: 'common',
+  rarity: 'uncommon',
   element: 'lightning',
-  price: 40,
-  cost: 1,
+  price: 120,
+  cost: 2,
   speed: 'fast',
   targets: ['enemyAlly'],
   onPlay(ctx) {

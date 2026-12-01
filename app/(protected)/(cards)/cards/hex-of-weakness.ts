@@ -10,8 +10,8 @@ export default defineCard({
   faction: 'neutral',
   restriction: { sides: ['eclipse'] },
   rarity: 'common',
-  price: 45,
-  cost: 1,
+  price: 40,
+  cost: 2,
   speed: 'fast',
   targets: ['enemyAlly'],
   onPlay(ctx) {

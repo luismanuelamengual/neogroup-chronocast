@@ -11,7 +11,7 @@ export default defineCard({
   restriction: { sides: ['dawn'] },
   rarity: 'common',
   price: 40,
-  cost: 1,
+  cost: 2,
   onPlay(ctx) {
     cleanse(ctx, ctx.targets[0])
     heal(ctx, ctx.targets[0], 6)

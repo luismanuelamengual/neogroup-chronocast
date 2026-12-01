@@ -9,9 +9,9 @@ export default defineCard({
   text: 'Your allies heal completely.',
   faction: 'neutral',
   restriction: { sides: ['dawn'] },
-  rarity: 'rare',
-  price: 400,
-  cost: 4,
+  rarity: 'common',
+  price: 50,
+  cost: 2,
   onPlay(ctx) {
     for (const unit of alliesOf(ctx, ctx.owner)) {
       const ref = slotOf(ctx, unit)

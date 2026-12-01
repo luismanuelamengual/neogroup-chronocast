@@ -9,9 +9,9 @@ export default defineCard({
   text: 'Sacrifice an ally of yours: a random enemy ally takes as much shadow damage as its attack.',
   faction: 'void',
   restriction: { factions: ['void'] },
-  rarity: 'uncommon',
-  price: 160,
-  cost: 2,
+  rarity: 'common',
+  price: 60,
+  cost: 1,
   targets: ['friendlyAlly'],
   onPlay(ctx) {
     const unit = unitAt(ctx, ctx.targets[0])

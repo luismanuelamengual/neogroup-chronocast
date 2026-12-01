@@ -10,8 +10,8 @@ export default defineCard({
   flavor: 'Every storm starts with a single spark.',
   faction: 'arcane',
   restriction: { factions: ['arcane'] },
-  rarity: 'mythic',
-  price: 4160,
+  rarity: 'rare',
+  price: 420,
   cost: 3,
   onPlay(ctx) {
     summonCard(ctx, ctx.owner, 'arcane-familiar')

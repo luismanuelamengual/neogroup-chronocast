@@ -9,8 +9,8 @@ export default defineCard({
   faction: 'arcane',
   restriction: { factions: ['arcane'] },
   rarity: 'common',
-  price: 55,
-  cost: 3,
+  price: 60,
+  cost: 2,
   speed: 'instant',
   trigger: 'enemyAbility',
   onTrigger(ctx) {

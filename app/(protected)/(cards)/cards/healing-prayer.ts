@@ -12,7 +12,7 @@ export default defineCard({
   restriction: { sides: ['dawn'] },
   rarity: 'rare',
   price: 360,
-  cost: 2,
+  cost: 4,
   onPlay(ctx) {
     healHero(ctx, 10)
     gainEnergy(ctx, ctx.owner, 1)

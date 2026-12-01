@@ -12,7 +12,7 @@ export default defineCard({
   rarity: 'rare',
   element: 'acid',
   price: 360,
-  cost: 2,
+  cost: 3,
   targets: ['enemyAlly'],
   onHostAttack(ctx, host) {
     damageAlly(ctx, host, 3)

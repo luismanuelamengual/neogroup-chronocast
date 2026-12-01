@@ -10,8 +10,8 @@ export default defineCard({
   flavor: 'Encrypted twice, whispered once.',
   faction: 'neon',
   restriction: { factions: ['neon'] },
-  rarity: 'common',
-  price: 65,
+  rarity: 'uncommon',
+  price: 180,
   cost: 3,
   onPlay(ctx) {
     for (const unit of enhancedAllies(ctx, ctx.owner)) {

@@ -10,8 +10,8 @@ export default defineCard({
   flavor: 'The forest throws back.',
   faction: 'bronze',
   restriction: { factions: ['bronze'] },
-  rarity: 'uncommon',
-  price: 160,
+  rarity: 'epic',
+  price: 1100,
   cost: 3,
   targets: ['enemySlot'],
   onPlay(ctx) {

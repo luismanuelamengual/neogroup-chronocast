@@ -10,9 +10,9 @@ export default defineCard({
   flavor: 'The old blood still runs strong.',
   faction: 'bronze',
   restriction: { factions: ['bronze'] },
-  rarity: 'uncommon',
-  price: 160,
-  cost: 3,
+  rarity: 'common',
+  price: 60,
+  cost: 2,
   speed: 'instant',
   targets: ['friendlyAlly'],
   onPlay(ctx) {

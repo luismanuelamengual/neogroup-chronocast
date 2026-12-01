@@ -9,9 +9,9 @@ export default defineCard({
   text: 'Attach to an ally of yours: each time it attacks, steal 1 energy from the enemy hero.',
   faction: 'neon',
   restriction: { factions: ['neon'] },
-  rarity: 'rare',
-  price: 420,
-  cost: 3,
+  rarity: 'uncommon',
+  price: 160,
+  cost: 2,
   targets: ['friendlyAlly'],
   onHostAttack(ctx) {
     if (drainEnergy(ctx, ctx.opponent, 1) > 0) {

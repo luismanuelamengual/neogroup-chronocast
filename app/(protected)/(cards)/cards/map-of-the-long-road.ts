@@ -9,9 +9,9 @@ export default defineCard({
   flavor: 'The roads move. The map moves with them.',
   faction: 'neutral',
   restriction: { sides: ['eclipse'] },
-  rarity: 'common',
-  price: 70,
-  cost: 5,
+  rarity: 'rare',
+  price: 520,
+  cost: 3,
   speed: 'fast',
   onPlay(ctx) {
     const weapon = ctx.engine.player(ctx.opponent).hero.weapon

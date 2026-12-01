@@ -10,9 +10,9 @@ export default defineCard({
   flavor: 'Set at sunset, sprung by moonrise.',
   faction: 'arcane',
   restriction: { factions: ['arcane'] },
-  rarity: 'common',
-  price: 50,
-  cost: 2,
+  rarity: 'rare',
+  price: 380,
+  cost: 3,
   speed: 'fast',
   targets: ['enemyAlly'],
   onPlay(ctx) {

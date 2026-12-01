@@ -11,7 +11,7 @@ export default defineCard({
   restriction: { factions: ['primal'], sides: ['dawn'] },
   rarity: 'uncommon',
   price: 140,
-  cost: 2,
+  cost: 3,
   attack: 2,
   health: 3,
   targets: ['friendlyAlly'],

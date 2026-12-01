@@ -12,7 +12,7 @@ export default defineCard({
   restriction: { sides: ['eclipse'] },
   rarity: 'common',
   price: 40,
-  cost: 1,
+  cost: 2,
   keywords: ['poison'],
   attack: 1,
   durability: 2,

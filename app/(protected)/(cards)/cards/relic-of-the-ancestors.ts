@@ -8,10 +8,10 @@ export default defineCard({
   text: 'At the start of each phase: your hero heals 1 and deal 1 light damage to the enemy hero.',
   faction: 'neutral',
   restriction: { sides: ['dawn'] },
-  rarity: 'legendary',
+  rarity: 'uncommon',
   element: 'light',
-  price: 2000,
-  cost: 1,
+  price: 120,
+  cost: 2,
   onPhaseStart(ctx) {
     healHero(ctx, 1)
     damage(ctx, { player: ctx.opponent, slot: 'hero' }, 1, 'light')

@@ -8,9 +8,9 @@ export default defineCard({
   text: 'At the start of each phase: deal 3 shadow damage to the enemy hero and 1 to yours. (3 uses)',
   faction: 'neutral',
   restriction: { sides: ['eclipse'] },
-  rarity: 'uncommon',
-  price: 200,
-  cost: 5,
+  rarity: 'rare',
+  price: 540,
+  cost: 3,
   charges: 3,
   onPhaseStart(ctx) {
     damage(ctx, { player: ctx.opponent, slot: 'hero' }, 3, 'shadow')

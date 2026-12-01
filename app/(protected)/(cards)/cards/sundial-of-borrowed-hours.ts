@@ -9,8 +9,8 @@ export default defineCard({
   faction: 'clockwork',
   restriction: { factions: ['clockwork'] },
   rarity: 'common',
-  price: 65,
-  cost: 4,
+  price: 60,
+  cost: 2,
   charges: 3,
   onPhaseStart(ctx) {
     gainEnergy(ctx, ctx.owner, 1)

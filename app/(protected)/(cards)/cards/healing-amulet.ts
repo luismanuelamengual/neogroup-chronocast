@@ -10,9 +10,9 @@ export default defineCard({
   flavor: 'Warm to the touch, even in winter.',
   faction: 'arcane',
   restriction: { factions: ['arcane'], sides: ['dawn'] },
-  rarity: 'common',
-  price: 70,
-  cost: 5,
+  rarity: 'legendary',
+  price: 2300,
+  cost: 4,
   armor: 4,
   durability: 4,
   onPhaseStart(ctx) {

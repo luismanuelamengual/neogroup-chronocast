@@ -9,7 +9,7 @@ export default defineCard({
   faction: 'neutral',
   restriction: { sides: ['eclipse'] },
   rarity: 'common',
-  price: 45,
+  price: 40,
   cost: 1,
   onPlay(ctx) {
     damage(ctx, { player: ctx.owner, slot: 'hero' }, 3, 'shadow')

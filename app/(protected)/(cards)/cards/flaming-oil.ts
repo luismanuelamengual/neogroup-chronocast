@@ -8,10 +8,10 @@ export default defineCard({
   text: 'Burn an enemy ally (4). Fast.',
   faction: 'neutral',
   restriction: { sides: ['eclipse'] },
-  rarity: 'common',
+  rarity: 'exotic',
   element: 'fire',
-  price: 50,
-  cost: 2,
+  price: 3100,
+  cost: 4,
   speed: 'fast',
   targets: ['enemyAlly'],
   onPlay(ctx) {

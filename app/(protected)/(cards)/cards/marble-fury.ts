@@ -10,9 +10,9 @@ export default defineCard({
   flavor: 'Cold as marble, hard as an emperor.',
   faction: 'bronze',
   restriction: { factions: ['bronze'] },
-  rarity: 'common',
-  price: 50,
-  cost: 2,
+  rarity: 'rare',
+  price: 380,
+  cost: 3,
   speed: 'instant',
   targets: ['friendlyAlly'],
   onPlay(ctx) {

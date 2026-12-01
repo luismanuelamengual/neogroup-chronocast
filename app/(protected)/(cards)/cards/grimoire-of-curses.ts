@@ -8,9 +8,9 @@ export default defineCard({
   flavor: 'Every page is a promise of misfortune.',
   faction: 'void',
   restriction: { factions: ['void'] },
-  rarity: 'rare',
-  price: 420,
-  cost: 3,
+  rarity: 'epic',
+  price: 1100,
+  cost: 4,
   enemyAttackPenalty(ctx, attacker) {
     return attacker.slot !== 'hero' ? 2 : 0
   },

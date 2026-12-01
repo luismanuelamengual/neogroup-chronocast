@@ -10,9 +10,9 @@ export default defineCard({
   flavor: 'The prey never sees it coming.',
   faction: 'primal',
   restriction: { factions: ['primal'], sides: ['eclipse'] },
-  rarity: 'common',
-  price: 50,
-  cost: 2,
+  rarity: 'uncommon',
+  price: 140,
+  cost: 3,
   armor: 2,
   durability: 3,
   modifyDamage(ctx, target, amount) {

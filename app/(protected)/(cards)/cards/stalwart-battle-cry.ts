@@ -10,9 +10,9 @@ export default defineCard({
   flavor: 'A shout that steadies a hundred hands.',
   faction: 'bronze',
   restriction: { factions: ['bronze'] },
-  rarity: 'uncommon',
-  price: 160,
-  cost: 3,
+  rarity: 'common',
+  price: 60,
+  cost: 2,
   speed: 'instant',
   onPlay(ctx) {
     for (const unit of tribeAllies(ctx, ctx.owner, 'colossus')) {

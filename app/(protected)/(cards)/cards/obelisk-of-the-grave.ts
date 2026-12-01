@@ -8,8 +8,8 @@ export default defineCard({
   text: 'When an ally of yours dies: your hero heals 3. (4 uses)',
   faction: 'void',
   restriction: { factions: ['void'] },
-  rarity: 'rare',
-  price: 360,
+  rarity: 'common',
+  price: 50,
   cost: 2,
   charges: 4,
   onOwnAllyDeath(ctx) {

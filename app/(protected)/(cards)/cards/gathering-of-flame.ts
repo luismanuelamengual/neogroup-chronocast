@@ -10,9 +10,9 @@ export default defineCard({
   flavor: 'Small sparks, one great fire.',
   faction: 'arcane',
   restriction: { factions: ['arcane'], sides: ['eclipse'] },
-  rarity: 'legendary',
-  price: 2080,
-  cost: 2,
+  rarity: 'common',
+  price: 50,
+  cost: 1,
   onPlay(ctx) {
     summonCard(ctx, ctx.owner, 'rift-spark')
   },

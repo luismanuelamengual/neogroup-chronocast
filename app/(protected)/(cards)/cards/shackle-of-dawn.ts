@@ -10,9 +10,9 @@ export default defineCard({
   flavor: 'Even the sunrise can take prisoners.',
   faction: 'neon',
   restriction: { factions: ['neon'], sides: ['dawn'] },
-  rarity: 'rare',
-  price: 360,
-  cost: 2,
+  rarity: 'uncommon',
+  price: 140,
+  cost: 3,
   speed: 'fast',
   targets: ['enemyAlly'],
   onPlay(ctx) {

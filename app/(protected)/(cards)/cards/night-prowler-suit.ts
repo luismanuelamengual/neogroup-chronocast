@@ -10,9 +10,9 @@ export default defineCard({
   flavor: 'Every pocket is an open door.',
   faction: 'neon',
   restriction: { factions: ['neon'] },
-  rarity: 'rare',
-  price: 420,
-  cost: 5,
+  rarity: 'common',
+  price: 60,
+  cost: 3,
   armor: 1,
   durability: 3,
   modifyDamage(ctx, target, amount, source) {

@@ -10,8 +10,8 @@ export default defineCard({
   flavor: 'A glimpse of a century nobody lived.',
   faction: 'neutral',
   restriction: {},
-  rarity: 'common',
-  price: 55,
+  rarity: 'rare',
+  price: 410,
   cost: 3,
   onPlay(ctx) {
     draw(ctx, ctx.owner, 3)

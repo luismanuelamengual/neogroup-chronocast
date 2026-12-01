@@ -10,9 +10,9 @@ export default defineCard({
   flavor: 'The bell rings and strength returns.',
   faction: 'primal',
   restriction: { factions: ['primal'] },
-  rarity: 'uncommon',
-  price: 160,
-  cost: 3,
+  rarity: 'common',
+  price: 60,
+  cost: 2,
   targets: ['friendlyAlly'],
   onPlay(ctx) {
     const beasts = tribeAllies(ctx, ctx.owner, 'beast').length

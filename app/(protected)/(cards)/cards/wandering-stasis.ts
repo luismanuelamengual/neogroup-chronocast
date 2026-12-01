@@ -10,8 +10,8 @@ export default defineCard({
   flavor: 'Time pauses to look around.',
   faction: 'arcane',
   restriction: { factions: ['arcane'] },
-  rarity: 'rare',
-  price: 360,
+  rarity: 'uncommon',
+  price: 140,
   cost: 2,
   onPlay(ctx) {
     for (const unit of alliesOf(ctx, ctx.opponent)) {

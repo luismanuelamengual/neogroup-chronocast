@@ -8,8 +8,8 @@ export default defineCard({
   text: 'At the start of each phase: the enemy hero loses 1 energy. (3 uses)',
   faction: 'clockwork',
   restriction: { factions: ['clockwork'] },
-  rarity: 'uncommon',
-  price: 140,
+  rarity: 'common',
+  price: 50,
   cost: 2,
   charges: 3,
   onPhaseStart(ctx) {

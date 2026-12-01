@@ -10,8 +10,8 @@ export default defineCard({
   flavor: 'Courage is easier when nobody knows.',
   faction: 'neon',
   restriction: { factions: ['neon'], sides: ['dawn'] },
-  rarity: 'legendary',
-  price: 2160,
+  rarity: 'rare',
+  price: 420,
   cost: 3,
   onPlay(ctx) {
     stealRandomFromHand(ctx)

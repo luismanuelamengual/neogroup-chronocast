@@ -10,9 +10,9 @@ export default defineCard({
   flavor: 'Light that refuses to go out.',
   faction: 'bronze',
   restriction: { factions: ['bronze'], sides: ['dawn'] },
-  rarity: 'epic',
-  price: 1000,
-  cost: 2,
+  rarity: 'rare',
+  price: 360,
+  cost: 3,
   armor: 2,
   durability: 4,
   onPhaseStart(ctx) {

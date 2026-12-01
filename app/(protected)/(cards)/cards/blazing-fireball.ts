@@ -10,9 +10,9 @@ export default defineCard({
   flavor: 'Subtlety was never the point.',
   faction: 'arcane',
   restriction: { factions: ['arcane'] },
-  rarity: 'uncommon',
-  price: 160,
-  cost: 3,
+  rarity: 'epic',
+  price: 1100,
+  cost: 4,
   targets: ['enemySlot'],
   onPlay(ctx) {
     burn(ctx, ctx.targets[0], 4)

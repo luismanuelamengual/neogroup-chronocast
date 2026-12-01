@@ -10,9 +10,9 @@ export default defineCard({
   flavor: 'Wolves run faster on frozen ground.',
   faction: 'neon',
   restriction: { factions: ['neon'] },
-  rarity: 'rare',
-  price: 420,
-  cost: 2,
+  rarity: 'uncommon',
+  price: 160,
+  cost: 3,
   targets: ['enemyAlly'],
   onPlay(ctx) {
     suppressKeywordsAt(ctx, ctx.targets[0], ['stealth', 'quick', 'retaliate'], 1)

@@ -10,9 +10,9 @@ export default defineCard({
   flavor: 'The forest grieves, and remembers.',
   faction: 'primal',
   restriction: { factions: ['primal'] },
-  rarity: 'rare',
-  price: 420,
-  cost: 4,
+  rarity: 'legendary',
+  price: 2160,
+  cost: 3,
   armor: 2,
   durability: 6,
   onOwnAllyDeath(ctx) {

@@ -10,9 +10,9 @@ export default defineCard({
   flavor: 'Stop right there. The hunt is over.',
   faction: 'neutral',
   restriction: {},
-  rarity: 'common',
-  price: 40,
-  cost: 1,
+  rarity: 'uncommon',
+  price: 120,
+  cost: 3,
   targets: ['enemyAlly'],
   onPlay(ctx) {
     const unit = unitAt(ctx, ctx.targets[0])

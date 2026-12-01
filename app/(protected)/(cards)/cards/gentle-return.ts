@@ -10,8 +10,8 @@ export default defineCard({
   faction: 'void',
   restriction: { factions: ['void'], sides: ['dawn'] },
   rarity: 'common',
-  price: 65,
-  cost: 4,
+  price: 60,
+  cost: 2,
   speed: 'slow',
   onPlay(ctx) {
     healHero(ctx, Math.min(10, discardSize(ctx, ctx.owner)))

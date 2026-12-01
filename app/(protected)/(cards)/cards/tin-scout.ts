@@ -11,7 +11,7 @@ export default defineCard({
   restriction: { factions: ['clockwork'] },
   rarity: 'common',
   price: 60,
-  cost: 3,
+  cost: 4,
   tribe: 'automaton',
   keywords: ['charge'],
   attack: 2,

@@ -10,9 +10,9 @@ export default defineCard({
   flavor: 'Strung with jungle vine and bad temper.',
   faction: 'primal',
   restriction: { factions: ['primal'] },
-  rarity: 'common',
-  price: 70,
-  cost: 5,
+  rarity: 'epic',
+  price: 1280,
+  cost: 4,
   attack: 6,
   durability: 4,
   onPlay(ctx) {

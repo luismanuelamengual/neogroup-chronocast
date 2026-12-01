@@ -11,7 +11,7 @@ export default defineCard({
   restriction: {},
   rarity: 'uncommon',
   price: 120,
-  cost: 1,
+  cost: 2,
   targets: ['enemySlot'],
   onPlay(ctx) {
     damage(ctx, ctx.targets[0], 4)

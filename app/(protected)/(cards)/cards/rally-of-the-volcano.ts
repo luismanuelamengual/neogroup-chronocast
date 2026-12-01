@@ -10,9 +10,9 @@ export default defineCard({
   flavor: 'The mountain roars and the tribe answers.',
   faction: 'neutral',
   restriction: { sides: ['eclipse'] },
-  rarity: 'epic',
-  price: 900,
-  cost: 1,
+  rarity: 'uncommon',
+  price: 120,
+  cost: 2,
   speed: 'instant',
   targets: ['friendlyAlly'],
   onPlay(ctx) {

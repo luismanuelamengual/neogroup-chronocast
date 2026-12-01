@@ -10,8 +10,8 @@ export default defineCard({
   flavor: 'Older than the gods who gave it.',
   faction: 'primal',
   restriction: { factions: ['primal'] },
-  rarity: 'epic',
-  price: 1100,
+  rarity: 'rare',
+  price: 420,
   cost: 3,
   onPlay(ctx) {
     healHero(ctx, 6)

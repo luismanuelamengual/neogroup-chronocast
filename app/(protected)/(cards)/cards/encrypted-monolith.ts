@@ -8,9 +8,9 @@ export default defineCard({
   text: 'At the start of each phase: put the first implant of your deck on top of it. (2 uses)',
   faction: 'neon',
   restriction: { factions: ['neon'] },
-  rarity: 'uncommon',
-  price: 160,
-  cost: 3,
+  rarity: 'common',
+  price: 60,
+  cost: 1,
   charges: 2,
   onPhaseStart(ctx) {
     seekSubtype(ctx, ctx.owner, 'implant', 'top')

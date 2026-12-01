@@ -8,8 +8,8 @@ export default defineCard({
   text: 'When an enemy ally attacks: deal 4 damage to it and it becomes your Prey.',
   faction: 'primal',
   restriction: { factions: ['primal'] },
-  rarity: 'uncommon',
-  price: 150,
+  rarity: 'rare',
+  price: 390,
   cost: 2,
   trigger: 'enemyAttack',
   onTrigger(ctx, event) {

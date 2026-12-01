@@ -9,9 +9,9 @@ export default defineCard({
   text: 'Destroy every artifact of yours: for each one, deal 2 damage to the enemy hero and draw a card (up to 3 cards).',
   faction: 'clockwork',
   restriction: { factions: ['clockwork'] },
-  rarity: 'rare',
-  price: 420,
-  cost: 2,
+  rarity: 'uncommon',
+  price: 160,
+  cost: 3,
   onPlay(ctx) {
     let destroyed = 0
 

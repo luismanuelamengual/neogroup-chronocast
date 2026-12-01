@@ -10,9 +10,9 @@ export default defineCard({
   flavor: 'They were brave. So are you.',
   faction: 'neutral',
   restriction: { sides: ['dawn'] },
-  rarity: 'common',
-  price: 50,
-  cost: 2,
+  rarity: 'rare',
+  price: 380,
+  cost: 3,
   targets: ['friendlyAlly'],
   onPlay(ctx) {
     buffAt(ctx, ctx.targets[0], 3, 4)

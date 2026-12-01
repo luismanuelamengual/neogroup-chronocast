@@ -9,9 +9,9 @@ export default defineCard({
   text: 'Deal 2 shadow damage to every enemy ally, +1 for every 5 cards in your discard pile.',
   faction: 'void',
   restriction: { factions: ['void'] },
-  rarity: 'rare',
-  price: 420,
-  cost: 5,
+  rarity: 'epic',
+  price: 1100,
+  cost: 4,
   onPlay(ctx) {
     damageAllAllies(ctx, ctx.opponent, 2 + Math.floor(discardSize(ctx, ctx.owner) / 5), 'shadow')
   },

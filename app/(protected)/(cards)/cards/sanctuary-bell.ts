@@ -8,9 +8,9 @@ export default defineCard({
   text: 'At the start of each phase: if your hero has more health than the enemy hero, your allies heal 2. (4 uses)',
   faction: 'neutral',
   restriction: { sides: ['dawn'] },
-  rarity: 'rare',
-  price: 340,
-  cost: 3,
+  rarity: 'uncommon',
+  price: 130,
+  cost: 2,
   charges: 4,
   onPhaseStart(ctx) {
     if (ctx.engine.player(ctx.owner).hero.health > ctx.engine.player(ctx.opponent).hero.health) {

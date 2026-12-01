@@ -10,9 +10,9 @@ export default defineCard({
   flavor: 'The battle echoes long after it ends.',
   faction: 'void',
   restriction: { factions: ['void'] },
-  rarity: 'common',
-  price: 55,
-  cost: 3,
+  rarity: 'rare',
+  price: 410,
+  cost: 4,
   speed: 'slow',
   onPlay(ctx) {
     reviveLastDefeated(ctx, ctx.owner)

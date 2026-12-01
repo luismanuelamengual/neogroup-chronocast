@@ -11,7 +11,7 @@ export default defineCard({
   rarity: 'rare',
   element: 'lightning',
   price: 600,
-  cost: 6,
+  cost: 5,
   tribe: 'netrunner',
   keywords: ['ranged'],
   attack: 9,

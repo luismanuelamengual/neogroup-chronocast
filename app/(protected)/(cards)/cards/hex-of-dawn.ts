@@ -10,9 +10,9 @@ export default defineCard({
   flavor: 'A curse that only works in daylight.',
   faction: 'void',
   restriction: { factions: ['void'], sides: ['dawn'] },
-  rarity: 'common',
-  price: 50,
-  cost: 2,
+  rarity: 'epic',
+  price: 1020,
+  cost: 3,
   attack: -3,
   targets: ['enemyAlly'],
   onHostDeath(ctx) {

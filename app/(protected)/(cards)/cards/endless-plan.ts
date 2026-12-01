@@ -10,8 +10,8 @@ export default defineCard({
   flavor: 'Step one: wait. Step two: wait longer.',
   faction: 'void',
   restriction: { factions: ['void'] },
-  rarity: 'uncommon',
-  price: 120,
+  rarity: 'common',
+  price: 40,
   cost: 1,
   onPlay(ctx) {
     damageEnemyHero(ctx, discardSize(ctx, ctx.owner) >= 10 ? 5 : 2, 'shadow')

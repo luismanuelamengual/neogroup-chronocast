@@ -9,10 +9,10 @@ export default defineCard({
   text: 'Deal 8 shadow damage to an enemy slot. Then Consume 2; if you do, draw 2 cards.',
   faction: 'void',
   restriction: { heroes: ['morgrath-lich-abbot'] },
-  rarity: 'epic',
+  rarity: 'legendary',
   element: 'shadow',
-  price: 1200,
-  cost: 4,
+  price: 2240,
+  cost: 5,
   keywords: ['unique'],
   targets: ['enemySlot'],
   onPlay(ctx) {

@@ -10,9 +10,9 @@ export default defineCard({
   flavor: 'Now you see it, now you miss.',
   faction: 'arcane',
   restriction: { factions: ['arcane'] },
-  rarity: 'common',
-  price: 55,
-  cost: 3,
+  rarity: 'rare',
+  price: 410,
+  cost: 4,
   armor: 2,
   durability: 5,
   modifyDamage(ctx, target, amount, source) {

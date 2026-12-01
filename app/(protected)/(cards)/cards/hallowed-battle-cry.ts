@@ -10,8 +10,8 @@ export default defineCard({
   flavor: 'Heard by the living and the dead.',
   faction: 'bronze',
   restriction: { factions: ['bronze'] },
-  rarity: 'common',
-  price: 55,
+  rarity: 'uncommon',
+  price: 160,
   cost: 3,
   targets: ['friendlyAlly'],
   onPlay(ctx) {

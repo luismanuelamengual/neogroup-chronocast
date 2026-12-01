@@ -9,9 +9,9 @@ export default defineCard({
   flavor: 'Model 7. Models 1 to 6 caught their inventors.',
   faction: 'primal',
   restriction: { factions: ['primal'] },
-  rarity: 'common',
-  price: 50,
-  cost: 2,
+  rarity: 'legendary',
+  price: 2100,
+  cost: 3,
   speed: 'instant',
   trigger: 'enemySummon',
   onTrigger(ctx, event) {

@@ -11,7 +11,7 @@ export default defineCard({
   restriction: { factions: ['void'] },
   rarity: 'rare',
   price: 420,
-  cost: 4,
+  cost: 3,
   targets: ['enemyAlly'],
   onPhaseStart(ctx) {
     const found = host(ctx)

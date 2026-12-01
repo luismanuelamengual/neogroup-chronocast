@@ -8,9 +8,9 @@ export default defineCard({
   text: 'At the start of each phase: put the first artifact of your deck on top of it. (2 uses)',
   faction: 'clockwork',
   restriction: { factions: ['clockwork'] },
-  rarity: 'uncommon',
-  price: 150,
-  cost: 2,
+  rarity: 'common',
+  price: 50,
+  cost: 1,
   charges: 2,
   onPhaseStart(ctx) {
     seekType(ctx, ctx.owner, 'artifact', 'top')

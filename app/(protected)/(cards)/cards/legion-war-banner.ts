@@ -9,9 +9,9 @@ export default defineCard({
   flavor: 'Raise it, and they will come.',
   faction: 'bronze',
   restriction: { factions: ['bronze'] },
-  rarity: 'uncommon',
-  price: 160,
-  cost: 3,
+  rarity: 'epic',
+  price: 1100,
+  cost: 4,
   onPlay(ctx) {
     if (alliesOf(ctx, ctx.owner).length === 0) {
       draw(ctx, ctx.owner, 1)

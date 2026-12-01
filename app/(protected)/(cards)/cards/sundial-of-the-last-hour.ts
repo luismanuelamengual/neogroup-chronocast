@@ -9,9 +9,9 @@ export default defineCard({
   flavor: 'Its shadow points to the end.',
   faction: 'clockwork',
   restriction: { factions: ['clockwork'] },
-  rarity: 'common',
-  price: 55,
-  cost: 3,
+  rarity: 'epic',
+  price: 1090,
+  cost: 4,
   charges: 2,
   onPhaseStart(ctx) {
     gainChronosCapacity(ctx, ctx.owner, 1)

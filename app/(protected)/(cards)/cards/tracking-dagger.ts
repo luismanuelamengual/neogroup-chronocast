@@ -10,9 +10,9 @@ export default defineCard({
   flavor: 'It points toward its last victim.',
   faction: 'void',
   restriction: { factions: ['void'] },
-  rarity: 'epic',
-  price: 1100,
-  cost: 3,
+  rarity: 'exotic',
+  price: 3160,
+  cost: 6,
   attack: 4,
   durability: 4,
   onAttack(ctx, target) {

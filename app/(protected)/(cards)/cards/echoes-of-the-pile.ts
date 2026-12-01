@@ -10,9 +10,9 @@ export default defineCard({
   flavor: 'The dead talk. The Void only has to listen.',
   faction: 'void',
   restriction: { factions: ['void'] },
-  rarity: 'uncommon',
-  price: 160,
-  cost: 2,
+  rarity: 'common',
+  price: 60,
+  cost: 1,
   onPlay(ctx) {
     alliesToDeck(ctx, ctx.owner, 2, 'top')
   },

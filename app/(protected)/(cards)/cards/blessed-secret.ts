@@ -10,8 +10,8 @@ export default defineCard({
   flavor: 'The gods keep secrets too.',
   faction: 'neon',
   restriction: { factions: ['neon'], sides: ['dawn'] },
-  rarity: 'uncommon',
-  price: 140,
+  rarity: 'common',
+  price: 50,
   cost: 2,
   onPlay(ctx) {
     healHero(ctx, 3)

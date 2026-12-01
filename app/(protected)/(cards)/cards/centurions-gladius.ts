@@ -9,9 +9,9 @@ export default defineCard({
   text: 'Panoply (your hero has a weapon and an armor): its attacks deal 2 more damage.',
   faction: 'bronze',
   restriction: { factions: ['bronze'] },
-  rarity: 'common',
-  price: 60,
-  cost: 2,
+  rarity: 'rare',
+  price: 450,
+  cost: 3,
   attack: 3,
   durability: 3,
   attackBonus(ctx, attacker) {

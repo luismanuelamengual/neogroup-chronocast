@@ -10,7 +10,7 @@ export default defineCard({
   flavor: 'Read the fine print. He wrote it.',
   faction: 'clockwork',
   restriction: { heroes: ['chancellor-brassmaw'] },
-  rarity: 'legendary',
+  rarity: 'exotic',
   cost: 3,
   speed: 'instant',
   keywords: ['unique'],

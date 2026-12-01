@@ -10,9 +10,9 @@ export default defineCard({
   flavor: 'She foresaw where to strike.',
   faction: 'bronze',
   restriction: { factions: ['bronze'] },
-  rarity: 'common',
+  rarity: 'rare',
   element: 'light',
-  price: 55,
+  price: 410,
   cost: 3,
   targets: ['enemySlot'],
   onPlay(ctx) {

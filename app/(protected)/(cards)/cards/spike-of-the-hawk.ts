@@ -13,7 +13,7 @@ export default defineCard({
   rarity: 'epic',
   element: 'wind',
   price: 1100,
-  cost: 3,
+  cost: 4,
   targets: ['enemyAlly'],
   onPlay(ctx) {
     const unit = unitAt(ctx, ctx.targets[0])

@@ -10,10 +10,10 @@ export default defineCard({
   flavor: 'A falling star, aimed.',
   faction: 'neutral',
   restriction: {},
-  rarity: 'common',
+  rarity: 'rare',
   element: 'arcane',
-  price: 50,
-  cost: 2,
+  price: 380,
+  cost: 3,
   speed: 'fast',
   targets: ['enemySlot'],
   onPlay(ctx) {

@@ -10,9 +10,9 @@ export default defineCard({
   flavor: 'The Eclipse always collects. In blood, if you are short on coin.',
   faction: 'neutral',
   restriction: {},
-  rarity: 'rare',
-  price: 420,
-  cost: 1,
+  rarity: 'uncommon',
+  price: 160,
+  cost: 2,
   speed: 'fast',
   onPlay(ctx) {
     damage(ctx, { player: ctx.owner, slot: 'hero' }, 6, 'shadow')

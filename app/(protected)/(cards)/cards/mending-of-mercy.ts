@@ -10,8 +10,8 @@ export default defineCard({
   flavor: 'Mercy heals the giver too.',
   faction: 'neutral',
   restriction: { sides: ['dawn'] },
-  rarity: 'common',
-  price: 55,
+  rarity: 'uncommon',
+  price: 160,
   cost: 3,
   onPlay(ctx) {
     healHero(ctx, 5)

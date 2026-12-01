@@ -11,7 +11,7 @@ export default defineCard({
   restriction: { factions: ['neon'], sides: ['eclipse'] },
   rarity: 'common',
   price: 50,
-  cost: 2,
+  cost: 3,
   tribe: 'enforcer',
   keywords: ['stealth'],
   attack: 1,

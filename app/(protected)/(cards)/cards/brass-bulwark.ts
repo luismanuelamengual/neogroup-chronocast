@@ -9,9 +9,9 @@ export default defineCard({
   text: 'At the start of each phase: if you have 3 or more artifacts, it gains +1 durability.',
   faction: 'clockwork',
   restriction: { factions: ['clockwork'] },
-  rarity: 'uncommon',
-  price: 160,
-  cost: 3,
+  rarity: 'common',
+  price: 60,
+  cost: 2,
   armor: 1,
   durability: 4,
   onPhaseStart(ctx) {

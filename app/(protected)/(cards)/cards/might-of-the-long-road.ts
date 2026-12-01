@@ -10,9 +10,9 @@ export default defineCard({
   flavor: 'Every mile walked makes the arm stronger.',
   faction: 'primal',
   restriction: { factions: ['primal'] },
-  rarity: 'epic',
-  price: 1000,
-  cost: 2,
+  rarity: 'rare',
+  price: 360,
+  cost: 4,
   speed: 'instant',
   targets: ['friendlyAlly'],
   onPlay(ctx) {

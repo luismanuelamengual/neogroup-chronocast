@@ -10,9 +10,9 @@ export default defineCard({
   flavor: 'A gentle cold that stops the fever of war.',
   faction: 'arcane',
   restriction: { factions: ['arcane'] },
-  rarity: 'rare',
-  price: 300,
-  cost: 1,
+  rarity: 'uncommon',
+  price: 120,
+  cost: 3,
   targets: ['enemyAlly'],
   onPlay(ctx) {
     freeze(ctx, ctx.targets[0])

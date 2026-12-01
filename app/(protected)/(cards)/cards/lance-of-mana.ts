@@ -13,7 +13,7 @@ export default defineCard({
   rarity: 'rare',
   element: 'arcane',
   price: 420,
-  cost: 3,
+  cost: 4,
   targets: ['enemyAlly'],
   onPlay(ctx) {
     const unit = unitAt(ctx, ctx.targets[0])

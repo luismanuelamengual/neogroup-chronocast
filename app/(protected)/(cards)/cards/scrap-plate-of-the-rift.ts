@@ -10,9 +10,9 @@ export default defineCard({
   flavor: 'Pieces of twelve centuries, held together by hope.',
   faction: 'clockwork',
   restriction: { factions: ['clockwork'] },
-  rarity: 'epic',
-  price: 900,
-  cost: 1,
+  rarity: 'common',
+  price: 40,
+  cost: 2,
   armor: 1,
   durability: 4,
   onPlay(ctx) {

@@ -11,7 +11,7 @@ export default defineCard({
   rarity: 'uncommon',
   resist: ['light'],
   price: 160,
-  cost: 3,
+  cost: 4,
   tribe: 'oracle',
   keywords: ['shield'],
   attack: 5,

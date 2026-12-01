@@ -10,7 +10,7 @@ export default defineCard({
   restriction: { factions: ['neon'] },
   rarity: 'uncommon',
   price: 160,
-  cost: 3,
+  cost: 2,
   attack: 3,
   attackElement: 'lightning',
   targets: ['friendlyAlly'],

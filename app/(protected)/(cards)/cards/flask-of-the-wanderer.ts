@@ -9,8 +9,8 @@ export default defineCard({
   flavor: 'Never empty, never the same drink twice.',
   faction: 'neutral',
   restriction: { sides: ['dawn'] },
-  rarity: 'rare',
-  price: 420,
+  rarity: 'uncommon',
+  price: 160,
   cost: 3,
   onPlay(ctx) {
     healHero(ctx, 6)

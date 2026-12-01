@@ -10,9 +10,9 @@ export default defineCard({
   flavor: 'The pack never lets go.',
   faction: 'neon',
   restriction: { factions: ['neon'] },
-  rarity: 'uncommon',
-  price: 180,
-  cost: 4,
+  rarity: 'common',
+  price: 60,
+  cost: 2,
   onPlay(ctx) {
     const drained = drainEnergy(ctx, ctx.opponent, energyOf(ctx, ctx.opponent))
 

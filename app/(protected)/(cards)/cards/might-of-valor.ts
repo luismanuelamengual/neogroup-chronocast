@@ -10,9 +10,9 @@ export default defineCard({
   flavor: 'Brave hearts swing harder.',
   faction: 'bronze',
   restriction: { factions: ['bronze'] },
-  rarity: 'epic',
-  price: 900,
-  cost: 1,
+  rarity: 'common',
+  price: 40,
+  cost: 2,
   speed: 'instant',
   targets: ['friendlyAlly'],
   onPlay(ctx) {

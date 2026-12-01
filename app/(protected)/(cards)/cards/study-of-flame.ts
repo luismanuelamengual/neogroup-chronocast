@@ -10,8 +10,8 @@ export default defineCard({
   flavor: 'Page one: do not touch. Page two: too late.',
   faction: 'neon',
   restriction: { factions: ['neon'] },
-  rarity: 'rare',
-  price: 420,
+  rarity: 'uncommon',
+  price: 160,
   cost: 3,
   onPlay(ctx) {
     const [controlled, target] = ctx.targets

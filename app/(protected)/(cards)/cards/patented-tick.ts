@@ -10,9 +10,9 @@ export default defineCard({
   flavor: 'Patent pending since 1887.',
   faction: 'clockwork',
   restriction: { factions: ['clockwork'] },
-  rarity: 'uncommon',
-  price: 140,
-  cost: 2,
+  rarity: 'common',
+  price: 50,
+  cost: 1,
   speed: 'instant',
   onPlay(ctx) {
     const found = supportAt(ctx, ctx.targets[0])

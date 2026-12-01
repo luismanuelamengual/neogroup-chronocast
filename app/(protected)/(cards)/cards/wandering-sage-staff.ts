@@ -10,9 +10,9 @@ export default defineCard({
   flavor: 'Every knot in the wood is a lesson.',
   faction: 'arcane',
   restriction: { factions: ['arcane'] },
-  rarity: 'rare',
-  price: 420,
-  cost: 4,
+  rarity: 'uncommon',
+  price: 160,
+  cost: 3,
   attack: 2,
   durability: 5,
   ability: {

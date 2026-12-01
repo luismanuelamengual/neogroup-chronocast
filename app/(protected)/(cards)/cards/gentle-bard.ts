@@ -9,9 +9,9 @@ export default defineCard({
   flavor: 'Her songs mend what swords cannot.',
   faction: 'neutral',
   restriction: { sides: ['dawn'] },
-  rarity: 'common',
-  price: 55,
-  cost: 3,
+  rarity: 'rare',
+  price: 410,
+  cost: 5,
   attack: 5,
   health: 8,
   onPhaseEnd(ctx) {

@@ -9,9 +9,9 @@ export default defineCard({
   text: 'Destroy every card attached to an enemy ally, and deal 3 damage to it for each one.',
   faction: 'neon',
   restriction: { factions: ['neon'] },
-  rarity: 'rare',
-  price: 420,
-  cost: 3,
+  rarity: 'mythic',
+  price: 4160,
+  cost: 5,
   targets: ['enemyAlly'],
   onPlay(ctx) {
     const target = ctx.targets[0]

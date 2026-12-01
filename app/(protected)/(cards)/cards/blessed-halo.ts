@@ -12,7 +12,7 @@ export default defineCard({
   restriction: { factions: ['bronze'], sides: ['dawn'] },
   rarity: 'uncommon',
   price: 140,
-  cost: 2,
+  cost: 3,
   armor: 2,
   durability: 3,
   onPlay(ctx) {

@@ -11,7 +11,7 @@ export default defineCard({
   restriction: { factions: ['void'] },
   rarity: 'uncommon',
   price: 160,
-  cost: 4,
+  cost: 2,
   charges: 6,
   onEnemyAllyDeath(ctx) {
     healHero(ctx, 4)

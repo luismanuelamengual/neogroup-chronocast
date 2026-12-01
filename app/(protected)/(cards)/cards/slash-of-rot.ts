@@ -10,10 +10,10 @@ export default defineCard({
   flavor: 'Even the wound decays.',
   faction: 'void',
   restriction: { factions: ['void'] },
-  rarity: 'rare',
+  rarity: 'uncommon',
   element: 'shadow',
-  price: 540,
-  cost: 5,
+  price: 200,
+  cost: 3,
   targets: ['enemyAlly'],
   onPlay(ctx) {
     damage(ctx, ctx.targets[0], Math.min(15, discardSize(ctx, ctx.owner)), 'shadow')

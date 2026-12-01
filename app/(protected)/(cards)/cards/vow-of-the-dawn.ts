@@ -11,7 +11,7 @@ export default defineCard({
   restriction: { sides: ['dawn'] },
   rarity: 'common',
   price: 50,
-  cost: 1,
+  cost: 2,
   targets: ['friendlyAlly'],
   onPlay(ctx) {
     const unit = unitAt(ctx, ctx.targets[0])

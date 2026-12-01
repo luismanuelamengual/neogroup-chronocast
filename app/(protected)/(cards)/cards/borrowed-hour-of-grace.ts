@@ -10,8 +10,8 @@ export default defineCard({
   flavor: 'An hour you did not have, given freely.',
   faction: 'clockwork',
   restriction: { factions: ['clockwork'] },
-  rarity: 'rare',
-  price: 360,
+  rarity: 'common',
+  price: 50,
   cost: 2,
   speed: 'instant',
   onPlay(ctx) {

@@ -10,8 +10,8 @@ export default defineCard({
   flavor: 'Moonlight is softer than chains, and stronger.',
   faction: 'arcane',
   restriction: { factions: ['arcane'] },
-  rarity: 'rare',
-  price: 360,
+  rarity: 'uncommon',
+  price: 140,
   cost: 2,
   speed: 'fast',
   onPlay(ctx) {

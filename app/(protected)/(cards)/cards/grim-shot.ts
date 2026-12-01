@@ -9,10 +9,10 @@ export default defineCard({
   text: 'Deal 2 shadow damage to an enemy slot, +2 for each Horror of yours.',
   faction: 'void',
   restriction: { factions: ['void'], sides: ['eclipse'] },
-  rarity: 'common',
+  rarity: 'rare',
   element: 'shadow',
-  price: 50,
-  cost: 2,
+  price: 380,
+  cost: 3,
   targets: ['enemySlot'],
   onPlay(ctx) {
     damage(ctx, ctx.targets[0], 2 + 2 * tribeAllies(ctx, ctx.owner, 'horror').length)

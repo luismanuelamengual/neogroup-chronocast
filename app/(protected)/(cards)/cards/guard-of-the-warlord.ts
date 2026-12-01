@@ -10,8 +10,8 @@ export default defineCard({
   flavor: "No one touches the warlord's people.",
   faction: 'clockwork',
   restriction: { factions: ['clockwork'] },
-  rarity: 'common',
-  price: 55,
+  rarity: 'uncommon',
+  price: 160,
   cost: 3,
   onPlay(ctx) {
     boostWeapon(ctx, ctx.owner, 2, 2)

@@ -12,7 +12,7 @@ export default defineCard({
   restriction: { factions: ['neon'] },
   rarity: 'epic',
   price: 1100,
-  cost: 5,
+  cost: 4,
   targets: ['enemyAlly'],
   onPlay(ctx) {
     const target = ctx.targets[0]

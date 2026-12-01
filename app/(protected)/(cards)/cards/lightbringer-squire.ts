@@ -11,7 +11,7 @@ export default defineCard({
   rarity: 'common',
   element: 'light',
   price: 50,
-  cost: 2,
+  cost: 3,
   tribe: 'drifter',
   attack: 2,
   health: 5,

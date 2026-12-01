@@ -10,9 +10,9 @@ export default defineCard({
   flavor: 'Drop it. Now.',
   faction: 'clockwork',
   restriction: { factions: ['clockwork'] },
-  rarity: 'uncommon',
-  price: 160,
-  cost: 3,
+  rarity: 'common',
+  price: 60,
+  cost: 2,
   speed: 'fast',
   onPlay(ctx) {
     destroySupportAt(ctx, ctx.targets[0])

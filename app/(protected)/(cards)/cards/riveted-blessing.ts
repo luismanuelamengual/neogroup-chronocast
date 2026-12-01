@@ -9,9 +9,9 @@ export default defineCard({
   text: 'Attach to an ally of yours: it gains +1 attack and +2 health for each artifact of yours.',
   faction: 'clockwork',
   restriction: { factions: ['clockwork'] },
-  rarity: 'common',
-  price: 50,
-  cost: 2,
+  rarity: 'uncommon',
+  price: 140,
+  cost: 3,
   targets: ['friendlyAlly'],
   onPlay(ctx) {
     const count = artifactCount(ctx)

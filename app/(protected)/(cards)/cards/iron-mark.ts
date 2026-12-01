@@ -10,9 +10,9 @@ export default defineCard({
   flavor: 'Branded once, hunted forever.',
   faction: 'void',
   restriction: { factions: ['void'] },
-  rarity: 'uncommon',
-  price: 120,
-  cost: 1,
+  rarity: 'common',
+  price: 40,
+  cost: 2,
   targets: ['enemyAlly'],
   onPhaseEnd(ctx) {
     const found = host(ctx)

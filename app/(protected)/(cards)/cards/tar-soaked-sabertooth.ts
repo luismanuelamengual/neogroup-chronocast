@@ -12,7 +12,7 @@ export default defineCard({
   rarity: 'uncommon',
   element: 'acid',
   price: 160,
-  cost: 3,
+  cost: 4,
   tribe: 'beast',
   keywords: ['guardian', 'retaliate'],
   attack: 3,

@@ -10,8 +10,8 @@ export default defineCard({
   faction: 'neutral',
   restriction: {},
   rarity: 'common',
-  price: 55,
-  cost: 3,
+  price: 60,
+  cost: 2,
   speed: 'instant',
   onPlay(ctx) {
     for (const unit of alliesOf(ctx, ctx.owner)) {

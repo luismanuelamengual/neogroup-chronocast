@@ -9,8 +9,8 @@ export default defineCard({
   text: 'Freeze an enemy ally and the allies next to it.',
   faction: 'arcane',
   restriction: { factions: ['arcane'] },
-  rarity: 'epic',
-  price: 1000,
+  rarity: 'uncommon',
+  price: 140,
   cost: 2,
   targets: ['enemyAlly'],
   onPlay(ctx) {

@@ -8,9 +8,9 @@ export default defineCard({
   text: 'At the start of each phase: deal 2 light damage to the enemy hero. (4 uses)',
   faction: 'bronze',
   restriction: { factions: ['bronze'] },
-  rarity: 'rare',
+  rarity: 'uncommon',
   element: 'light',
-  price: 420,
+  price: 160,
   cost: 3,
   charges: 4,
   onPhaseStart(ctx) {

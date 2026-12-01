@@ -8,9 +8,9 @@ export default defineCard({
   text: 'While you have 3 or more artifacts: the attacks of your allies deal 1 more damage.',
   faction: 'clockwork',
   restriction: { factions: ['clockwork'] },
-  rarity: 'uncommon',
-  price: 160,
-  cost: 3,
+  rarity: 'common',
+  price: 60,
+  cost: 2,
   attackBonus(ctx, attacker) {
     return attacker.slot !== 'hero' && artifactCount(ctx) >= 3 ? 1 : 0
   },

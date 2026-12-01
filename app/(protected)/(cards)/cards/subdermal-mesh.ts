@@ -10,7 +10,7 @@ export default defineCard({
   restriction: { factions: ['neon'] },
   rarity: 'common',
   price: 60,
-  cost: 2,
+  cost: 1,
   keywords: ['retaliate'],
   health: 4,
   targets: ['friendlyAlly'],

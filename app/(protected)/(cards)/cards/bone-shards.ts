@@ -9,9 +9,9 @@ export default defineCard({
   text: 'Consume 3 (banish 3 cards of your discard pile). Deal 6 shadow damage to an enemy slot.',
   faction: 'void',
   restriction: { factions: ['void'] },
-  rarity: 'common',
-  price: 60,
-  cost: 2,
+  rarity: 'uncommon',
+  price: 170,
+  cost: 3,
   consume: 3,
   targets: ['enemySlot'],
   onPlay(ctx) {

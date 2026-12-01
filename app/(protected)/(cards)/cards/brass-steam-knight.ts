@@ -12,7 +12,7 @@ export default defineCard({
   resist: ['acid'],
   weak: ['lightning'],
   price: 40,
-  cost: 1,
+  cost: 3,
   tribe: 'automaton',
   keywords: ['retaliate'],
   attack: 2,

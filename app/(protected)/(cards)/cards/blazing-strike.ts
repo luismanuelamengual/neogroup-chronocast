@@ -10,10 +10,10 @@ export default defineCard({
   flavor: 'Heat first, questions never.',
   faction: 'arcane',
   restriction: { factions: ['arcane'] },
-  rarity: 'rare',
+  rarity: 'epic',
   element: 'fire',
-  price: 420,
-  cost: 3,
+  price: 1100,
+  cost: 4,
   targets: ['enemySlot'],
   onPlay(ctx) {
     damage(ctx, ctx.targets[0], 4, 'fire')

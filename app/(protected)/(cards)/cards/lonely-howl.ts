@@ -9,8 +9,8 @@ export default defineCard({
   flavor: 'Alone, but never quiet.',
   faction: 'primal',
   restriction: { factions: ['primal'] },
-  rarity: 'uncommon',
-  price: 160,
+  rarity: 'epic',
+  price: 1100,
   cost: 3,
   charges: 6,
   onPhaseStart(ctx) {

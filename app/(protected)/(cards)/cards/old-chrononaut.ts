@@ -11,7 +11,7 @@ export default defineCard({
   restriction: {},
   rarity: 'uncommon',
   price: 160,
-  cost: 3,
+  cost: 4,
   attack: 5,
   health: 6,
   onEnter(ctx) {

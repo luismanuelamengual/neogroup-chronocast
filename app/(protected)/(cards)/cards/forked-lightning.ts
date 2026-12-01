@@ -10,9 +10,9 @@ export default defineCard({
   flavor: 'Why choose?',
   faction: 'arcane',
   restriction: { factions: ['arcane'] },
-  rarity: 'uncommon',
-  price: 160,
-  cost: 4,
+  rarity: 'exotic',
+  price: 3160,
+  cost: 5,
   element: 'lightning',
   targets: ['enemySlot', 'enemySlot'],
   onPlay(ctx) {

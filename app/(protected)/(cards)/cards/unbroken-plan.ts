@@ -10,8 +10,8 @@ export default defineCard({
   flavor: 'The plan survived contact with the enemy.',
   faction: 'neutral',
   restriction: {},
-  rarity: 'common',
-  price: 50,
+  rarity: 'uncommon',
+  price: 140,
   cost: 2,
   onPlay(ctx) {
     seekTribe(ctx, ctx.owner, 'drifter')

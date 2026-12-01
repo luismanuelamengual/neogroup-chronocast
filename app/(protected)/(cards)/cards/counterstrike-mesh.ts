@@ -9,9 +9,9 @@ export default defineCard({
   flavor: 'Touch me and find out.',
   faction: 'neon',
   restriction: { factions: ['neon'] },
-  rarity: 'uncommon',
-  price: 160,
-  cost: 3,
+  rarity: 'mythic',
+  price: 4160,
+  cost: 5,
   armor: 1,
   durability: 4,
   modifyDamage(ctx, target, amount, source) {

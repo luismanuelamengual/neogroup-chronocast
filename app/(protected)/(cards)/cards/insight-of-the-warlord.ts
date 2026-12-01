@@ -9,9 +9,9 @@ export default defineCard({
   text: 'Draw the first Colossus or weapon of your deck.',
   faction: 'bronze',
   restriction: { factions: ['bronze'], sides: ['eclipse'] },
-  rarity: 'uncommon',
-  price: 180,
-  cost: 4,
+  rarity: 'common',
+  price: 60,
+  cost: 2,
   onPlay(ctx) {
     seek(ctx, ctx.owner, (card) => card.type === 'weapon' || (card.type === 'ally' && card.tribe === 'colossus'))
   },

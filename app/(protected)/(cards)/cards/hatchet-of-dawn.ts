@@ -13,7 +13,7 @@ export default defineCard({
   rarity: 'common',
   element: 'light',
   price: 40,
-  cost: 1,
+  cost: 2,
   attack: 2,
   durability: 2,
   onAttack(ctx) {

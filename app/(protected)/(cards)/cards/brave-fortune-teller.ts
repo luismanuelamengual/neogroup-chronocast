@@ -9,9 +9,9 @@ export default defineCard({
   flavor: 'He read his own death and laughed at it.',
   faction: 'neutral',
   restriction: { sides: ['dawn'] },
-  rarity: 'rare',
-  price: 420,
-  cost: 3,
+  rarity: 'uncommon',
+  price: 160,
+  cost: 4,
   attack: 5,
   health: 7,
   onDamaged(ctx) {

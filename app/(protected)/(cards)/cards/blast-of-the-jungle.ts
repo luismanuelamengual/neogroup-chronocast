@@ -9,9 +9,9 @@ export default defineCard({
   text: 'Deal 10 earth damage to an enemy slot, +2 for each Beast of yours.',
   faction: 'primal',
   restriction: { factions: ['primal'] },
-  rarity: 'common',
+  rarity: 'legendary',
   element: 'earth',
-  price: 70,
+  price: 2300,
   cost: 5,
   targets: ['enemySlot'],
   onPlay(ctx) {

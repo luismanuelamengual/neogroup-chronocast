@@ -62,6 +62,7 @@
     gap: 22px;
 
     figure {
+      width: min-content;
       margin: 0;
     }
 
@@ -70,6 +71,71 @@
       color: var(--color-text-secondary);
       font-size: 0.72rem;
       text-align: center;
+    }
+  }
+
+  // The internal score of a card (utils/score), colored by how fair it is for its cost; tap it for the detail.
+  &__score {
+    margin-top: 4px;
+    border: 2px solid var(--color-panel-border);
+    border-radius: 8px;
+    background-color: white;
+    font-size: 0.72rem;
+
+    summary {
+      padding: 4px 6px;
+      cursor: pointer;
+      text-align: center;
+      white-space: nowrap;
+      list-style: none;
+
+      &::-webkit-details-marker {
+        display: none;
+      }
+    }
+
+    &--strong {
+      border-color: #d33c3c;
+      background-color: #fde3e3;
+    }
+
+    &--high {
+      border-color: #e09b2d;
+      background-color: #fdf0d9;
+    }
+
+    &--fair {
+      border-color: #4b9e5f;
+      background-color: #e3f4e6;
+    }
+
+    &--weak {
+      border-color: #4a7fc1;
+      background-color: #e1ecf9;
+    }
+
+    ul {
+      margin: 0;
+      padding: 4px 6px 6px;
+      border-top: 1px solid var(--color-panel-border);
+      background-color: white;
+      list-style: none;
+    }
+
+    li {
+      display: flex;
+      gap: 6px;
+      justify-content: space-between;
+
+      span {
+        overflow: hidden;
+        text-overflow: ellipsis;
+        white-space: nowrap;
+      }
+
+      b {
+        flex-shrink: 0;
+      }
     }
   }
 

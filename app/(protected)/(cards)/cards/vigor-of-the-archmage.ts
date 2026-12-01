@@ -10,9 +10,9 @@ export default defineCard({
   flavor: 'The archmage shares a spark of his endless energy.',
   faction: 'arcane',
   restriction: { factions: ['arcane'] },
-  rarity: 'uncommon',
-  price: 160,
-  cost: 3,
+  rarity: 'common',
+  price: 60,
+  cost: 2,
   targets: ['friendlyAlly'],
   onPlay(ctx) {
     const unit = unitAt(ctx, ctx.targets[0])

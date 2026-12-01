@@ -10,9 +10,9 @@ export default defineCard({
   flavor: 'Darker than the night it hides in.',
   faction: 'neon',
   restriction: { factions: ['neon'] },
-  rarity: 'rare',
-  price: 360,
-  cost: 2,
+  rarity: 'uncommon',
+  price: 140,
+  cost: 3,
   armor: 2,
   durability: 4,
   onPlay(ctx) {

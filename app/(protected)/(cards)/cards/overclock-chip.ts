@@ -11,7 +11,7 @@ export default defineCard({
   restriction: { factions: ['neon'] },
   rarity: 'common',
   price: 60,
-  cost: 2,
+  cost: 1,
   attack: 3,
   targets: ['friendlyAlly'],
   onPhaseEnd(ctx) {

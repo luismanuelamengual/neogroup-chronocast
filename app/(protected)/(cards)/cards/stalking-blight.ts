@@ -10,9 +10,9 @@ export default defineCard({
   flavor: 'It follows you home.',
   faction: 'void',
   restriction: { factions: ['void'] },
-  rarity: 'uncommon',
-  price: 120,
-  cost: 1,
+  rarity: 'rare',
+  price: 300,
+  cost: 3,
   onPlay(ctx) {
     for (const unit of alliesOf(ctx, ctx.opponent)) {
       const ref = slotOf(ctx, unit)

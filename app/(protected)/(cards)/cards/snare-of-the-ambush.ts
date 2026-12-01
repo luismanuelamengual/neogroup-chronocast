@@ -9,9 +9,9 @@ export default defineCard({
   text: "Return every enemy ally with Flying to its owner's hand.",
   faction: 'arcane',
   restriction: { factions: ['arcane'] },
-  rarity: 'rare',
-  price: 540,
-  cost: 5,
+  rarity: 'uncommon',
+  price: 200,
+  cost: 2,
   onPlay(ctx) {
     for (const unit of alliesOf(ctx, ctx.opponent)) {
       if (unit.keywords.includes('flying')) {

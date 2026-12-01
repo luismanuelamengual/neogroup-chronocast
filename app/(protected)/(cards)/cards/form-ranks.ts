@@ -14,9 +14,9 @@ export default defineCard({
   flavor: 'Shoulder to shoulder, the legion thinks as one.',
   faction: 'bronze',
   restriction: { factions: ['bronze'] },
-  rarity: 'rare',
-  price: 420,
-  cost: 3,
+  rarity: 'common',
+  price: 60,
+  cost: 2,
   onPlay(ctx) {
     let pairs = 0
 

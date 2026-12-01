@@ -11,7 +11,7 @@ export default defineCard({
   restriction: { factions: ['clockwork'] },
   rarity: 'rare',
   price: 420,
-  cost: 4,
+  cost: 3,
   ability: {
     name: 'Jam',
     text: "An enemy ally can't attack this phase.",

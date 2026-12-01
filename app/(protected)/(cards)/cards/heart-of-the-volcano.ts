@@ -9,10 +9,10 @@ export default defineCard({
   flavor: 'It still beats, once every hundred years.',
   faction: 'primal',
   restriction: { factions: ['primal'], sides: ['eclipse'] },
-  rarity: 'exotic',
-  price: 3160,
+  rarity: 'legendary',
+  price: 2160,
   element: 'fire',
-  cost: 5,
+  cost: 3,
   keywords: ['unique'],
   onPlay(ctx) {
     damageAllAllies(ctx, ctx.opponent, 3)

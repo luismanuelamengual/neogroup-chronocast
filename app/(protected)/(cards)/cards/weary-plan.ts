@@ -10,9 +10,9 @@ export default defineCard({
   flavor: 'Not elegant, but it works.',
   faction: 'neon',
   restriction: { factions: ['neon'] },
-  rarity: 'rare',
-  price: 420,
-  cost: 3,
+  rarity: 'common',
+  price: 60,
+  cost: 2,
   onPlay(ctx) {
     draw(ctx, ctx.owner, Math.min(2, enhancedAllies(ctx, ctx.owner).length))
   },

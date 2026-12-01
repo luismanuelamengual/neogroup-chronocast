@@ -11,7 +11,7 @@ export default defineCard({
   rarity: 'common',
   resist: ['arcane'],
   weak: ['shadow'],
-  price: 65,
+  price: 60,
   cost: 4,
   tribe: 'fae',
   attack: 3,

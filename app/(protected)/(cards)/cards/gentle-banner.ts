@@ -8,9 +8,9 @@ export default defineCard({
   text: 'When a Oracle of yours enters: it gains +1 attack and +2 health.',
   faction: 'bronze',
   restriction: { factions: ['bronze'] },
-  rarity: 'common',
-  price: 65,
-  cost: 4,
+  rarity: 'uncommon',
+  price: 180,
+  cost: 2,
   onAllyEnter(ctx, ally) {
     if (isTribe(ally, 'oracle')) {
       buff(ctx, ally, 1, 2)

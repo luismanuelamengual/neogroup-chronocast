@@ -9,9 +9,9 @@ export default defineCard({
   flavor: 'The pack drives, the net catches.',
   faction: 'primal',
   restriction: { factions: ['primal'] },
-  rarity: 'common',
-  price: 65,
-  cost: 4,
+  rarity: 'legendary',
+  price: 2250,
+  cost: 3,
   speed: 'instant',
   trigger: 'enemySummon',
   onTrigger(ctx, event) {

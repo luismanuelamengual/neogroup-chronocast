@@ -10,9 +10,9 @@ export default defineCard({
   flavor: 'The faithful hit hardest.',
   faction: 'primal',
   restriction: { factions: ['primal'] },
-  rarity: 'uncommon',
-  price: 120,
-  cost: 0,
+  rarity: 'common',
+  price: 40,
+  cost: 1,
   onPlay(ctx) {
     boostWeapon(ctx, ctx.owner, 1, 0)
   },

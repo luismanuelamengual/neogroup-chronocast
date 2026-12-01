@@ -10,9 +10,9 @@ export default defineCard({
   flavor: 'It hums when spells are near.',
   faction: 'arcane',
   restriction: { factions: ['arcane'] },
-  rarity: 'common',
-  price: 70,
-  cost: 5,
+  rarity: 'epic',
+  price: 1280,
+  cost: 4,
   armor: 4,
   durability: 4,
   onOwnerPlay(ctx, card) {

@@ -9,9 +9,9 @@ export default defineCard({
   text: 'Your hero takes 5 shadow damage. You gain 3 Chronos this phase. Instant.',
   faction: 'neutral',
   restriction: { sides: ['eclipse'] },
-  rarity: 'uncommon',
-  price: 140,
-  cost: 0,
+  rarity: 'rare',
+  price: 360,
+  cost: 3,
   speed: 'instant',
   onPlay(ctx) {
     damage(ctx, { player: ctx.owner, slot: 'hero' }, 5, 'shadow')

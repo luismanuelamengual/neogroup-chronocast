@@ -10,9 +10,9 @@ export default defineCard({
   flavor: 'A Roman plate, a samurai sleeve, a future buckle.',
   faction: 'clockwork',
   restriction: { factions: ['clockwork'] },
-  rarity: 'legendary',
-  price: 2080,
-  cost: 2,
+  rarity: 'rare',
+  price: 360,
+  cost: 3,
   armor: 2,
   durability: 5,
   onArtifactLeave(ctx) {

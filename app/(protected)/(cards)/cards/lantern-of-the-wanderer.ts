@@ -8,9 +8,9 @@ export default defineCard({
   text: 'At the start of each phase: your weapon gains +1 durability. (3 uses)',
   faction: 'clockwork',
   restriction: { factions: ['clockwork'] },
-  rarity: 'uncommon',
-  price: 160,
-  cost: 3,
+  rarity: 'common',
+  price: 60,
+  cost: 2,
   charges: 3,
   onPhaseStart(ctx) {
     repairWeapon(ctx, ctx.owner, 1)

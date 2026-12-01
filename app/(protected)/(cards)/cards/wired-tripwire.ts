@@ -10,8 +10,8 @@ export default defineCard({
   faction: 'primal',
   restriction: { factions: ['primal'] },
   rarity: 'common',
-  price: 65,
-  cost: 4,
+  price: 60,
+  cost: 2,
   speed: 'instant',
   trigger: 'enemySummon',
   onTrigger(ctx, event) {

@@ -10,9 +10,9 @@ export default defineCard({
   flavor: 'Rot finds the weak spot first.',
   faction: 'void',
   restriction: { factions: ['void'] },
-  rarity: 'uncommon',
-  price: 140,
-  cost: 2,
+  rarity: 'common',
+  price: 50,
+  cost: 1,
   targets: ['enemyAlly'],
   onPlay(ctx) {
     poison(ctx, ctx.targets[0], Math.min(5, Math.floor(discardSize(ctx, ctx.owner) / 2)))

@@ -10,9 +10,9 @@ export default defineCard({
   flavor: 'Out of time, never out of balance.',
   faction: 'clockwork',
   restriction: { factions: ['clockwork'] },
-  rarity: 'legendary',
-  price: 2160,
-  cost: 2,
+  rarity: 'uncommon',
+  price: 160,
+  cost: 3,
   onPlay(ctx) {
     repairWeapon(ctx, ctx.owner, 3)
     repairArmor(ctx, ctx.owner, 3)

@@ -10,10 +10,10 @@ export default defineCard({
   flavor: 'Each toll is a vow kept.',
   faction: 'arcane',
   restriction: { factions: ['arcane'] },
-  rarity: 'rare',
+  rarity: 'uncommon',
   element: 'sonic',
-  price: 360,
-  cost: 2,
+  price: 140,
+  cost: 3,
   attack: 3,
   durability: 3,
   onPlay(ctx) {

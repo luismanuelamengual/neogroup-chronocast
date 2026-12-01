@@ -10,9 +10,9 @@ export default defineCard({
   flavor: 'Valor is contagious.',
   faction: 'bronze',
   restriction: { factions: ['bronze'] },
-  rarity: 'uncommon',
-  price: 120,
-  cost: 0,
+  rarity: 'common',
+  price: 40,
+  cost: 1,
   targets: ['friendlyAlly'],
   onPlay(ctx) {
     const amount = hasPanoply(ctx) ? 2 : 1

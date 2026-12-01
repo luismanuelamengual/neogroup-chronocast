@@ -9,8 +9,8 @@ export default defineCard({
   text: 'Your weapon and armor gain +2 durability each. Instant.',
   faction: 'bronze',
   restriction: { factions: ['bronze'] },
-  rarity: 'common',
-  price: 50,
+  rarity: 'uncommon',
+  price: 140,
   cost: 2,
   speed: 'instant',
   onPlay(ctx) {

@@ -10,9 +10,9 @@ export default defineCard({
   flavor: 'Nothing broken stays broken in her forge.',
   faction: 'bronze',
   restriction: { factions: ['bronze'] },
-  rarity: 'uncommon',
-  price: 160,
-  cost: 3,
+  rarity: 'common',
+  price: 60,
+  cost: 2,
   onPlay(ctx) {
     recoverGear(ctx, ctx.owner)
   },

@@ -10,9 +10,9 @@ export default defineCard({
   flavor: 'Fortune favors the loud.',
   faction: 'neutral',
   restriction: { sides: ['dawn'] },
-  rarity: 'legendary',
-  price: 2240,
-  cost: 4,
+  rarity: 'epic',
+  price: 1200,
+  cost: 3,
   onPlay(ctx) {
     healHero(ctx, 10)
 

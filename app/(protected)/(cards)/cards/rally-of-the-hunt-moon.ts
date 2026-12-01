@@ -10,9 +10,9 @@ export default defineCard({
   flavor: 'Under the hunting moon, the tribe is one.',
   faction: 'primal',
   restriction: { factions: ['primal'] },
-  rarity: 'rare',
-  price: 360,
-  cost: 2,
+  rarity: 'uncommon',
+  price: 140,
+  cost: 3,
   speed: 'instant',
   onPlay(ctx) {
     for (const unit of tribeAllies(ctx, ctx.owner, 'beast')) {

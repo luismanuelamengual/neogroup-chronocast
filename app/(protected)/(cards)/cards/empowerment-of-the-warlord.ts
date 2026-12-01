@@ -10,9 +10,9 @@ export default defineCard({
   flavor: 'His shout is worth a hundred swords.',
   faction: 'primal',
   restriction: { factions: ['primal'], sides: ['eclipse'] },
-  rarity: 'rare',
-  price: 300,
-  cost: 1,
+  rarity: 'common',
+  price: 40,
+  cost: 2,
   targets: ['friendlyAlly'],
   onPlay(ctx) {
     const unit = unitAt(ctx, ctx.targets[0])

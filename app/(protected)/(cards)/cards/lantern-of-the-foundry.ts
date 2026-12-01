@@ -9,8 +9,8 @@ export default defineCard({
   faction: 'clockwork',
   restriction: { factions: ['clockwork'] },
   rarity: 'common',
-  price: 55,
-  cost: 3,
+  price: 60,
+  cost: 2,
   charges: 2,
   onPhaseStart(ctx) {
     summonCard(ctx, ctx.owner, 'cog-drone')

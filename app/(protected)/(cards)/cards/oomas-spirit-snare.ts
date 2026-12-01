@@ -8,9 +8,9 @@ export default defineCard({
   text: 'When an enemy ally attacks: cancel the attack, it becomes your Prey and summon a Sabertooth Cub.',
   faction: 'primal',
   restriction: { heroes: ['ooma-bonewhisper'] },
-  rarity: 'legendary',
-  price: 2200,
-  cost: 3,
+  rarity: 'common',
+  price: 60,
+  cost: 2,
   speed: 'instant',
   trigger: 'enemyAttack',
   onTrigger(ctx, event) {

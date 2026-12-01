@@ -10,9 +10,9 @@ export default defineCard({
   flavor: 'Its sand is made of lightning.',
   faction: 'neutral',
   restriction: {},
-  rarity: 'common',
-  price: 40,
-  cost: 0,
+  rarity: 'uncommon',
+  price: 120,
+  cost: 2,
   speed: 'instant',
   onPlay(ctx) {
     gainEnergy(ctx, ctx.owner, 1)

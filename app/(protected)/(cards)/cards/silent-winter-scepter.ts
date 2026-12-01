@@ -12,7 +12,7 @@ export default defineCard({
   restriction: { factions: ['arcane'] },
   rarity: 'epic',
   price: 1100,
-  cost: 5,
+  cost: 4,
   element: 'ice',
   attack: 2,
   durability: 5,

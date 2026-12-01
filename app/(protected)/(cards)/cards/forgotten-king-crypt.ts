@@ -9,9 +9,9 @@ export default defineCard({
   flavor: 'The king sleeps. His guards do not.',
   faction: 'void',
   restriction: { factions: ['void'] },
-  rarity: 'uncommon',
-  price: 160,
-  cost: 2,
+  rarity: 'common',
+  price: 60,
+  cost: 1,
   ability: {
     name: 'Exhume',
     text: 'The last ally of your discard pile goes on top of your deck.',

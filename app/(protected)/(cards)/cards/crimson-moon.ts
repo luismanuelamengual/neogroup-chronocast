@@ -9,9 +9,9 @@ export default defineCard({
   flavor: 'Under a red moon, secrets bleed out on their own.',
   faction: 'neutral',
   restriction: { sides: ['eclipse'] },
-  rarity: 'uncommon',
-  price: 160,
-  cost: 2,
+  rarity: 'epic',
+  price: 1100,
+  cost: 3,
   charges: 3,
   onPhaseEnd(ctx) {
     draw(ctx, ctx.owner, 1)

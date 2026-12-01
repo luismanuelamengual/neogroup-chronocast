@@ -11,7 +11,7 @@ export default defineCard({
   rarity: 'uncommon',
   weak: ['wind'],
   price: 200,
-  cost: 5,
+  cost: 4,
   tribe: 'skyship',
   attack: 6,
   health: 11,

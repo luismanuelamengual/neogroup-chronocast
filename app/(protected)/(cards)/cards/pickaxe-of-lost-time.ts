@@ -10,10 +10,10 @@ export default defineCard({
   flavor: 'It mines the hours nobody uses.',
   faction: 'clockwork',
   restriction: { factions: ['clockwork'] },
-  rarity: 'mythic',
+  rarity: 'exotic',
   element: 'time',
-  price: 4240,
-  cost: 4,
+  price: 3240,
+  cost: 5,
   attack: 5,
   durability: 4,
   attackBonus(ctx, attacker) {

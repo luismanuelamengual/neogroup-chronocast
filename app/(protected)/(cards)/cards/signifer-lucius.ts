@@ -10,7 +10,7 @@ export default defineCard({
   faction: 'bronze',
   restriction: { heroes: ['legate-varro'] },
   rarity: 'epic',
-  cost: 4,
+  cost: 5,
   tribe: 'legionnaire',
   keywords: ['guardian', 'retaliate'],
   attack: 4,

@@ -10,8 +10,8 @@ export default defineCard({
   flavor: 'Raise your blades. Raise your voices.',
   faction: 'bronze',
   restriction: { factions: ['bronze'] },
-  rarity: 'uncommon',
-  price: 140,
+  rarity: 'common',
+  price: 50,
   cost: 2,
   onPlay(ctx) {
     buffTribe(ctx, ctx.owner, 'colossus', 1, 2)

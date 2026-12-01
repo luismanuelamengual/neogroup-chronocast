@@ -9,9 +9,9 @@ export default defineCard({
   text: 'Attach to an enemy ally: when it dies, the rival discards a random card.',
   faction: 'void',
   restriction: { factions: ['void'] },
-  rarity: 'uncommon',
-  price: 160,
-  cost: 3,
+  rarity: 'common',
+  price: 60,
+  cost: 1,
   targets: ['enemyAlly'],
   onHostDeath(ctx) {
     discardRandom(ctx, ctx.opponent)

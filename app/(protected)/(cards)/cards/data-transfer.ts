@@ -12,7 +12,7 @@ export default defineCard({
   restriction: { factions: ['neon'] },
   rarity: 'common',
   price: 60,
-  cost: 1,
+  cost: 2,
   onPlay(ctx) {
     drawFromRivalDeck(ctx)
   },

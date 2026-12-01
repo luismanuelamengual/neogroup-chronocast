@@ -13,7 +13,7 @@ export default defineCard({
   rarity: 'common',
   element: 'arcane',
   price: 40,
-  cost: 1,
+  cost: 2,
   speed: 'fast',
   targets: ['enemySlot'],
   onPlay(ctx) {

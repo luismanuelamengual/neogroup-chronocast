@@ -10,9 +10,9 @@ export default defineCard({
   flavor: 'Machine oil was never meant to be drunk.',
   faction: 'clockwork',
   restriction: { factions: ['clockwork'], sides: ['eclipse'] },
-  rarity: 'uncommon',
-  price: 120,
-  cost: 1,
+  rarity: 'common',
+  price: 40,
+  cost: 2,
   targets: ['enemyAlly'],
   onPlay(ctx) {
     poison(ctx, ctx.targets[0], 2)

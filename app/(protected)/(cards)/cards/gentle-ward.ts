@@ -9,10 +9,10 @@ export default defineCard({
   flavor: 'It softens every blow.',
   faction: 'primal',
   restriction: { factions: ['primal'] },
-  rarity: 'uncommon',
+  rarity: 'legendary',
   element: 'light',
-  price: 140,
-  cost: 2,
+  price: 2080,
+  cost: 3,
   speed: 'instant',
   trigger: 'enemyAttack',
   onTrigger(ctx, event) {

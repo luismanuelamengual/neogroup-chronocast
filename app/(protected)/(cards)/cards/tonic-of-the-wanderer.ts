@@ -9,8 +9,8 @@ export default defineCard({
   faction: 'neutral',
   restriction: {},
   rarity: 'common',
-  price: 65,
-  cost: 4,
+  price: 60,
+  cost: 2,
   onPlay(ctx) {
     seek(ctx, ctx.owner, (card) => card.type === 'ally' || card.type === 'ability')
   },

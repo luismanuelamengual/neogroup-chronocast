@@ -10,9 +10,9 @@ export default defineCard({
   flavor: 'One grip, and the sword falls from your hand.',
   faction: 'bronze',
   restriction: { factions: ['bronze'] },
-  rarity: 'rare',
-  price: 420,
-  cost: 5,
+  rarity: 'legendary',
+  price: 2160,
+  cost: 4,
   armor: 3,
   durability: 5,
   ability: {

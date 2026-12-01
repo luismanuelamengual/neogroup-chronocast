@@ -10,9 +10,9 @@ export default defineCard({
   flavor: 'Paid in advance. Done in silence.',
   faction: 'neon',
   restriction: { factions: ['neon'] },
-  rarity: 'rare',
-  price: 420,
-  cost: 3,
+  rarity: 'epic',
+  price: 1100,
+  cost: 4,
   targets: ['friendlyAlly', 'enemyAlly'],
   onPlay(ctx) {
     const killer = unitAt(ctx, ctx.targets[0])

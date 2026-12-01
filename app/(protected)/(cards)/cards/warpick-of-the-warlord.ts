@@ -10,9 +10,9 @@ export default defineCard({
   flavor: 'It has broken crowns.',
   faction: 'bronze',
   restriction: { factions: ['bronze'] },
-  rarity: 'uncommon',
-  price: 120,
-  cost: 1,
+  rarity: 'common',
+  price: 40,
+  cost: 2,
   attack: 2,
   durability: 2,
   onPlay(ctx) {

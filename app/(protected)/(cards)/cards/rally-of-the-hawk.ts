@@ -10,9 +10,9 @@ export default defineCard({
   flavor: 'The hawk circles. The hunters gather.',
   faction: 'bronze',
   restriction: { factions: ['bronze'] },
-  rarity: 'common',
-  price: 55,
-  cost: 3,
+  rarity: 'rare',
+  price: 410,
+  cost: 4,
   speed: 'instant',
   targets: ['friendlyAlly'],
   onPlay(ctx) {
