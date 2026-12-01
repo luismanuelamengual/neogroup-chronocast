@@ -120,22 +120,26 @@
     filter: drop-shadow(0 3px 0 rgba(43, 35, 80, 0.25));
   }
 
+  // The Chronos it costs, on a pocket watch (StatIcon) at the top left corner.
   &__cost {
     position: absolute;
     top: 4px;
     left: 4px;
     z-index: 2;
-    display: grid;
-    place-items: center;
     width: 38px;
     height: 38px;
-    border: 3px solid var(--color-outline);
-    border-radius: 50%;
-    background: radial-gradient(circle at 35% 30%, #c9b4ff, var(--color-chronos));
-    color: white;
-    font-family: var(--font-display);
-    font-size: 1.35rem;
-    text-shadow: 0 2px 0 var(--color-outline);
+    min-width: 0;
+
+    svg {
+      inset: 0;
+      width: 38px;
+      height: 38px;
+    }
+
+    .card-view__stat-value {
+      transform: translateX(-1px);
+      font-size: 1.35rem;
+    }
   }
 
   // The rarity gem, at the bottom center of the frame.
@@ -276,36 +280,59 @@
     flex: 1;
   }
 
+  // A number over its icon (StatIcon): the icon is a little bigger than the 34px box, so the
+  // box (and its center, where the live counters of the board sit) stays where the circles were.
   &__stat {
+    position: relative;
     display: grid;
     place-items: center;
-    min-width: 34px;
+    width: 34px;
     height: 34px;
-    padding: 0 4px;
-    border: 3px solid var(--color-outline);
-    border-radius: 50%;
     color: white;
     font-family: var(--font-display);
     font-size: 1.15rem;
-    text-shadow: 0 2px 0 var(--color-outline);
+    line-height: 1;
+    text-shadow:
+      0 2px 0 var(--color-outline),
+      1px 0 0 var(--color-outline),
+      -1px 0 0 var(--color-outline),
+      0 -1px 0 var(--color-outline);
 
-    &--attack {
-      background: var(--color-attack);
+    svg {
+      position: absolute;
+      inset: -3px;
+      width: 40px;
+      height: 40px;
+      overflow: visible;
+      filter: drop-shadow(0 2px 0 rgba(27, 20, 64, 0.35));
     }
 
-    &--health {
-      background: var(--color-health);
+    &[data-digits='2'] .card-view__stat-value {
+      font-size: 0.95em;
+      letter-spacing: -0.04em;
     }
 
-    &--armor {
-      border-radius: 8px 8px 50% 50%;
-      background: var(--color-armor);
+    // The number sits on the widest part of its shape.
+    &--health .card-view__stat-value {
+      transform: translateY(3px);
     }
 
-    &--durability {
-      border-radius: 8px;
-      background: var(--color-text-secondary);
+    &--armor .card-view__stat-value {
+      transform: translateY(1px);
     }
+
+    &--durability .card-view__stat-value {
+      transform: translateY(-1px);
+      font-size: 0.95em;
+    }
+
+    &--fire .card-view__stat-value {
+      transform: translateY(3px);
+    }
+  }
+
+  &__stat-value {
+    position: relative;
   }
 
   // With its illustration the card is full art: the picture fills the whole

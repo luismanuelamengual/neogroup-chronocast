@@ -13,6 +13,7 @@ import { cardSide } from '@/app/(protected)/(engine)/utils/deckRules'
 import { translateCard } from '@/app/i18n/cards'
 import { useI18n } from '@/app/i18n/I18nProvider'
 import { Translator } from '@/app/i18n/translate'
+import StatIcon, { attackKind } from './StatIcon'
 
 const TYPE_GLYPHS: Record<CardDefinition['type'], string> = {
   hero: '👑',
@@ -100,11 +101,11 @@ function elementList(elements: Element[], t: Translator): string {
   return elements.map((element) => `${ELEMENT_ICONS[element]} ${t(`game.elements.${element}`)}`).join(', ')
 }
 
-/** The keywords line of a card, e.g. "🔥 Fire. Guardian. Thorns 4. Resists: ❄️ Ice." */
+/**
+ * The keywords line of a card, e.g. "Guardian. Thorns 4. Resists: ❄️ Ice." The element of an attack is
+ * not in it: the attack's icon shows it (StatIcon).
+ */
 function keywordsLine(card: CardDefinition, t: Translator): string {
-  // Abilities and the rest say it in their text; allies and weapons attack with it.
-  const attacks = card.type === 'ally' || card.type === 'weapon'
-  const element = card.element && attacks ? [`${elementList([card.element], t)}.`] : []
   // A bow and its kin attack at range, an energy weapon quick: shown like their keywords.
   const implied: Keyword[] = [
     ...(isRangedWeapon(card) ? (['ranged'] as const) : []),
@@ -116,7 +117,7 @@ function keywordsLine(card: CardDefinition, t: Translator): string {
   const resist = card.resist?.length ? [`${t('game.resists', { elements: elementList(card.resist, t) })}.`] : []
   const weak = card.weak?.length ? [`${t('game.weakTo', { elements: elementList(card.weak, t) })}.`] : []
 
-  return [...element, ...keywords, ...resist, ...weak].join(' ')
+  return [...keywords, ...resist, ...weak].join(' ')
 }
 
 interface CardViewProps {
@@ -291,7 +292,7 @@ export default function CardView({ card: original, art, thumb = false }: CardVie
         )}
       </div>
 
-      {card.type !== 'hero' && <span className="card-view__cost">{card.cost}</span>}
+      {card.type !== 'hero' && <StatIcon kind="cost" value={card.cost} className="card-view__cost" />}
       <span className="card-view__gem" title={t(`game.rarities.${card.rarity}`)} />
       {sideBadge(card, t)}
 
@@ -318,13 +319,11 @@ export default function CardView({ card: original, art, thumb = false }: CardVie
 
       {hasStats && (
         <div className="card-view__stats">
-          {card.attack != null && <span className="card-view__stat card-view__stat--attack">{card.attack}</span>}
-          {card.armor != null && <span className="card-view__stat card-view__stat--armor">{card.armor}</span>}
+          {card.attack != null && <StatIcon kind="attack" value={card.attack} attack={attackKind(card)} />}
+          {card.armor != null && <StatIcon kind="armor" value={card.armor} />}
           <span className="card-view__spacer" />
-          {card.durability != null && (
-            <span className="card-view__stat card-view__stat--durability">{card.durability}</span>
-          )}
-          {card.health != null && <span className="card-view__stat card-view__stat--health">{card.health}</span>}
+          {card.durability != null && <StatIcon kind="durability" value={card.durability} />}
+          {card.health != null && <StatIcon kind="health" value={card.health} />}
         </div>
       )}
     </article>
