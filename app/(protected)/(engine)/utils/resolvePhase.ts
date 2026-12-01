@@ -517,7 +517,7 @@ interface Striker {
  * An attack against a slot of the rival. Aimed at the hero, a guardian takes
  * it (not a ranged attack, which flies over it). An empty slot (the ally moved away or died) is a miss. Allies don't
  * strike back, except those with `retaliate` against a melee attack; thorns
- * hurt the attacker either way.
+ * hurt the attacker either way. A hero with a weapon equipped always has retaliate.
  */
 function strike(engine: MatchEngine, striker: Striker, target: SlotRef): void {
   const enemy = target.player
@@ -539,7 +539,7 @@ function strike(engine: MatchEngine, striker: Striker, target: SlotRef): void {
     attack: true,
     attackerUid: striker.unitUid
   }
-  const hitAttacker = (amount: number, defenderUid: number, element?: Element) =>
+  const hitAttacker = (amount: number, defenderUid: number | null, element?: Element) =>
     striker.unitUid == null
       ? engine.damageHero(striker.ref.player, amount, {
           player: enemy,
@@ -553,6 +553,14 @@ function strike(engine: MatchEngine, striker: Striker, target: SlotRef): void {
   if (aimed.slot === 'hero') {
     engine.emit({ type: 'attack', attacker: striker.ref, target: aimed })
     engine.damageHero(enemy, striker.amount + bonus, source)
+
+    // A hero with a weapon has retaliate: it strikes back at melee attackers with its weapon's attack
+    // (without wearing it down: only its own attacks cost durability).
+    const weapon = engine.player(enemy).hero.weapon
+
+    if (!striker.ranged && weapon) {
+      hitAttacker(weapon.attack, null, getCard(weapon.card.cardId).element)
+    }
 
     return
   }

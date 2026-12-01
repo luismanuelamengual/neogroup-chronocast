@@ -409,6 +409,54 @@ describe('keywords', () => {
     expect(next.players.a.hero.health).toBe(state.players.a.hero.health - 10)
   })
 
+  it('a hero with a weapon strikes back at melee attackers with its weapon attack', () => {
+    const state = richMatch()
+    const soldier = place(state, 'a', 'test-soldier', 0)
+
+    state.players.b.hero.weapon = { card: { uid: 901, cardId: 'test-sword' }, attack: 7, durability: 2 }
+
+    const { state: next } = run(state, timeline({ kind: 'allyAttack', allyUid: soldier.uid, target: HERO_B }))
+
+    expect(next.players.b.hero.health).toBe(state.players.b.hero.health - 10)
+    expect(next.players.a.allies[0]?.health).toBe(13)
+    // Striking back does not wear the weapon down.
+    expect(next.players.b.hero.weapon?.durability).toBe(2)
+  })
+
+  it('a hero with a weapon does not strike back at ranged attackers', () => {
+    const state = richMatch()
+    const archer = place(state, 'a', 'test-archer', 0)
+
+    state.players.b.hero.weapon = { card: { uid: 901, cardId: 'test-sword' }, attack: 7, durability: 2 }
+
+    const { state: next } = run(state, timeline({ kind: 'allyAttack', allyUid: archer.uid, target: HERO_B }))
+
+    expect(next.players.a.allies[0]?.health).toBe(10)
+  })
+
+  it('a hero without a weapon does not strike back', () => {
+    const state = richMatch()
+    const soldier = place(state, 'a', 'test-soldier', 0)
+
+    const { state: next } = run(state, timeline({ kind: 'allyAttack', allyUid: soldier.uid, target: HERO_B }))
+
+    expect(next.players.a.allies[0]?.health).toBe(20)
+  })
+
+  it('two armed heroes trade blows: the attacker loses durability, the defender does not', () => {
+    const state = richMatch()
+
+    state.players.a.hero.weapon = { card: { uid: 900, cardId: 'test-sword' }, attack: 10, durability: 3 }
+    state.players.b.hero.weapon = { card: { uid: 901, cardId: 'test-sword' }, attack: 4, durability: 3 }
+
+    const { state: next } = run(state, timeline({ kind: 'heroAttack', target: HERO_B }))
+
+    expect(next.players.b.hero.health).toBe(state.players.b.hero.health - 10)
+    expect(next.players.a.hero.health).toBe(state.players.a.hero.health - 4)
+    expect(next.players.a.hero.weapon?.durability).toBe(2)
+    expect(next.players.b.hero.weapon?.durability).toBe(3)
+  })
+
   it('thorns hurt even ranged attackers', () => {
     const state = richMatch()
     const archer = place(state, 'a', 'test-archer', 0)
