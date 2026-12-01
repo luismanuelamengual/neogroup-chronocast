@@ -70,6 +70,10 @@ Collectible card game illustration, painted cartoon style, very vivid and satura
 
 Collectible card game illustration, painted cartoon style, very vivid and saturated colors, high contrast, clean thick outlines, dramatic lighting, one clear main subject in sharp focus filling most of the frame, simple soft-focus background with few objects, muted and darker than the subject, vertical framing, no text, no frame, no watermark. the Time Rift between eras, floating fragments of different centuries, turquoise rift light, hourglasses and clock motifs. the object or magical effect itself is the only subject, no people, no characters, no hands, no creatures holding it. Blast of Lightning: a violent explosion of energy, crackling with forked lightning, over rooftops at night, framed by drifting embers, magenta accents, mage style
 
+**bloodclock.png** (1024×1280)
+
+Collectible card game illustration, painted cartoon style, very vivid and saturated colors, high contrast, clean thick outlines, dramatic lighting, one clear main subject in sharp focus filling most of the frame, simple soft-focus background with few objects, muted and darker than the subject, vertical framing, no text, no frame, no watermark. the Time Rift between eras, floating fragments of different centuries, turquoise rift light, hourglasses and clock motifs. the object or magical effect itself is the only subject, no people, no characters, no hands, no creatures holding it. Bloodclock: an ornate black iron pocket watch with dripping red liquid instead of hands, a thorny chain wrapped around it, floating over a dark altar, crimson glow
+
 **bold-gust.png** (1024×1280)
 
 Collectible card game illustration, painted cartoon style, very vivid and saturated colors, high contrast, clean thick outlines, dramatic lighting, one clear main subject in sharp focus filling most of the frame, simple soft-focus background with few objects, muted and darker than the subject, vertical framing, no text, no frame, no watermark. the Time Rift between eras, floating fragments of different centuries, turquoise rift light, hourglasses and clock motifs. Bold Gust: an elemental gust with a serpent-like coil made of ember red sparks, mid-stride, time rift wanderer style
@@ -109,10 +113,6 @@ Collectible card game illustration, painted cartoon style, very vivid and satura
 **dreaming-pythia.png** (1024×1280)
 
 Collectible card game illustration, painted cartoon style, very vivid and saturated colors, high contrast, clean thick outlines, dramatic lighting, one clear main subject in sharp focus filling most of the frame, simple soft-focus background with few objects, muted and darker than the subject, vertical framing, no text, no frame, no watermark. the Time Rift between eras, floating fragments of different centuries, turquoise rift light, hourglasses and clock motifs. Dreaming Pythia: a stocky adult woman with warm beige skin, sandy hair in twin buns and round spectacles, dressed in flowing white robes with a laurel crown, breathing glowing vapors, with a haunted stare, cobalt blue accents, mystic healer style
-
-**ember-of-the-rift.png** (1024×1280)
-
-Collectible card game illustration, painted cartoon style, very vivid and saturated colors, high contrast, clean thick outlines, dramatic lighting, one clear main subject in sharp focus filling most of the frame, simple soft-focus background with few objects, muted and darker than the subject, vertical framing, no text, no frame, no watermark. the Time Rift between eras, floating fragments of different centuries, turquoise rift light, hourglasses and clock motifs. Ember of the Rift: an elemental ember with a jagged crystal body made of pale turquoise rift light, roaring with jaws wide open, time rift wanderer style
 
 **ethereal-apprentice.png** (1024×1280)
 
@@ -197,10 +197,6 @@ Collectible card game illustration, painted cartoon style, very vivid and satura
 **hourglass-shard-of-borrowed-hours.png** (1024×1280)
 
 Collectible card game illustration, painted cartoon style, very vivid and saturated colors, high contrast, clean thick outlines, dramatic lighting, one clear main subject in sharp focus filling most of the frame, simple soft-focus background with few objects, muted and darker than the subject, vertical framing, no text, no frame, no watermark. the Time Rift between eras, floating fragments of different centuries, turquoise rift light, hourglasses and clock motifs. the object or magical effect itself is the only subject, no people, no characters, no hands, no creatures holding it. Hourglass Shard of Borrowed Hours: a small shard made of pale ash wood wrapped in red cloth, leaning against a ruined wall, diagonal dynamic composition, ivory accents, time rift wanderer style
-
-**iron-gorgon.png** (1024×1280)
-
-Collectible card game illustration, painted cartoon style, very vivid and saturated colors, high contrast, clean thick outlines, dramatic lighting, one clear main subject in sharp focus filling most of the frame, simple soft-focus background with few objects, muted and darker than the subject, vertical framing, no text, no frame, no watermark. the Time Rift between eras, floating fragments of different centuries, turquoise rift light, hourglasses and clock motifs. Iron Gorgon: a gorgon with bronze-tinted skin and a cracked marble crown, charging head-on, indigo accents, warrior style
 
 **keen-eyed-hide.png** (1024×1280)
 
@@ -330,6 +326,10 @@ Collectible card game illustration, painted cartoon style, very vivid and satura
 
 Collectible card game illustration, painted cartoon style, very vivid and saturated colors, high contrast, clean thick outlines, dramatic lighting, one clear main subject in sharp focus filling most of the frame, simple soft-focus background with few objects, muted and darker than the subject, vertical framing, no text, no frame, no watermark. the Time Rift between eras, floating fragments of different centuries, turquoise rift light, hourglasses and clock motifs. Scholarly Pyromancer: a lanky young gnome man with golden skin, salt-and-pepper hair in an undercut, a pointed goatee and war paint stripes, dressed in a crimson mantle with ember-edged sleeves, conjuring a spiral of flame, with a haunted stare, gold accents, mage style
 
+**shadow-tithe.png** (1024×1280)
+
+Collectible card game illustration, painted cartoon style, very vivid and saturated colors, high contrast, clean thick outlines, dramatic lighting, one clear main subject in sharp focus filling most of the frame, simple soft-focus background with few objects, muted and darker than the subject, vertical framing, no text, no frame, no watermark. the Time Rift between eras, floating fragments of different centuries, turquoise rift light, hourglasses and clock motifs. the object or magical effect itself is the only subject, no people, no characters, no hands, no creatures holding it. Shadow Tithe: a hooded hand dropping glowing red blood drops into a black offering bowl, purple smoke rising into whispering shadow shapes, dark ritual mood
+
 **sharp-blessing.png** (1024×1280)
 
 Collectible card game illustration, painted cartoon style, very vivid and saturated colors, high contrast, clean thick outlines, dramatic lighting, one clear main subject in sharp focus filling most of the frame, simple soft-focus background with few objects, muted and darker than the subject, vertical framing, no text, no frame, no watermark. the Time Rift between eras, floating fragments of different centuries, turquoise rift light, hourglasses and clock motifs. the object or magical effect itself is the only subject, no people, no characters, no hands, no creatures holding it. Sharp Blessing: an enchanted blessing made of crystal and silver filigree, on a fur rug, centered and seen from slightly below, emerald accents, hunter style
@@ -337,10 +337,6 @@ Collectible card game illustration, painted cartoon style, very vivid and satura
 **sharp-crossbow.png** (1024×1280)
 
 Collectible card game illustration, painted cartoon style, very vivid and saturated colors, high contrast, clean thick outlines, dramatic lighting, one clear main subject in sharp focus filling most of the frame, simple soft-focus background with few objects, muted and darker than the subject, vertical framing, no text, no frame, no watermark. the Time Rift between eras, floating fragments of different centuries, turquoise rift light, hourglasses and clock motifs. the object or magical effect itself is the only subject, no people, no characters, no hands, no creatures holding it. Sharp Crossbow: a single crossbow made of blackened iron with gold inlay, half buried in snow, dramatic backlight, gold accents, hunter style
-
-**sharp-raptor.png** (1024×1280)
-
-Collectible card game illustration, painted cartoon style, very vivid and saturated colors, high contrast, clean thick outlines, dramatic lighting, one clear main subject in sharp focus filling most of the frame, simple soft-focus background with few objects, muted and darker than the subject, vertical framing, no text, no frame, no watermark. the Time Rift between eras, floating fragments of different centuries, turquoise rift light, hourglasses and clock motifs. Sharp Raptor: a raptor with a jet black hide with an emerald sheen and a broken tooth, pawing the ground, magenta accents, hunter style
 
 **spark-of-the-crossroads.png** (1024×1280)
 
@@ -366,10 +362,6 @@ Collectible card game illustration, painted cartoon style, very vivid and satura
 
 Collectible card game illustration, painted cartoon style, very vivid and saturated colors, high contrast, clean thick outlines, dramatic lighting, one clear main subject in sharp focus filling most of the frame, simple soft-focus background with few objects, muted and darker than the subject, vertical framing, no text, no frame, no watermark. the Time Rift between eras, floating fragments of different centuries, turquoise rift light, hourglasses and clock motifs. Stone Golem of Lightning: an elemental golem with a flickering winged shape made of deep teal water, sniffing the air, mage style
 
-**stone-golem-of-mana.png** (1024×1280)
-
-Collectible card game illustration, painted cartoon style, very vivid and saturated colors, high contrast, clean thick outlines, dramatic lighting, one clear main subject in sharp focus filling most of the frame, simple soft-focus background with few objects, muted and darker than the subject, vertical framing, no text, no frame, no watermark. the Time Rift between eras, floating fragments of different centuries, turquoise rift light, hourglasses and clock motifs. Stone Golem of Mana: an elemental golem with a swirling vortex shape made of molten orange and black rock, circling warily, mage style
-
 **stray-cartographer.png** (1024×1280)
 
 Collectible card game illustration, painted cartoon style, very vivid and saturated colors, high contrast, clean thick outlines, dramatic lighting, one clear main subject in sharp focus filling most of the frame, simple soft-focus background with few objects, muted and darker than the subject, vertical framing, no text, no frame, no watermark. the Time Rift between eras, floating fragments of different centuries, turquoise rift light, hourglasses and clock motifs. Stray Cartographer: a lanky elderly catfolk man with silver hair in a messy bun, mutton chops and a gap-toothed grin, wearing a feathered cap, dressed in a colonial explorer jacket covered in pockets, unrolling a living map of shifting lands, with grim determination, teal accents, time rift wanderer style
@@ -393,10 +385,6 @@ Collectible card game illustration, painted cartoon style, very vivid and satura
 **timeless-rune.png** (1024×1280)
 
 Collectible card game illustration, painted cartoon style, very vivid and saturated colors, high contrast, clean thick outlines, dramatic lighting, one clear main subject in sharp focus filling most of the frame, simple soft-focus background with few objects, muted and darker than the subject, vertical framing, no text, no frame, no watermark. the Time Rift between eras, floating fragments of different centuries, turquoise rift light, hourglasses and clock motifs. the object or magical effect itself is the only subject, no people, no characters, no hands, no creatures holding it. Timeless Rune: an enchanted rune made of rough stone and sinew, leaning against a ruined wall, centered and seen from slightly below, gold accents, time rift wanderer style
-
-**timeless-tide.png** (1024×1280)
-
-Collectible card game illustration, painted cartoon style, very vivid and saturated colors, high contrast, clean thick outlines, dramatic lighting, one clear main subject in sharp focus filling most of the frame, simple soft-focus background with few objects, muted and darker than the subject, vertical framing, no text, no frame, no watermark. the Time Rift between eras, floating fragments of different centuries, turquoise rift light, hourglasses and clock motifs. Timeless Tide: an elemental tide with a flickering winged shape made of icy blue and white crystal, mid-stride, time rift wanderer style
 
 **tonic-of-the-wanderer.png** (1024×1280)
 
@@ -442,10 +430,6 @@ Collectible card game illustration, painted cartoon style, very vivid and satura
 
 Collectible card game illustration, painted cartoon style, very vivid and saturated colors, high contrast, clean thick outlines, dramatic lighting, one clear main subject in sharp focus filling most of the frame, simple soft-focus background with few objects, muted and darker than the subject, vertical framing, no text, no frame, no watermark. the Time Rift between eras, floating fragments of different centuries, turquoise rift light, hourglasses and clock motifs. Weary Merchant: a towering adult woman with freckled fair skin, blue-black hair in a high ponytail and war paint stripes, wearing a straw hat, dressed in a monk robe with a futuristic utility belt, balancing a scale heaped with glowing trinkets, with wide-eyed wonder, ivory accents, time rift wanderer style
 
-**wild-tyrant.png** (1024×1280)
-
-Collectible card game illustration, painted cartoon style, very vivid and saturated colors, high contrast, clean thick outlines, dramatic lighting, one clear main subject in sharp focus filling most of the frame, simple soft-focus background with few objects, muted and darker than the subject, vertical framing, no text, no frame, no watermark. the Time Rift between eras, floating fragments of different centuries, turquoise rift light, hourglasses and clock motifs. Wild Tyrant: a tyrant with a slate-blue hide with white bands and a scarred snout, circling warily, violet accents, hunter style
-
 ## side-dawn
 
 **acolyte-of-spirits.png** (1024×1280)
@@ -456,13 +440,9 @@ Collectible card game illustration, painted cartoon style, very vivid and satura
 
 Collectible card game illustration, painted cartoon style, very vivid and saturated colors, high contrast, clean thick outlines, dramatic lighting, one clear main subject in sharp focus filling most of the frame, simple soft-focus background with few objects, muted and darker than the subject, vertical framing, no text, no frame, no watermark. the Time Rift between eras, floating fragments of different centuries, turquoise rift light, hourglasses and clock motifs. the object or magical effect itself is the only subject, no people, no characters, no hands, no creatures holding it. Amber-Eyed Blessing: a halo of soft light over an empty altar, over a stormy battlefield, seen from above, lime green accents, prehistoric jungle era style
 
-**banshee-of-grace.png** (1024×1280)
+**ashen-pyromancer.png** (1024×1280)
 
-Collectible card game illustration, painted cartoon style, very vivid and saturated colors, high contrast, clean thick outlines, dramatic lighting, one clear main subject in sharp focus filling most of the frame, simple soft-focus background with few objects, muted and darker than the subject, vertical framing, no text, no frame, no watermark. the Time Rift between eras, floating fragments of different centuries, turquoise rift light, hourglasses and clock motifs. Banshee of Grace: a banshee with ash-grey skin and a wailing open mouth, turning its head toward the viewer, indigo accents, mystic healer style
-
-**banshee-of-light.png** (1024×1280)
-
-Collectible card game illustration, painted cartoon style, very vivid and saturated colors, high contrast, clean thick outlines, dramatic lighting, one clear main subject in sharp focus filling most of the frame, simple soft-focus background with few objects, muted and darker than the subject, vertical framing, no text, no frame, no watermark. the Time Rift between eras, floating fragments of different centuries, turquoise rift light, hourglasses and clock motifs. Banshee of Light: a banshee with translucent blue ectoplasm and rusted chains, circling warily, rose pink accents, mystic healer style
+Collectible card game illustration, painted cartoon style, very vivid and saturated colors, high contrast, clean thick outlines, dramatic lighting, one clear main subject in sharp focus filling most of the frame, simple soft-focus background with few objects, muted and darker than the subject, vertical framing, no text, no frame, no watermark. the Time Rift between eras, floating fragments of different centuries, turquoise rift light, hourglasses and clock motifs. Ashen Pyromancer: a pyromancer whose skin is cracked like cooling ash, flames pouring from their hands and scorching their own robes, dark ritual mood
 
 **beacon-of-mercy.png** (1024×1280)
 
@@ -476,6 +456,14 @@ Collectible card game illustration, painted cartoon style, very vivid and satura
 
 Collectible card game illustration, painted cartoon style, very vivid and saturated colors, high contrast, clean thick outlines, dramatic lighting, one clear main subject in sharp focus filling most of the frame, simple soft-focus background with few objects, muted and darker than the subject, vertical framing, no text, no frame, no watermark. the Time Rift between eras, floating fragments of different centuries, turquoise rift light, hourglasses and clock motifs. the object or magical effect itself is the only subject, no people, no characters, no hands, no creatures holding it. Blessed Idol: an ancient idol made of carved obsidian, standing in shallow water, close-up filling the frame, saffron yellow accents, mystic healer style
 
+**bloodied-hitman.png** (1024×1280)
+
+Collectible card game illustration, painted cartoon style, very vivid and saturated colors, high contrast, clean thick outlines, dramatic lighting, one clear main subject in sharp focus filling most of the frame, simple soft-focus background with few objects, muted and darker than the subject, vertical framing, no text, no frame, no watermark. the Time Rift between eras, floating fragments of different centuries, turquoise rift light, hourglasses and clock motifs. Bloodied Hitman: a hunched elderly man with light brown skin, a shaved head and a crooked broken nose, wearing a street hood, dressed in a leather duster with LED fringe, holding a silenced pistol, with a sly grin, saffron yellow accents, warrior style
+
+**bloodsworn-cutthroat.png** (1024×1280)
+
+Collectible card game illustration, painted cartoon style, very vivid and saturated colors, high contrast, clean thick outlines, dramatic lighting, one clear main subject in sharp focus filling most of the frame, simple soft-focus background with few objects, muted and darker than the subject, vertical framing, no text, no frame, no watermark. the Time Rift between eras, floating fragments of different centuries, turquoise rift light, hourglasses and clock motifs. Bloodsworn Cutthroat: a lean cutthroat licking a curved dagger dripping red in a moonlit alley, crimson scarf, dark ritual mood
+
 **bodyguard-of-the-vanguard.png** (1024×1280)
 
 Collectible card game illustration, painted cartoon style, very vivid and saturated colors, high contrast, clean thick outlines, dramatic lighting, one clear main subject in sharp focus filling most of the frame, simple soft-focus background with few objects, muted and darker than the subject, vertical framing, no text, no frame, no watermark. the Time Rift between eras, floating fragments of different centuries, turquoise rift light, hourglasses and clock motifs. Bodyguard of the Vanguard: a willowy adult android woman with a smooth metal scalp and a bandaged forehead, wearing a tinted visor, dressed in a hooded street jacket with glowing seams, raising a riot shield, with a haunted stare, crimson accents, warrior style
@@ -484,9 +472,17 @@ Collectible card game illustration, painted cartoon style, very vivid and satura
 
 Collectible card game illustration, painted cartoon style, very vivid and saturated colors, high contrast, clean thick outlines, dramatic lighting, one clear main subject in sharp focus filling most of the frame, simple soft-focus background with few objects, muted and darker than the subject, vertical framing, no text, no frame, no watermark. the Time Rift between eras, floating fragments of different centuries, turquoise rift light, hourglasses and clock motifs. the object or magical effect itself is the only subject, no people, no characters, no hands, no creatures holding it. Bold Blessing: a halo of soft light over an empty altar, above a calm lake at dusk, diagonal dynamic composition, crimson accents, prehistoric jungle era style
 
+**bounty-hunter-of-flame.png** (1024×1280)
+
+Collectible card game illustration, painted cartoon style, very vivid and saturated colors, high contrast, clean thick outlines, dramatic lighting, one clear main subject in sharp focus filling most of the frame, simple soft-focus background with few objects, muted and darker than the subject, vertical framing, no text, no frame, no watermark. the Time Rift between eras, floating fragments of different centuries, turquoise rift light, hourglasses and clock motifs. Bounty Hunter of Flame: a willowy elderly halfling woman with deep brown skin, silver hair in twin buns and heterochromatic eyes, wearing a bowler hat, dressed in a kimono with brass shoulder plates, holding a wanted poster and a coiled lasso, with wide-eyed wonder, turquoise accents, mage style
+
 **bounty-hunter-of-the-rift.png** (1024×1280)
 
 Collectible card game illustration, painted cartoon style, very vivid and saturated colors, high contrast, clean thick outlines, dramatic lighting, one clear main subject in sharp focus filling most of the frame, simple soft-focus background with few objects, muted and darker than the subject, vertical framing, no text, no frame, no watermark. the Time Rift between eras, floating fragments of different centuries, turquoise rift light, hourglasses and clock motifs. Bounty Hunter of the Rift: a hunched young orc man with ash brown hair in twin buns, a pointed goatee and glowing tattoos on the cheeks, wearing a beaded headband, dressed in a poncho woven with hourglass patterns, holding a wanted poster and a coiled lasso, with a confident smirk, rose pink accents, time rift wanderer style
+
+**bounty-hunter-of-the-silent-trail.png** (1024×1280)
+
+Collectible card game illustration, painted cartoon style, very vivid and saturated colors, high contrast, clean thick outlines, dramatic lighting, one clear main subject in sharp focus filling most of the frame, simple soft-focus background with few objects, muted and darker than the subject, vertical framing, no text, no frame, no watermark. the Time Rift between eras, floating fragments of different centuries, turquoise rift light, hourglasses and clock motifs. Bounty Hunter of the Silent Trail: a towering adult owlfolk woman with sandy feathers and a jeweled brow piercing, dressed in a 1920s pinstripe suit with a tattered cape, holding a wanted poster and a coiled lasso, with a confident smirk, amber accents, hunter style
 
 **brave-fortune-teller.png** (1024×1280)
 
@@ -496,17 +492,17 @@ Collectible card game illustration, painted cartoon style, very vivid and satura
 
 Collectible card game illustration, painted cartoon style, very vivid and saturated colors, high contrast, clean thick outlines, dramatic lighting, one clear main subject in sharp focus filling most of the frame, simple soft-focus background with few objects, muted and darker than the subject, vertical framing, no text, no frame, no watermark. the Time Rift between eras, floating fragments of different centuries, turquoise rift light, hourglasses and clock motifs. Brave Squire: a lanky elderly goblin woman with salt-and-pepper hair in thick dreadlocks and sharp cheekbones, wearing a tricorn hat, dressed in a pirate greatcoat with clock-face buttons, carrying an oversized shield, with a confident smirk, turquoise accents, warrior style
 
-**chimera-of-the-shieldwall.png** (1024×1280)
-
-Collectible card game illustration, painted cartoon style, very vivid and saturated colors, high contrast, clean thick outlines, dramatic lighting, one clear main subject in sharp focus filling most of the frame, simple soft-focus background with few objects, muted and darker than the subject, vertical framing, no text, no frame, no watermark. the Time Rift between eras, floating fragments of different centuries, turquoise rift light, hourglasses and clock motifs. Chimera of the Shieldwall: a chimera with a golden hide and laurel leaves tangled in it, pawing the ground, magenta accents, warrior style
-
 **clever-chrononaut.png** (1024×1280)
 
 Collectible card game illustration, painted cartoon style, very vivid and saturated colors, high contrast, clean thick outlines, dramatic lighting, one clear main subject in sharp focus filling most of the frame, simple soft-focus background with few objects, muted and darker than the subject, vertical framing, no text, no frame, no watermark. the Time Rift between eras, floating fragments of different centuries, turquoise rift light, hourglasses and clock motifs. Clever Chrononaut: a towering adult halfling woman with umber skin, sandy hair in cornrows and a burn scar on the jaw, dressed in a patchwork coat stitched from fabrics of many centuries, adjusting a brass time compass on the wrist, with a booming laugh, ivory accents, time rift wanderer style
 
-**courage-of-the-ancestors.png** (1024×1280)
+**codebreaker-of-the-hawk.png** (1024×1280)
 
-Collectible card game illustration, painted cartoon style, very vivid and saturated colors, high contrast, clean thick outlines, dramatic lighting, one clear main subject in sharp focus filling most of the frame, simple soft-focus background with few objects, muted and darker than the subject, vertical framing, no text, no frame, no watermark. the Time Rift between eras, floating fragments of different centuries, turquoise rift light, hourglasses and clock motifs. the object or magical effect itself is the only subject, no people, no characters, no hands, no creatures holding it. Courage of the Ancestors: a lion-head emblem blazing with golden light, over a stormy battlefield, seen from above, tangerine accents, mystic healer style
+Collectible card game illustration, painted cartoon style, very vivid and saturated colors, high contrast, clean thick outlines, dramatic lighting, one clear main subject in sharp focus filling most of the frame, simple soft-focus background with few objects, muted and darker than the subject, vertical framing, no text, no frame, no watermark. the Time Rift between eras, floating fragments of different centuries, turquoise rift light, hourglasses and clock motifs. Codebreaker of the Hawk: a broad-shouldered young man with sun-weathered bronze skin, charcoal grey hair in a topknot, mutton chops and a beaded chin piercing, dressed in a lab coat with VR rig, twisting a cube of glowing code, with a haunted stare, turquoise accents, hunter style
+
+**dark-whisperer.png** (1024×1280)
+
+Collectible card game illustration, painted cartoon style, very vivid and saturated colors, high contrast, clean thick outlines, dramatic lighting, one clear main subject in sharp focus filling most of the frame, simple soft-focus background with few objects, muted and darker than the subject, vertical framing, no text, no frame, no watermark. the Time Rift between eras, floating fragments of different centuries, turquoise rift light, hourglasses and clock motifs. Dark Whisperer: a pale oracle whispering into a hooded ear, violet smoke threads drawing power from a distant hero, dark ritual mood
 
 **dawn-almanac.png** (1024×1280)
 
@@ -515,10 +511,6 @@ Collectible card game illustration, painted cartoon style, very vivid and satura
 **dawn-sigil.png** (1024×1280)
 
 Collectible card game illustration, painted cartoon style, very vivid and saturated colors, high contrast, clean thick outlines, dramatic lighting, one clear main subject in sharp focus filling most of the frame, simple soft-focus background with few objects, muted and darker than the subject, vertical framing, no text, no frame, no watermark. the Time Rift between eras, floating fragments of different centuries, turquoise rift light, hourglasses and clock motifs. the object or magical effect itself is the only subject, no people, no characters, no hands, no creatures holding it. Dawn Sigil: a floating golden sun-disc seal engraved with clock numerals, radiating warm sunrise rays, centered and seen from slightly below, misty valley at first light in the background
-
-**dawnbell-healer.png** (1024×1280)
-
-Collectible card game illustration, painted cartoon style, very vivid and saturated colors, high contrast, clean thick outlines, dramatic lighting, one clear main subject in sharp focus filling most of the frame, simple soft-focus background with few objects, muted and darker than the subject, vertical framing, no text, no frame, no watermark. the Time Rift between eras, floating fragments of different centuries, turquoise rift light, hourglasses and clock motifs. Dawnbell Healer: a small fae healer ringing a tiny silver bell that sprinkles glowing motes over allies, mystic healer style
 
 **dawnguard-paladin.png** (1024×1280)
 
@@ -532,10 +524,6 @@ Collectible card game illustration, painted cartoon style, very vivid and satura
 
 Collectible card game illustration, painted cartoon style, very vivid and saturated colors, high contrast, clean thick outlines, dramatic lighting, one clear main subject in sharp focus filling most of the frame, simple soft-focus background with few objects, muted and darker than the subject, vertical framing, no text, no frame, no watermark. the Time Rift between eras, floating fragments of different centuries, turquoise rift light, hourglasses and clock motifs. the object or magical effect itself is the only subject, no people, no characters, no hands, no creatures holding it. Dawn's Hope: a lone knight kneeling on a battlefield at night, the first ray of sunrise breaking through dark clouds onto her raised hand, golden light, hopeful
 
-**dawnwing-griffin.png** (1024×1280)
-
-Collectible card game illustration, painted cartoon style, very vivid and saturated colors, high contrast, clean thick outlines, dramatic lighting, one clear main subject in sharp focus filling most of the frame, simple soft-focus background with few objects, muted and darker than the subject, vertical framing, no text, no frame, no watermark. the Time Rift between eras, floating fragments of different centuries, turquoise rift light, hourglasses and clock motifs. Dawnwing Griffin: a white-feathered griffin with golden-tipped wings landing in a burst of morning light that washes away green poison mist, mystic healer style
-
 **devout-haruspex.png** (1024×1280)
 
 Collectible card game illustration, painted cartoon style, very vivid and saturated colors, high contrast, clean thick outlines, dramatic lighting, one clear main subject in sharp focus filling most of the frame, simple soft-focus background with few objects, muted and darker than the subject, vertical framing, no text, no frame, no watermark. the Time Rift between eras, floating fragments of different centuries, turquoise rift light, hourglasses and clock motifs. Devout Haruspex: a muscular middle-aged woman with sun-weathered bronze skin, jet black hair spiky and a scar across one eye, wearing a golden diadem, dressed in a sea-green himation with pearl strands, reading signs in a golden bowl, with grim determination, tangerine accents, mystic healer style
@@ -548,13 +536,17 @@ Collectible card game illustration, painted cartoon style, very vivid and satura
 
 Collectible card game illustration, painted cartoon style, very vivid and saturated colors, high contrast, clean thick outlines, dramatic lighting, one clear main subject in sharp focus filling most of the frame, simple soft-focus background with few objects, muted and darker than the subject, vertical framing, no text, no frame, no watermark. the Time Rift between eras, floating fragments of different centuries, turquoise rift light, hourglasses and clock motifs. Dreaming Seer: a broad-shouldered elderly man with pale skin, silver hair in a sharp bob, heavy stubble and a dusting of freckles, wearing a laurel wreath, dressed in linen robes painted with eye symbols, gazing into a bowl of water, with a fierce scowl, teal accents, mystic healer style
 
-**flask-of-dawn.png** (1024×1280)
+**eclipse-assassin.png** (1024×1280)
 
-Collectible card game illustration, painted cartoon style, very vivid and saturated colors, high contrast, clean thick outlines, dramatic lighting, one clear main subject in sharp focus filling most of the frame, simple soft-focus background with few objects, muted and darker than the subject, vertical framing, no text, no frame, no watermark. the Time Rift between eras, floating fragments of different centuries, turquoise rift light, hourglasses and clock motifs. the object or magical effect itself is the only subject, no people, no characters, no hands, no creatures holding it. Flask of Dawn: a small flask made of crystal and silver filigree, on a workbench with tools, centered and seen from slightly below, lime green accents, time rift wanderer style
+Collectible card game illustration, painted cartoon style, very vivid and saturated colors, high contrast, clean thick outlines, dramatic lighting, one clear main subject in sharp focus filling most of the frame, simple soft-focus background with few objects, muted and darker than the subject, vertical framing, no text, no frame, no watermark. the Time Rift between eras, floating fragments of different centuries, turquoise rift light, hourglasses and clock motifs. Guild Assassin: a shadow-cloaked assassin with a blade of black glass under a darkened sun, a fallen guard at their feet, dark ritual mood
 
-**flask-of-the-wanderer.png** (1024×1280)
+**eclipse-witch.png** (1024×1280)
 
-Collectible card game illustration, painted cartoon style, very vivid and saturated colors, high contrast, clean thick outlines, dramatic lighting, one clear main subject in sharp focus filling most of the frame, simple soft-focus background with few objects, muted and darker than the subject, vertical framing, no text, no frame, no watermark. the Time Rift between eras, floating fragments of different centuries, turquoise rift light, hourglasses and clock motifs. the object or magical effect itself is the only subject, no people, no characters, no hands, no creatures holding it. Flask of the Wanderer: a small flask made of rusted iron and chains, in a beam of light from above, dramatic backlight, teal accents, time rift wanderer style
+Collectible card game illustration, painted cartoon style, very vivid and saturated colors, high contrast, clean thick outlines, dramatic lighting, one clear main subject in sharp focus filling most of the frame, simple soft-focus background with few objects, muted and darker than the subject, vertical framing, no text, no frame, no watermark. the Time Rift between eras, floating fragments of different centuries, turquoise rift light, hourglasses and clock motifs. Ember Witch: a witch floating before a black sun, a ring of shadow fire bursting from her outstretched arms, dark ritual mood
+
+**furious-chrononaut.png** (1024×1280)
+
+Collectible card game illustration, painted cartoon style, very vivid and saturated colors, high contrast, clean thick outlines, dramatic lighting, one clear main subject in sharp focus filling most of the frame, simple soft-focus background with few objects, muted and darker than the subject, vertical framing, no text, no frame, no watermark. the Time Rift between eras, floating fragments of different centuries, turquoise rift light, hourglasses and clock motifs. Furious Chrononaut: a stocky adult owlfolk woman with sandy feathers and a gap-toothed grin, wearing a knotted bandana, dressed in a Renaissance doublet with mismatched armor pieces, adjusting a brass time compass on the wrist, with a serene smile, tangerine accents, warrior style
 
 **gentle-balm.png** (1024×1280)
 
@@ -564,17 +556,9 @@ Collectible card game illustration, painted cartoon style, very vivid and satura
 
 Collectible card game illustration, painted cartoon style, very vivid and saturated colors, high contrast, clean thick outlines, dramatic lighting, one clear main subject in sharp focus filling most of the frame, simple soft-focus background with few objects, muted and darker than the subject, vertical framing, no text, no frame, no watermark. the Time Rift between eras, floating fragments of different centuries, turquoise rift light, hourglasses and clock motifs. Gentle Bard: a plump young dwarf woman with freckled fair skin, blue-black hair in short curls and a monocle, wearing a turban, dressed in a Victorian waistcoat with a samurai sash, playing a strange lute, with a confident smirk, scarlet accents, mystic healer style
 
-**ghoul-of-mercy.png** (1024×1280)
+**grim-collector.png** (1024×1280)
 
-Collectible card game illustration, painted cartoon style, very vivid and saturated colors, high contrast, clean thick outlines, dramatic lighting, one clear main subject in sharp focus filling most of the frame, simple soft-focus background with few objects, muted and darker than the subject, vertical framing, no text, no frame, no watermark. the Time Rift between eras, floating fragments of different centuries, turquoise rift light, hourglasses and clock motifs. Ghoul of Mercy: a ghoul with rotting green flesh and a cracked halo, roaring with jaws wide open, violet accents, mystic healer style
-
-**grave-hound-of-grace.png** (1024×1280)
-
-Collectible card game illustration, painted cartoon style, very vivid and saturated colors, high contrast, clean thick outlines, dramatic lighting, one clear main subject in sharp focus filling most of the frame, simple soft-focus background with few objects, muted and darker than the subject, vertical framing, no text, no frame, no watermark. the Time Rift between eras, floating fragments of different centuries, turquoise rift light, hourglasses and clock motifs. Grave Hound of Grace: a hound with a black tattered shroud and grave dirt falling off it, standing proud on a rock, ivory accents, mystic healer style
-
-**griffin-of-the-last-stand.png** (1024×1280)
-
-Collectible card game illustration, painted cartoon style, very vivid and saturated colors, high contrast, clean thick outlines, dramatic lighting, one clear main subject in sharp focus filling most of the frame, simple soft-focus background with few objects, muted and darker than the subject, vertical framing, no text, no frame, no watermark. the Time Rift between eras, floating fragments of different centuries, turquoise rift light, hourglasses and clock motifs. Griffin of the Last Stand: a griffin with sea-green scales and a red war banner tied to it, rearing up, gold accents, warrior style
+Collectible card game illustration, painted cartoon style, very vivid and saturated colors, high contrast, clean thick outlines, dramatic lighting, one clear main subject in sharp focus filling most of the frame, simple soft-focus background with few objects, muted and darker than the subject, vertical framing, no text, no frame, no watermark. the Time Rift between eras, floating fragments of different centuries, turquoise rift light, hourglasses and clock motifs. Grim Collector: a gaunt collector in a long black coat tallying wounded soldiers in a ledger, a lantern of green flame, dark ritual mood
 
 **hallowed-deserter.png** (1024×1280)
 
@@ -584,10 +568,6 @@ Collectible card game illustration, painted cartoon style, very vivid and satura
 
 Collectible card game illustration, painted cartoon style, very vivid and saturated colors, high contrast, clean thick outlines, dramatic lighting, one clear main subject in sharp focus filling most of the frame, simple soft-focus background with few objects, muted and darker than the subject, vertical framing, no text, no frame, no watermark. the Time Rift between eras, floating fragments of different centuries, turquoise rift light, hourglasses and clock motifs. Hallowed Dream Reader: a petite adult woman with umber skin, charcoal grey hair in an undercut and a tattooed neck, dressed in a saffron chiton with gold arm bands, holding a sleeping lantern of dreams, with a mischievous wink, amber accents, mystic healer style
 
-**hallowed-revenant.png** (1024×1280)
-
-Collectible card game illustration, painted cartoon style, very vivid and saturated colors, high contrast, clean thick outlines, dramatic lighting, one clear main subject in sharp focus filling most of the frame, simple soft-focus background with few objects, muted and darker than the subject, vertical framing, no text, no frame, no watermark. the Time Rift between eras, floating fragments of different centuries, turquoise rift light, hourglasses and clock motifs. Hallowed Revenant: a revenant with mummified bandages and candles stuck in its shoulders, sniffing the air, crimson accents, mystic healer style
-
 **hatchet-of-dawn.png** (1024×1280)
 
 Collectible card game illustration, painted cartoon style, very vivid and saturated colors, high contrast, clean thick outlines, dramatic lighting, one clear main subject in sharp focus filling most of the frame, simple soft-focus background with few objects, muted and darker than the subject, vertical framing, no text, no frame, no watermark. the Time Rift between eras, floating fragments of different centuries, turquoise rift light, hourglasses and clock motifs. the object or magical effect itself is the only subject, no people, no characters, no hands, no creatures holding it. Hatchet of Dawn: a single hatchet made of carved obsidian, radiating golden holy light, floating above a marble pedestal, swirling around the center, amber accents, time rift wanderer style
@@ -596,9 +576,13 @@ Collectible card game illustration, painted cartoon style, very vivid and satura
 
 Collectible card game illustration, painted cartoon style, very vivid and saturated colors, high contrast, clean thick outlines, dramatic lighting, one clear main subject in sharp focus filling most of the frame, simple soft-focus background with few objects, muted and darker than the subject, vertical framing, no text, no frame, no watermark. the Time Rift between eras, floating fragments of different centuries, turquoise rift light, hourglasses and clock motifs. the object or magical effect itself is the only subject, no people, no characters, no hands, no creatures holding it. Healing Prayer: prayer candles and beads glowing on a stone, above a calm lake at dusk, centered and seen from slightly below, amber accents, mystic healer style
 
-**herald-of-first-light.png** (1024×1280)
+**infiltrator-of-the-ambush.png** (1024×1280)
 
-Collectible card game illustration, painted cartoon style, very vivid and saturated colors, high contrast, clean thick outlines, dramatic lighting, one clear main subject in sharp focus filling most of the frame, simple soft-focus background with few objects, muted and darker than the subject, vertical framing, no text, no frame, no watermark. the Time Rift between eras, floating fragments of different centuries, turquoise rift light, hourglasses and clock motifs. Herald of First Light: a radiant winged fae herald blowing a golden trumpet, a spectral warrior stepping out of the light behind it, mystic healer style
+Collectible card game illustration, painted cartoon style, very vivid and saturated colors, high contrast, clean thick outlines, dramatic lighting, one clear main subject in sharp focus filling most of the frame, simple soft-focus background with few objects, muted and darker than the subject, vertical framing, no text, no frame, no watermark. the Time Rift between eras, floating fragments of different centuries, turquoise rift light, hourglasses and clock motifs. Infiltrator of the Ambush: a wiry elderly android woman with a smooth metal scalp and a monocle, wearing a glowing hood, dressed in a tracksuit with a neural crown, slipping through a glowing doorway, with wide-eyed wonder, tangerine accents, hunter style
+
+**infiltrator-of-the-silent-trail.png** (1024×1280)
+
+Collectible card game illustration, painted cartoon style, very vivid and saturated colors, high contrast, clean thick outlines, dramatic lighting, one clear main subject in sharp focus filling most of the frame, simple soft-focus background with few objects, muted and darker than the subject, vertical framing, no text, no frame, no watermark. the Time Rift between eras, floating fragments of different centuries, turquoise rift light, hourglasses and clock motifs. Infiltrator of the Silent Trail: an athletic middle-aged man with ruddy skin, honey blond hair with a side-swept fringe, a pointed goatee and glowing tattoos on the cheeks, wearing chunky headphones, dressed in an oversized hoodie with cables spilling out, slipping through a glowing doorway, with a mischievous wink, saffron yellow accents, hunter style
 
 **insight-of-still-waters.png** (1024×1280)
 
@@ -612,6 +596,10 @@ Collectible card game illustration, painted cartoon style, very vivid and satura
 
 Collectible card game illustration, painted cartoon style, very vivid and saturated colors, high contrast, clean thick outlines, dramatic lighting, one clear main subject in sharp focus filling most of the frame, simple soft-focus background with few objects, muted and darker than the subject, vertical framing, no text, no frame, no watermark. the Time Rift between eras, floating fragments of different centuries, turquoise rift light, hourglasses and clock motifs. Lamplighter of the Dawnbell: a wiry elderly halfling man with ruddy skin, snow-white hair in a single long braid, mutton chops and heavy golden earrings, wearing a straw hat, dressed in a monk robe with a futuristic utility belt, raising a lantern on a long pole, with calm focus, emerald accents, mystic healer style
 
+**lamplighter-of-thorns.png** (1024×1280)
+
+Collectible card game illustration, painted cartoon style, very vivid and saturated colors, high contrast, clean thick outlines, dramatic lighting, one clear main subject in sharp focus filling most of the frame, simple soft-focus background with few objects, muted and darker than the subject, vertical framing, no text, no frame, no watermark. the Time Rift between eras, floating fragments of different centuries, turquoise rift light, hourglasses and clock motifs. Lamplighter of Thorns: a muscular middle-aged man with golden skin, ash brown hair long and straight, a thin mustache and a tattooed neck, wearing a turban, dressed in a wool shawl hung with tiny bells, raising a lantern on a long pole, with calm focus, lime green accents, hunter style
+
 **lantern-staff-of-renewal.png** (1024×1280)
 
 Collectible card game illustration, painted cartoon style, very vivid and saturated colors, high contrast, clean thick outlines, dramatic lighting, one clear main subject in sharp focus filling most of the frame, simple soft-focus background with few objects, muted and darker than the subject, vertical framing, no text, no frame, no watermark. the Time Rift between eras, floating fragments of different centuries, turquoise rift light, hourglasses and clock motifs. the object or magical effect itself is the only subject, no people, no characters, no hands, no creatures holding it. Lantern Staff of Renewal: a single staff made of chrome with neon light strips, on a workbench with tools, bursting toward the viewer, saffron yellow accents, mystic healer style
@@ -623,6 +611,10 @@ Collectible card game illustration, painted cartoon style, very vivid and satura
 **luminous-squire.png** (1024×1280)
 
 Collectible card game illustration, painted cartoon style, very vivid and saturated colors, high contrast, clean thick outlines, dramatic lighting, one clear main subject in sharp focus filling most of the frame, simple soft-focus background with few objects, muted and darker than the subject, vertical framing, no text, no frame, no watermark. the Time Rift between eras, floating fragments of different centuries, turquoise rift light, hourglasses and clock motifs. Luminous Squire: an athletic middle-aged orc man with platinum blond hair in long braids, a braided beard and a beaded chin piercing, wearing a beaded headband, dressed in a Roman toga under a leather bomber jacket, carrying an oversized shield, with a fierce scowl, lime green accents, mystic healer style
+
+**mana-bound-pyromancer.png** (1024×1280)
+
+Collectible card game illustration, painted cartoon style, very vivid and saturated colors, high contrast, clean thick outlines, dramatic lighting, one clear main subject in sharp focus filling most of the frame, simple soft-focus background with few objects, muted and darker than the subject, vertical framing, no text, no frame, no watermark. the Time Rift between eras, floating fragments of different centuries, turquoise rift light, hourglasses and clock motifs. Mana-Bound Pyromancer: a plump elderly half-orc woman with umber skin, charcoal grey hair slicked back and a beauty mark, wearing a deep hood, dressed in layered emerald robes with a book chained to the belt, conjuring a spiral of flame, with calm focus, lime green accents, mage style
 
 **mending-of-light.png** (1024×1280)
 
@@ -640,45 +632,49 @@ Collectible card game illustration, painted cartoon style, very vivid and satura
 
 Collectible card game illustration, painted cartoon style, very vivid and saturated colors, high contrast, clean thick outlines, dramatic lighting, one clear main subject in sharp focus filling most of the frame, simple soft-focus background with few objects, muted and darker than the subject, vertical framing, no text, no frame, no watermark. the Time Rift between eras, floating fragments of different centuries, turquoise rift light, hourglasses and clock motifs. Morning Star Pilgrim: a weary pilgrim with a star-shaped lantern on a long staff walking a dawn road, mystic healer style
 
-**nymph-of-grace.png** (1024×1280)
+**netrunner-of-the-pack.png** (1024×1280)
 
-Collectible card game illustration, painted cartoon style, very vivid and saturated colors, high contrast, clean thick outlines, dramatic lighting, one clear main subject in sharp focus filling most of the frame, simple soft-focus background with few objects, muted and darker than the subject, vertical framing, no text, no frame, no watermark. the Time Rift between eras, floating fragments of different centuries, turquoise rift light, hourglasses and clock motifs. Nymph of Grace: a nymph with lilac skin and silver hair and a crown of mushrooms, pawing the ground, cobalt blue accents, mystic healer style
+Collectible card game illustration, painted cartoon style, very vivid and saturated colors, high contrast, clean thick outlines, dramatic lighting, one clear main subject in sharp focus filling most of the frame, simple soft-focus background with few objects, muted and darker than the subject, vertical framing, no text, no frame, no watermark. the Time Rift between eras, floating fragments of different centuries, turquoise rift light, hourglasses and clock motifs. Netrunner of the Pack: a plump elderly android woman with a smooth metal scalp and heavy golden earrings, wearing a VR visor, dressed in a sleek bodysuit traced with light lines, typing on a floating keyboard, with a serene smile, teal accents, hunter style
 
-**nymph-of-the-ancestors.png** (1024×1280)
+**night-ambusher.png** (1024×1280)
 
-Collectible card game illustration, painted cartoon style, very vivid and saturated colors, high contrast, clean thick outlines, dramatic lighting, one clear main subject in sharp focus filling most of the frame, simple soft-focus background with few objects, muted and darker than the subject, vertical framing, no text, no frame, no watermark. the Time Rift between eras, floating fragments of different centuries, turquoise rift light, hourglasses and clock motifs. Nymph of the Ancestors: a nymph with golden skin and white hair and butterfly wings, prowling low, turquoise accents, mystic healer style
+Collectible card game illustration, painted cartoon style, very vivid and saturated colors, high contrast, clean thick outlines, dramatic lighting, one clear main subject in sharp focus filling most of the frame, simple soft-focus background with few objects, muted and darker than the subject, vertical framing, no text, no frame, no watermark. the Time Rift between eras, floating fragments of different centuries, turquoise rift light, hourglasses and clock motifs. Night Ambusher: a masked ambusher dropping from a rooftop onto a wounded guard, twin knives catching moonlight, dark ritual mood
+
+**nocturnal-shot.png** (1024×1280)
+
+Collectible card game illustration, painted cartoon style, very vivid and saturated colors, high contrast, clean thick outlines, dramatic lighting, one clear main subject in sharp focus filling most of the frame, simple soft-focus background with few objects, muted and darker than the subject, vertical framing, no text, no frame, no watermark. the Time Rift between eras, floating fragments of different centuries, turquoise rift light, hourglasses and clock motifs. the object or magical effect itself is the only subject, no people, no characters, no hands, no creatures holding it. Nocturnal Shot: a single arrow in flight trailing a streak of light, wrapped in swirling black smoke, over rooftops at night, close-up filling the frame, violet accents, hunter style
 
 **oath-of-the-dawn.png** (1024×1280)
 
 Collectible card game illustration, painted cartoon style, very vivid and saturated colors, high contrast, clean thick outlines, dramatic lighting, one clear main subject in sharp focus filling most of the frame, simple soft-focus background with few objects, muted and darker than the subject, vertical framing, no text, no frame, no watermark. the Time Rift between eras, floating fragments of different centuries, turquoise rift light, hourglasses and clock motifs. the object or magical effect itself is the only subject, no people, no characters, no hands, no creatures holding it. Oath of the Dawn: a parchment oath sealed with golden wax and a sun sigil, glowing hands raised over it in a vow, mystic healer style
 
-**pegasus-of-still-waters.png** (1024×1280)
+**phalanx-of-the-warlord.png** (1024×1280)
 
-Collectible card game illustration, painted cartoon style, very vivid and saturated colors, high contrast, clean thick outlines, dramatic lighting, one clear main subject in sharp focus filling most of the frame, simple soft-focus background with few objects, muted and darker than the subject, vertical framing, no text, no frame, no watermark. the Time Rift between eras, floating fragments of different centuries, turquoise rift light, hourglasses and clock motifs. Pegasus of Still Waters: a pegasus with moss-green skin and flower hair and dragonfly wings, mid-stride, indigo accents, mystic healer style
+Collectible card game illustration, painted cartoon style, very vivid and saturated colors, high contrast, clean thick outlines, dramatic lighting, one clear main subject in sharp focus filling most of the frame, simple soft-focus background with few objects, muted and darker than the subject, vertical framing, no text, no frame, no watermark. the Time Rift between eras, floating fragments of different centuries, turquoise rift light, hourglasses and clock motifs. Phalanx of the Warlord: a petite young woman with sun-weathered bronze skin, auburn hair in an afro and a tattooed neck, wearing a plumed Greek helmet, dressed in light skirmisher leathers with bronze bracers, locking a tall round shield, with a fierce scowl, rose pink accents, warrior style
 
 **pilgrim-of-dawn.png** (1024×1280)
 
 Collectible card game illustration, painted cartoon style, very vivid and saturated colors, high contrast, clean thick outlines, dramatic lighting, one clear main subject in sharp focus filling most of the frame, simple soft-focus background with few objects, muted and darker than the subject, vertical framing, no text, no frame, no watermark. the Time Rift between eras, floating fragments of different centuries, turquoise rift light, hourglasses and clock motifs. Pilgrim of Dawn: a willowy middle-aged orc man with jet black hair in short curls and an eyepatch, wearing a bowler hat, dressed in a poncho woven with hourglass patterns, holding prayer beads and a staff, with a haunted stare, lime green accents, time rift wanderer style
 
-**pixie-of-spirits.png** (1024×1280)
+**pilgrim-of-dusk.png** (1024×1280)
 
-Collectible card game illustration, painted cartoon style, very vivid and saturated colors, high contrast, clean thick outlines, dramatic lighting, one clear main subject in sharp focus filling most of the frame, simple soft-focus background with few objects, muted and darker than the subject, vertical framing, no text, no frame, no watermark. the Time Rift between eras, floating fragments of different centuries, turquoise rift light, hourglasses and clock motifs. Pixie of Spirits: a pixie with bark-brown skin with leafy hair and antlers with blossoms, leaping forward, tangerine accents, mystic healer style
-
-**pixie-of-the-ancestors.png** (1024×1280)
-
-Collectible card game illustration, painted cartoon style, very vivid and saturated colors, high contrast, clean thick outlines, dramatic lighting, one clear main subject in sharp focus filling most of the frame, simple soft-focus background with few objects, muted and darker than the subject, vertical framing, no text, no frame, no watermark. the Time Rift between eras, floating fragments of different centuries, turquoise rift light, hourglasses and clock motifs. Pixie of the Ancestors: a pixie with pale blue skin and starry hair and a trail of glowing pollen, baring its teeth, rose pink accents, mystic healer style
+Collectible card game illustration, painted cartoon style, very vivid and saturated colors, high contrast, clean thick outlines, dramatic lighting, one clear main subject in sharp focus filling most of the frame, simple soft-focus background with few objects, muted and darker than the subject, vertical framing, no text, no frame, no watermark. the Time Rift between eras, floating fragments of different centuries, turquoise rift light, hourglasses and clock motifs. Pilgrim of the Long Road: a wiry elderly foxfolk woman with charcoal grey hair in an undercut and a golden nose ring, wearing a knotted bandana, dressed in a kimono with brass shoulder plates, holding prayer beads and a staff, with a sly grin, indigo accents, time rift wanderer style
 
 **prayer-of-renewal.png** (1024×1280)
 
 Collectible card game illustration, painted cartoon style, very vivid and saturated colors, high contrast, clean thick outlines, dramatic lighting, one clear main subject in sharp focus filling most of the frame, simple soft-focus background with few objects, muted and darker than the subject, vertical framing, no text, no frame, no watermark. the Time Rift between eras, floating fragments of different centuries, turquoise rift light, hourglasses and clock motifs. the object or magical effect itself is the only subject, no people, no characters, no hands, no creatures holding it. Prayer of Renewal: a circle of kneeling priests whose prayer rises as a column of light over a battlefield, wounds of soldiers glowing closed, mystic healer style
 
-**radiant-zombie.png** (1024×1280)
+**reckless-berserker.png** (1024×1280)
 
-Collectible card game illustration, painted cartoon style, very vivid and saturated colors, high contrast, clean thick outlines, dramatic lighting, one clear main subject in sharp focus filling most of the frame, simple soft-focus background with few objects, muted and darker than the subject, vertical framing, no text, no frame, no watermark. the Time Rift between eras, floating fragments of different centuries, turquoise rift light, hourglasses and clock motifs. Radiant Zombie: a zombie with pale glowing white spirit-light and exposed ribs, rearing up, magenta accents, mystic healer style
+Collectible card game illustration, painted cartoon style, very vivid and saturated colors, high contrast, clean thick outlines, dramatic lighting, one clear main subject in sharp focus filling most of the frame, simple soft-focus background with few objects, muted and darker than the subject, vertical framing, no text, no frame, no watermark. the Time Rift between eras, floating fragments of different centuries, turquoise rift light, hourglasses and clock motifs. Reckless Berserker: a hulking berserker with bloodshot eyes swinging two cleavers, blood smeared war paint, dark ritual mood
 
-**rekindled-hope.png** (1024×1280)
+**recruit-of-the-warlord.png** (1024×1280)
 
-Collectible card game illustration, painted cartoon style, very vivid and saturated colors, high contrast, clean thick outlines, dramatic lighting, one clear main subject in sharp focus filling most of the frame, simple soft-focus background with few objects, muted and darker than the subject, vertical framing, no text, no frame, no watermark. the Time Rift between eras, floating fragments of different centuries, turquoise rift light, hourglasses and clock motifs. the object or magical effect itself is the only subject, no people, no characters, no hands, no creatures holding it. Rekindled Hope: a fallen knight rising from embers wrapped in a column of warm golden light, petals swirling around, mystic healer style
+Collectible card game illustration, painted cartoon style, very vivid and saturated colors, high contrast, clean thick outlines, dramatic lighting, one clear main subject in sharp focus filling most of the frame, simple soft-focus background with few objects, muted and darker than the subject, vertical framing, no text, no frame, no watermark. the Time Rift between eras, floating fragments of different centuries, turquoise rift light, hourglasses and clock motifs. Recruit of the Warlord: a plump elderly man with freckled fair skin, charcoal grey hair in a single long braid, a full beard and a burn scar on the jaw, wearing a crested helmet, dressed in segmented lorica armor with a crested helmet, gripping a spear nervously, with a mischievous wink, ivory accents, warrior style
+
+**relentless-hitman.png** (1024×1280)
+
+Collectible card game illustration, painted cartoon style, very vivid and saturated colors, high contrast, clean thick outlines, dramatic lighting, one clear main subject in sharp focus filling most of the frame, simple soft-focus background with few objects, muted and darker than the subject, vertical framing, no text, no frame, no watermark. the Time Rift between eras, floating fragments of different centuries, turquoise rift light, hourglasses and clock motifs. Relentless Hitman: a wiry adult woman with pale skin, electric teal hair in long braids and a beaded chin piercing, dressed in a long armored trench coat, holding a silenced pistol, with a confident smirk, violet accents, warrior style
 
 **relic-of-the-ancestors.png** (1024×1280)
 
@@ -700,10 +696,6 @@ Collectible card game illustration, painted cartoon style, very vivid and satura
 
 Collectible card game illustration, painted cartoon style, very vivid and saturated colors, high contrast, clean thick outlines, dramatic lighting, one clear main subject in sharp focus filling most of the frame, simple soft-focus background with few objects, muted and darker than the subject, vertical framing, no text, no frame, no watermark. the Time Rift between eras, floating fragments of different centuries, turquoise rift light, hourglasses and clock motifs. Restless Wanderer: a barrel-chested middle-aged man with freckled fair skin, auburn hair in an afro, a pointed goatee and round spectacles, wearing a straw hat, dressed in desert robes with an aviator scarf, leaning on a carved walking staff, with a haunted stare, emerald accents, time rift wanderer style
 
-**retreat-order.png** (1024×1280)
-
-Collectible card game illustration, painted cartoon style, very vivid and saturated colors, high contrast, clean thick outlines, dramatic lighting, one clear main subject in sharp focus filling most of the frame, simple soft-focus background with few objects, muted and darker than the subject, vertical framing, no text, no frame, no watermark. the Time Rift between eras, floating fragments of different centuries, turquoise rift light, hourglasses and clock motifs. the object or magical effect itself is the only subject, no people, no characters, no hands, no creatures holding it. Retreat!: a brass war horn blowing a retreat signal on a hill at dawn, a banner flapping behind it, close-up filling the frame, gold accents, time rift wanderer style
-
 **rift-touched-idol.png** (1024×1280)
 
 Collectible card game illustration, painted cartoon style, very vivid and saturated colors, high contrast, clean thick outlines, dramatic lighting, one clear main subject in sharp focus filling most of the frame, simple soft-focus background with few objects, muted and darker than the subject, vertical framing, no text, no frame, no watermark. the Time Rift between eras, floating fragments of different centuries, turquoise rift light, hourglasses and clock motifs. the object or magical effect itself is the only subject, no people, no characters, no hands, no creatures holding it. Rift-Touched Idol: an ancient idol made of blue steel with silver runes, standing on a floating rock, dramatic backlight, magenta accents, time rift wanderer style
@@ -716,21 +708,17 @@ Collectible card game illustration, painted cartoon style, very vivid and satura
 
 Collectible card game illustration, painted cartoon style, very vivid and saturated colors, high contrast, clean thick outlines, dramatic lighting, one clear main subject in sharp focus filling most of the frame, simple soft-focus background with few objects, muted and darker than the subject, vertical framing, no text, no frame, no watermark. the Time Rift between eras, floating fragments of different centuries, turquoise rift light, hourglasses and clock motifs. the object or magical effect itself is the only subject, no people, no characters, no hands, no creatures holding it. Sanctuary Bell: a great bronze bell hanging in a white stone bell tower, sunrise behind it, doves taking off, mystic healer style
 
-**sandstorm-of-dawn.png** (1024×1280)
+**scavenger-of-the-ambush.png** (1024×1280)
 
-Collectible card game illustration, painted cartoon style, very vivid and saturated colors, high contrast, clean thick outlines, dramatic lighting, one clear main subject in sharp focus filling most of the frame, simple soft-focus background with few objects, muted and darker than the subject, vertical framing, no text, no frame, no watermark. the Time Rift between eras, floating fragments of different centuries, turquoise rift light, hourglasses and clock motifs. Sandstorm of Dawn: an elemental sandstorm with a hunched beast shape made of deep teal water, prowling low, time rift wanderer style
-
-**satyr-of-renewal.png** (1024×1280)
-
-Collectible card game illustration, painted cartoon style, very vivid and saturated colors, high contrast, clean thick outlines, dramatic lighting, one clear main subject in sharp focus filling most of the frame, simple soft-focus background with few objects, muted and darker than the subject, vertical framing, no text, no frame, no watermark. the Time Rift between eras, floating fragments of different centuries, turquoise rift light, hourglasses and clock motifs. Satyr of Renewal: a satyr with snowy coat and silver mane and small curled horns, charging head-on, saffron yellow accents, mystic healer style
+Collectible card game illustration, painted cartoon style, very vivid and saturated colors, high contrast, clean thick outlines, dramatic lighting, one clear main subject in sharp focus filling most of the frame, simple soft-focus background with few objects, muted and darker than the subject, vertical framing, no text, no frame, no watermark. the Time Rift between eras, floating fragments of different centuries, turquoise rift light, hourglasses and clock motifs. Scavenger of the Ambush: a petite adult dwarf man with dark ebony skin, blue-black hair in long braids and an eyepatch, wearing a deep hood, dressed in a Renaissance doublet with mismatched armor pieces, carrying a sack bursting with salvaged relics, with grim determination, violet accents, hunter style
 
 **serene-stance.png** (1024×1280)
 
 Collectible card game illustration, painted cartoon style, very vivid and saturated colors, high contrast, clean thick outlines, dramatic lighting, one clear main subject in sharp focus filling most of the frame, simple soft-focus background with few objects, muted and darker than the subject, vertical framing, no text, no frame, no watermark. the Time Rift between eras, floating fragments of different centuries, turquoise rift light, hourglasses and clock motifs. the object or magical effect itself is the only subject, no people, no characters, no hands, no creatures holding it. Serene Stance: a round shield and crossed spear planted firmly on stone, in a ruined temple, bursting toward the viewer, turquoise accents, mystic healer style
 
-**slash-of-the-last-stand.png** (1024×1280)
+**stalking-fortune-teller.png** (1024×1280)
 
-Collectible card game illustration, painted cartoon style, very vivid and saturated colors, high contrast, clean thick outlines, dramatic lighting, one clear main subject in sharp focus filling most of the frame, simple soft-focus background with few objects, muted and darker than the subject, vertical framing, no text, no frame, no watermark. the Time Rift between eras, floating fragments of different centuries, turquoise rift light, hourglasses and clock motifs. the object or magical effect itself is the only subject, no people, no characters, no hands, no creatures holding it. Slash of the Last Stand: a glowing crescent slash cutting through the air, in a snowy pass, seen from above, amber accents, warrior style
+Collectible card game illustration, painted cartoon style, very vivid and saturated colors, high contrast, clean thick outlines, dramatic lighting, one clear main subject in sharp focus filling most of the frame, simple soft-focus background with few objects, muted and darker than the subject, vertical framing, no text, no frame, no watermark. the Time Rift between eras, floating fragments of different centuries, turquoise rift light, hourglasses and clock motifs. Stalking Fortune Teller: a stocky middle-aged lizardfolk woman with pale scales and a bandaged forehead, wearing a fur hat, dressed in a patchwork coat stitched from fabrics of many centuries, holding a crystal ball swirling with images, with a fierce scowl, scarlet accents, hunter style
 
 **stalwart-street-samurai.png** (1024×1280)
 
@@ -740,9 +728,9 @@ Collectible card game illustration, painted cartoon style, very vivid and satura
 
 Collectible card game illustration, painted cartoon style, very vivid and saturated colors, high contrast, clean thick outlines, dramatic lighting, one clear main subject in sharp focus filling most of the frame, simple soft-focus background with few objects, muted and darker than the subject, vertical framing, no text, no frame, no watermark. the Time Rift between eras, floating fragments of different centuries, turquoise rift light, hourglasses and clock motifs. Standard-Bearer of the Last Stand: a willowy adult woman with light brown skin, blue-black hair in a wild mane and heavy golden earrings, dressed in chain mail with a lion pelt, raising an eagle standard, with a serene smile, tangerine accents, warrior style
 
-**stone-golem-of-dawn.png** (1024×1280)
+**storm-called-cartographer.png** (1024×1280)
 
-Collectible card game illustration, painted cartoon style, very vivid and saturated colors, high contrast, clean thick outlines, dramatic lighting, one clear main subject in sharp focus filling most of the frame, simple soft-focus background with few objects, muted and darker than the subject, vertical framing, no text, no frame, no watermark. the Time Rift between eras, floating fragments of different centuries, turquoise rift light, hourglasses and clock motifs. Stone Golem of Dawn: an elemental golem with a hulking humanoid shape made of silver wind streams, charging head-on, time rift wanderer style
+Collectible card game illustration, painted cartoon style, very vivid and saturated colors, high contrast, clean thick outlines, dramatic lighting, one clear main subject in sharp focus filling most of the frame, simple soft-focus background with few objects, muted and darker than the subject, vertical framing, no text, no frame, no watermark. the Time Rift between eras, floating fragments of different centuries, turquoise rift light, hourglasses and clock motifs. Storm-Called Cartographer: a stocky elderly orc woman with silver hair in a sharp bob and a crooked broken nose, wearing a beaded headband, dressed in a long ferryman cloak with tide-worn hems, unrolling a living map of shifting lands, with a booming laugh, violet accents, mage style
 
 **study-of-dawn.png** (1024×1280)
 
@@ -752,37 +740,45 @@ Collectible card game illustration, painted cartoon style, very vivid and satura
 
 Collectible card game illustration, painted cartoon style, very vivid and saturated colors, high contrast, clean thick outlines, dramatic lighting, one clear main subject in sharp focus filling most of the frame, simple soft-focus background with few objects, muted and darker than the subject, vertical framing, no text, no frame, no watermark. the Time Rift between eras, floating fragments of different centuries, turquoise rift light, hourglasses and clock motifs. Sunlit Chaplain: a gentle chaplain with a sun-disc pendant laying glowing hands on a bandaged soldier inside a field tent, mystic healer style
 
-**thunderhead-of-dawn.png** (1024×1280)
+**thief-of-dusk.png** (1024×1280)
 
-Collectible card game illustration, painted cartoon style, very vivid and saturated colors, high contrast, clean thick outlines, dramatic lighting, one clear main subject in sharp focus filling most of the frame, simple soft-focus background with few objects, muted and darker than the subject, vertical framing, no text, no frame, no watermark. the Time Rift between eras, floating fragments of different centuries, turquoise rift light, hourglasses and clock motifs. Thunderhead of Dawn: an elemental thunderhead with a serpent-like coil made of mossy green and grey stone, pawing the ground, time rift wanderer style
-
-**thunderhead-of-the-comet.png** (1024×1280)
-
-Collectible card game illustration, painted cartoon style, very vivid and saturated colors, high contrast, clean thick outlines, dramatic lighting, one clear main subject in sharp focus filling most of the frame, simple soft-focus background with few objects, muted and darker than the subject, vertical framing, no text, no frame, no watermark. the Time Rift between eras, floating fragments of different centuries, turquoise rift light, hourglasses and clock motifs. Thunderhead of the Comet: an elemental thunderhead with a crouching wolf shape made of swirling sand gold, standing proud on a rock, mage style
+Collectible card game illustration, painted cartoon style, very vivid and saturated colors, high contrast, clean thick outlines, dramatic lighting, one clear main subject in sharp focus filling most of the frame, simple soft-focus background with few objects, muted and darker than the subject, vertical framing, no text, no frame, no watermark. the Time Rift between eras, floating fragments of different centuries, turquoise rift light, hourglasses and clock motifs. Thief of Dusk: a grinning thief in a purple hood slipping a hand into a noble's satchel as the sun sets, dark ritual mood
 
 **timeless-wanderer.png** (1024×1280)
 
 Collectible card game illustration, painted cartoon style, very vivid and saturated colors, high contrast, clean thick outlines, dramatic lighting, one clear main subject in sharp focus filling most of the frame, simple soft-focus background with few objects, muted and darker than the subject, vertical framing, no text, no frame, no watermark. the Time Rift between eras, floating fragments of different centuries, turquoise rift light, hourglasses and clock motifs. Timeless Wanderer: a hunched middle-aged halfling man with ruddy skin, chestnut hair in thick dreadlocks, a full beard and a crooked broken nose, wearing a beaded headband, dressed in a pirate greatcoat with clock-face buttons, leaning on a carved walking staff, with a mischievous wink, magenta accents, time rift wanderer style
 
-**titan-of-valor.png** (1024×1280)
+**unbroken-hitman.png** (1024×1280)
 
-Collectible card game illustration, painted cartoon style, very vivid and saturated colors, high contrast, clean thick outlines, dramatic lighting, one clear main subject in sharp focus filling most of the frame, simple soft-focus background with few objects, muted and darker than the subject, vertical framing, no text, no frame, no watermark. the Time Rift between eras, floating fragments of different centuries, turquoise rift light, hourglasses and clock motifs. Titan of Valor: a titan with marble-white skin and a bronze shield strapped to it, prowling low, cobalt blue accents, warrior style
+Collectible card game illustration, painted cartoon style, very vivid and saturated colors, high contrast, clean thick outlines, dramatic lighting, one clear main subject in sharp focus filling most of the frame, simple soft-focus background with few objects, muted and darker than the subject, vertical framing, no text, no frame, no watermark. the Time Rift between eras, floating fragments of different centuries, turquoise rift light, hourglasses and clock motifs. Unbroken Hitman: a hunched young woman with tan skin, ultraviolet hair with a side-swept fringe and an eyepatch, wearing a tinted visor, dressed in a sleeveless kevlar vest with chrome pauldrons, holding a silenced pistol, with a haunted stare, indigo accents, warrior style
 
-**tracking-woolly-rhino.png** (1024×1280)
+**venom-peddler.png** (1024×1280)
 
-Collectible card game illustration, painted cartoon style, very vivid and saturated colors, high contrast, clean thick outlines, dramatic lighting, one clear main subject in sharp focus filling most of the frame, simple soft-focus background with few objects, muted and darker than the subject, vertical framing, no text, no frame, no watermark. the Time Rift between eras, floating fragments of different centuries, turquoise rift light, hourglasses and clock motifs. Tracking Woolly Rhino: a rhino with grey-brown fur dusted with frost and huge curved tusks, roaring with jaws wide open, emerald accents, hunter style
+Collectible card game illustration, painted cartoon style, very vivid and saturated colors, high contrast, clean thick outlines, dramatic lighting, one clear main subject in sharp focus filling most of the frame, simple soft-focus background with few objects, muted and darker than the subject, vertical framing, no text, no frame, no watermark. the Time Rift between eras, floating fragments of different centuries, turquoise rift light, hourglasses and clock motifs. Venom Peddler: a hunched peddler with a cart of bubbling green vials, a grin under a wide hood, dark ritual mood
+
+**venomous-data-thief.png** (1024×1280)
+
+Collectible card game illustration, painted cartoon style, very vivid and saturated colors, high contrast, clean thick outlines, dramatic lighting, one clear main subject in sharp focus filling most of the frame, simple soft-focus background with few objects, muted and darker than the subject, vertical framing, no text, no frame, no watermark. the Time Rift between eras, floating fragments of different centuries, turquoise rift light, hourglasses and clock motifs. Venomous Data Thief: a hunched adult man with freckled fair skin, a shaved head, heavy stubble and a golden nose ring, dressed in a cropped jacket with holo patches, pocketing a glowing data chip, with a booming laugh, amber accents, hunter style
 
 **veteran-of-the-shieldwall.png** (1024×1280)
 
 Collectible card game illustration, painted cartoon style, very vivid and saturated colors, high contrast, clean thick outlines, dramatic lighting, one clear main subject in sharp focus filling most of the frame, simple soft-focus background with few objects, muted and darker than the subject, vertical framing, no text, no frame, no watermark. the Time Rift between eras, floating fragments of different centuries, turquoise rift light, hourglasses and clock motifs. Veteran of the Shieldwall: a stocky adult woman with warm beige skin, honey blond hair in cornrows and a dusting of freckles, wearing a plain bronze helm, dressed in a bronze muscle cuirass and red cape, holding a dented shield, with a booming laugh, turquoise accents, warrior style
 
+**virus-of-the-silent-trail.png** (1024×1280)
+
+Collectible card game illustration, painted cartoon style, very vivid and saturated colors, high contrast, clean thick outlines, dramatic lighting, one clear main subject in sharp focus filling most of the frame, simple soft-focus background with few objects, muted and darker than the subject, vertical framing, no text, no frame, no watermark. the Time Rift between eras, floating fragments of different centuries, turquoise rift light, hourglasses and clock motifs. Virus of the Silent Trail: a lanky young android man with a smooth metal scalp, a braided beard and a dusting of freckles, wearing a glowing hood, dressed in a poncho of fiber-optic threads, spreading glitching green code, with a mischievous wink, lime green accents, hunter style
+
+**volatile-fortune-teller.png** (1024×1280)
+
+Collectible card game illustration, painted cartoon style, very vivid and saturated colors, high contrast, clean thick outlines, dramatic lighting, one clear main subject in sharp focus filling most of the frame, simple soft-focus background with few objects, muted and darker than the subject, vertical framing, no text, no frame, no watermark. the Time Rift between eras, floating fragments of different centuries, turquoise rift light, hourglasses and clock motifs. Volatile Fortune Teller: a muscular young catfolk man with honey blond hair in cornrows, a braided beard and bushy eyebrows, wearing a knotted bandana, dressed in a poncho woven with hourglass patterns, holding a crystal ball swirling with images, with a mischievous wink, emerald accents, mage style
+
+**volatile-runecarver.png** (1024×1280)
+
+Collectible card game illustration, painted cartoon style, very vivid and saturated colors, high contrast, clean thick outlines, dramatic lighting, one clear main subject in sharp focus filling most of the frame, simple soft-focus background with few objects, muted and darker than the subject, vertical framing, no text, no frame, no watermark. the Time Rift between eras, floating fragments of different centuries, turquoise rift light, hourglasses and clock motifs. Volatile Runecarver: a broad-shouldered middle-aged dwarf woman with dark ebony skin, platinum blond hair with a side-swept fringe and a golden nose ring, wearing a thin silver circlet, dressed in a high-collared sorcerer coat, carving a glowing rune into stone, with calm focus, ivory accents, mage style
+
 **vow-of-the-dawn.png** (1024×1280)
 
 Collectible card game illustration, painted cartoon style, very vivid and saturated colors, high contrast, clean thick outlines, dramatic lighting, one clear main subject in sharp focus filling most of the frame, simple soft-focus background with few objects, muted and darker than the subject, vertical framing, no text, no frame, no watermark. the Time Rift between eras, floating fragments of different centuries, turquoise rift light, hourglasses and clock motifs. the object or magical effect itself is the only subject, no people, no characters, no hands, no creatures holding it. Vow of the Dawn: a kneeling knight touching a sword to their brow, a halo of light forming around the blade, mystic healer style
-
-**wandering-gust.png** (1024×1280)
-
-Collectible card game illustration, painted cartoon style, very vivid and saturated colors, high contrast, clean thick outlines, dramatic lighting, one clear main subject in sharp focus filling most of the frame, simple soft-focus background with few objects, muted and darker than the subject, vertical framing, no text, no frame, no watermark. the Time Rift between eras, floating fragments of different centuries, turquoise rift light, hourglasses and clock motifs. Wandering Gust: an elemental gust with a crouching wolf shape made of mossy green and grey stone, prowling low, time rift wanderer style
 
 ## side-eclipse
 
@@ -790,9 +786,13 @@ Collectible card game illustration, painted cartoon style, very vivid and satura
 
 Collectible card game illustration, painted cartoon style, very vivid and saturated colors, high contrast, clean thick outlines, dramatic lighting, one clear main subject in sharp focus filling most of the frame, simple soft-focus background with few objects, muted and darker than the subject, vertical framing, no text, no frame, no watermark. the Time Rift between eras, floating fragments of different centuries, turquoise rift light, hourglasses and clock motifs. the object or magical effect itself is the only subject, no people, no characters, no hands, no creatures holding it. Aegis of Rage: a radiant dome-shaped magical barrier, against a starry sky, swirling around the center, indigo accents, warrior style
 
-**ashen-pyromancer.png** (1024×1280)
+**banshee-of-grace.png** (1024×1280)
 
-Collectible card game illustration, painted cartoon style, very vivid and saturated colors, high contrast, clean thick outlines, dramatic lighting, one clear main subject in sharp focus filling most of the frame, simple soft-focus background with few objects, muted and darker than the subject, vertical framing, no text, no frame, no watermark. the Time Rift between eras, floating fragments of different centuries, turquoise rift light, hourglasses and clock motifs. Ashen Pyromancer: a pyromancer whose skin is cracked like cooling ash, flames pouring from their hands and scorching their own robes, dark ritual mood
+Collectible card game illustration, painted cartoon style, very vivid and saturated colors, high contrast, clean thick outlines, dramatic lighting, one clear main subject in sharp focus filling most of the frame, simple soft-focus background with few objects, muted and darker than the subject, vertical framing, no text, no frame, no watermark. the Time Rift between eras, floating fragments of different centuries, turquoise rift light, hourglasses and clock motifs. Banshee of Sorrow: a banshee with ash-grey skin and a wailing open mouth, turning its head toward the viewer, indigo accents, mystic healer style
+
+**banshee-of-light.png** (1024×1280)
+
+Collectible card game illustration, painted cartoon style, very vivid and saturated colors, high contrast, clean thick outlines, dramatic lighting, one clear main subject in sharp focus filling most of the frame, simple soft-focus background with few objects, muted and darker than the subject, vertical framing, no text, no frame, no watermark. the Time Rift between eras, floating fragments of different centuries, turquoise rift light, hourglasses and clock motifs. Banshee of Ashes: a banshee with translucent blue ectoplasm and rusted chains, circling warily, rose pink accents, mystic healer style
 
 **battle-scarred-helm.png** (1024×1280)
 
@@ -810,18 +810,6 @@ Collectible card game illustration, painted cartoon style, very vivid and satura
 
 Collectible card game illustration, painted cartoon style, very vivid and saturated colors, high contrast, clean thick outlines, dramatic lighting, one clear main subject in sharp focus filling most of the frame, simple soft-focus background with few objects, muted and darker than the subject, vertical framing, no text, no frame, no watermark. the Time Rift between eras, floating fragments of different centuries, turquoise rift light, hourglasses and clock motifs. the object or magical effect itself is the only subject, no people, no characters, no hands, no creatures holding it. Blood Pact: two hands clasped over a cracked hourglass, blood running into its sand, dark ritual mood
 
-**bloodclock.png** (1024×1280)
-
-Collectible card game illustration, painted cartoon style, very vivid and saturated colors, high contrast, clean thick outlines, dramatic lighting, one clear main subject in sharp focus filling most of the frame, simple soft-focus background with few objects, muted and darker than the subject, vertical framing, no text, no frame, no watermark. the Time Rift between eras, floating fragments of different centuries, turquoise rift light, hourglasses and clock motifs. the object or magical effect itself is the only subject, no people, no characters, no hands, no creatures holding it. Bloodclock: an ornate black iron pocket watch with dripping red liquid instead of hands, a thorny chain wrapped around it, floating over a dark altar, crimson glow
-
-**bloodied-hitman.png** (1024×1280)
-
-Collectible card game illustration, painted cartoon style, very vivid and saturated colors, high contrast, clean thick outlines, dramatic lighting, one clear main subject in sharp focus filling most of the frame, simple soft-focus background with few objects, muted and darker than the subject, vertical framing, no text, no frame, no watermark. the Time Rift between eras, floating fragments of different centuries, turquoise rift light, hourglasses and clock motifs. Bloodied Hitman: a hunched elderly man with light brown skin, a shaved head and a crooked broken nose, wearing a street hood, dressed in a leather duster with LED fringe, holding a silenced pistol, with a sly grin, saffron yellow accents, warrior style
-
-**bloodsworn-cutthroat.png** (1024×1280)
-
-Collectible card game illustration, painted cartoon style, very vivid and saturated colors, high contrast, clean thick outlines, dramatic lighting, one clear main subject in sharp focus filling most of the frame, simple soft-focus background with few objects, muted and darker than the subject, vertical framing, no text, no frame, no watermark. the Time Rift between eras, floating fragments of different centuries, turquoise rift light, hourglasses and clock motifs. Bloodsworn Cutthroat: a lean cutthroat licking a curved dagger dripping red in a moonlit alley, crimson scarf, dark ritual mood
-
 **bold-rust.png** (1024×1280)
 
 Collectible card game illustration, painted cartoon style, very vivid and saturated colors, high contrast, clean thick outlines, dramatic lighting, one clear main subject in sharp focus filling most of the frame, simple soft-focus background with few objects, muted and darker than the subject, vertical framing, no text, no frame, no watermark. the Time Rift between eras, floating fragments of different centuries, turquoise rift light, hourglasses and clock motifs. the object or magical effect itself is the only subject, no people, no characters, no hands, no creatures holding it. Bold Rust: a weapon blade crumbling into flakes of orange rust, in a ruined temple, seen from above, saffron yellow accents, time rift wanderer style
@@ -830,29 +818,25 @@ Collectible card game illustration, painted cartoon style, very vivid and satura
 
 Collectible card game illustration, painted cartoon style, very vivid and saturated colors, high contrast, clean thick outlines, dramatic lighting, one clear main subject in sharp focus filling most of the frame, simple soft-focus background with few objects, muted and darker than the subject, vertical framing, no text, no frame, no watermark. the Time Rift between eras, floating fragments of different centuries, turquoise rift light, hourglasses and clock motifs. Bone Rattler: a rattling skeleton draped in rotting cloth shaking a gourd full of finger bones, green fumes, dark ritual mood
 
-**bounty-hunter-of-flame.png** (1024×1280)
-
-Collectible card game illustration, painted cartoon style, very vivid and saturated colors, high contrast, clean thick outlines, dramatic lighting, one clear main subject in sharp focus filling most of the frame, simple soft-focus background with few objects, muted and darker than the subject, vertical framing, no text, no frame, no watermark. the Time Rift between eras, floating fragments of different centuries, turquoise rift light, hourglasses and clock motifs. Bounty Hunter of Flame: a willowy elderly halfling woman with deep brown skin, silver hair in twin buns and heterochromatic eyes, wearing a bowler hat, dressed in a kimono with brass shoulder plates, holding a wanted poster and a coiled lasso, with wide-eyed wonder, turquoise accents, mage style
-
-**bounty-hunter-of-the-silent-trail.png** (1024×1280)
-
-Collectible card game illustration, painted cartoon style, very vivid and saturated colors, high contrast, clean thick outlines, dramatic lighting, one clear main subject in sharp focus filling most of the frame, simple soft-focus background with few objects, muted and darker than the subject, vertical framing, no text, no frame, no watermark. the Time Rift between eras, floating fragments of different centuries, turquoise rift light, hourglasses and clock motifs. Bounty Hunter of the Silent Trail: a towering adult owlfolk woman with sandy feathers and a jeweled brow piercing, dressed in a 1920s pinstripe suit with a tattered cape, holding a wanted poster and a coiled lasso, with a confident smirk, amber accents, hunter style
-
 **camouflaged-brontosaur.png** (1024×1280)
 
 Collectible card game illustration, painted cartoon style, very vivid and saturated colors, high contrast, clean thick outlines, dramatic lighting, one clear main subject in sharp focus filling most of the frame, simple soft-focus background with few objects, muted and darker than the subject, vertical framing, no text, no frame, no watermark. the Time Rift between eras, floating fragments of different centuries, turquoise rift light, hourglasses and clock motifs. Camouflaged Brontosaur: a brontosaur with a teal hide with a pearly belly and glowing amber eyes, rearing up, scarlet accents, hunter style
+
+**chimera-of-the-shieldwall.png** (1024×1280)
+
+Collectible card game illustration, painted cartoon style, very vivid and saturated colors, high contrast, clean thick outlines, dramatic lighting, one clear main subject in sharp focus filling most of the frame, simple soft-focus background with few objects, muted and darker than the subject, vertical framing, no text, no frame, no watermark. the Time Rift between eras, floating fragments of different centuries, turquoise rift light, hourglasses and clock motifs. Chimera of the Shieldwall: a chimera with a golden hide and laurel leaves tangled in it, pawing the ground, magenta accents, warrior style
 
 **clever-scroll.png** (1024×1280)
 
 Collectible card game illustration, painted cartoon style, very vivid and saturated colors, high contrast, clean thick outlines, dramatic lighting, one clear main subject in sharp focus filling most of the frame, simple soft-focus background with few objects, muted and darker than the subject, vertical framing, no text, no frame, no watermark. the Time Rift between eras, floating fragments of different centuries, turquoise rift light, hourglasses and clock motifs. the object or magical effect itself is the only subject, no people, no characters, no hands, no creatures holding it. Clever Scroll: a small scroll made of copper with green patina, on a worn wooden table, framed by drifting embers, cobalt blue accents, time rift wanderer style
 
-**codebreaker-of-the-hawk.png** (1024×1280)
-
-Collectible card game illustration, painted cartoon style, very vivid and saturated colors, high contrast, clean thick outlines, dramatic lighting, one clear main subject in sharp focus filling most of the frame, simple soft-focus background with few objects, muted and darker than the subject, vertical framing, no text, no frame, no watermark. the Time Rift between eras, floating fragments of different centuries, turquoise rift light, hourglasses and clock motifs. Codebreaker of the Hawk: a broad-shouldered young man with sun-weathered bronze skin, charcoal grey hair in a topknot, mutton chops and a beaded chin piercing, dressed in a lab coat with VR rig, twisting a cube of glowing code, with a haunted stare, turquoise accents, hunter style
-
 **courage-of-iron.png** (1024×1280)
 
 Collectible card game illustration, painted cartoon style, very vivid and saturated colors, high contrast, clean thick outlines, dramatic lighting, one clear main subject in sharp focus filling most of the frame, simple soft-focus background with few objects, muted and darker than the subject, vertical framing, no text, no frame, no watermark. the Time Rift between eras, floating fragments of different centuries, turquoise rift light, hourglasses and clock motifs. the object or magical effect itself is the only subject, no people, no characters, no hands, no creatures holding it. Courage of Iron: a lion-head emblem blazing with golden light, over a desert of red dunes, centered and seen from slightly below, indigo accents, warrior style
+
+**courage-of-the-ancestors.png** (1024×1280)
+
+Collectible card game illustration, painted cartoon style, very vivid and saturated colors, high contrast, clean thick outlines, dramatic lighting, one clear main subject in sharp focus filling most of the frame, simple soft-focus background with few objects, muted and darker than the subject, vertical framing, no text, no frame, no watermark. the Time Rift between eras, floating fragments of different centuries, turquoise rift light, hourglasses and clock motifs. the object or magical effect itself is the only subject, no people, no characters, no hands, no creatures holding it. Courage of the Ancestors: a lion-head emblem blazing with golden light, over a stormy battlefield, seen from above, tangerine accents, mystic healer style
 
 **creeping-shadow.png** (1024×1280)
 
@@ -870,9 +854,13 @@ Collectible card game illustration, painted cartoon style, very vivid and satura
 
 Collectible card game illustration, painted cartoon style, very vivid and saturated colors, high contrast, clean thick outlines, dramatic lighting, one clear main subject in sharp focus filling most of the frame, simple soft-focus background with few objects, muted and darker than the subject, vertical framing, no text, no frame, no watermark. the Time Rift between eras, floating fragments of different centuries, turquoise rift light, hourglasses and clock motifs. Cyclops of Rage: a cyclops with a jet black hide and broken chains on its limbs, leaping forward, emerald accents, warrior style
 
-**dark-whisperer.png** (1024×1280)
+**dawnbell-healer.png** (1024×1280)
 
-Collectible card game illustration, painted cartoon style, very vivid and saturated colors, high contrast, clean thick outlines, dramatic lighting, one clear main subject in sharp focus filling most of the frame, simple soft-focus background with few objects, muted and darker than the subject, vertical framing, no text, no frame, no watermark. the Time Rift between eras, floating fragments of different centuries, turquoise rift light, hourglasses and clock motifs. Dark Whisperer: a pale oracle whispering into a hooded ear, violet smoke threads drawing power from a distant hero, dark ritual mood
+Collectible card game illustration, painted cartoon style, very vivid and saturated colors, high contrast, clean thick outlines, dramatic lighting, one clear main subject in sharp focus filling most of the frame, simple soft-focus background with few objects, muted and darker than the subject, vertical framing, no text, no frame, no watermark. the Time Rift between eras, floating fragments of different centuries, turquoise rift light, hourglasses and clock motifs. Duskbell Healer: a small fae healer ringing a tiny silver bell that sprinkles glowing motes over allies, mystic healer style
+
+**dawnwing-griffin.png** (1024×1280)
+
+Collectible card game illustration, painted cartoon style, very vivid and saturated colors, high contrast, clean thick outlines, dramatic lighting, one clear main subject in sharp focus filling most of the frame, simple soft-focus background with few objects, muted and darker than the subject, vertical framing, no text, no frame, no watermark. the Time Rift between eras, floating fragments of different centuries, turquoise rift light, hourglasses and clock motifs. Duskwing Griffin: a white-feathered griffin with golden-tipped wings landing in a burst of morning light that washes away green poison mist, mystic healer style
 
 **dilophosaur-of-the-silent-trail.png** (1024×1280)
 
@@ -886,41 +874,57 @@ Collectible card game illustration, painted cartoon style, very vivid and satura
 
 Collectible card game illustration, painted cartoon style, very vivid and saturated colors, high contrast, clean thick outlines, dramatic lighting, one clear main subject in sharp focus filling most of the frame, simple soft-focus background with few objects, muted and darker than the subject, vertical framing, no text, no frame, no watermark. the Time Rift between eras, floating fragments of different centuries, turquoise rift light, hourglasses and clock motifs. Dusk Raider: a feral raider wolf with a torn saddlebag bursting through a camp at dusk, scattered scrolls flying, dark ritual mood
 
-**eclipse-assassin.png** (1024×1280)
-
-Collectible card game illustration, painted cartoon style, very vivid and saturated colors, high contrast, clean thick outlines, dramatic lighting, one clear main subject in sharp focus filling most of the frame, simple soft-focus background with few objects, muted and darker than the subject, vertical framing, no text, no frame, no watermark. the Time Rift between eras, floating fragments of different centuries, turquoise rift light, hourglasses and clock motifs. Eclipse Assassin: a shadow-cloaked assassin with a blade of black glass under a darkened sun, a fallen guard at their feet, dark ritual mood
-
 **eclipse-sigil.png** (1024×1280)
 
 Collectible card game illustration, painted cartoon style, very vivid and saturated colors, high contrast, clean thick outlines, dramatic lighting, one clear main subject in sharp focus filling most of the frame, simple soft-focus background with few objects, muted and darker than the subject, vertical framing, no text, no frame, no watermark. the Time Rift between eras, floating fragments of different centuries, turquoise rift light, hourglasses and clock motifs. the object or magical effect itself is the only subject, no people, no characters, no hands, no creatures holding it. Eclipse Sigil: a floating black seal shaped like an eclipsed sun with a burning violet corona and broken clock hands, centered and seen from slightly below, cold shadows over a dark valley in the background
-
-**eclipse-witch.png** (1024×1280)
-
-Collectible card game illustration, painted cartoon style, very vivid and saturated colors, high contrast, clean thick outlines, dramatic lighting, one clear main subject in sharp focus filling most of the frame, simple soft-focus background with few objects, muted and darker than the subject, vertical framing, no text, no frame, no watermark. the Time Rift between eras, floating fragments of different centuries, turquoise rift light, hourglasses and clock motifs. Eclipse Witch: a witch floating before a black sun, a ring of shadow fire bursting from her outstretched arms, dark ritual mood
 
 **elk-of-the-wilds.png** (1024×1280)
 
 Collectible card game illustration, painted cartoon style, very vivid and saturated colors, high contrast, clean thick outlines, dramatic lighting, one clear main subject in sharp focus filling most of the frame, simple soft-focus background with few objects, muted and darker than the subject, vertical framing, no text, no frame, no watermark. the Time Rift between eras, floating fragments of different centuries, turquoise rift light, hourglasses and clock motifs. Elk of the Wilds: an elk with sandy fur with dark mane and a broad antler rack, sniffing the air, rose pink accents, hunter style
 
+**ember-of-the-rift.png** (1024×1280)
+
+Collectible card game illustration, painted cartoon style, very vivid and saturated colors, high contrast, clean thick outlines, dramatic lighting, one clear main subject in sharp focus filling most of the frame, simple soft-focus background with few objects, muted and darker than the subject, vertical framing, no text, no frame, no watermark. the Time Rift between eras, floating fragments of different centuries, turquoise rift light, hourglasses and clock motifs. Ember of the Rift: an elemental ember with a jagged crystal body made of pale turquoise rift light, roaring with jaws wide open, time rift wanderer style
+
 **flaming-oil.png** (1024×1280)
 
 Collectible card game illustration, painted cartoon style, very vivid and saturated colors, high contrast, clean thick outlines, dramatic lighting, one clear main subject in sharp focus filling most of the frame, simple soft-focus background with few objects, muted and darker than the subject, vertical framing, no text, no frame, no watermark. the Time Rift between eras, floating fragments of different centuries, turquoise rift light, hourglasses and clock motifs. the object or magical effect itself is the only subject, no people, no characters, no hands, no creatures holding it. Flaming Oil: a clay jar of oil shattering against a shield and bursting into roaring flames, dark ritual mood
+
+**flask-of-dawn.png** (1024×1280)
+
+Collectible card game illustration, painted cartoon style, very vivid and saturated colors, high contrast, clean thick outlines, dramatic lighting, one clear main subject in sharp focus filling most of the frame, simple soft-focus background with few objects, muted and darker than the subject, vertical framing, no text, no frame, no watermark. the Time Rift between eras, floating fragments of different centuries, turquoise rift light, hourglasses and clock motifs. the object or magical effect itself is the only subject, no people, no characters, no hands, no creatures holding it. Flask of the Void: a small flask made of crystal and silver filigree, on a workbench with tools, centered and seen from slightly below, lime green accents, time rift wanderer style
 
 **flask-of-dusk.png** (1024×1280)
 
 Collectible card game illustration, painted cartoon style, very vivid and saturated colors, high contrast, clean thick outlines, dramatic lighting, one clear main subject in sharp focus filling most of the frame, simple soft-focus background with few objects, muted and darker than the subject, vertical framing, no text, no frame, no watermark. the Time Rift between eras, floating fragments of different centuries, turquoise rift light, hourglasses and clock motifs. the object or magical effect itself is the only subject, no people, no characters, no hands, no creatures holding it. Flask of Dusk: a small flask made of blackened iron with gold inlay, stuck in the sand, framed by drifting embers, turquoise accents, time rift wanderer style
 
-**furious-chrononaut.png** (1024×1280)
+**flask-of-the-wanderer.png** (1024×1280)
 
-Collectible card game illustration, painted cartoon style, very vivid and saturated colors, high contrast, clean thick outlines, dramatic lighting, one clear main subject in sharp focus filling most of the frame, simple soft-focus background with few objects, muted and darker than the subject, vertical framing, no text, no frame, no watermark. the Time Rift between eras, floating fragments of different centuries, turquoise rift light, hourglasses and clock motifs. Furious Chrononaut: a stocky adult owlfolk woman with sandy feathers and a gap-toothed grin, wearing a knotted bandana, dressed in a Renaissance doublet with mismatched armor pieces, adjusting a brass time compass on the wrist, with a serene smile, tangerine accents, warrior style
+Collectible card game illustration, painted cartoon style, very vivid and saturated colors, high contrast, clean thick outlines, dramatic lighting, one clear main subject in sharp focus filling most of the frame, simple soft-focus background with few objects, muted and darker than the subject, vertical framing, no text, no frame, no watermark. the Time Rift between eras, floating fragments of different centuries, turquoise rift light, hourglasses and clock motifs. the object or magical effect itself is the only subject, no people, no characters, no hands, no creatures holding it. Flask of the Wanderer: a small flask made of rusted iron and chains, in a beam of light from above, dramatic backlight, teal accents, time rift wanderer style
 
-**grim-collector.png** (1024×1280)
+**ghoul-of-mercy.png** (1024×1280)
 
-Collectible card game illustration, painted cartoon style, very vivid and saturated colors, high contrast, clean thick outlines, dramatic lighting, one clear main subject in sharp focus filling most of the frame, simple soft-focus background with few objects, muted and darker than the subject, vertical framing, no text, no frame, no watermark. the Time Rift between eras, floating fragments of different centuries, turquoise rift light, hourglasses and clock motifs. Grim Collector: a gaunt collector in a long black coat tallying wounded soldiers in a ledger, a lantern of green flame, dark ritual mood
+Collectible card game illustration, painted cartoon style, very vivid and saturated colors, high contrast, clean thick outlines, dramatic lighting, one clear main subject in sharp focus filling most of the frame, simple soft-focus background with few objects, muted and darker than the subject, vertical framing, no text, no frame, no watermark. the Time Rift between eras, floating fragments of different centuries, turquoise rift light, hourglasses and clock motifs. Ghoul of the Crypt: a ghoul with rotting green flesh and a cracked halo, roaring with jaws wide open, violet accents, mystic healer style
+
+**grave-hound-of-grace.png** (1024×1280)
+
+Collectible card game illustration, painted cartoon style, very vivid and saturated colors, high contrast, clean thick outlines, dramatic lighting, one clear main subject in sharp focus filling most of the frame, simple soft-focus background with few objects, muted and darker than the subject, vertical framing, no text, no frame, no watermark. the Time Rift between eras, floating fragments of different centuries, turquoise rift light, hourglasses and clock motifs. Grave Hound of Dusk: a hound with a black tattered shroud and grave dirt falling off it, standing proud on a rock, ivory accents, mystic healer style
+
+**griffin-of-the-last-stand.png** (1024×1280)
+
+Collectible card game illustration, painted cartoon style, very vivid and saturated colors, high contrast, clean thick outlines, dramatic lighting, one clear main subject in sharp focus filling most of the frame, simple soft-focus background with few objects, muted and darker than the subject, vertical framing, no text, no frame, no watermark. the Time Rift between eras, floating fragments of different centuries, turquoise rift light, hourglasses and clock motifs. Griffin of the Last Stand: a griffin with sea-green scales and a red war banner tied to it, rearing up, gold accents, warrior style
+
+**hallowed-revenant.png** (1024×1280)
+
+Collectible card game illustration, painted cartoon style, very vivid and saturated colors, high contrast, clean thick outlines, dramatic lighting, one clear main subject in sharp focus filling most of the frame, simple soft-focus background with few objects, muted and darker than the subject, vertical framing, no text, no frame, no watermark. the Time Rift between eras, floating fragments of different centuries, turquoise rift light, hourglasses and clock motifs. Hollow Revenant: a revenant with mummified bandages and candles stuck in its shoulders, sniffing the air, crimson accents, mystic healer style
 
 **harpoon-of-the-ambush.png** (1024×1280)
 
 Collectible card game illustration, painted cartoon style, very vivid and saturated colors, high contrast, clean thick outlines, dramatic lighting, one clear main subject in sharp focus filling most of the frame, simple soft-focus background with few objects, muted and darker than the subject, vertical framing, no text, no frame, no watermark. the Time Rift between eras, floating fragments of different centuries, turquoise rift light, hourglasses and clock motifs. the object or magical effect itself is the only subject, no people, no characters, no hands, no creatures holding it. Harpoon of the Ambush: a single harpoon made of crystal and silver filigree, leaning against a ruined wall, centered and seen from slightly below, magenta accents, hunter style
+
+**herald-of-first-light.png** (1024×1280)
+
+Collectible card game illustration, painted cartoon style, very vivid and saturated colors, high contrast, clean thick outlines, dramatic lighting, one clear main subject in sharp focus filling most of the frame, simple soft-focus background with few objects, muted and darker than the subject, vertical framing, no text, no frame, no watermark. the Time Rift between eras, floating fragments of different centuries, turquoise rift light, hourglasses and clock motifs. Herald of the Wild Court: a radiant winged fae herald blowing a golden trumpet, a spectral warrior stepping out of the light behind it, mystic healer style
 
 **hex-of-weakness.png** (1024×1280)
 
@@ -930,17 +934,9 @@ Collectible card game illustration, painted cartoon style, very vivid and satura
 
 Collectible card game illustration, painted cartoon style, very vivid and saturated colors, high contrast, clean thick outlines, dramatic lighting, one clear main subject in sharp focus filling most of the frame, simple soft-focus background with few objects, muted and darker than the subject, vertical framing, no text, no frame, no watermark. the Time Rift between eras, floating fragments of different centuries, turquoise rift light, hourglasses and clock motifs. the object or magical effect itself is the only subject, no people, no characters, no hands, no creatures holding it. Implant of the Quarry: an enchanted implant made of chrome with neon light strips, resting on a velvet cloth, framed by drifting embers, turquoise accents, hunter style
 
-**infiltrator-of-the-ambush.png** (1024×1280)
+**iron-gorgon.png** (1024×1280)
 
-Collectible card game illustration, painted cartoon style, very vivid and saturated colors, high contrast, clean thick outlines, dramatic lighting, one clear main subject in sharp focus filling most of the frame, simple soft-focus background with few objects, muted and darker than the subject, vertical framing, no text, no frame, no watermark. the Time Rift between eras, floating fragments of different centuries, turquoise rift light, hourglasses and clock motifs. Infiltrator of the Ambush: a wiry elderly android woman with a smooth metal scalp and a monocle, wearing a glowing hood, dressed in a tracksuit with a neural crown, slipping through a glowing doorway, with wide-eyed wonder, tangerine accents, hunter style
-
-**infiltrator-of-the-silent-trail.png** (1024×1280)
-
-Collectible card game illustration, painted cartoon style, very vivid and saturated colors, high contrast, clean thick outlines, dramatic lighting, one clear main subject in sharp focus filling most of the frame, simple soft-focus background with few objects, muted and darker than the subject, vertical framing, no text, no frame, no watermark. the Time Rift between eras, floating fragments of different centuries, turquoise rift light, hourglasses and clock motifs. Infiltrator of the Silent Trail: an athletic middle-aged man with ruddy skin, honey blond hair with a side-swept fringe, a pointed goatee and glowing tattoos on the cheeks, wearing chunky headphones, dressed in an oversized hoodie with cables spilling out, slipping through a glowing doorway, with a mischievous wink, saffron yellow accents, hunter style
-
-**lamplighter-of-thorns.png** (1024×1280)
-
-Collectible card game illustration, painted cartoon style, very vivid and saturated colors, high contrast, clean thick outlines, dramatic lighting, one clear main subject in sharp focus filling most of the frame, simple soft-focus background with few objects, muted and darker than the subject, vertical framing, no text, no frame, no watermark. the Time Rift between eras, floating fragments of different centuries, turquoise rift light, hourglasses and clock motifs. Lamplighter of Thorns: a muscular middle-aged man with golden skin, ash brown hair long and straight, a thin mustache and a tattooed neck, wearing a turban, dressed in a wool shawl hung with tiny bells, raising a lantern on a long pole, with calm focus, lime green accents, hunter style
+Collectible card game illustration, painted cartoon style, very vivid and saturated colors, high contrast, clean thick outlines, dramatic lighting, one clear main subject in sharp focus filling most of the frame, simple soft-focus background with few objects, muted and darker than the subject, vertical framing, no text, no frame, no watermark. the Time Rift between eras, floating fragments of different centuries, turquoise rift light, hourglasses and clock motifs. Iron Gorgon: a gorgon with bronze-tinted skin and a cracked marble crown, charging head-on, indigo accents, warrior style
 
 **learned-mist.png** (1024×1280)
 
@@ -962,10 +958,6 @@ Collectible card game illustration, painted cartoon style, very vivid and satura
 
 Collectible card game illustration, painted cartoon style, very vivid and saturated colors, high contrast, clean thick outlines, dramatic lighting, one clear main subject in sharp focus filling most of the frame, simple soft-focus background with few objects, muted and darker than the subject, vertical framing, no text, no frame, no watermark. the Time Rift between eras, floating fragments of different centuries, turquoise rift light, hourglasses and clock motifs. Mammoth of the Hunt: a mammoth with dark chocolate fur and a chipped tusk, prowling low, cobalt blue accents, hunter style
 
-**mana-bound-pyromancer.png** (1024×1280)
-
-Collectible card game illustration, painted cartoon style, very vivid and saturated colors, high contrast, clean thick outlines, dramatic lighting, one clear main subject in sharp focus filling most of the frame, simple soft-focus background with few objects, muted and darker than the subject, vertical framing, no text, no frame, no watermark. the Time Rift between eras, floating fragments of different centuries, turquoise rift light, hourglasses and clock motifs. Mana-Bound Pyromancer: a plump elderly half-orc woman with umber skin, charcoal grey hair slicked back and a beauty mark, wearing a deep hood, dressed in layered emerald robes with a book chained to the belt, conjuring a spiral of flame, with calm focus, lime green accents, mage style
-
 **map-of-the-long-road.png** (1024×1280)
 
 Collectible card game illustration, painted cartoon style, very vivid and saturated colors, high contrast, clean thick outlines, dramatic lighting, one clear main subject in sharp focus filling most of the frame, simple soft-focus background with few objects, muted and darker than the subject, vertical framing, no text, no frame, no watermark. the Time Rift between eras, floating fragments of different centuries, turquoise rift light, hourglasses and clock motifs. the object or magical effect itself is the only subject, no people, no characters, no hands, no creatures holding it. Map of the Long Road: a small map made of polished bronze with engraved spirals, half buried in snow, bursting toward the viewer, indigo accents, time rift wanderer style
@@ -986,17 +978,13 @@ Collectible card game illustration, painted cartoon style, very vivid and satura
 
 Collectible card game illustration, painted cartoon style, very vivid and saturated colors, high contrast, clean thick outlines, dramatic lighting, one clear main subject in sharp focus filling most of the frame, simple soft-focus background with few objects, muted and darker than the subject, vertical framing, no text, no frame, no watermark. the Time Rift between eras, floating fragments of different centuries, turquoise rift light, hourglasses and clock motifs. the object or magical effect itself is the only subject, no people, no characters, no hands, no creatures holding it. Might of the Warlord: a huge glowing fist-shaped aura of raw power, in a misty valley, bursting toward the viewer, scarlet accents, warrior style
 
-**netrunner-of-the-pack.png** (1024×1280)
+**nymph-of-grace.png** (1024×1280)
 
-Collectible card game illustration, painted cartoon style, very vivid and saturated colors, high contrast, clean thick outlines, dramatic lighting, one clear main subject in sharp focus filling most of the frame, simple soft-focus background with few objects, muted and darker than the subject, vertical framing, no text, no frame, no watermark. the Time Rift between eras, floating fragments of different centuries, turquoise rift light, hourglasses and clock motifs. Netrunner of the Pack: a plump elderly android woman with a smooth metal scalp and heavy golden earrings, wearing a VR visor, dressed in a sleek bodysuit traced with light lines, typing on a floating keyboard, with a serene smile, teal accents, hunter style
+Collectible card game illustration, painted cartoon style, very vivid and saturated colors, high contrast, clean thick outlines, dramatic lighting, one clear main subject in sharp focus filling most of the frame, simple soft-focus background with few objects, muted and darker than the subject, vertical framing, no text, no frame, no watermark. the Time Rift between eras, floating fragments of different centuries, turquoise rift light, hourglasses and clock motifs. Nymph of the Mire: a nymph with lilac skin and silver hair and a crown of mushrooms, pawing the ground, cobalt blue accents, mystic healer style
 
-**night-ambusher.png** (1024×1280)
+**nymph-of-the-ancestors.png** (1024×1280)
 
-Collectible card game illustration, painted cartoon style, very vivid and saturated colors, high contrast, clean thick outlines, dramatic lighting, one clear main subject in sharp focus filling most of the frame, simple soft-focus background with few objects, muted and darker than the subject, vertical framing, no text, no frame, no watermark. the Time Rift between eras, floating fragments of different centuries, turquoise rift light, hourglasses and clock motifs. Night Ambusher: a masked ambusher dropping from a rooftop onto a wounded guard, twin knives catching moonlight, dark ritual mood
-
-**nocturnal-shot.png** (1024×1280)
-
-Collectible card game illustration, painted cartoon style, very vivid and saturated colors, high contrast, clean thick outlines, dramatic lighting, one clear main subject in sharp focus filling most of the frame, simple soft-focus background with few objects, muted and darker than the subject, vertical framing, no text, no frame, no watermark. the Time Rift between eras, floating fragments of different centuries, turquoise rift light, hourglasses and clock motifs. the object or magical effect itself is the only subject, no people, no characters, no hands, no creatures holding it. Nocturnal Shot: a single arrow in flight trailing a streak of light, wrapped in swirling black smoke, over rooftops at night, close-up filling the frame, violet accents, hunter style
+Collectible card game illustration, painted cartoon style, very vivid and saturated colors, high contrast, clean thick outlines, dramatic lighting, one clear main subject in sharp focus filling most of the frame, simple soft-focus background with few objects, muted and darker than the subject, vertical framing, no text, no frame, no watermark. the Time Rift between eras, floating fragments of different centuries, turquoise rift light, hourglasses and clock motifs. Nymph of the Ancestors: a nymph with golden skin and white hair and butterfly wings, prowling low, turquoise accents, mystic healer style
 
 **obelisk-of-flame.png** (1024×1280)
 
@@ -1010,45 +998,49 @@ Collectible card game illustration, painted cartoon style, very vivid and satura
 
 Collectible card game illustration, painted cartoon style, very vivid and saturated colors, high contrast, clean thick outlines, dramatic lighting, one clear main subject in sharp focus filling most of the frame, simple soft-focus background with few objects, muted and darker than the subject, vertical framing, no text, no frame, no watermark. the Time Rift between eras, floating fragments of different centuries, turquoise rift light, hourglasses and clock motifs. Patient Sabertooth: a sabertooth with shaggy russet fur and a bone collar, baring its teeth, crimson accents, hunter style
 
-**phalanx-of-the-warlord.png** (1024×1280)
+**pegasus-of-still-waters.png** (1024×1280)
 
-Collectible card game illustration, painted cartoon style, very vivid and saturated colors, high contrast, clean thick outlines, dramatic lighting, one clear main subject in sharp focus filling most of the frame, simple soft-focus background with few objects, muted and darker than the subject, vertical framing, no text, no frame, no watermark. the Time Rift between eras, floating fragments of different centuries, turquoise rift light, hourglasses and clock motifs. Phalanx of the Warlord: a petite young woman with sun-weathered bronze skin, auburn hair in an afro and a tattooed neck, wearing a plumed Greek helmet, dressed in light skirmisher leathers with bronze bracers, locking a tall round shield, with a fierce scowl, rose pink accents, warrior style
+Collectible card game illustration, painted cartoon style, very vivid and saturated colors, high contrast, clean thick outlines, dramatic lighting, one clear main subject in sharp focus filling most of the frame, simple soft-focus background with few objects, muted and darker than the subject, vertical framing, no text, no frame, no watermark. the Time Rift between eras, floating fragments of different centuries, turquoise rift light, hourglasses and clock motifs. Pegasus of Still Waters: a pegasus with moss-green skin and flower hair and dragonfly wings, mid-stride, indigo accents, mystic healer style
 
-**pilgrim-of-dusk.png** (1024×1280)
+**pixie-of-spirits.png** (1024×1280)
 
-Collectible card game illustration, painted cartoon style, very vivid and saturated colors, high contrast, clean thick outlines, dramatic lighting, one clear main subject in sharp focus filling most of the frame, simple soft-focus background with few objects, muted and darker than the subject, vertical framing, no text, no frame, no watermark. the Time Rift between eras, floating fragments of different centuries, turquoise rift light, hourglasses and clock motifs. Pilgrim of Dusk: a wiry elderly foxfolk woman with charcoal grey hair in an undercut and a golden nose ring, wearing a knotted bandana, dressed in a kimono with brass shoulder plates, holding prayer beads and a staff, with a sly grin, indigo accents, time rift wanderer style
+Collectible card game illustration, painted cartoon style, very vivid and saturated colors, high contrast, clean thick outlines, dramatic lighting, one clear main subject in sharp focus filling most of the frame, simple soft-focus background with few objects, muted and darker than the subject, vertical framing, no text, no frame, no watermark. the Time Rift between eras, floating fragments of different centuries, turquoise rift light, hourglasses and clock motifs. Pixie of Spirits: a pixie with bark-brown skin with leafy hair and antlers with blossoms, leaping forward, tangerine accents, mystic healer style
+
+**pixie-of-the-ancestors.png** (1024×1280)
+
+Collectible card game illustration, painted cartoon style, very vivid and saturated colors, high contrast, clean thick outlines, dramatic lighting, one clear main subject in sharp focus filling most of the frame, simple soft-focus background with few objects, muted and darker than the subject, vertical framing, no text, no frame, no watermark. the Time Rift between eras, floating fragments of different centuries, turquoise rift light, hourglasses and clock motifs. Pixie of the Ancestors: a pixie with pale blue skin and starry hair and a trail of glowing pollen, baring its teeth, rose pink accents, mystic healer style
 
 **poisoned-gift.png** (1024×1280)
 
 Collectible card game illustration, painted cartoon style, very vivid and saturated colors, high contrast, clean thick outlines, dramatic lighting, one clear main subject in sharp focus filling most of the frame, simple soft-focus background with few objects, muted and darker than the subject, vertical framing, no text, no frame, no watermark. the Time Rift between eras, floating fragments of different centuries, turquoise rift light, hourglasses and clock motifs. the object or magical effect itself is the only subject, no people, no characters, no hands, no creatures holding it. Poisoned Gift: a gift box wrapped in green ribbon with a skull-shaped bow, faint toxic mist leaking from under its lid, close-up filling the frame, toxic green accents, time rift wanderer style
 
+**radiant-zombie.png** (1024×1280)
+
+Collectible card game illustration, painted cartoon style, very vivid and saturated colors, high contrast, clean thick outlines, dramatic lighting, one clear main subject in sharp focus filling most of the frame, simple soft-focus background with few objects, muted and darker than the subject, vertical framing, no text, no frame, no watermark. the Time Rift between eras, floating fragments of different centuries, turquoise rift light, hourglasses and clock motifs. Pallid Zombie: a zombie with pale glowing white spirit-light and exposed ribs, rearing up, magenta accents, mystic healer style
+
 **rally-of-the-volcano.png** (1024×1280)
 
 Collectible card game illustration, painted cartoon style, very vivid and saturated colors, high contrast, clean thick outlines, dramatic lighting, one clear main subject in sharp focus filling most of the frame, simple soft-focus background with few objects, muted and darker than the subject, vertical framing, no text, no frame, no watermark. the Time Rift between eras, floating fragments of different centuries, turquoise rift light, hourglasses and clock motifs. the object or magical effect itself is the only subject, no people, no characters, no hands, no creatures holding it. Rally of the Volcano: a tattered war banner planted in the ground, glowing with rallying light, over a desert of red dunes, diagonal dynamic composition, tangerine accents, prehistoric jungle era style
 
-**reckless-berserker.png** (1024×1280)
+**rekindled-hope.png** (1024×1280)
 
-Collectible card game illustration, painted cartoon style, very vivid and saturated colors, high contrast, clean thick outlines, dramatic lighting, one clear main subject in sharp focus filling most of the frame, simple soft-focus background with few objects, muted and darker than the subject, vertical framing, no text, no frame, no watermark. the Time Rift between eras, floating fragments of different centuries, turquoise rift light, hourglasses and clock motifs. Reckless Berserker: a hulking berserker with bloodshot eyes swinging two cleavers, blood smeared war paint, dark ritual mood
+Collectible card game illustration, painted cartoon style, very vivid and saturated colors, high contrast, clean thick outlines, dramatic lighting, one clear main subject in sharp focus filling most of the frame, simple soft-focus background with few objects, muted and darker than the subject, vertical framing, no text, no frame, no watermark. the Time Rift between eras, floating fragments of different centuries, turquoise rift light, hourglasses and clock motifs. the object or magical effect itself is the only subject, no people, no characters, no hands, no creatures holding it. Rekindled Hope: a fallen knight rising from embers wrapped in a column of warm golden light, petals swirling around, mystic healer style
 
-**recruit-of-the-warlord.png** (1024×1280)
+**retreat-order.png** (1024×1280)
 
-Collectible card game illustration, painted cartoon style, very vivid and saturated colors, high contrast, clean thick outlines, dramatic lighting, one clear main subject in sharp focus filling most of the frame, simple soft-focus background with few objects, muted and darker than the subject, vertical framing, no text, no frame, no watermark. the Time Rift between eras, floating fragments of different centuries, turquoise rift light, hourglasses and clock motifs. Recruit of the Warlord: a plump elderly man with freckled fair skin, charcoal grey hair in a single long braid, a full beard and a burn scar on the jaw, wearing a crested helmet, dressed in segmented lorica armor with a crested helmet, gripping a spear nervously, with a mischievous wink, ivory accents, warrior style
+Collectible card game illustration, painted cartoon style, very vivid and saturated colors, high contrast, clean thick outlines, dramatic lighting, one clear main subject in sharp focus filling most of the frame, simple soft-focus background with few objects, muted and darker than the subject, vertical framing, no text, no frame, no watermark. the Time Rift between eras, floating fragments of different centuries, turquoise rift light, hourglasses and clock motifs. the object or magical effect itself is the only subject, no people, no characters, no hands, no creatures holding it. Retreat!: a brass war horn blowing a retreat signal on a hill at dawn, a banner flapping behind it, close-up filling the frame, gold accents, time rift wanderer style
 
-**relentless-hitman.png** (1024×1280)
+**sandstorm-of-dawn.png** (1024×1280)
 
-Collectible card game illustration, painted cartoon style, very vivid and saturated colors, high contrast, clean thick outlines, dramatic lighting, one clear main subject in sharp focus filling most of the frame, simple soft-focus background with few objects, muted and darker than the subject, vertical framing, no text, no frame, no watermark. the Time Rift between eras, floating fragments of different centuries, turquoise rift light, hourglasses and clock motifs. Relentless Hitman: a wiry adult woman with pale skin, electric teal hair in long braids and a beaded chin piercing, dressed in a long armored trench coat, holding a silenced pistol, with a confident smirk, violet accents, warrior style
+Collectible card game illustration, painted cartoon style, very vivid and saturated colors, high contrast, clean thick outlines, dramatic lighting, one clear main subject in sharp focus filling most of the frame, simple soft-focus background with few objects, muted and darker than the subject, vertical framing, no text, no frame, no watermark. the Time Rift between eras, floating fragments of different centuries, turquoise rift light, hourglasses and clock motifs. Sandstorm of Dusk: an elemental sandstorm with a hunched beast shape made of deep teal water, prowling low, time rift wanderer style
 
-**scavenger-of-the-ambush.png** (1024×1280)
+**satyr-of-renewal.png** (1024×1280)
 
-Collectible card game illustration, painted cartoon style, very vivid and saturated colors, high contrast, clean thick outlines, dramatic lighting, one clear main subject in sharp focus filling most of the frame, simple soft-focus background with few objects, muted and darker than the subject, vertical framing, no text, no frame, no watermark. the Time Rift between eras, floating fragments of different centuries, turquoise rift light, hourglasses and clock motifs. Scavenger of the Ambush: a petite adult dwarf man with dark ebony skin, blue-black hair in long braids and an eyepatch, wearing a deep hood, dressed in a Renaissance doublet with mismatched armor pieces, carrying a sack bursting with salvaged relics, with grim determination, violet accents, hunter style
+Collectible card game illustration, painted cartoon style, very vivid and saturated colors, high contrast, clean thick outlines, dramatic lighting, one clear main subject in sharp focus filling most of the frame, simple soft-focus background with few objects, muted and darker than the subject, vertical framing, no text, no frame, no watermark. the Time Rift between eras, floating fragments of different centuries, turquoise rift light, hourglasses and clock motifs. Satyr of the Revels: a satyr with snowy coat and silver mane and small curled horns, charging head-on, saffron yellow accents, mystic healer style
 
 **shadow-stalker.png** (1024×1280)
 
 Collectible card game illustration, painted cartoon style, very vivid and saturated colors, high contrast, clean thick outlines, dramatic lighting, one clear main subject in sharp focus filling most of the frame, simple soft-focus background with few objects, muted and darker than the subject, vertical framing, no text, no frame, no watermark. the Time Rift between eras, floating fragments of different centuries, turquoise rift light, hourglasses and clock motifs. Shadow Stalker: a black panther made of living shadow leaping toward a hero on a throne, its eyes two violet sparks, dark ritual mood
-
-**shadow-tithe.png** (1024×1280)
-
-Collectible card game illustration, painted cartoon style, very vivid and saturated colors, high contrast, clean thick outlines, dramatic lighting, one clear main subject in sharp focus filling most of the frame, simple soft-focus background with few objects, muted and darker than the subject, vertical framing, no text, no frame, no watermark. the Time Rift between eras, floating fragments of different centuries, turquoise rift light, hourglasses and clock motifs. the object or magical effect itself is the only subject, no people, no characters, no hands, no creatures holding it. Shadow Tithe: a hooded hand dropping glowing red blood drops into a black offering bowl, purple smoke rising into whispering shadow shapes, dark ritual mood
 
 **shadow-well.png** (1024×1280)
 
@@ -1057,6 +1049,14 @@ Collectible card game illustration, painted cartoon style, very vivid and satura
 **sharp-boar.png** (1024×1280)
 
 Collectible card game illustration, painted cartoon style, very vivid and saturated colors, high contrast, clean thick outlines, dramatic lighting, one clear main subject in sharp focus filling most of the frame, simple soft-focus background with few objects, muted and darker than the subject, vertical framing, no text, no frame, no watermark. the Time Rift between eras, floating fragments of different centuries, turquoise rift light, hourglasses and clock motifs. Sharp Boar: a boar with black fur with silver tips and a hump of fat, turning its head toward the viewer, ivory accents, hunter style
+
+**sharp-raptor.png** (1024×1280)
+
+Collectible card game illustration, painted cartoon style, very vivid and saturated colors, high contrast, clean thick outlines, dramatic lighting, one clear main subject in sharp focus filling most of the frame, simple soft-focus background with few objects, muted and darker than the subject, vertical framing, no text, no frame, no watermark. the Time Rift between eras, floating fragments of different centuries, turquoise rift light, hourglasses and clock motifs. Sharp Raptor: a raptor with a jet black hide with an emerald sheen and a broken tooth, pawing the ground, magenta accents, hunter style
+
+**slash-of-the-last-stand.png** (1024×1280)
+
+Collectible card game illustration, painted cartoon style, very vivid and saturated colors, high contrast, clean thick outlines, dramatic lighting, one clear main subject in sharp focus filling most of the frame, simple soft-focus background with few objects, muted and darker than the subject, vertical framing, no text, no frame, no watermark. the Time Rift between eras, floating fragments of different centuries, turquoise rift light, hourglasses and clock motifs. the object or magical effect itself is the only subject, no people, no characters, no hands, no creatures holding it. Slash of the Last Stand: a glowing crescent slash cutting through the air, in a snowy pass, seen from above, amber accents, warrior style
 
 **snare-of-rage.png** (1024×1280)
 
@@ -1074,25 +1074,37 @@ Collectible card game illustration, painted cartoon style, very vivid and satura
 
 Collectible card game illustration, painted cartoon style, very vivid and saturated colors, high contrast, clean thick outlines, dramatic lighting, one clear main subject in sharp focus filling most of the frame, simple soft-focus background with few objects, muted and darker than the subject, vertical framing, no text, no frame, no watermark. the Time Rift between eras, floating fragments of different centuries, turquoise rift light, hourglasses and clock motifs. Spinosaur of the Hunt: a spinosaur with a pale lavender hide with gold markings and feathered arms, leaping forward, emerald accents, hunter style
 
-**stalking-fortune-teller.png** (1024×1280)
-
-Collectible card game illustration, painted cartoon style, very vivid and saturated colors, high contrast, clean thick outlines, dramatic lighting, one clear main subject in sharp focus filling most of the frame, simple soft-focus background with few objects, muted and darker than the subject, vertical framing, no text, no frame, no watermark. the Time Rift between eras, floating fragments of different centuries, turquoise rift light, hourglasses and clock motifs. Stalking Fortune Teller: a stocky middle-aged lizardfolk woman with pale scales and a bandaged forehead, wearing a fur hat, dressed in a patchwork coat stitched from fabrics of many centuries, holding a crystal ball swirling with images, with a fierce scowl, scarlet accents, hunter style
-
 **stegosaur-of-the-hunt.png** (1024×1280)
 
 Collectible card game illustration, painted cartoon style, very vivid and saturated colors, high contrast, clean thick outlines, dramatic lighting, one clear main subject in sharp focus filling most of the frame, simple soft-focus background with few objects, muted and darker than the subject, vertical framing, no text, no frame, no watermark. the Time Rift between eras, floating fragments of different centuries, turquoise rift light, hourglasses and clock motifs. Stegosaur of the Hunt: a stegosaur with a copper hide with turquoise patina and thick plated armor, charging head-on, gold accents, hunter style
 
-**storm-called-cartographer.png** (1024×1280)
+**stone-golem-of-dawn.png** (1024×1280)
 
-Collectible card game illustration, painted cartoon style, very vivid and saturated colors, high contrast, clean thick outlines, dramatic lighting, one clear main subject in sharp focus filling most of the frame, simple soft-focus background with few objects, muted and darker than the subject, vertical framing, no text, no frame, no watermark. the Time Rift between eras, floating fragments of different centuries, turquoise rift light, hourglasses and clock motifs. Storm-Called Cartographer: a stocky elderly orc woman with silver hair in a sharp bob and a crooked broken nose, wearing a beaded headband, dressed in a long ferryman cloak with tide-worn hems, unrolling a living map of shifting lands, with a booming laugh, violet accents, mage style
+Collectible card game illustration, painted cartoon style, very vivid and saturated colors, high contrast, clean thick outlines, dramatic lighting, one clear main subject in sharp focus filling most of the frame, simple soft-focus background with few objects, muted and darker than the subject, vertical framing, no text, no frame, no watermark. the Time Rift between eras, floating fragments of different centuries, turquoise rift light, hourglasses and clock motifs. Stone Golem of Dusk: an elemental golem with a hulking humanoid shape made of silver wind streams, charging head-on, time rift wanderer style
 
-**thief-of-dusk.png** (1024×1280)
+**stone-golem-of-mana.png** (1024×1280)
 
-Collectible card game illustration, painted cartoon style, very vivid and saturated colors, high contrast, clean thick outlines, dramatic lighting, one clear main subject in sharp focus filling most of the frame, simple soft-focus background with few objects, muted and darker than the subject, vertical framing, no text, no frame, no watermark. the Time Rift between eras, floating fragments of different centuries, turquoise rift light, hourglasses and clock motifs. Thief of Dusk: a grinning thief in a purple hood slipping a hand into a noble's satchel as the sun sets, dark ritual mood
+Collectible card game illustration, painted cartoon style, very vivid and saturated colors, high contrast, clean thick outlines, dramatic lighting, one clear main subject in sharp focus filling most of the frame, simple soft-focus background with few objects, muted and darker than the subject, vertical framing, no text, no frame, no watermark. the Time Rift between eras, floating fragments of different centuries, turquoise rift light, hourglasses and clock motifs. Stone Golem of Mana: an elemental golem with a swirling vortex shape made of molten orange and black rock, circling warily, mage style
+
+**thunderhead-of-dawn.png** (1024×1280)
+
+Collectible card game illustration, painted cartoon style, very vivid and saturated colors, high contrast, clean thick outlines, dramatic lighting, one clear main subject in sharp focus filling most of the frame, simple soft-focus background with few objects, muted and darker than the subject, vertical framing, no text, no frame, no watermark. the Time Rift between eras, floating fragments of different centuries, turquoise rift light, hourglasses and clock motifs. Thunderhead of the Void: an elemental thunderhead with a serpent-like coil made of mossy green and grey stone, pawing the ground, time rift wanderer style
 
 **thunderhead-of-dusk.png** (1024×1280)
 
 Collectible card game illustration, painted cartoon style, very vivid and saturated colors, high contrast, clean thick outlines, dramatic lighting, one clear main subject in sharp focus filling most of the frame, simple soft-focus background with few objects, muted and darker than the subject, vertical framing, no text, no frame, no watermark. the Time Rift between eras, floating fragments of different centuries, turquoise rift light, hourglasses and clock motifs. Thunderhead of Dusk: an elemental thunderhead with a hunched beast shape made of ember red sparks, circling warily, time rift wanderer style
+
+**thunderhead-of-the-comet.png** (1024×1280)
+
+Collectible card game illustration, painted cartoon style, very vivid and saturated colors, high contrast, clean thick outlines, dramatic lighting, one clear main subject in sharp focus filling most of the frame, simple soft-focus background with few objects, muted and darker than the subject, vertical framing, no text, no frame, no watermark. the Time Rift between eras, floating fragments of different centuries, turquoise rift light, hourglasses and clock motifs. Thunderhead of the Comet: an elemental thunderhead with a crouching wolf shape made of swirling sand gold, standing proud on a rock, mage style
+
+**timeless-tide.png** (1024×1280)
+
+Collectible card game illustration, painted cartoon style, very vivid and saturated colors, high contrast, clean thick outlines, dramatic lighting, one clear main subject in sharp focus filling most of the frame, simple soft-focus background with few objects, muted and darker than the subject, vertical framing, no text, no frame, no watermark. the Time Rift between eras, floating fragments of different centuries, turquoise rift light, hourglasses and clock motifs. Timeless Tide: an elemental tide with a flickering winged shape made of icy blue and white crystal, mid-stride, time rift wanderer style
+
+**titan-of-valor.png** (1024×1280)
+
+Collectible card game illustration, painted cartoon style, very vivid and saturated colors, high contrast, clean thick outlines, dramatic lighting, one clear main subject in sharp focus filling most of the frame, simple soft-focus background with few objects, muted and darker than the subject, vertical framing, no text, no frame, no watermark. the Time Rift between eras, floating fragments of different centuries, turquoise rift light, hourglasses and clock motifs. Titan of Valor: a titan with marble-white skin and a bronze shield strapped to it, prowling low, cobalt blue accents, warrior style
 
 **toxic-cloud.png** (1024×1280)
 
@@ -1102,33 +1114,21 @@ Collectible card game illustration, painted cartoon style, very vivid and satura
 
 Collectible card game illustration, painted cartoon style, very vivid and saturated colors, high contrast, clean thick outlines, dramatic lighting, one clear main subject in sharp focus filling most of the frame, simple soft-focus background with few objects, muted and darker than the subject, vertical framing, no text, no frame, no watermark. the Time Rift between eras, floating fragments of different centuries, turquoise rift light, hourglasses and clock motifs. the object or magical effect itself is the only subject, no people, no characters, no hands, no creatures holding it. Tracking Countermeasure: a hidden pressure plate wired with glowing filaments, bursting toward the viewer, cobalt blue accents, hunter style
 
-**unbroken-hitman.png** (1024×1280)
+**tracking-woolly-rhino.png** (1024×1280)
 
-Collectible card game illustration, painted cartoon style, very vivid and saturated colors, high contrast, clean thick outlines, dramatic lighting, one clear main subject in sharp focus filling most of the frame, simple soft-focus background with few objects, muted and darker than the subject, vertical framing, no text, no frame, no watermark. the Time Rift between eras, floating fragments of different centuries, turquoise rift light, hourglasses and clock motifs. Unbroken Hitman: a hunched young woman with tan skin, ultraviolet hair with a side-swept fringe and an eyepatch, wearing a tinted visor, dressed in a sleeveless kevlar vest with chrome pauldrons, holding a silenced pistol, with a haunted stare, indigo accents, warrior style
+Collectible card game illustration, painted cartoon style, very vivid and saturated colors, high contrast, clean thick outlines, dramatic lighting, one clear main subject in sharp focus filling most of the frame, simple soft-focus background with few objects, muted and darker than the subject, vertical framing, no text, no frame, no watermark. the Time Rift between eras, floating fragments of different centuries, turquoise rift light, hourglasses and clock motifs. Tracking Woolly Rhino: a rhino with grey-brown fur dusted with frost and huge curved tusks, roaring with jaws wide open, emerald accents, hunter style
 
-**venom-peddler.png** (1024×1280)
+**wandering-gust.png** (1024×1280)
 
-Collectible card game illustration, painted cartoon style, very vivid and saturated colors, high contrast, clean thick outlines, dramatic lighting, one clear main subject in sharp focus filling most of the frame, simple soft-focus background with few objects, muted and darker than the subject, vertical framing, no text, no frame, no watermark. the Time Rift between eras, floating fragments of different centuries, turquoise rift light, hourglasses and clock motifs. Venom Peddler: a hunched peddler with a cart of bubbling green vials, a grin under a wide hood, dark ritual mood
-
-**venomous-data-thief.png** (1024×1280)
-
-Collectible card game illustration, painted cartoon style, very vivid and saturated colors, high contrast, clean thick outlines, dramatic lighting, one clear main subject in sharp focus filling most of the frame, simple soft-focus background with few objects, muted and darker than the subject, vertical framing, no text, no frame, no watermark. the Time Rift between eras, floating fragments of different centuries, turquoise rift light, hourglasses and clock motifs. Venomous Data Thief: a hunched adult man with freckled fair skin, a shaved head, heavy stubble and a golden nose ring, dressed in a cropped jacket with holo patches, pocketing a glowing data chip, with a booming laugh, amber accents, hunter style
-
-**virus-of-the-silent-trail.png** (1024×1280)
-
-Collectible card game illustration, painted cartoon style, very vivid and saturated colors, high contrast, clean thick outlines, dramatic lighting, one clear main subject in sharp focus filling most of the frame, simple soft-focus background with few objects, muted and darker than the subject, vertical framing, no text, no frame, no watermark. the Time Rift between eras, floating fragments of different centuries, turquoise rift light, hourglasses and clock motifs. Virus of the Silent Trail: a lanky young android man with a smooth metal scalp, a braided beard and a dusting of freckles, wearing a glowing hood, dressed in a poncho of fiber-optic threads, spreading glitching green code, with a mischievous wink, lime green accents, hunter style
-
-**volatile-fortune-teller.png** (1024×1280)
-
-Collectible card game illustration, painted cartoon style, very vivid and saturated colors, high contrast, clean thick outlines, dramatic lighting, one clear main subject in sharp focus filling most of the frame, simple soft-focus background with few objects, muted and darker than the subject, vertical framing, no text, no frame, no watermark. the Time Rift between eras, floating fragments of different centuries, turquoise rift light, hourglasses and clock motifs. Volatile Fortune Teller: a muscular young catfolk man with honey blond hair in cornrows, a braided beard and bushy eyebrows, wearing a knotted bandana, dressed in a poncho woven with hourglass patterns, holding a crystal ball swirling with images, with a mischievous wink, emerald accents, mage style
-
-**volatile-runecarver.png** (1024×1280)
-
-Collectible card game illustration, painted cartoon style, very vivid and saturated colors, high contrast, clean thick outlines, dramatic lighting, one clear main subject in sharp focus filling most of the frame, simple soft-focus background with few objects, muted and darker than the subject, vertical framing, no text, no frame, no watermark. the Time Rift between eras, floating fragments of different centuries, turquoise rift light, hourglasses and clock motifs. Volatile Runecarver: a broad-shouldered middle-aged dwarf woman with dark ebony skin, platinum blond hair with a side-swept fringe and a golden nose ring, wearing a thin silver circlet, dressed in a high-collared sorcerer coat, carving a glowing rune into stone, with calm focus, ivory accents, mage style
+Collectible card game illustration, painted cartoon style, very vivid and saturated colors, high contrast, clean thick outlines, dramatic lighting, one clear main subject in sharp focus filling most of the frame, simple soft-focus background with few objects, muted and darker than the subject, vertical framing, no text, no frame, no watermark. the Time Rift between eras, floating fragments of different centuries, turquoise rift light, hourglasses and clock motifs. Wandering Gust: an elemental gust with a crouching wolf shape made of mossy green and grey stone, prowling low, time rift wanderer style
 
 **wild-boar.png** (1024×1280)
 
 Collectible card game illustration, painted cartoon style, very vivid and saturated colors, high contrast, clean thick outlines, dramatic lighting, one clear main subject in sharp focus filling most of the frame, simple soft-focus background with few objects, muted and darker than the subject, vertical framing, no text, no frame, no watermark. the Time Rift between eras, floating fragments of different centuries, turquoise rift light, hourglasses and clock motifs. Wild Boar: a boar with spotted cream fur and massive sabre fangs, standing proud on a rock, crimson accents, hunter style
+
+**wild-tyrant.png** (1024×1280)
+
+Collectible card game illustration, painted cartoon style, very vivid and saturated colors, high contrast, clean thick outlines, dramatic lighting, one clear main subject in sharp focus filling most of the frame, simple soft-focus background with few objects, muted and darker than the subject, vertical framing, no text, no frame, no watermark. the Time Rift between eras, floating fragments of different centuries, turquoise rift light, hourglasses and clock motifs. Wild Tyrant: a tyrant with a slate-blue hide with white bands and a scarred snout, circling warily, violet accents, hunter style
 
 ## faction-arcane
 
@@ -1386,7 +1386,7 @@ Collectible card game illustration, painted cartoon style, very vivid and satura
 
 **might-of-light.png** (1024×1280)
 
-Collectible card game illustration, painted cartoon style, very vivid and saturated colors, high contrast, clean thick outlines, dramatic lighting, one clear main subject in sharp focus filling most of the frame, simple soft-focus background with few objects, muted and darker than the subject, vertical framing, no text, no frame, no watermark. medieval high fantasy era, starry violet skies and glowing runes, deep blues, violets and silver, magical sparkles. the object or magical effect itself is the only subject, no people, no characters, no hands, no creatures holding it. Might of Light: a huge glowing fist-shaped aura of raw power, over rooftops at night, bursting toward the viewer, gold accents, mystic healer style
+Collectible card game illustration, painted cartoon style, very vivid and saturated colors, high contrast, clean thick outlines, dramatic lighting, one clear main subject in sharp focus filling most of the frame, simple soft-focus background with few objects, muted and darker than the subject, vertical framing, no text, no frame, no watermark. medieval high fantasy era, starry violet skies and glowing runes, deep blues, violets and silver, magical sparkles. the object or magical effect itself is the only subject, no people, no characters, no hands, no creatures holding it. Might of the Wilds: a huge glowing fist-shaped aura of raw power, over rooftops at night, bursting toward the viewer, gold accents, mystic healer style
 
 **moonlit-basilisk.png** (1024×1280)
 
@@ -1530,7 +1530,7 @@ Collectible card game illustration, painted cartoon style, very vivid and satura
 
 **vestments-of-renewal.png** (1024×1280)
 
-Collectible card game illustration, painted cartoon style, very vivid and saturated colors, high contrast, clean thick outlines, dramatic lighting, one clear main subject in sharp focus filling most of the frame, simple soft-focus background with few objects, muted and darker than the subject, vertical framing, no text, no frame, no watermark. medieval high fantasy era, starry violet skies and glowing runes, deep blues, violets and silver, magical sparkles. the object or magical effect itself is the only subject, no people, no characters, no hands, no creatures holding it. Vestments of Renewal: a single vestments made of blackened iron with gold inlay, on a worn wooden table, framed by drifting embers, teal accents, mystic healer style
+Collectible card game illustration, painted cartoon style, very vivid and saturated colors, high contrast, clean thick outlines, dramatic lighting, one clear main subject in sharp focus filling most of the frame, simple soft-focus background with few objects, muted and darker than the subject, vertical framing, no text, no frame, no watermark. medieval high fantasy era, starry violet skies and glowing runes, deep blues, violets and silver, magical sparkles. the object or magical effect itself is the only subject, no people, no characters, no hands, no creatures holding it. Vestments of the Grove: a single vestments made of blackened iron with gold inlay, on a worn wooden table, framed by drifting embers, teal accents, mystic healer style
 
 **vigor-of-the-archmage.png** (1024×1280)
 
@@ -2424,7 +2424,7 @@ Collectible card game illustration, painted cartoon style, very vivid and satura
 
 **blessed-secret.png** (1024×1280)
 
-Collectible card game illustration, painted cartoon style, very vivid and saturated colors, high contrast, clean thick outlines, dramatic lighting, one clear main subject in sharp focus filling most of the frame, simple soft-focus background with few objects, muted and darker than the subject, vertical framing, no text, no frame, no watermark. cyberpunk future era, rainy neon-lit megacity at night, electric cyan, hot magenta and deep purple, holograms. the object or magical effect itself is the only subject, no people, no characters, no hands, no creatures holding it. Blessed Secret: a sealed envelope with a glowing wax seal, half hidden in shadow, over rooftops at night, bursting toward the viewer, gold accents, mystic healer style
+Collectible card game illustration, painted cartoon style, very vivid and saturated colors, high contrast, clean thick outlines, dramatic lighting, one clear main subject in sharp focus filling most of the frame, simple soft-focus background with few objects, muted and darker than the subject, vertical framing, no text, no frame, no watermark. cyberpunk future era, rainy neon-lit megacity at night, electric cyan, hot magenta and deep purple, holograms. the object or magical effect itself is the only subject, no people, no characters, no hands, no creatures holding it. Chrome Secret: a sealed envelope with a glowing wax seal, half hidden in shadow, over rooftops at night, bursting toward the viewer, gold accents, mystic healer style
 
 **brave-secret.png** (1024×1280)
 
@@ -2724,7 +2724,7 @@ Collectible card game illustration, painted cartoon style, very vivid and satura
 
 **shackle-of-dawn.png** (1024×1280)
 
-Collectible card game illustration, painted cartoon style, very vivid and saturated colors, high contrast, clean thick outlines, dramatic lighting, one clear main subject in sharp focus filling most of the frame, simple soft-focus background with few objects, muted and darker than the subject, vertical framing, no text, no frame, no watermark. cyberpunk future era, rainy neon-lit megacity at night, electric cyan, hot magenta and deep purple, holograms. the object or magical effect itself is the only subject, no people, no characters, no hands, no creatures holding it. Shackle of Dawn: heavy iron shackles snapping closed, in a misty valley, seen from above, ivory accents, neon cyberpunk future style
+Collectible card game illustration, painted cartoon style, very vivid and saturated colors, high contrast, clean thick outlines, dramatic lighting, one clear main subject in sharp focus filling most of the frame, simple soft-focus background with few objects, muted and darker than the subject, vertical framing, no text, no frame, no watermark. cyberpunk future era, rainy neon-lit megacity at night, electric cyan, hot magenta and deep purple, holograms. the object or magical effect itself is the only subject, no people, no characters, no hands, no creatures holding it. Shackle of Dusk: heavy iron shackles snapping closed, in a misty valley, seen from above, ivory accents, neon cyberpunk future style
 
 **shackle-of-the-pack.png** (1024×1280)
 
@@ -3660,11 +3660,11 @@ Collectible card game illustration, painted cartoon style, very vivid and satura
 
 **caelus-the-usurper-portrait.png** (1024×1024)
 
-Collectible card game illustration, painted cartoon style, very vivid and saturated colors, high contrast, clean thick outlines, dramatic lighting, one clear main subject in sharp focus filling most of the frame, simple soft-focus background with few objects, muted and darker than the subject, vertical framing, no text, no frame, no watermark. ancient Roman and Greek era, marble columns and dusty arenas, crimson, bronze and gold tones, polished metal shine. square close-up portrait of the face and shoulders, a cruel Roman emperor with a cracked golden laurel crown and a purple cloak, sitting on a bronze throne surrounded by shattered clocks
+Collectible card game illustration, painted cartoon style, very vivid and saturated colors, high contrast, clean thick outlines, dramatic lighting, one clear main subject in sharp focus filling most of the frame, simple soft-focus background with few objects, muted and darker than the subject, vertical framing, no text, no frame, no watermark. ancient Roman and Greek era, marble columns and dusty arenas, crimson, bronze and gold tones, polished metal shine. square close-up portrait of the face and shoulders, a towering black-furred minotaur emperor with a cracked golden laurel crown between his horns and a purple cloak, sitting on a bronze throne surrounded by shattered clocks
 
 **caelus-the-usurper.png** (1024×1280)
 
-Collectible card game illustration, painted cartoon style, very vivid and saturated colors, high contrast, clean thick outlines, dramatic lighting, one clear main subject in sharp focus filling most of the frame, simple soft-focus background with few objects, muted and darker than the subject, vertical framing, no text, no frame, no watermark. ancient Roman and Greek era, marble columns and dusty arenas, crimson, bronze and gold tones, polished metal shine. a cruel Roman emperor with a cracked golden laurel crown and a purple cloak, sitting on a bronze throne surrounded by shattered clocks
+Collectible card game illustration, painted cartoon style, very vivid and saturated colors, high contrast, clean thick outlines, dramatic lighting, one clear main subject in sharp focus filling most of the frame, simple soft-focus background with few objects, muted and darker than the subject, vertical framing, no text, no frame, no watermark. ancient Roman and Greek era, marble columns and dusty arenas, crimson, bronze and gold tones, polished metal shine. a towering black-furred minotaur emperor with a cracked golden laurel crown between his horns and a purple cloak, sitting on a bronze throne surrounded by shattered clocks
 
 **caeluss-axe.png** (1024×1280)
 
@@ -3690,11 +3690,11 @@ Collectible card game illustration, painted cartoon style, very vivid and satura
 
 **chancellor-brassmaw-portrait.png** (1024×1024)
 
-Collectible card game illustration, painted cartoon style, very vivid and saturated colors, high contrast, clean thick outlines, dramatic lighting, one clear main subject in sharp focus filling most of the frame, simple soft-focus background with few objects, muted and darker than the subject, vertical framing, no text, no frame, no watermark. steampunk Victorian era, brass gears, copper pipes and steam, warm amber, brass and sepia tones with glowing dials. square close-up portrait of the face and shoulders, a fat sinister Victorian chancellor with a brass mechanical jaw, a monocle and a top hat sitting behind a giant desk of gears
+Collectible card game illustration, painted cartoon style, very vivid and saturated colors, high contrast, clean thick outlines, dramatic lighting, one clear main subject in sharp focus filling most of the frame, simple soft-focus background with few objects, muted and darker than the subject, vertical framing, no text, no frame, no watermark. steampunk Victorian era, brass gears, copper pipes and steam, warm amber, brass and sepia tones with glowing dials. square close-up portrait of the face and shoulders, a hulking sinister brass automaton chancellor with a grinding mechanical jaw, a glowing monocle lens for an eye and a riveted top hat, sitting behind a giant desk of gears
 
 **chancellor-brassmaw.png** (1024×1280)
 
-Collectible card game illustration, painted cartoon style, very vivid and saturated colors, high contrast, clean thick outlines, dramatic lighting, one clear main subject in sharp focus filling most of the frame, simple soft-focus background with few objects, muted and darker than the subject, vertical framing, no text, no frame, no watermark. steampunk Victorian era, brass gears, copper pipes and steam, warm amber, brass and sepia tones with glowing dials. a fat sinister Victorian chancellor with a brass mechanical jaw, a monocle and a top hat sitting behind a giant desk of gears
+Collectible card game illustration, painted cartoon style, very vivid and saturated colors, high contrast, clean thick outlines, dramatic lighting, one clear main subject in sharp focus filling most of the frame, simple soft-focus background with few objects, muted and darker than the subject, vertical framing, no text, no frame, no watermark. steampunk Victorian era, brass gears, copper pipes and steam, warm amber, brass and sepia tones with glowing dials. a hulking sinister brass automaton chancellor with a grinding mechanical jaw, a glowing monocle lens for an eye and a riveted top hat, sitting behind a giant desk of gears
 
 **hostile-takeover.png** (1024×1280)
 
@@ -3832,11 +3832,11 @@ Collectible card game illustration, painted cartoon style, very vivid and satura
 
 **ooma-bonewhisper-portrait.png** (1024×1024)
 
-Collectible card game illustration, painted cartoon style, very vivid and saturated colors, high contrast, clean thick outlines, dramatic lighting, one clear main subject in sharp focus filling most of the frame, simple soft-focus background with few objects, muted and darker than the subject, vertical framing, no text, no frame, no watermark. prehistoric era, lush giant ferns and volcanoes, warm greens, amber and lava orange, tribal bone and leather details. square close-up portrait of the face and shoulders, an old tribal shaman woman with bone jewelry and a mammoth skull staff, green spirit light swirling around her in a prehistoric jungle
+Collectible card game illustration, painted cartoon style, very vivid and saturated colors, high contrast, clean thick outlines, dramatic lighting, one clear main subject in sharp focus filling most of the frame, simple soft-focus background with few objects, muted and darker than the subject, vertical framing, no text, no frame, no watermark. prehistoric era, lush giant ferns and volcanoes, warm greens, amber and lava orange, tribal bone and leather details. square close-up portrait of the face and shoulders, an ancient bipedal saurian matriarch with scaled hide, a crest hung with bone jewelry and a mammoth skull staff, green spirit light swirling around her in a prehistoric jungle
 
 **ooma-bonewhisper.png** (1024×1280)
 
-Collectible card game illustration, painted cartoon style, very vivid and saturated colors, high contrast, clean thick outlines, dramatic lighting, one clear main subject in sharp focus filling most of the frame, simple soft-focus background with few objects, muted and darker than the subject, vertical framing, no text, no frame, no watermark. prehistoric era, lush giant ferns and volcanoes, warm greens, amber and lava orange, tribal bone and leather details. an old tribal shaman woman with bone jewelry and a mammoth skull staff, green spirit light swirling around her in a prehistoric jungle
+Collectible card game illustration, painted cartoon style, very vivid and saturated colors, high contrast, clean thick outlines, dramatic lighting, one clear main subject in sharp focus filling most of the frame, simple soft-focus background with few objects, muted and darker than the subject, vertical framing, no text, no frame, no watermark. prehistoric era, lush giant ferns and volcanoes, warm greens, amber and lava orange, tribal bone and leather details. an ancient bipedal saurian matriarch with scaled hide, a crest hung with bone jewelry and a mammoth skull staff, green spirit light swirling around her in a prehistoric jungle
 
 **oomas-banner.png** (1024×1280)
 
