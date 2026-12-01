@@ -1,7 +1,7 @@
 import { describe, expect, it } from 'vitest'
 import { CAMPAIGNS } from '@/app/(protected)/(campaign)/data/campaigns'
 import { CPU_DECK_LISTS, cpuDeck } from '@/app/(protected)/(campaign)/data/cpuDecks'
-import { STAGES_PER_CAMPAIGN } from '@/app/(protected)/(campaign)/data/difficulty'
+import { STAGE_RULES, STAGES_PER_CAMPAIGN } from '@/app/(protected)/(campaign)/data/difficulty'
 import { BattleRecord, createCampaignMatch, replayCampaign } from '@/app/(protected)/(campaign)/utils/playCampaign'
 import { stageKey, storyKey } from '@/app/(protected)/(campaign)/utils/storyKey'
 import { STARTER_HERO_IDS, starterDeck } from '@/app/(protected)/(cards)/data/starters'
@@ -164,10 +164,24 @@ describe('the campaigns', () => {
     }
   })
 
-  it("every battle without its own deck plays the rival's campaign deck", () => {
+  it("every battle without its own deck plays the rival's campaign deck: trimmed up to battle 4, then whole", () => {
+    const power = STAGE_RULES.map((rules) => rules.deckPower)
+
+    expect(power.slice(0, 4)).toEqual([...power.slice(0, 4)].sort((a, b) => a - b))
+    expect(new Set(power.slice(0, 4)).size).toBe(4)
+    expect(power.slice(0, 4).every((kept) => kept < 39)).toBe(true)
+    expect(power.slice(4).every((kept) => kept === 39)).toBe(true)
+
     for (const campaign of CAMPAIGNS) {
       for (const stage of campaign.stages) {
-        expect(stage.cpuDeck, `${campaign.heroId} ${stage.number}`).toEqual(cpuDeck(stage.rival))
+        const label = `${campaign.heroId} ${stage.number}`
+        const full = cpuDeck(stage.rival).cards
+        const kept = stage.cpuDeck.cards.filter((id) => full.includes(id))
+
+        expect(stage.cpuDeck, label).toEqual(cpuDeck(stage.rival, STAGE_RULES[stage.number - 1].deckPower))
+        expect(stage.cpuDeck.cards, label).toHaveLength(39)
+        expect(validateDeck(stage.cpuDeck), label).toEqual([])
+        expect(kept.length, label).toBeGreaterThanOrEqual(STAGE_RULES[stage.number - 1].deckPower)
       }
     }
   })

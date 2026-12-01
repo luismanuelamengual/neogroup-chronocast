@@ -708,7 +708,7 @@ Módulo `(campaign)`.
 | 9         | Mira 2 fases                   | Vos empezás con 5 cartas en la mano; ella con 3 aliados y arma |
 | 10 (jefe) | La mejor                       | Héroe jefe con más vida, poder único y reglas especiales       |
 
-En todos los combates la CPU juega el **mazo de campaña del rival** (`(campaign)/data/cpuDecks.ts`): 39 cartas de todo lo que su héroe puede usar, de cualquier rareza (sin recompensas de campaña ni cartas de otros jefes), armado buscando con partidas IA contra IA el mazo que más gana contra los mazos básicos de todos los héroes. Un combate puede traer su propio mazo (`deck`), que lo reemplaza.
+En todos los combates la CPU juega el **mazo de campaña del rival** (`(campaign)/data/cpuDecks.ts`): 39 cartas de todo lo que su héroe puede usar, de cualquier rareza (sin recompensas de campaña ni cartas de otros jefes), armado buscando con partidas IA contra IA el mazo que más gana contra los mazos básicos de todos los héroes. En los combates 1 a 4 ese mazo va **recortado** (`deckPower` en `(campaign)/data/difficulty.ts`: 18, 19, 24 y 25 copias): se queda con esa cantidad de sus cartas más débiles (menor rareza y puntaje) y completa las 39 con un mazo al azar de las cartas comunes del rival; del 5 en adelante va entero. Un combate puede traer su propio mazo (`deck`), que lo reemplaza.
 
 Cada combate se define con datos: `{ cpuDeck, aiLevel, cpuSetup: { allies, chronos, location, weapon, armor, extraHealth, hand }, playerSetup, rules }`. Los mazos de la CPU también respetan las restricciones de su héroe.
 

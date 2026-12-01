@@ -7,7 +7,7 @@ import { listDeck } from '@/app/(protected)/(campaign)/utils/cpuDeck'
  * Declares a hero's campaign (one file per hero in data/campaigns/): its 10
  * battles get the rules of data/difficulty.ts. A battle without its own deck
  * gets the rival's campaign deck (data/cpuDecks.ts: its strongest, with any
- * card it can use), in every battle.
+ * card it can use), trimmed in the early battles (the stage's deckPower).
  */
 export function defineCampaign(definition: {
   heroId: string
@@ -28,7 +28,7 @@ export function defineCampaign(definition: {
       return {
         number,
         rival: stage.rival,
-        cpuDeck: stage.deck ? listDeck(stage.rival, stage.deck) : cpuDeck(stage.rival),
+        cpuDeck: stage.deck ? listDeck(stage.rival, stage.deck) : cpuDeck(stage.rival, rules.deckPower),
         aiLevel: rules.aiLevel,
         cpuSetup: stage.cpuSetup ?? {},
         playerSetup: stage.playerSetup ?? {},

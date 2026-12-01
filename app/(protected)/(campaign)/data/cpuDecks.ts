@@ -1,5 +1,12 @@
-import { listDeck } from '@/app/(protected)/(campaign)/utils/cpuDeck'
+import { listDeck, poolDeck } from '@/app/(protected)/(campaign)/utils/cpuDeck'
+import { scoreOf } from '@/app/(protected)/(cards)/utils/score/scores'
+import { MAX_COPIES, MAX_UNIQUE_COPIES } from '@/app/(protected)/(engine)/data/rules'
 import { DeckList } from '@/app/(protected)/(engine)/models/DeckList'
+import { RARITIES } from '@/app/(protected)/(engine)/models/Rarity'
+import { getCard } from '@/app/(protected)/(engine)/utils/registry'
+
+/** Cards in a deck besides the hero. */
+const DECK_CARDS = 39
 
 /**
  * The computer's deck for each rival of the campaigns (every battle of every
@@ -239,13 +246,43 @@ export const CPU_DECK_LISTS: Record<string, [string, number][]> = {
   ]
 }
 
-/** A rival's campaign deck. */
-export function cpuDeck(heroId: string): DeckList {
+/**
+ * A rival's campaign deck. With `kept` below 39 it is a trimmed version, for
+ * the early battles: it keeps only that many copies of the full deck, its
+ * weakest ones (the lowest rarity and score first), and the rest of the deck
+ * is a random deck of the rival's common cards (utils/cpuDeck.ts).
+ */
+export function cpuDeck(heroId: string, kept: number = DECK_CARDS): DeckList {
   const list = CPU_DECK_LISTS[heroId]
 
   if (!list) {
     throw new Error(`No campaign deck for "${heroId}" (data/cpuDecks.ts)`)
   }
 
-  return listDeck(heroId, list)
+  const full = listDeck(heroId, list)
+
+  if (kept >= DECK_CARDS) {
+    return full
+  }
+
+  const strength = (id: string) => {
+    const card = getCard(id)
+
+    return RARITIES.indexOf(card.rarity) * 1000 + scoreOf(card).total
+  }
+
+  const sorted = [...full.cards].sort((a, b) => strength(a) - strength(b) || a.localeCompare(b))
+  const cards = sorted.slice(0, kept)
+  const copies = (id: string) => cards.filter((cardId) => cardId === id).length
+
+  // A random deck of its common cards first; if the copy limits leave it short, the rest of the full deck.
+  for (const id of [...poolDeck(heroId, 'common', heroId.length).cards, ...sorted.slice(kept)]) {
+    const max = getCard(id).keywords?.includes('unique') ? MAX_UNIQUE_COPIES : MAX_COPIES
+
+    if (cards.length < DECK_CARDS && copies(id) < max) {
+      cards.push(id)
+    }
+  }
+
+  return { heroId, cards }
 }
