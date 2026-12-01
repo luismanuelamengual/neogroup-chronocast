@@ -5,7 +5,7 @@ export default defineCard({
   id: 'dormant-sentinel',
   type: 'artifact',
   name: 'Dormant Sentinel',
-  text: 'Awaken (1⚡): it leaves the support slots and becomes an Awakened Sentinel ally (6/10). When that ally dies, it comes back as this artifact.',
+  text: '',
   flavor: 'It sleeps with one gear open.',
   faction: 'clockwork',
   restriction: { factions: ['clockwork'] },

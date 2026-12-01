@@ -5,7 +5,7 @@ export default defineCard({
   id: 'dawn-almanac',
   type: 'artifact',
   name: 'Dawn Almanac',
-  text: 'Study (3): draw a card.',
+  text: '',
   flavor: 'Every sunrise adds a page.',
   faction: 'neutral',
   restriction: { sides: ['dawn'] },

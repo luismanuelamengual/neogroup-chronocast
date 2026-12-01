@@ -5,7 +5,7 @@ export default defineCard({
   id: 'rejuvenation-pod',
   type: 'artifact',
   name: 'Rejuvenation Pod',
-  text: 'When an Automaton of yours enters: it gains +2 health. Rebuild (1⚡): shuffle the last Automaton of your discard pile into your deck.',
+  text: 'When an Automaton of yours enters: it gains +2 health.',
   flavor: 'Broken in, good as new out.',
   faction: 'clockwork',
   restriction: { factions: ['clockwork'] },

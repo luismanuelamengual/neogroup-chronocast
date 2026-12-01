@@ -5,7 +5,7 @@ export default defineCard({
   id: 'senate-archive',
   type: 'artifact',
   name: 'Senate Archive',
-  text: 'Consult (2⚡): an ally of yours next to another ally gains +1 attack and +1 health.',
+  text: '',
   flavor: 'The empire remembers everything. For a price.',
   faction: 'bronze',
   restriction: { factions: ['bronze'] },

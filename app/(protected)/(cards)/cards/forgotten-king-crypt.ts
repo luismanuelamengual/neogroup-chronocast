@@ -5,7 +5,7 @@ export default defineCard({
   id: 'forgotten-king-crypt',
   type: 'artifact',
   name: "Forgotten King's Crypt",
-  text: 'Exhume (3⚡): the last ally of your discard pile goes on top of your deck.',
+  text: '',
   flavor: 'The king sleeps. His guards do not.',
   faction: 'void',
   restriction: { factions: ['void'] },

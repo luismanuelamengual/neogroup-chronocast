@@ -5,7 +5,7 @@ export default defineCard({
   id: 'disruptor-field',
   type: 'artifact',
   name: 'Disruptor Field',
-  text: "When an Automaton of yours enters: it gains Charge. Jam (1⚡): an enemy ally can't attack this phase.",
+  text: 'When an Automaton of yours enters: it gains Charge.',
   flavor: 'A hum, a spark, and nothing moves.',
   faction: 'clockwork',
   restriction: { factions: ['clockwork'] },

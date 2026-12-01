@@ -841,7 +841,7 @@ export const CARDS_ES: Record<string, CardTranslation> = {
   },
   'dawn-almanac': {
     name: 'Almanaque del Amanecer',
-    text: 'Estudiar (3): roba una carta.',
+    text: '',
     flavor: 'Cada amanecer agrega una página.',
     ability: { name: 'Estudiar', text: 'Roba una carta.' }
   },
@@ -911,14 +911,14 @@ export const CARDS_ES: Record<string, CardTranslation> = {
   },
   'disruptor-field': {
     name: 'Campo Disruptor',
-    text: 'Cuando entra un Autómata propio: gana Embestida. Interferir (1⚡): un aliado enemigo no puede atacar en esta fase.',
+    text: 'Cuando entra un Autómata propio: gana Embestida.',
     flavor: 'Un zumbido, una chispa, y nada se mueve.',
     ability: { name: 'Interferir', text: 'Un aliado enemigo no puede atacar en esta fase.' }
   },
   'doomsayer-of-rot': { name: 'Agorera de la Podredumbre', text: 'Al morir: el rival descarta una carta al azar.' },
   'dormant-sentinel': {
     name: 'Centinela Dormido',
-    text: 'Despertar (1⚡): deja los espacios de soporte y pasa a ser un aliado Centinela Despierto (6/10). Cuando ese aliado muere, vuelve como este artefacto.',
+    text: '',
     flavor: 'Duerme con un engranaje abierto.',
     ability: {
       name: 'Despertar',
@@ -1105,7 +1105,7 @@ export const CARDS_ES: Record<string, CardTranslation> = {
   },
   'executioners-gauntlets': {
     name: 'Guanteletes del Verdugo',
-    text: 'Sentencia (3⚡): un aliado enemigo pierde todo su ataque.',
+    text: '',
     flavor: 'Un apretón, y la espada se te cae de la mano.',
     ability: { name: 'Sentencia', text: 'Un aliado enemigo pierde todo su ataque.' }
   },
@@ -1252,7 +1252,7 @@ export const CARDS_ES: Record<string, CardTranslation> = {
   },
   'forgotten-king-crypt': {
     name: 'Cripta del Rey Olvidado',
-    text: 'Exhumar (3⚡): el último aliado de la pila va arriba del mazo.',
+    text: '',
     flavor: 'El rey duerme. Sus guardias no.',
     ability: { name: 'Exhumar', text: 'El último aliado de la pila va arriba del mazo.' }
   },
@@ -2708,7 +2708,7 @@ export const CARDS_ES: Record<string, CardTranslation> = {
   'raptor-hatchling': { name: 'Cría de Raptor', flavor: 'Nació con hambre.' },
   'recirculation-core': {
     name: 'Núcleo de Recirculación',
-    text: 'Reciclar (2⚡): mezcla el último aliado de la pila en el mazo, y el héroe se cura 4.',
+    text: '',
     flavor: 'Nada se pierde. Todo se reconstruye.',
     ability: { name: 'Reciclar', text: 'Mezcla el último aliado de la pila en el mazo, y el héroe se cura 4.' }
   },
@@ -2726,7 +2726,7 @@ export const CARDS_ES: Record<string, CardTranslation> = {
   },
   'rejuvenation-pod': {
     name: 'Cápsula de Rejuvenecimiento',
-    text: 'Cuando entra un Autómata propio: gana +2 de vida. Reconstruir (1⚡): mezcla el último Autómata de la pila en el mazo.',
+    text: 'Cuando entra un Autómata propio: gana +2 de vida.',
     flavor: 'Entra roto, sale como nuevo.',
     ability: { name: 'Reconstruir', text: 'Mezcla el último Autómata de la pila en el mazo.' }
   },
@@ -2980,7 +2980,7 @@ export const CARDS_ES: Record<string, CardTranslation> = {
   },
   'senate-archive': {
     name: 'Archivo del Senado',
-    text: 'Consultar (2⚡): un aliado propio que esté al lado de otro aliado gana +1 de ataque y +1 de vida.',
+    text: '',
     flavor: 'El imperio lo recuerda todo. Por un precio.',
     ability: {
       name: 'Consultar',
@@ -3920,7 +3920,7 @@ export const CARDS_ES: Record<string, CardTranslation> = {
   },
   'wandering-sage-staff': {
     name: 'Báculo del Sabio Errante',
-    text: 'Meditar (2⚡): roba una carta.',
+    text: '',
     flavor: 'Cada nudo de la madera es una lección.',
     ability: { name: 'Meditar', text: 'Roba una carta.' }
   },

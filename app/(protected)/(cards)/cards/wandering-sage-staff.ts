@@ -6,7 +6,7 @@ export default defineCard({
   type: 'weapon',
   subtype: 'staff',
   name: "Wandering Sage's Staff",
-  text: 'Ponder (2⚡): draw a card.',
+  text: '',
   flavor: 'Every knot in the wood is a lesson.',
   faction: 'arcane',
   restriction: { factions: ['arcane'] },

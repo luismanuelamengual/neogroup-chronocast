@@ -6,7 +6,7 @@ export default defineCard({
   type: 'armor',
   subtype: 'plate',
   name: "Executioner's Gauntlets",
-  text: 'Sentence (3⚡): an enemy ally loses all its attack.',
+  text: '',
   flavor: 'One grip, and the sword falls from your hand.',
   faction: 'bronze',
   restriction: { factions: ['bronze'] },

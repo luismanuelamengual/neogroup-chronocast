@@ -18,7 +18,8 @@ function effectOf(card: CardDefinition): string {
       .replace(/\s+/g, ' ')
       .trim()
 
-  return `${normalize(card.text)} | ${normalize(card.ability?.text)}`
+  // The ability's resource counts too: its text no longer repeats on the card's own text.
+  return `${normalize(card.text)} | ${normalize(card.ability?.text)} | ${card.ability?.resource ?? ''}`
 }
 
 const isPlain = (card: CardDefinition) => !card.text?.trim() && !card.ability

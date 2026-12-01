@@ -5,7 +5,7 @@ export default defineCard({
   id: 'recirculation-core',
   type: 'artifact',
   name: 'Recirculation Core',
-  text: 'Recycle (2⚡): shuffle the last ally of your discard pile into your deck, and your hero heals 4.',
+  text: '',
   flavor: 'Nothing is lost. Everything is rebuilt.',
   faction: 'clockwork',
   restriction: { factions: ['clockwork'] },
