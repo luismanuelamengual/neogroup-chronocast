@@ -151,19 +151,6 @@
     transform: rotate(45deg);
   }
 
-  &__speed {
-    position: absolute;
-    top: calc(var(--area-art) - 6px);
-    right: 14px;
-    z-index: 2;
-    padding: 1px 8px;
-    border: 2px solid var(--color-outline);
-    border-radius: 999px;
-    background: var(--color-gold);
-    font-size: 0.7rem;
-    font-weight: 800;
-  }
-
   &__name {
     position: absolute;
     top: var(--area-name-top);
@@ -188,20 +175,31 @@
     text-align: center;
   }
 
-  // The side's emblem before the type. The Eclipse moon is dark itself, so it
-  // gets a white disc behind it to show on the dark frames.
+  // The side's emblem, at the top right corner, the size of the cost: a sun
+  // for the Dawn, an eclipse for the Eclipse, on a disc that shows on any art.
   &__side {
-    display: inline-block;
-    margin-right: 3px;
-    line-height: 1;
+    position: absolute;
+    top: 4px;
+    right: 4px;
+    z-index: 2;
+    display: grid;
+    place-items: center;
+    width: 38px;
+    height: 38px;
+    border: 3px solid var(--color-outline);
+    border-radius: 50%;
 
-    // The Eclipse moon is an SVG (a dark disc with a white ring), square and
-    // as tall as the line.
+    svg {
+      width: 30px;
+      height: 30px;
+    }
+
+    &.side-dawn {
+      background: radial-gradient(circle at 35% 30%, #fff3c4, #ffb347);
+    }
+
     &.side-eclipse {
-      width: 13px;
-      height: 13px;
-      margin: 0 4px 0 1px;
-      vertical-align: -2px;
+      background: radial-gradient(circle at 35% 30%, #6a5a9e, #1f1a2e);
     }
   }
 
@@ -340,11 +338,6 @@
         background: linear-gradient(to bottom, transparent 40%, rgba(27, 20, 64, 0.55) 55%, rgba(27, 20, 64, 0.85));
         content: '';
       }
-    }
-
-    .card-view__speed {
-      top: 12px;
-      right: 14px;
     }
 
     .card-view__text {

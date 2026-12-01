@@ -3,7 +3,7 @@
 import './index.scss'
 import classNames from 'classnames'
 import { ReactNode, RefObject, useEffect, useLayoutEffect, useRef } from 'react'
-import { ELEMENT_ICONS, SIDE_ICONS } from '@/app/(protected)/(battle)/utils/icons'
+import { ELEMENT_ICONS } from '@/app/(protected)/(battle)/utils/icons'
 import { useCardArt } from '@/app/(protected)/(cards)/stores/cardArt'
 import { CardDefinition } from '@/app/(protected)/(engine)/models/CardDefinition'
 import { Element } from '@/app/(protected)/(engine)/models/Element'
@@ -28,36 +28,65 @@ const TYPE_GLYPHS: Record<CardDefinition['type'], string> = {
 }
 
 /**
- * "☀️ Ally · Beast - Primal": the side's icon and the type, with the tribe of an ally or the subtype of
- * the rest (card texts name them: "your Beasts", "your spells"), then the faction, each one unless it
- * is neutral. One line of fixed height: a long one ends in an ellipsis.
+ * The emblem of the card's side, at the top right corner: a sun for the Dawn, an eclipse for the
+ * Eclipse. Nothing for a card of no side.
  */
-function typeLine(card: CardDefinition, t: Translator): ReactNode {
+function sideBadge(card: CardDefinition, t: Translator): ReactNode {
   const side = cardSide(card)
-  const faction = card.faction !== 'neutral' ? ` - ${t(`game.factions.${card.faction}`)}` : ''
+
+  if (side !== 'dawn' && side !== 'eclipse') {
+    return null
+  }
 
   return (
-    <>
-      {side === 'dawn' && <span className="card-view__side side-dawn">{SIDE_ICONS.dawn}</span>}
-      {side === 'eclipse' && (
-        // Drawn in SVG so it stays round at any zoom (the 🌑 emoji sits off center and hides on dark frames).
-        <svg
-          className="card-view__side side-eclipse"
-          viewBox="0 0 16 16"
-          role="img"
-          aria-label={t('game.sides.eclipse')}
-        >
+    <span className={`card-view__side side-${side}`} title={t(`game.sides.${side}`)}>
+      {side === 'dawn' ? (
+        <svg viewBox="0 0 32 32" role="img" aria-label={t('game.sides.dawn')}>
           <defs>
+            <radialGradient id="card-view-sun" cx="40%" cy="38%" r="65%">
+              <stop offset="0%" stopColor="#fff6b8" />
+              <stop offset="60%" stopColor="#ffc93c" />
+              <stop offset="100%" stopColor="#ff9a1f" />
+            </radialGradient>
+          </defs>
+          <g stroke="#ffd34d" strokeWidth="2.6" strokeLinecap="round">
+            {Array.from({ length: 8 }, (_, i) => (
+              <line key={i} x1="16" y1="2.5" x2="16" y2="6.5" transform={`rotate(${i * 45} 16 16)`} />
+            ))}
+          </g>
+          <circle cx="16" cy="16" r="7.5" fill="url(#card-view-sun)" stroke="#e07b00" strokeWidth="1" />
+        </svg>
+      ) : (
+        <svg viewBox="0 0 32 32" role="img" aria-label={t('game.sides.eclipse')}>
+          <defs>
+            <radialGradient id="card-view-corona" cx="50%" cy="50%" r="50%">
+              <stop offset="55%" stopColor="#fff" stopOpacity="0.95" />
+              <stop offset="75%" stopColor="#c9b4ff" stopOpacity="0.6" />
+              <stop offset="100%" stopColor="#c9b4ff" stopOpacity="0" />
+            </radialGradient>
             <radialGradient id="card-view-moon" cx="35%" cy="35%" r="70%">
               <stop offset="0%" stopColor="#5b5470" />
               <stop offset="100%" stopColor="#1f1a2e" />
             </radialGradient>
           </defs>
-          <circle cx="8" cy="8" r="7.5" fill="white" opacity="0.55" />
-          <circle cx="8" cy="8" r="6.5" fill="white" />
-          <circle cx="8" cy="8" r="4.5" fill="url(#card-view-moon)" />
+          <circle cx="16" cy="16" r="14" fill="url(#card-view-corona)" />
+          <circle cx="16" cy="16" r="8" fill="url(#card-view-moon)" />
         </svg>
       )}
+    </span>
+  )
+}
+
+/**
+ * "Ally · Beast - Primal": the type, with the tribe of an ally or the subtype of the rest (card texts
+ * name them: "your Beasts", "your spells"), then the faction unless it is neutral. One line of fixed
+ * height: a long one ends in an ellipsis. The side is on its emblem at the top right corner.
+ */
+function typeLine(card: CardDefinition, t: Translator): ReactNode {
+  const faction = card.faction !== 'neutral' ? ` - ${t(`game.factions.${card.faction}`)}` : ''
+
+  return (
+    <>
       {t(`game.types.${card.type}`)}
       {card.tribe && ` · ${t(`game.tribes.${card.tribe}`)}`}
       {!card.tribe && card.subtype && ` · ${t(`game.subtypes.${card.subtype}`)}`}
@@ -222,7 +251,6 @@ export default function CardView({ card: original, art, thumb = false }: CardVie
   const fullArt = useCardArt(original.id)
   const card = translateCard(original, locale)
   const keywords = keywordsLine(card, t)
-  const speed = card.speed ?? card.ability?.speed
   const image = art ?? ownArt
   // Abilities, items, locations and traps have no stats: without the row, the text keeps clear of the bottom edge.
   const hasStats = card.attack != null || card.armor != null || card.durability != null || card.health != null
@@ -265,7 +293,7 @@ export default function CardView({ card: original, art, thumb = false }: CardVie
 
       {card.type !== 'hero' && <span className="card-view__cost">{card.cost}</span>}
       <span className="card-view__gem" title={t(`game.rarities.${card.rarity}`)} />
-      {speed && speed !== 'normal' && <span className="card-view__speed">{t(`game.speeds.${speed}`)}</span>}
+      {sideBadge(card, t)}
 
       <h3 className="card-view__name" ref={nameRef}>
         {card.name}
