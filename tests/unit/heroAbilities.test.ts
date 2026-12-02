@@ -533,7 +533,7 @@ describe("the heroes' abilities", () => {
     expect(aimed.filter((ref) => ref.player === 'b' && (ref.slot === 'hero' || ref.slot === 0))).toEqual([])
   })
 
-  it("Varro's allies take 2 less damage and his side deals 2 more, only until the end of this phase", () => {
+  it("Varro's allies take 2 less damage and his side deals 3 more, only until the end of this phase", () => {
     const state = match('legate-varro', { a: ['faithful-wanderer'], b: ['faithful-wanderer'] })
     const attack = (from: 'a' | 'b'): PlannedAction => ({
       kind: 'allyAttack',
@@ -542,8 +542,8 @@ describe("the heroes' abilities", () => {
     })
     const first = resolvePhase(state, { a: plan(ability(), attack('a')), b: plan({ kind: 'wait' }, attack('b')) }).state
 
-    // 4 attack: 4 + 2 to the rival's ally, 4 - 2 to Varro's.
-    expect(first.players.b.allies[0]!.health).toBe(9 - 6)
+    // 4 attack: 4 + 3 to the rival's ally, 4 - 2 to Varro's.
+    expect(first.players.b.allies[0]!.health).toBe(9 - 7)
     expect(first.players.a.allies[0]!.health).toBe(9 - 2)
     // Gone when the next phase starts: the same attacks deal their plain 4.
     expect(first.players.a.boons).toEqual([])

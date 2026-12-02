@@ -1915,11 +1915,11 @@ export const CARDS_ES: Record<string, CardTranslation> = {
   },
   'legate-varro': {
     name: 'Legado Varro',
-    text: 'Testudo (4): hasta el final de esta fase, los aliados reciben 2 de daño menos y el daño propio al héroe y a los aliados enemigos es 2 mayor. Instantánea. Panoplia (el héroe tiene arma y armadura): los ataques de los Legionarios hacen 1 de daño más.',
+    text: 'Testudo (4): hasta el final de esta fase, los aliados reciben 2 de daño menos y el daño propio al héroe y a los aliados enemigos es 3 mayor. Instantánea. Panoplia (el héroe tiene arma y armadura): los ataques de los Legionarios hacen 1 de daño más.',
     flavor: 'Aguantó la línea en más siglos de los que puede contar.',
     ability: {
       name: 'Testudo',
-      text: 'Hasta el final de esta fase, los aliados reciben 2 de daño menos y el daño propio al héroe y a los aliados enemigos es 2 mayor.'
+      text: 'Hasta el final de esta fase, los aliados reciben 2 de daño menos y el daño propio al héroe y a los aliados enemigos es 3 mayor.'
     }
   },
   'legion-shield': {
