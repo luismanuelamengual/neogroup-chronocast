@@ -9,8 +9,8 @@ import { Rarity } from '@/app/(protected)/(engine)/models/Rarity'
  */
 
 /** Allies: per point of attack and of health. */
-export const ALLY_ATTACK = 9
-export const ALLY_HEALTH = 4
+export const ALLY_ATTACK = 10
+export const ALLY_HEALTH = 5
 
 /** Weapons: per point of damage over their life (attack × durability), plus per point of attack. */
 export const WEAPON_DAMAGE = 2.1
@@ -43,9 +43,9 @@ export const KEYWORDS: Record<Keyword, { flat: number; perAttack?: number }> = {
   frenzy: { flat: 0, perAttack: 6 },
   poison: { flat: 14 },
   lifesteal: { flat: 1, perAttack: 0.5 },
-  shield: { flat: 10 },
+  shield: { flat: 20 },
   thorns: { flat: 0 },
-  retaliate: { flat: 2, perAttack: 3 },
+  retaliate: { flat: 4, perAttack: 5 },
   cleave: { flat: 0, perAttack: 4 },
   unique: { flat: -6 },
   echo: { flat: 25 },

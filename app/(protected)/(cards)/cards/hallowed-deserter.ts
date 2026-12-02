@@ -13,8 +13,8 @@ export default defineCard({
   price: 480,
   cost: 6,
   keywords: ['shield'],
-  attack: 4,
-  health: 9,
+  attack: 2,
+  health: 3,
   onEnter(ctx) {
     for (const unit of alliesOf(ctx, ctx.owner)) {
       if (unit.uid !== ctx.self.uid) {

@@ -23,8 +23,8 @@ describe('Relojería: the faction of the artifacts', () => {
 
     const unit = state.players.a.allies.find(Boolean)!
 
-    expect(unit.attack).toBe(4 + 3)
-    expect(unit.maxHealth).toBe(9 + 3)
+    expect(unit.attack).toBe(3 + 3)
+    expect(unit.maxHealth).toBe(7 + 3)
   })
 
   it('Total Overclock scraps every artifact: 2 damage to the enemy hero and a card for each one', () => {
@@ -45,7 +45,7 @@ describe('Relojería: the faction of the artifacts', () => {
     place(state, 'b', 'cyborg-champion', 1)
     state = playCard(state, 'steam-turret')
 
-    expect(state.players.b.allies[0]!.health).toBe(10)
-    expect(state.players.b.allies[1]!.health).toBe(14 - 2)
+    expect(state.players.b.allies[0]!.health).toBe(8)
+    expect(state.players.b.allies[1]!.health).toBe(12 - 2)
   })
 })

@@ -13,10 +13,10 @@ export default defineCard({
   resist: ['earth'],
   weak: ['wind'],
   price: 60,
-  cost: 3,
+  cost: 2,
   tribe: 'elemental',
-  attack: 3,
-  health: 10,
+  attack: 2,
+  health: 5,
   onDeath(ctx) {
     seekTribe(ctx, ctx.owner, 'elemental', 'top')
   },

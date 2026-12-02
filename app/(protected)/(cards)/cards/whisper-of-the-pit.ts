@@ -13,7 +13,7 @@ export default defineCard({
   cost: 2,
   tribe: 'horror',
   attack: 2,
-  health: 4,
+  health: 3,
   onDeath(ctx) {
     poisonAllAllies(ctx, ctx.opponent, 1)
   },

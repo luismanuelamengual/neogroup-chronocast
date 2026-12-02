@@ -12,11 +12,11 @@ export default defineCard({
   element: 'arcane',
   resist: ['shadow', 'ice'],
   price: 480,
-  cost: 5,
+  cost: 4,
   tribe: 'undead',
   keywords: ['retaliate'],
-  attack: 6,
-  health: 8,
+  attack: 4,
+  health: 6,
   onAllyEnter(ctx, ally) {
     if (isTribe(ally, 'undead')) {
       damageRandomAlly(ctx, ctx.opponent, 2, 'shadow')

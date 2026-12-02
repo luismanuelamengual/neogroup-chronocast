@@ -15,8 +15,8 @@ export default defineCard({
   cost: 4,
   tribe: 'saurian',
   keywords: ['charge'],
-  attack: 5,
-  health: 10,
+  attack: 4,
+  health: 8,
   onEnter(ctx) {
     for (const unit of alliesOf(ctx, ctx.opponent)) {
       if (isPrey(ctx, unit)) {

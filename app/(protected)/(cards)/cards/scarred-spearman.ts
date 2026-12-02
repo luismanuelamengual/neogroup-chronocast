@@ -14,8 +14,8 @@ export default defineCard({
   cost: 6,
   tribe: 'caveborn',
   keywords: ['guardian', 'retaliate'],
-  attack: 6,
-  health: 15,
+  attack: 5,
+  health: 10,
   onTrapTriggered(ctx) {
     const me = self(ctx)
     const ref = me ? slotOf(ctx, me) : null

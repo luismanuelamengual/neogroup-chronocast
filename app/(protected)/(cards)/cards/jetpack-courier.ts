@@ -11,8 +11,8 @@ export default defineCard({
   price: 60,
   cost: 2,
   tribe: 'cyborg',
-  attack: 3,
-  health: 5,
+  attack: 2,
+  health: 4,
   auraKeywords(ctx, unit) {
     return unit.uid === ctx.self.uid && (unit.attachments?.length ?? 0) >= 2 ? ['flying'] : []
   },

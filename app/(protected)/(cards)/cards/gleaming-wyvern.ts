@@ -16,8 +16,8 @@ export default defineCard({
   cost: 5,
   tribe: 'drake',
   keywords: ['flying', 'ranged', 'shield', 'unique'],
-  attack: 5,
-  health: 6,
+  attack: 4,
+  health: 5,
   onEnter(ctx) {
     const count = tribeAllies(ctx, ctx.owner, 'drake', true).length
 

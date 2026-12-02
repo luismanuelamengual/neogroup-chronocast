@@ -13,8 +13,8 @@ export default defineCard({
   price: 200,
   cost: 4,
   tribe: 'enforcer',
-  attack: 6,
-  health: 11,
+  attack: 5,
+  health: 8,
   onEnter(ctx) {
     damage(ctx, { player: ctx.owner, slot: 'hero' }, 4, 'shadow')
     buffSelf(ctx, 4, 0)

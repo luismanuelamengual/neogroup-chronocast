@@ -13,8 +13,8 @@ export default defineCard({
   price: 70,
   cost: 3,
   tribe: 'inventor',
-  attack: 4,
-  health: 11,
+  attack: 3,
+  health: 9,
   onEnter(ctx) {
     wearWeapon(ctx, ctx.opponent, 1)
   },

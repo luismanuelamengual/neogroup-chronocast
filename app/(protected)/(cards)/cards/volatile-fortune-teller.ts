@@ -11,9 +11,9 @@ export default defineCard({
   rarity: 'legendary',
   element: 'fire',
   price: 2240,
-  cost: 5,
-  attack: 3,
-  health: 11,
+  cost: 4,
+  attack: 2,
+  health: 6,
   onEnter(ctx) {
     const victim = randomAlly(ctx, ctx.opponent)
     const ref = victim && slotOf(ctx, victim)

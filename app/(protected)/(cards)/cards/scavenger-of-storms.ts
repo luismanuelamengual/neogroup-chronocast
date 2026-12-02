@@ -13,8 +13,8 @@ export default defineCard({
   price: 60,
   cost: 3,
   keywords: ['ranged'],
-  attack: 3,
-  health: 6,
+  attack: 2,
+  health: 4,
   onEnter(ctx) {
     damage(ctx, { player: ctx.opponent, slot: 'hero' }, 2, 'lightning')
     damageRandomAlly(ctx, ctx.opponent, 2, 'lightning')

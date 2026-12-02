@@ -11,10 +11,10 @@ export default defineCard({
   rarity: 'uncommon',
   element: 'shadow',
   price: 140,
-  cost: 4,
+  cost: 3,
   tribe: 'elemental',
-  attack: 2,
-  health: 6,
+  attack: 1,
+  health: 1,
   onDeath(ctx) {
     damage(ctx, { player: ctx.owner, slot: 'hero' }, 2, 'shadow')
     draw(ctx, ctx.owner, 2)

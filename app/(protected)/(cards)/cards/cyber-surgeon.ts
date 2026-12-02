@@ -13,7 +13,7 @@ export default defineCard({
   cost: 5,
   tribe: 'cyborg',
   attack: 3,
-  health: 7,
+  health: 6,
   onEnter(ctx) {
     const count = enhancedAllies(ctx, ctx.owner).length
 

@@ -15,7 +15,7 @@ export default defineCard({
   cost: 3,
   tribe: 'saurian',
   attack: 3,
-  health: 9,
+  health: 7,
   onEnter(ctx) {
     for (const unit of tribeAllies(ctx, ctx.owner, 'saurian', true)) {
       const ref = slotOf(ctx, unit)

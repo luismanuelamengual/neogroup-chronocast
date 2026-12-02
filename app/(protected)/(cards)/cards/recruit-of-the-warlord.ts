@@ -13,8 +13,8 @@ export default defineCard({
   cost: 2,
   tribe: 'legionnaire',
   keywords: ['charge'],
-  attack: 3,
-  health: 3,
+  attack: 2,
+  health: 2,
   onEnter(ctx) {
     seek(ctx, ctx.owner, (card) => card.type === 'weapon', 'top')
   },

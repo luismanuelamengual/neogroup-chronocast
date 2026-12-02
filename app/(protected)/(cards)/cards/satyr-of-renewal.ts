@@ -15,7 +15,7 @@ export default defineCard({
   cost: 3,
   tribe: 'fae',
   attack: 2,
-  health: 5,
+  health: 3,
   onPhaseStart(ctx) {
     for (const unit of tribeAllies(ctx, ctx.owner, 'fae')) {
       const ref = slotOf(ctx, unit)

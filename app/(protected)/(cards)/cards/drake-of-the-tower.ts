@@ -16,8 +16,8 @@ export default defineCard({
   cost: 6,
   tribe: 'drake',
   keywords: ['flying', 'retaliate'],
-  attack: 8,
-  health: 14,
+  attack: 7,
+  health: 13,
   onOwnAllyDeath(ctx, unit) {
     if (isTribe(unit, 'drake')) {
       buffSelf(ctx, 3, 0)

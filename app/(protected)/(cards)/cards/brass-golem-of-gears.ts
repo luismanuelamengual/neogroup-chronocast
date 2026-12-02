@@ -17,8 +17,8 @@ export default defineCard({
   cost: 4,
   tribe: 'automaton',
   keywords: ['shield'],
-  attack: 5,
-  health: 10,
+  attack: 4,
+  health: 7,
   onEnter(ctx) {
     const unit = self(ctx)
 

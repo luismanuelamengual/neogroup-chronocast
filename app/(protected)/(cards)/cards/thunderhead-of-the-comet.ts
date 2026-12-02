@@ -16,8 +16,8 @@ export default defineCard({
   cost: 4,
   tribe: 'elemental',
   keywords: ['shield'],
-  attack: 2,
-  health: 5,
+  attack: 1,
+  health: 2,
   ability: {
     name: 'Mend',
     text: 'An ally of yours heals 5.',

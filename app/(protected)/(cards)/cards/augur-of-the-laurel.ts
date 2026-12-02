@@ -15,7 +15,7 @@ export default defineCard({
   tribe: 'oracle',
   keywords: ['guardian'],
   attack: 1,
-  health: 4,
+  health: 3,
   onPhaseStart(ctx) {
     for (const unit of neighbors(ctx)) {
       const ref = slotOf(ctx, unit)

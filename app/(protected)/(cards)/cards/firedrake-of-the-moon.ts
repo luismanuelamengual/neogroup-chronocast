@@ -17,7 +17,7 @@ export default defineCard({
   tribe: 'drake',
   keywords: ['flying'],
   attack: 2,
-  health: 3,
+  health: 2,
   onAllyEnter(ctx, ally) {
     if (isTribe(ally, 'drake')) {
       damageRandomAlly(ctx, ctx.opponent, 2, 'fire')

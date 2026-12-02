@@ -12,11 +12,11 @@ export default defineCard({
   rarity: 'uncommon',
   resist: ['light'],
   price: 200,
-  cost: 5,
+  cost: 4,
   tribe: 'oracle',
   keywords: ['guardian'],
-  attack: 4,
-  health: 11,
+  attack: 3,
+  health: 7,
   onEnter(ctx) {
     if (hasPanoply(ctx)) {
       buffAllies(ctx, ctx.owner, 1, 1, true)

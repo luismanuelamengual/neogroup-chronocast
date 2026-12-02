@@ -16,7 +16,7 @@ export default defineCard({
   tribe: 'undead',
   keywords: ['poison'],
   attack: 4,
-  health: 11,
+  health: 10,
   onEnter(ctx) {
     damageEnemyHero(ctx, Math.floor(discardSize(ctx, ctx.owner) / 3), 'shadow')
   },

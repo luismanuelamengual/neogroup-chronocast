@@ -14,7 +14,7 @@ export default defineCard({
   cost: 2,
   tribe: 'drifter',
   attack: 2,
-  health: 3,
+  health: 2,
   onEnter(ctx) {
     damage(ctx, { player: ctx.opponent, slot: 'hero' }, 2, 'light')
     damageRandomAlly(ctx, ctx.opponent, 2, 'light')

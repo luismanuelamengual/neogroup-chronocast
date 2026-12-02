@@ -11,11 +11,11 @@ export default defineCard({
   restriction: { sides: ['dawn'] },
   rarity: 'uncommon',
   price: 180,
-  cost: 4,
+  cost: 3,
   tribe: 'enforcer',
   keywords: ['retaliate'],
-  attack: 4,
-  health: 12,
+  attack: 2,
+  health: 6,
   onAllyEnter(ctx, ally) {
     if (isTribe(ally, 'enforcer')) {
       grantKeyword(ctx, ally, 'guardian')

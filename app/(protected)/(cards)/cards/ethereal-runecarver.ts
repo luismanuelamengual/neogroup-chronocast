@@ -16,7 +16,7 @@ export default defineCard({
   tribe: 'magus',
   keywords: ['ranged'],
   attack: 2,
-  health: 3,
+  health: 2,
   onEnter(ctx) {
     seekTribe(ctx, ctx.owner, 'magus', 'top')
   },

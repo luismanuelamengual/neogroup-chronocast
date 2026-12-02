@@ -14,8 +14,8 @@ export default defineCard({
   cost: 6,
   tribe: 'skyship',
   keywords: ['flying', 'shield', 'unique'],
-  attack: 7,
-  health: 8,
+  attack: 6,
+  health: 7,
   onEnter(ctx) {
     buffTribe(ctx, ctx.owner, 'skyship', 2, 2, true)
   },

@@ -11,11 +11,11 @@ export default defineCard({
   rarity: 'common',
   weak: ['lightning'],
   price: 60,
-  cost: 4,
+  cost: 3,
   tribe: 'cyborg',
   keywords: ['ranged'],
-  attack: 2,
-  health: 10,
+  attack: 1,
+  health: 3,
   onEnter(ctx) {
     buffTribe(ctx, ctx.owner, 'cyborg', 1, 1, true)
   },

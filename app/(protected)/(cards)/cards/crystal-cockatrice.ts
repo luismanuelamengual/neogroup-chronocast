@@ -16,8 +16,8 @@ export default defineCard({
   cost: 5,
   tribe: 'drake',
   keywords: ['flying', 'shield', 'unique'],
-  attack: 6,
-  health: 7,
+  attack: 5,
+  health: 6,
   onPhaseStart(ctx) {
     damageEnemyHero(ctx, 1)
   },

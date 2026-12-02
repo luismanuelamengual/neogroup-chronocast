@@ -16,8 +16,8 @@ export default defineCard({
   cost: 3,
   tribe: 'elemental',
   keywords: ['shield'],
-  attack: 2,
-  health: 4,
+  attack: 1,
+  health: 2,
   onDeath(ctx) {
     buffTribe(ctx, ctx.owner, 'elemental', 1, 1)
   },

@@ -13,8 +13,8 @@ export default defineCard({
   price: 60,
   cost: 3,
   tribe: 'automaton',
-  attack: 2,
-  health: 3,
+  attack: 1,
+  health: 2,
   onArtifactLeave(ctx) {
     buffSelf(ctx, 2, 2)
   },

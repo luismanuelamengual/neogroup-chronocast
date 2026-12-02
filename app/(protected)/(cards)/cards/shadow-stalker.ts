@@ -13,8 +13,8 @@ export default defineCard({
   cost: 5,
   tribe: 'beast',
   keywords: ['stealth'],
-  attack: 6,
-  health: 6,
+  attack: 5,
+  health: 5,
   attackBonus(ctx, attacker, target) {
     return unitAt(ctx, attacker)?.uid === ctx.self.uid && target.slot === 'hero' ? 3 : 0
   },

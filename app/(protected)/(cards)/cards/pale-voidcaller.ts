@@ -14,8 +14,8 @@ export default defineCard({
   cost: 7,
   tribe: 'cultist',
   keywords: ['echo'],
-  attack: 10,
-  health: 13,
+  attack: 9,
+  health: 11,
   onEnter(ctx) {
     if (consume(ctx, 3)) {
       buffSelf(ctx, 5, 5)

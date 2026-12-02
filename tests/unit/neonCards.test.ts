@@ -23,7 +23,7 @@ describe('Neón: the faction of the attachments', () => {
     const unit = next.players.a.allies[0]!
 
     expect(isEnhanced(unit)).toBe(true)
-    expect(unit.health).toBe(10)
+    expect(unit.health).toBe(8)
   })
 
   it('Weary Plan draws one card for each Enhanced ally', () => {
@@ -56,7 +56,7 @@ describe('Neón: the faction of the attachments', () => {
 
     // 14 health, without the 6 of its implants, minus 3 damage for each of the 2.
     expect(unit.attachments ?? []).toEqual([])
-    expect(unit.health).toBe(14 - 6)
+    expect(unit.health).toBe(12 - 6)
   })
 
   it('Snare of the Rift stuns only the enemy allies that have an attachment', () => {

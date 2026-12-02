@@ -16,7 +16,7 @@ export default defineCard({
   tribe: 'undead',
   keywords: ['shield'],
   attack: 8,
-  health: 13,
+  health: 12,
   onDeath(ctx) {
     healAllAllies(ctx, ctx.owner, 6)
   },

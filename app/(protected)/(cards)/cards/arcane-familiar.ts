@@ -17,7 +17,7 @@ export default defineCard({
   tribe: 'fae',
   keywords: ['flying'],
   attack: 2,
-  health: 2,
+  health: 1,
   ai: { value: 1 },
   art: {
     subject: 'a small glowing owl familiar made of blue arcane light, medieval magic order style'

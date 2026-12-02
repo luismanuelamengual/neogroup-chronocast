@@ -14,7 +14,7 @@ export default defineCard({
   tribe: 'undead',
   keywords: ['retaliate'],
   attack: 4,
-  health: 12,
+  health: 11,
   onDeath(ctx) {
     if (consume(ctx, 3)) {
       summonCard(ctx, ctx.owner, 'deathless-sentinel')

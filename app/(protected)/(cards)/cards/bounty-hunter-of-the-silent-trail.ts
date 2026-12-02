@@ -13,7 +13,7 @@ export default defineCard({
   cost: 3,
   keywords: ['quick'],
   attack: 2,
-  health: 6,
+  health: 5,
   onDeath(ctx) {
     const unit = randomAlly(ctx, ctx.opponent)
     const ref = unit ? slotOf(ctx, unit) : null

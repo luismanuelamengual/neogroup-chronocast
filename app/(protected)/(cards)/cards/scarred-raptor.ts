@@ -15,7 +15,7 @@ export default defineCard({
   cost: 1,
   tribe: 'saurian',
   attack: 1,
-  health: 5,
+  health: 3,
   onDeath(ctx) {
     const prey = randomAlly(ctx, ctx.opponent)
 

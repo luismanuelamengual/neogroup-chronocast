@@ -14,7 +14,7 @@ export default defineCard({
   price: 50,
   cost: 3,
   tribe: 'colossus',
-  attack: 4,
+  attack: 3,
   health: 3,
   onAttack(ctx) {
     buffSelf(ctx, 1, 0)

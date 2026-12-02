@@ -12,8 +12,8 @@ export default defineCard({
   price: 420,
   cost: 4,
   tribe: 'cyborg',
-  attack: 4,
-  health: 8,
+  attack: 3,
+  health: 6,
   onAttack(ctx, target) {
     if (unitAt(ctx, target)?.attachments?.length) {
       destroyAttachedAt(ctx, target)

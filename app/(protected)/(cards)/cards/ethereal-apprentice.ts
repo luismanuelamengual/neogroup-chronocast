@@ -15,7 +15,7 @@ export default defineCard({
   cost: 3,
   tribe: 'magus',
   attack: 2,
-  health: 6,
+  health: 5,
   onEnter(ctx) {
     const victim = randomAlly(ctx, ctx.opponent)
     const ref = victim && slotOf(ctx, victim)

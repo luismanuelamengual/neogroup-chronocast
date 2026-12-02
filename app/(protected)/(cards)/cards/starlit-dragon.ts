@@ -15,8 +15,8 @@ export default defineCard({
   cost: 4,
   tribe: 'drake',
   keywords: ['flying'],
-  attack: 6,
-  health: 8,
+  attack: 5,
+  health: 7,
   onEnter(ctx) {
     stunRandomAlly(ctx, ctx.opponent)
   },

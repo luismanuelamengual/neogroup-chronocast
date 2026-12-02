@@ -14,8 +14,8 @@ export default defineCard({
   price: 180,
   cost: 4,
   tribe: 'saurian',
-  attack: 2,
-  health: 7,
+  attack: 1,
+  health: 4,
   onAllyEnter(ctx, ally) {
     if (isTribe(ally, 'saurian')) {
       buff(ctx, ally, 2, 2)

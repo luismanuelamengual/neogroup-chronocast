@@ -17,7 +17,7 @@ export default defineCard({
   tribe: 'elemental',
   keywords: ['retaliate'],
   attack: 9,
-  health: 14,
+  health: 13,
   onEnter(ctx) {
     damage(ctx, { player: ctx.opponent, slot: 'hero' }, 7, 'earth')
   },

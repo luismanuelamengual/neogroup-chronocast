@@ -13,8 +13,8 @@ export default defineCard({
   price: 160,
   cost: 4,
   tribe: 'drifter',
-  attack: 5,
-  health: 8,
+  attack: 4,
+  health: 7,
   ability: {
     name: 'Daze',
     text: 'Stun an enemy ally.',

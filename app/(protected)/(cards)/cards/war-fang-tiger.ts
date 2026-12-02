@@ -13,8 +13,8 @@ export default defineCard({
   price: 420,
   cost: 4,
   tribe: 'beast',
-  attack: 6,
-  health: 10,
+  attack: 5,
+  health: 9,
   ability: {
     name: 'Last Leap',
     text: 'Destroy an enemy ally. At the end of this phase, this ally dies.',

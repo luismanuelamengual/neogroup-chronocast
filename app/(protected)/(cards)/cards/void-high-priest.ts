@@ -12,8 +12,8 @@ export default defineCard({
   price: 160,
   cost: 4,
   tribe: 'cultist',
-  attack: 3,
-  health: 5,
+  attack: 2,
+  health: 3,
   onEnemyAllyDeath(ctx, unit) {
     if (isCursed(unit)) {
       buffSelf(ctx, 2, 2)

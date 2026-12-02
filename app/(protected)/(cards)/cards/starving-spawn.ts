@@ -20,8 +20,8 @@ export default defineCard({
   cost: 4,
   tribe: 'horror',
   keywords: ['lifesteal', 'unique'],
-  attack: 4,
-  health: 8,
+  attack: 3,
+  health: 6,
   onEnter(ctx) {
     const growth = Math.min(MAX_GROWTH, Math.floor(discardSize(ctx, ctx.owner) / 3))
 

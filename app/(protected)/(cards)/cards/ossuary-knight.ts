@@ -11,10 +11,10 @@ export default defineCard({
   restriction: { factions: ['void'] },
   rarity: 'uncommon',
   price: 170,
-  cost: 4,
+  cost: 3,
   tribe: 'undead',
-  attack: 3,
-  health: 10,
+  attack: 2,
+  health: 4,
   ability: {
     name: 'Bone Fury',
     text: 'It gains +4 attack this phase.',

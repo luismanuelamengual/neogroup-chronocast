@@ -17,7 +17,7 @@ export default defineCard({
   tribe: 'horror',
   keywords: ['unique'],
   attack: 2,
-  health: 5,
+  health: 4,
   onEnter(ctx) {
     damageEnemyHero(ctx, 1 * tribeAllies(ctx, ctx.owner, 'horror').length)
   },

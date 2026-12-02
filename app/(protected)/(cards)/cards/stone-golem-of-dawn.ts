@@ -16,7 +16,7 @@ export default defineCard({
   cost: 3,
   tribe: 'elemental',
   attack: 3,
-  health: 6,
+  health: 5,
   onEnter(ctx) {
     repairArmor(ctx, ctx.owner, 2)
   },

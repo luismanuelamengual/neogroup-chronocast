@@ -16,8 +16,8 @@ export default defineCard({
   cost: 4,
   tribe: 'automaton',
   keywords: ['guardian', 'unique'],
-  attack: 5,
-  health: 12,
+  attack: 4,
+  health: 9,
   onEnter(ctx) {
     summonCard(ctx, ctx.owner, 'cog-drone')
     summonCard(ctx, ctx.owner, 'cog-drone')

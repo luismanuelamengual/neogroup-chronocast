@@ -13,7 +13,7 @@ export default defineCard({
   cost: 3,
   tribe: 'undead',
   attack: 2,
-  health: 6,
+  health: 4,
   onEnter(ctx) {
     alliesToHand(ctx, ctx.owner, 1)
   },

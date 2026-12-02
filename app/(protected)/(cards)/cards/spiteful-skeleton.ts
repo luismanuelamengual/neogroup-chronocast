@@ -15,7 +15,7 @@ export default defineCard({
   tribe: 'undead',
   element: 'shadow',
   attack: 3,
-  health: 4,
+  health: 3,
   onDeath(ctx, unit) {
     const killer = killerOf(unit)
 

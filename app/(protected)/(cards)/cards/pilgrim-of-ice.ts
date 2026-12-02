@@ -11,9 +11,9 @@ export default defineCard({
   rarity: 'rare',
   element: 'ice',
   price: 420,
-  cost: 5,
-  attack: 4,
-  health: 9,
+  cost: 4,
+  attack: 3,
+  health: 6,
   ability: {
     name: 'Daze',
     text: 'Stun an enemy ally.',

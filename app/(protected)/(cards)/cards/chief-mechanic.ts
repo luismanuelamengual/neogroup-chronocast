@@ -12,8 +12,8 @@ export default defineCard({
   price: 50,
   cost: 2,
   tribe: 'inventor',
-  attack: 2,
-  health: 4,
+  attack: 1,
+  health: 2,
   onEnter(ctx) {
     recharge(ctx, 'all', 1)
   },

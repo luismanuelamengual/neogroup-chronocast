@@ -12,8 +12,8 @@ export default defineCard({
   price: 60,
   cost: 3,
   tribe: 'cyborg',
-  attack: 4,
-  health: 8,
+  attack: 3,
+  health: 6,
   attackBonus(ctx, attacker) {
     const unit = self(ctx)
 

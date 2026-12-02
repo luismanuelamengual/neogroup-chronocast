@@ -14,7 +14,7 @@ export default defineCard({
   tribe: 'drifter',
   keywords: ['stealth'],
   attack: 4,
-  health: 5,
+  health: 4,
   onAttack(ctx, target) {
     if (target.slot === 'hero') {
       discardRandom(ctx, ctx.opponent)

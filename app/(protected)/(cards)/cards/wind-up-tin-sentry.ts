@@ -15,8 +15,8 @@ export default defineCard({
   cost: 3,
   tribe: 'automaton',
   keywords: ['shield'],
-  attack: 4,
-  health: 7,
+  attack: 3,
+  health: 5,
   onEnter(ctx) {
     seekTribe(ctx, ctx.owner, 'automaton', 'top')
   },

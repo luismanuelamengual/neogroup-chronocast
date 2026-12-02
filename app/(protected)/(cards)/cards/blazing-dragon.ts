@@ -13,11 +13,11 @@ export default defineCard({
   resist: ['fire'],
   weak: ['ice'],
   price: 160,
-  cost: 5,
+  cost: 4,
   tribe: 'drake',
   keywords: ['flying', 'unique'],
-  attack: 5,
-  health: 7,
+  attack: 4,
+  health: 5,
   onEnter(ctx) {
     damageEnemyHero(ctx, 1 * tribeAllies(ctx, ctx.owner, 'drake').length)
   },

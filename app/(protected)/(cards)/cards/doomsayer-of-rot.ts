@@ -10,10 +10,10 @@ export default defineCard({
   restriction: { factions: ['void'], sides: ['dawn'] },
   rarity: 'common',
   price: 50,
-  cost: 3,
+  cost: 2,
   tribe: 'cultist',
-  attack: 3,
-  health: 6,
+  attack: 1,
+  health: 2,
   onDeath(ctx) {
     discardRandom(ctx, ctx.opponent)
   },

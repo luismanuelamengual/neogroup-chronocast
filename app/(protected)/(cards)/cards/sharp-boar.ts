@@ -11,10 +11,10 @@ export default defineCard({
   restriction: { sides: ['eclipse'] },
   rarity: 'common',
   price: 50,
-  cost: 3,
+  cost: 2,
   tribe: 'beast',
-  attack: 4,
-  health: 3,
+  attack: 2,
+  health: 2,
   onEnter(ctx) {
     damage(ctx, { player: ctx.opponent, slot: 'hero' }, 3)
     damage(ctx, { player: ctx.owner, slot: 'hero' }, 1, 'shadow')

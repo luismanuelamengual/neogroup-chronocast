@@ -362,6 +362,13 @@ function clauseValue(body: string, context: EffectContext, attachStats: boolean)
 /** How many single targets a subject or target counts as. */
 function reachOf(target: string, context: EffectContext): number {
   const t = target.trim()
+  // "the 2 enemy allies with the most attack": several targets, and the best ones.
+  const strongest = /the (\d+|two|three) enemy allies with the most/.exec(t)
+
+  if (strongest) {
+    return count(strongest[1]) * W.REACH.conditional
+  }
+
   const conditional = /frozen|prey|damaged|that has|with \d|with the most|whose|enhanced|guardian/.test(t)
 
   if (/next to/.test(t)) {

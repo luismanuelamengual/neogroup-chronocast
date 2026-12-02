@@ -12,11 +12,11 @@ export default defineCard({
   resist: ['earth'],
   weak: ['acid'],
   price: 60,
-  cost: 3,
+  cost: 2,
   tribe: 'colossus',
   keywords: ['guardian', 'retaliate'],
-  attack: 2,
-  health: 10,
+  attack: 1,
+  health: 2,
   onEnter(ctx) {
     seekTribe(ctx, ctx.owner, 'colossus', 'top')
   },

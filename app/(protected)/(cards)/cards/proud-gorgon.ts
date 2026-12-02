@@ -12,11 +12,11 @@ export default defineCard({
   resist: ['earth'],
   weak: ['acid'],
   price: 1300,
-  cost: 5,
+  cost: 4,
   tribe: 'colossus',
   keywords: ['shield', 'unique'],
-  attack: 6,
-  health: 11,
+  attack: 4,
+  health: 7,
   onEnter(ctx) {
     summonCard(ctx, ctx.owner, 'hoplite-conscript')
   },

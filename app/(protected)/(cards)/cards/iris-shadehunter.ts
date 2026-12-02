@@ -14,7 +14,7 @@ export default defineCard({
   tribe: 'netrunner',
   keywords: ['stealth', 'unique'],
   attack: 4,
-  health: 6,
+  health: 5,
   persistentStealth: true,
   ai: { value: 6 },
   art: {

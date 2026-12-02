@@ -13,8 +13,8 @@ export default defineCard({
   cost: 3,
   tribe: 'legionnaire',
   keywords: ['guardian', 'retaliate'],
-  attack: 2,
-  health: 7,
+  attack: 1,
+  health: 4,
   onDeath(ctx) {
     buffTribe(ctx, ctx.owner, 'legionnaire', 1, 1)
   },

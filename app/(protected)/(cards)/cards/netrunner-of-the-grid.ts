@@ -14,7 +14,7 @@ export default defineCard({
   tribe: 'netrunner',
   keywords: ['ranged'],
   attack: 2,
-  health: 9,
+  health: 7,
   onEnter(ctx) {
     buffTribe(ctx, ctx.owner, 'netrunner', 1, 1, true)
   },

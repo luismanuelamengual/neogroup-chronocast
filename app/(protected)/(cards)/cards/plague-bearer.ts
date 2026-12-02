@@ -13,7 +13,7 @@ export default defineCard({
   cost: 4,
   tribe: 'undead',
   attack: 4,
-  health: 10,
+  health: 8,
   onPhaseStart(ctx) {
     for (const unit of alliesOf(ctx, ctx.opponent)) {
       if (isCursed(unit)) {

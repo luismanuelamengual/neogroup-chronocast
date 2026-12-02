@@ -12,11 +12,11 @@ export default defineCard({
   rarity: 'common',
   resist: ['arcane'],
   price: 50,
-  cost: 3,
+  cost: 2,
   tribe: 'magus',
   keywords: ['shield'],
-  attack: 3,
-  health: 3,
+  attack: 1,
+  health: 1,
   onEnter(ctx) {
     if (spellPowerOf(ctx, ctx.owner) > 0) {
       buffSelf(ctx, 1, 2)

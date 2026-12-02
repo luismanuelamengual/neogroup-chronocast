@@ -14,8 +14,8 @@ export default defineCard({
   price: 60,
   cost: 3,
   tribe: 'colossus',
-  attack: 4,
-  health: 8,
+  attack: 3,
+  health: 6,
   onEnter(ctx) {
     damageEnemyHero(ctx, 1 * tribeAllies(ctx, ctx.owner, 'colossus').length)
   },

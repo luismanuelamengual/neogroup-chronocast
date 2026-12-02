@@ -14,8 +14,8 @@ export default defineCard({
   cost: 4,
   tribe: 'skyship',
   keywords: ['guardian', 'unique'],
-  attack: 5,
-  health: 12,
+  attack: 4,
+  health: 10,
   onPhaseStart(ctx) {
     for (const unit of tribeAllies(ctx, ctx.owner, 'skyship', true)) {
       const ref = slotOf(ctx, unit)

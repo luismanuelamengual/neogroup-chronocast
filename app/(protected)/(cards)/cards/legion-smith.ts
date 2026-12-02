@@ -12,8 +12,8 @@ export default defineCard({
   price: 60,
   cost: 2,
   tribe: 'legionnaire',
-  attack: 2,
-  health: 4,
+  attack: 1,
+  health: 2,
   onEnter(ctx) {
     repairGear(ctx, ctx.owner, 1)
   },

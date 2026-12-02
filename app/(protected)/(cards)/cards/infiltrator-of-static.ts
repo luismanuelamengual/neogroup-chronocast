@@ -15,7 +15,7 @@ export default defineCard({
   tribe: 'netrunner',
   keywords: ['stealth'],
   attack: 5,
-  health: 10,
+  health: 9,
   onAttack(ctx, target) {
     const unit = self(ctx)
 

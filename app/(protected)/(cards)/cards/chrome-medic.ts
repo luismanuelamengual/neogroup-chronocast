@@ -12,8 +12,8 @@ export default defineCard({
   price: 1100,
   cost: 2,
   tribe: 'cyborg',
-  attack: 2,
-  health: 6,
+  attack: 1,
+  health: 2,
   onEnter(ctx) {
     for (const unit of enhancedAllies(ctx, ctx.owner)) {
       grantKeyword(ctx, unit, 'retaliate')

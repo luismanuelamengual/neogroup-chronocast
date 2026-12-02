@@ -13,7 +13,7 @@ export default defineCard({
   price: 40,
   cost: 1,
   attack: 1,
-  health: 3,
+  health: 2,
   onEnter(ctx) {
     seekType(ctx, ctx.owner, 'item', 'top')
   },

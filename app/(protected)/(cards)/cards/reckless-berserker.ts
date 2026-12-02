@@ -12,8 +12,8 @@ export default defineCard({
   price: 60,
   cost: 3,
   tribe: 'colossus',
-  attack: 4,
-  health: 6,
+  attack: 3,
+  health: 5,
   onAttack(ctx) {
     const me = self(ctx)
 

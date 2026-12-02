@@ -16,8 +16,8 @@ export default defineCard({
   cost: 4,
   tribe: 'horror',
   keywords: ['poison'],
-  attack: 3,
-  health: 7,
+  attack: 2,
+  health: 5,
   ability: {
     name: 'Mend',
     text: 'An ally of yours heals 6.',

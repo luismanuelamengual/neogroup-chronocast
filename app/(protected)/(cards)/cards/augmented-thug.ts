@@ -15,7 +15,7 @@ export default defineCard({
   tribe: 'enforcer',
   keywords: ['stealth'],
   attack: 1,
-  health: 3,
+  health: 2,
   onEnter(ctx) {
     for (const unit of tribeAllies(ctx, ctx.owner, 'enforcer', true)) {
       grantKeyword(ctx, unit, 'stealth')

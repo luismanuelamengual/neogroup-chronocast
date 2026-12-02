@@ -13,8 +13,8 @@ export default defineCard({
   price: 50,
   cost: 2,
   tribe: 'oracle',
-  attack: 3,
-  health: 5,
+  attack: 2,
+  health: 4,
   onEnter(ctx) {
     seekTribe(ctx, ctx.owner, 'oracle', 'top')
   },

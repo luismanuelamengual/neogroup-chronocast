@@ -16,7 +16,7 @@ export default defineCard({
   tribe: 'fae',
   keywords: ['flying'],
   attack: 3,
-  health: 10,
+  health: 8,
   onDeath(ctx) {
     summonCard(ctx, ctx.owner, 'guardian-spirit')
   },

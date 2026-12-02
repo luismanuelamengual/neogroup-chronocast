@@ -13,8 +13,8 @@ export default defineCard({
   cost: 2,
   tribe: 'beast',
   keywords: ['charge'],
-  attack: 3,
-  health: 5,
+  attack: 2,
+  health: 4,
   onEnter(ctx) {
     discardRandom(ctx, ctx.opponent)
     discardRandom(ctx, ctx.owner)

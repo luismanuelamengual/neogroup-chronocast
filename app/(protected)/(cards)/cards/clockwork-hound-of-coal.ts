@@ -16,7 +16,7 @@ export default defineCard({
   tribe: 'automaton',
   keywords: ['shield'],
   attack: 1,
-  health: 7,
+  health: 4,
   onDeath(ctx) {
     seekType(ctx, ctx.owner, 'artifact', 'top')
   },

@@ -12,10 +12,10 @@ export default defineCard({
   rarity: 'common',
   weak: ['ice'],
   price: 60,
-  cost: 3,
+  cost: 2,
   tribe: 'saurian',
-  attack: 4,
-  health: 5,
+  attack: 2,
+  health: 3,
   onEnter(ctx) {
     summonCard(ctx, ctx.owner, 'sabertooth-cub')
   },

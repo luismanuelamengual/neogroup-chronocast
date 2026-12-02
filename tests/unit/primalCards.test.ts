@@ -12,7 +12,7 @@ describe('Primigenia: the faction of the hunt', () => {
 
     place(free, 'b', 'cyborg-champion', 0)
     free = playCard(free, 'wild-shot', [{ player: 'b', slot: 0 }])
-    expect(free.players.b.allies[0]!.health).toBe(14 - 7)
+    expect(free.players.b.allies[0]!.health).toBe(12 - 7)
 
     let hunted = match()
     const prey = place(hunted, 'b', 'cyborg-champion', 0)

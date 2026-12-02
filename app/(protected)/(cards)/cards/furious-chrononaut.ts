@@ -14,7 +14,7 @@ export default defineCard({
   cost: 3,
   keywords: ['charge'],
   attack: 2,
-  health: 8,
+  health: 6,
   onDeath(ctx) {
     gainEnergy(ctx, ctx.owner, 2)
   },

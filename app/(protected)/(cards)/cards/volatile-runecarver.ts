@@ -13,8 +13,8 @@ export default defineCard({
   price: 60,
   cost: 3,
   tribe: 'magus',
-  attack: 4,
-  health: 9,
+  attack: 3,
+  health: 7,
   onEnter(ctx) {
     if (tribeAllies(ctx, ctx.owner, 'magus', true).length > 0) {
       damageRandomAlly(ctx, ctx.opponent, 2)

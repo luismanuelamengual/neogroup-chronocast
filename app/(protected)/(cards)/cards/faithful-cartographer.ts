@@ -11,10 +11,10 @@ export default defineCard({
   restriction: {},
   rarity: 'uncommon',
   price: 200,
-  cost: 4,
+  cost: 3,
   keywords: ['ranged'],
-  attack: 6,
-  health: 11,
+  attack: 3,
+  health: 8,
   onEnter(ctx) {
     seekType(ctx, ctx.owner, 'artifact', 'top')
     seekType(ctx, ctx.owner, 'item', 'top')

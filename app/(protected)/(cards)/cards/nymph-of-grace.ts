@@ -15,8 +15,8 @@ export default defineCard({
   price: 180,
   cost: 4,
   tribe: 'fae',
-  attack: 4,
-  health: 9,
+  attack: 3,
+  health: 7,
   onEnter(ctx) {
     buffAllies(ctx, ctx.owner, 0, 2, true)
   },

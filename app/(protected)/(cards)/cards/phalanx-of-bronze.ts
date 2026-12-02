@@ -11,10 +11,10 @@ export default defineCard({
   restriction: { factions: ['bronze'], sides: ['dawn'] },
   rarity: 'legendary',
   price: 2250,
-  cost: 5,
+  cost: 4,
   tribe: 'legionnaire',
-  attack: 6,
-  health: 9,
+  attack: 4,
+  health: 6,
   attackBonus(ctx, attacker) {
     return unitAt(ctx, attacker)?.uid === ctx.self.uid ? 2 * neighbors(ctx).length : 0
   },

@@ -13,8 +13,8 @@ export default defineCard({
   cost: 4,
   tribe: 'drifter',
   keywords: ['ranged'],
-  attack: 5,
-  health: 9,
+  attack: 4,
+  health: 8,
   onEnter(ctx) {
     gainChronos(ctx, ctx.owner, 1)
   },

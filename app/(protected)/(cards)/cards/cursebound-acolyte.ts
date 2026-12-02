@@ -12,8 +12,8 @@ export default defineCard({
   price: 60,
   cost: 2,
   tribe: 'cultist',
-  attack: 3,
-  health: 6,
+  attack: 2,
+  health: 4,
   onEnter(ctx) {
     seekSubtype(ctx, ctx.owner, 'curse', 'top')
   },

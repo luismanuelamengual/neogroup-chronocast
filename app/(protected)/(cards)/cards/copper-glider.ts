@@ -15,8 +15,8 @@ export default defineCard({
   tribe: 'skyship',
   keywords: ['flying', 'thorns', 'unique'],
   thorns: 5,
-  attack: 6,
-  health: 15,
+  attack: 5,
+  health: 13,
   onEnter(ctx) {
     summonCard(ctx, ctx.owner, 'cog-drone')
   },

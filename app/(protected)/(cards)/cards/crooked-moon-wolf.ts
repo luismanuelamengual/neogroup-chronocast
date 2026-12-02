@@ -14,7 +14,7 @@ export default defineCard({
   cost: 3,
   tribe: 'beast',
   attack: 3,
-  health: 8,
+  health: 6,
   onPhaseStart(ctx) {
     const unit = self(ctx)
     const ref = unit && slotOf(ctx, unit)

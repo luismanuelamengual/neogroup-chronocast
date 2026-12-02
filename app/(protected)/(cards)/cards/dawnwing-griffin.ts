@@ -10,11 +10,11 @@ export default defineCard({
   restriction: { sides: ['eclipse'] },
   rarity: 'uncommon',
   price: 140,
-  cost: 4,
+  cost: 3,
   tribe: 'colossus',
   keywords: ['flying'],
-  attack: 6,
-  health: 10,
+  attack: 2,
+  health: 7,
   onEnter(ctx) {
     cleanse(ctx, { player: ctx.owner, slot: 'hero' })
 

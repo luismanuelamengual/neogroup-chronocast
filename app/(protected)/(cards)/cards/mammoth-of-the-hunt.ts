@@ -10,10 +10,10 @@ export default defineCard({
   restriction: { sides: ['eclipse'] },
   rarity: 'uncommon',
   price: 160,
-  cost: 5,
+  cost: 4,
   tribe: 'beast',
-  attack: 3,
-  health: 8,
+  attack: 2,
+  health: 3,
   ability: {
     name: 'Inspire',
     text: 'An ally of yours gains +1 attack and +2 health.',

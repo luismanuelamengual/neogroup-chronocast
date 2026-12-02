@@ -15,7 +15,7 @@ describe('the cards of each side', () => {
     hurt.health = 3
     state = playCard(state, 'prayer-of-renewal')
 
-    expect(state.players.a.allies[0]!.health).toBe(14)
+    expect(state.players.a.allies[0]!.health).toBe(12)
   })
 
   it('Soul Leech (Eclipse) hurts an enemy ally and heals its hero', () => {
@@ -28,7 +28,7 @@ describe('the cards of each side', () => {
 
     state = playCard(state, 'soul-leech', [{ player: 'b', slot: 0 }])
 
-    expect(state.players.b.allies[0]!.health).toBe(14 - 4)
+    expect(state.players.b.allies[0]!.health).toBe(12 - 4)
     expect(state.players.a.hero.health).toBe(health + 4)
   })
 
@@ -40,7 +40,7 @@ describe('the cards of each side', () => {
     state = playCard(state, 'toxic-cloud')
 
     // 3 poison, taken at the start of the next phase.
-    expect(state.players.a.allies[0]!.health).toBe(14 - 3)
-    expect(state.players.b.allies[0]!.health).toBe(14 - 3)
+    expect(state.players.a.allies[0]!.health).toBe(12 - 3)
+    expect(state.players.b.allies[0]!.health).toBe(12 - 3)
   })
 })

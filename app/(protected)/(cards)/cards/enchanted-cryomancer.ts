@@ -15,7 +15,7 @@ export default defineCard({
   tribe: 'magus',
   keywords: ['ranged'],
   attack: 2,
-  health: 5,
+  health: 3,
   onEnter(ctx) {
     const frozen = alliesOf(ctx, ctx.opponent).find((unit) => ctx.engine.isFrozen(unit))
 

@@ -12,8 +12,8 @@ export default defineCard({
   price: 60,
   cost: 3,
   tribe: 'caveborn',
-  attack: 2,
-  health: 4,
+  attack: 1,
+  health: 2,
   onTrapTriggered(ctx) {
     buffSelf(ctx, 2, 2)
   },

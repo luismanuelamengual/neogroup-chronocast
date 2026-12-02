@@ -14,7 +14,7 @@ export default defineCard({
   cost: 4,
   tribe: 'beast',
   attack: 3,
-  health: 11,
+  health: 10,
   onEnter(ctx) {
     destroyTrap(ctx, ctx.opponent)
   },

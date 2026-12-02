@@ -14,7 +14,7 @@ export default defineCard({
   tribe: 'legionnaire',
   keywords: ['guardian', 'retaliate'],
   attack: 1,
-  health: 5,
+  health: 3,
   ai: { value: 1 },
   art: {
     subject: 'a young conscript with a round bronze shield, ancient bronze-age empire style'

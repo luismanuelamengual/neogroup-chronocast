@@ -12,11 +12,11 @@ export default defineCard({
   resist: ['acid'],
   weak: ['lightning'],
   price: 180,
-  cost: 4,
+  cost: 3,
   tribe: 'automaton',
   keywords: ['guardian', 'retaliate'],
-  attack: 4,
-  health: 11,
+  attack: 2,
+  health: 7,
   onEnter(ctx) {
     damageEnemyHero(ctx, 1 * tribeAllies(ctx, ctx.owner, 'automaton').length)
   },

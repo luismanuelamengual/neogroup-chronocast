@@ -13,8 +13,8 @@ export default defineCard({
   cost: 3,
   tribe: 'enforcer',
   keywords: ['stealth'],
-  attack: 3,
-  health: 3,
+  attack: 2,
+  health: 2,
   onAttack(ctx, target) {
     const victim = unitAt(ctx, target)
 

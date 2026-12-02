@@ -17,7 +17,7 @@ export default defineCard({
   tribe: 'elemental',
   keywords: ['ranged', 'unique'],
   attack: 3,
-  health: 11,
+  health: 8,
   onEnter(ctx) {
     stunRandomAlly(ctx, ctx.opponent)
   },

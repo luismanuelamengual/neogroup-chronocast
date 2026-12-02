@@ -12,8 +12,8 @@ export default defineCard({
   price: 140,
   cost: 3,
   keywords: ['guardian'],
-  attack: 2,
-  health: 5,
+  attack: 1,
+  health: 3,
   onDeath(ctx) {
     summonCard(ctx, ctx.owner, 'rift-spark')
   },

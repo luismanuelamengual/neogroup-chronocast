@@ -12,8 +12,8 @@ export default defineCard({
   price: 50,
   cost: 3,
   tribe: 'cyborg',
-  attack: 3,
-  health: 3,
+  attack: 2,
+  health: 2,
   onEnter(ctx) {
     recoverSubtype(ctx, ctx.owner, 'implant')
   },

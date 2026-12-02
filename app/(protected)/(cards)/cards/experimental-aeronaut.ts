@@ -11,11 +11,11 @@ export default defineCard({
   rarity: 'common',
   weak: ['wind'],
   price: 60,
-  cost: 3,
+  cost: 2,
   tribe: 'skyship',
   keywords: ['shield'],
-  attack: 2,
-  health: 8,
+  attack: 1,
+  health: 1,
   onEnter(ctx) {
     summonCard(ctx, ctx.owner, 'cog-drone')
   },

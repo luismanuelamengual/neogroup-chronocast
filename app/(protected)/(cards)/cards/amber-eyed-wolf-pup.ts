@@ -13,8 +13,8 @@ export default defineCard({
   price: 70,
   cost: 3,
   tribe: 'beast',
-  attack: 5,
-  health: 9,
+  attack: 4,
+  health: 8,
   onEnter(ctx) {
     const prey = randomAlly(ctx, ctx.opponent)
 

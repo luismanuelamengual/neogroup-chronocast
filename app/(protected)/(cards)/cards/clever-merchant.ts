@@ -13,8 +13,8 @@ export default defineCard({
   price: 140,
   cost: 3,
   tribe: 'drifter',
-  attack: 3,
-  health: 5,
+  attack: 2,
+  health: 4,
   onEnter(ctx) {
     destroyArtifact(ctx, ctx.opponent)
   },

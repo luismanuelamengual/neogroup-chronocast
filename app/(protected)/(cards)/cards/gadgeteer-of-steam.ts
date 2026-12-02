@@ -14,7 +14,7 @@ export default defineCard({
   tribe: 'inventor',
   keywords: ['shield'],
   attack: 4,
-  health: 12,
+  health: 8,
   onEnter(ctx) {
     repairGear(ctx, ctx.owner, 2)
   },

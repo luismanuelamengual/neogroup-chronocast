@@ -16,7 +16,7 @@ export default defineCard({
   keywords: ['thorns'],
   thorns: 4,
   attack: 6,
-  health: 8,
+  health: 7,
   onPhaseEnd(ctx) {
     rechargeRandom(ctx, 1)
   },

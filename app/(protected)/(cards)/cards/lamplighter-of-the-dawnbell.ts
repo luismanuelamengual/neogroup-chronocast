@@ -12,8 +12,8 @@ export default defineCard({
   rarity: 'rare',
   price: 410,
   cost: 4,
-  attack: 5,
-  health: 8,
+  attack: 4,
+  health: 7,
   onEnter(ctx) {
     for (const unit of alliesOf(ctx, ctx.owner)) {
       if (unit.uid !== ctx.self.uid) {

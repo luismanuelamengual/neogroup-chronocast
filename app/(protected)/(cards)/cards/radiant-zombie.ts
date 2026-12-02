@@ -16,8 +16,8 @@ export default defineCard({
   cost: 4,
   tribe: 'undead',
   keywords: ['shield'],
-  attack: 4,
-  health: 9,
+  attack: 3,
+  health: 7,
   onEnter(ctx) {
     for (const unit of tribeAllies(ctx, ctx.owner, 'undead', true)) {
       buff(ctx, unit, 0, 2)

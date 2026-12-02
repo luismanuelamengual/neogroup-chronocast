@@ -13,8 +13,8 @@ export default defineCard({
   price: 60,
   cost: 4,
   tribe: 'undead',
-  attack: 4,
-  health: 8,
+  attack: 3,
+  health: 6,
   onEnter(ctx) {
     if (discardSize(ctx, ctx.owner) >= 6) {
       buffSelf(ctx, 2, 2)

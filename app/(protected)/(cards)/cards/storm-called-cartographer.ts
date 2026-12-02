@@ -11,9 +11,9 @@ export default defineCard({
   rarity: 'common',
   element: 'lightning',
   price: 50,
-  cost: 3,
-  attack: 3,
-  health: 6,
+  cost: 2,
+  attack: 2,
+  health: 3,
   onDeath(ctx) {
     damage(ctx, { player: ctx.opponent, slot: 'hero' }, 2, 'lightning')
     damageRandomAlly(ctx, ctx.opponent, 2, 'lightning')

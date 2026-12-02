@@ -13,11 +13,11 @@ export default defineCard({
   resist: ['arcane'],
   weak: ['shadow'],
   price: 600,
-  cost: 5,
+  cost: 7,
   tribe: 'fae',
   keywords: ['flying'],
   attack: 7,
-  health: 16,
+  health: 12,
   onEnter(ctx) {
     const strongest = alliesOf(ctx, ctx.opponent)
       .sort((one, other) => ctx.engine.attackOf(other) - ctx.engine.attackOf(one))

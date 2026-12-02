@@ -10,11 +10,11 @@ export default defineCard({
   restriction: { factions: ['neon'], sides: ['dawn'] },
   rarity: 'epic',
   price: 1300,
-  cost: 5,
+  cost: 4,
   tribe: 'enforcer',
   keywords: ['quick', 'unique'],
-  attack: 6,
-  health: 11,
+  attack: 4,
+  health: 8,
   onEnter(ctx) {
     damageEnemyHero(ctx, 1 * tribeAllies(ctx, ctx.owner, 'enforcer').length)
   },

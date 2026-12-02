@@ -10,10 +10,10 @@ export default defineCard({
   restriction: { sides: ['dawn'] },
   rarity: 'uncommon',
   price: 140,
-  cost: 4,
+  cost: 3,
   keywords: ['stealth'],
-  attack: 3,
-  health: 6,
+  attack: 2,
+  health: 3,
   onEnter(ctx) {
     damageRandomAlly(ctx, ctx.opponent, 3)
   },

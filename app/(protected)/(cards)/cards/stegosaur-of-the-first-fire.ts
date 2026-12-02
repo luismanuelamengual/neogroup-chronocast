@@ -15,8 +15,8 @@ export default defineCard({
   cost: 5,
   tribe: 'saurian',
   keywords: ['charge'],
-  attack: 4,
-  health: 12,
+  attack: 3,
+  health: 9,
   onAttack(ctx, target) {
     const unit = unitAt(ctx, target)
 

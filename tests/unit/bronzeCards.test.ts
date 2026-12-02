@@ -16,7 +16,7 @@ describe('Bronce: formations and Panoply', () => {
     place(state, 'b', 'cyborg-champion', 2)
     state = playCard(state, 'barrage-of-the-ambush', [{ player: 'b', slot: 1 }])
 
-    expect(state.players.b.allies.map((unit) => unit?.health)).toEqual([14 - 3, 14 - 6, 14 - 3, undefined, undefined])
+    expect(state.players.b.allies.map((unit) => unit?.health)).toEqual([12 - 3, 12 - 6, 12 - 3, undefined, undefined])
   })
 
   it('Rally of the Hawk gives +2/+2 for each ally next to the target', () => {
@@ -27,7 +27,7 @@ describe('Bronce: formations and Panoply', () => {
     place(state, 'a', 'neon-thug', 2)
     state = playCard(state, 'rally-of-the-hawk', [{ player: 'a', slot: 1 }])
 
-    expect(state.players.a.allies[1]!.attack).toBe(4 + 4)
+    expect(state.players.a.allies[1]!.attack).toBe(3 + 4)
   })
 
   it('Lance of the Wilds deals more damage with Panoply', () => {
@@ -35,7 +35,7 @@ describe('Bronce: formations and Panoply', () => {
 
     place(plain, 'b', 'cyborg-champion', 0)
     plain = playCard(plain, 'lance-of-the-wilds', [{ player: 'b', slot: 0 }])
-    expect(plain.players.b.allies[0]!.health).toBe(14 - 4)
+    expect(plain.players.b.allies[0]!.health).toBe(12 - 4)
 
     let armed = match()
 
@@ -43,6 +43,6 @@ describe('Bronce: formations and Panoply', () => {
     armed = playCard(armed, 'cutlass-of-the-long-road')
     armed = playCard(armed, 'plate-of-rage')
     armed = playCard(armed, 'lance-of-the-wilds', [{ player: 'b', slot: 0 }])
-    expect(armed.players.b.allies[0]!.health).toBe(14 - 9)
+    expect(armed.players.b.allies[0]!.health).toBe(12 - 9)
   })
 })

@@ -14,8 +14,8 @@ export default defineCard({
   cost: 4,
   tribe: 'oracle',
   keywords: ['lifesteal'],
-  attack: 5,
-  health: 9,
+  attack: 4,
+  health: 8,
   onEnter(ctx) {
     healAllAllies(ctx, ctx.owner, 4)
   },

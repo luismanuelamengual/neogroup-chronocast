@@ -12,8 +12,8 @@ export default defineCard({
   price: 50,
   cost: 3,
   tribe: 'inventor',
-  attack: 3,
-  health: 5,
+  attack: 2,
+  health: 4,
   ability: {
     name: 'Inspire',
     text: 'An ally of yours gains +1 attack and +2 health.',

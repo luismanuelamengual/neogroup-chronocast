@@ -10,10 +10,10 @@ export default defineCard({
   restriction: { sides: ['eclipse'] },
   rarity: 'common',
   price: 60,
-  cost: 3,
+  cost: 2,
   tribe: 'undead',
-  attack: 3,
-  health: 6,
+  attack: 2,
+  health: 3,
   onEnter(ctx) {
     if (discardSize(ctx, ctx.owner) >= 10) {
       damageEnemyHero(ctx, 4, 'shadow')

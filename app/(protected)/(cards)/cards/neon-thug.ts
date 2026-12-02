@@ -14,8 +14,8 @@ export default defineCard({
   cost: 4,
   tribe: 'enforcer',
   keywords: ['retaliate'],
-  attack: 4,
-  health: 10,
+  attack: 3,
+  health: 8,
   onPhaseStart(ctx) {
     const unit = self(ctx)
 

@@ -11,10 +11,10 @@ export default defineCard({
   rarity: 'common',
   element: 'shadow',
   price: 50,
-  cost: 3,
+  cost: 2,
   tribe: 'netrunner',
-  attack: 2,
-  health: 5,
+  attack: 1,
+  health: 1,
   onAllyEnter(ctx, ally) {
     if (isTribe(ally, 'netrunner')) {
       grantKeyword(ctx, ally, 'quick')

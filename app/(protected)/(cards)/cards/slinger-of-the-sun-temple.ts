@@ -14,8 +14,8 @@ export default defineCard({
   price: 60,
   cost: 3,
   tribe: 'legionnaire',
-  attack: 3,
-  health: 5,
+  attack: 2,
+  health: 4,
   onEnter(ctx) {
     summonCard(ctx, ctx.owner, 'hoplite-conscript')
   },

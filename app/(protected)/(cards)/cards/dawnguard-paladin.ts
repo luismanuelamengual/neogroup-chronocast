@@ -10,11 +10,11 @@ export default defineCard({
   restriction: { sides: ['dawn'] },
   rarity: 'uncommon',
   price: 160,
-  cost: 4,
+  cost: 3,
   tribe: 'legionnaire',
   keywords: ['guardian'],
-  attack: 4,
-  health: 10,
+  attack: 3,
+  health: 4,
   modifyDamage(ctx, target, amount) {
     const unit = target.player === ctx.owner ? unitAt(ctx, target) : null
 

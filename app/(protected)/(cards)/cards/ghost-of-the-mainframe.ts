@@ -14,8 +14,8 @@ export default defineCard({
   cost: 3,
   tribe: 'netrunner',
   keywords: ['quick'],
-  attack: 4,
-  health: 8,
+  attack: 3,
+  health: 6,
   onEnter(ctx) {
     const candidates = enhancedAllies(ctx, ctx.owner)
 

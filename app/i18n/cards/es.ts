@@ -98,6 +98,11 @@ export const CARDS_ES: Record<string, CardTranslation> = {
     text: 'Un aliado propio gana +10 de vida.',
     flavor: 'Los árboles más viejos todavía comparten.'
   },
+  'apex-netrunner': {
+    name: 'Netrunner Suprema',
+    text: 'Al entrar: roba 3 cartas.',
+    flavor: 'Para cuando la ves, ya tiene tus archivos.'
+  },
   'arcane-familiar': { name: 'Familiar Arcano', flavor: 'Un amigo hecho de pura luz de estrellas.' },
   'arcane-mine': {
     name: 'Mina Arcana',
@@ -107,6 +112,11 @@ export const CARDS_ES: Record<string, CardTranslation> = {
   'arcane-runecarver': {
     name: 'Tallarrunas Arcano',
     text: 'Al empezar cada fase: hace 1 de daño arcano, más el poder mágico, a un aliado enemigo al azar.'
+  },
+  'archmage-of-the-final-hour': {
+    name: 'Archimaga de la Hora Final',
+    text: 'Al entrar: hace 4 de daño de arcano a cada aliado enemigo y roba una carta.',
+    flavor: 'Leyó todos los hechizos jamás escritos. Esta noche escribe el último.'
   },
   'archmages-staff': {
     name: 'Bastón del Archimago',
@@ -212,7 +222,7 @@ export const CARDS_ES: Record<string, CardTranslation> = {
   },
   'balloon-scout-of-the-foundry': {
     name: 'Globo Explorador de la Fundición',
-    text: 'Al entrar: hace 5 de daño a un aliado enemigo al azar. Su habilidad se paga con energía (⚡).',
+    text: 'Al entrar: hace 7 de daño a un aliado enemigo al azar. Su habilidad se paga con energía (⚡).',
     ability: { name: 'Golpe', text: 'Hace 8 de daño a un slot enemigo.' }
   },
   'banshee-of-grace': { name: 'Banshee del Pesar', text: 'Al morir: los aliados se curan 6.' },
@@ -636,7 +646,7 @@ export const CARDS_ES: Record<string, CardTranslation> = {
   },
   'clever-chrononaut': {
     name: 'Crononauta Astuta',
-    text: 'Al empezar cada fase: los otros Errantes se curan 2. Su habilidad se paga con energía (⚡).',
+    text: 'Al empezar cada fase: los otros Errantes se curan 3. Su habilidad se paga con energía (⚡).',
     ability: { name: 'Aturdir', text: 'Aturde a un aliado enemigo.' }
   },
   'clever-fortune-teller': { name: 'Adivino Astuto', flavor: 'Te vio venir. Te cobró de más.' },
@@ -700,6 +710,11 @@ export const CARDS_ES: Record<string, CardTranslation> = {
     text: 'Su habilidad se paga con energía (⚡).',
     flavor: 'Una mirada, y el guardia más valiente se hace a un lado.',
     ability: { name: 'Mirada Fría', text: 'Un aliado enemigo pierde Protector y Represalia en esta fase.' }
+  },
+  'colossus-of-the-seven-hills': {
+    name: 'Coloso de las Siete Colinas',
+    text: 'Al entrar: el héroe propio se cura 10.',
+    flavor: 'El imperio lo construyó para custodiar una ciudad. Ahora custodia una era.'
   },
   'concussion-maul': {
     name: 'Mazo Conmocionador',
@@ -942,6 +957,11 @@ export const CARDS_ES: Record<string, CardTranslation> = {
     name: 'Draco de la Torre',
     text: 'Cuando muere otro Draco propio: gana +3 de ataque.',
     flavor: 'Custodia la torre y se come a las visitas.'
+  },
+  'dreadnought-of-the-great-forge': {
+    name: 'Acorazado de la Gran Forja',
+    text: 'Al empezar cada fase: gana +1 de ataque y +1 de vida, y hace 2 de daño al héroe enemigo.',
+    flavor: 'Cada fase, la forja le da un poco más de hierro.'
   },
   'dreadnought-of-the-workshop': {
     name: 'Acorazado Volador del Taller',
@@ -1895,7 +1915,7 @@ export const CARDS_ES: Record<string, CardTranslation> = {
   },
   'learned-cryomancer': {
     name: 'Criomante Erudito',
-    text: 'Al entrar: hace 3 de daño de hielo a cada aliado enemigo.'
+    text: 'Al entrar: hace 4 de daño de hielo a cada aliado enemigo.'
   },
   'learned-mist': { name: 'Neblina Erudita', text: 'Al entrar: quema a un aliado enemigo al azar (5).' },
   'learned-wyvern': {
@@ -1944,9 +1964,19 @@ export const CARDS_ES: Record<string, CardTranslation> = {
     text: 'Los ataques de los aliados hacen 2 de daño más. Al jugarlo, si no hay aliados propios: roba una carta.',
     flavor: 'Levantalo, y vendrán.'
   },
+  'leviathan-of-frozen-time': {
+    name: 'Leviatán del Tiempo Congelado',
+    text: 'Al entrar: congela a todos los aliados enemigos.',
+    flavor: 'Por donde nada en el cielo, el instante se detiene.'
+  },
   'lich-apprentice': {
     name: 'Aprendiz de Liche',
     text: 'Al entrar: si la pila tiene 10 cartas o más, hace 4 de daño de sombra al héroe enemigo.'
+  },
+  'lich-of-the-hollow-bell': {
+    name: 'Liche de la Campana Hueca',
+    text: 'Al entrar: un aliado al azar de la pila vuelve al juego. Al morir: un aliado al azar de la pila vuelve al juego.',
+    flavor: 'Cuando la campana suena, los muertos responden.'
   },
   'lightbringer-squire': {
     name: 'Escudero Portaluz',
@@ -2082,9 +2112,19 @@ export const CARDS_ES: Record<string, CardTranslation> = {
     text: 'La última arma o armadura de la pila vuelve a la mano.',
     flavor: 'En su fragua, nada roto queda roto.'
   },
+  'matriarch-of-the-last-herd': {
+    name: 'Matriarca de la Última Manada',
+    text: 'Al entrar: los otros aliados propios ganan +1 de ataque y +2 de vida. Los aliados propios se curan 3.',
+    flavor: 'Donde ella pisa, la manada la sigue. Donde pisa la manada, no queda nada en pie.'
+  },
+  'maw-of-the-endless-night': {
+    name: 'Fauces de la Noche Eterna',
+    text: 'Al atacar: gana +3 de ataque y se cura 3.',
+    flavor: 'Cada mordida le da más hambre.'
+  },
   'maw-the-elder-rex': {
     name: 'Fauces, el Rex Anciano',
-    text: 'Al entrar: un aliado enemigo al azar queda como Presa y recibe 6 de daño de tierra.',
+    text: 'Al entrar: un aliado enemigo al azar queda como Presa y recibe 7 de daño de tierra.',
     flavor: 'Más viejo que la jungla, y con más hambre.'
   },
   'memory-core': { name: 'Núcleo de Memoria', text: 'Se adjunta a un aliado propio: cuando muere, roba 2 cartas.' },
@@ -2371,7 +2411,7 @@ export const CARDS_ES: Record<string, CardTranslation> = {
     flavor: 'La etiqueta se borró hace siglos.'
   },
   'old-tusk': {
-    name: 'Viejo Colmillo',
+    name: 'Viejo Cicatriz, el Entelodonte',
     text: 'Al empezar cada fase: las otras Bestias se curan 3.',
     flavor: 'El compañero más viejo de Ooma, y el más pesado.'
   },
@@ -2449,7 +2489,7 @@ export const CARDS_ES: Record<string, CardTranslation> = {
   },
   'pale-voidcaller': {
     name: 'Invocador del Vacío Pálido',
-    text: 'Al entrar: Consumir 3; si lo hace, gana +4 de ataque y +4 de vida.',
+    text: 'Al entrar: Consumir 3; si lo hace, gana +5 de ataque y +5 de vida.',
     flavor: 'Cuando habla, la oscuridad responde.'
   },
   'pale-zealot': {
@@ -2838,6 +2878,11 @@ export const CARDS_ES: Record<string, CardTranslation> = {
     flavor: 'No mata a la bestia. La quiebra.'
   },
   'rift-spark': { name: 'Chispa de la Grieta', flavor: 'Un pedacito de la Grieta, muy vivo.' },
+  'rift-titan': {
+    name: 'Titán de la Grieta',
+    text: 'Al entrar: hace 3 de daño a cada aliado enemigo. Al morir: hace 6 de daño al héroe enemigo.',
+    flavor: 'La Grieta se abrió, y algo salió caminando.'
+  },
   'rift-touched-idol': {
     name: 'Ídolo Tocado por la Grieta',
     text: 'Al empezar cada fase: los aliados Protectores propios ganan +3 de vida. (3 usos)',
@@ -3147,6 +3192,11 @@ export const CARDS_ES: Record<string, CardTranslation> = {
   'sky-tinker': {
     name: 'Hojalatero del Cielo',
     text: 'Al entrar: pone el primer artefacto del mazo que cueste 2 o menos arriba de todo.'
+  },
+  'skyrend-quetzal': {
+    name: 'Quetzal Rasgacielos',
+    text: 'Al entrar: hace 9 de daño a un aliado enemigo al azar y 3 de daño al héroe enemigo.',
+    flavor: 'Su sombra es lo último que ve la manada.'
   },
   'slash-of-rot': {
     name: 'Tajo de la Podredumbre',
@@ -3505,7 +3555,11 @@ export const CARDS_ES: Record<string, CardTranslation> = {
     text: 'Al entrar: hace 3 de daño de viento a cada aliado enemigo que sea Presa.',
     flavor: 'El cielo fue suyo primero.'
   },
-  'swift-stonethrower': { name: 'Lanzapiedras Veloz', text: 'Al empezar cada fase: gana +1 de ataque y +1 de vida.' },
+  'swift-stonethrower': {
+    name: 'Lanzapiedras Veloz',
+    text: 'Crecer (2): gana +2 de ataque y +2 de vida.',
+    ability: { name: 'Crecer', text: 'Gana +2 de ataque y +2 de vida.' }
+  },
   'talos-of-the-laurel': {
     name: 'Talos del Laurel',
     text: 'Al entrar: los otros Colosos ganan +1 de ataque y +1 de vida.'
@@ -3552,7 +3606,7 @@ export const CARDS_ES: Record<string, CardTranslation> = {
   },
   'temple-keeper-of-the-sun-temple': {
     name: 'Guardián del Templo del Sol',
-    text: 'Todo daño que reciben los aliados a su lado es 2 menor.',
+    text: 'Todo daño que reciben los aliados a su lado es 3 menor.',
     flavor: 'El sol sale cuando él lo dice.'
   },
   'the-astronomers-dryad': {

@@ -17,7 +17,7 @@ export default defineCard({
   tribe: 'drake',
   keywords: ['shield'],
   attack: 2,
-  health: 7,
+  health: 3,
   onDeath(ctx) {
     damageRandomAlly(ctx, ctx.opponent, 4)
   },

@@ -11,11 +11,11 @@ export default defineCard({
   restriction: { sides: ['dawn'] },
   rarity: 'uncommon',
   price: 180,
-  cost: 4,
+  cost: 3,
   tribe: 'legionnaire',
   keywords: ['guardian', 'retaliate'],
-  attack: 3,
-  health: 11,
+  attack: 2,
+  health: 4,
   onAttack(ctx) {
     const me = self(ctx)
     const ref = me ? slotOf(ctx, me) : null

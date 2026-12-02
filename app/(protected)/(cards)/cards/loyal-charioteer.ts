@@ -14,8 +14,8 @@ export default defineCard({
   cost: 3,
   tribe: 'legionnaire',
   keywords: ['guardian', 'retaliate'],
-  attack: 2,
-  health: 5,
+  attack: 1,
+  health: 3,
   onEnter(ctx) {
     for (const unit of neighbors(ctx)) {
       grantKeyword(ctx, unit, 'guardian')

@@ -14,8 +14,8 @@ export default defineCard({
   cost: 6,
   tribe: 'saurian',
   keywords: ['guardian', 'unique'],
-  attack: 4,
-  health: 12,
+  attack: 3,
+  health: 9,
   onEnter(ctx) {
     buffTribe(ctx, ctx.owner, 'saurian', 2, 2, true)
   },

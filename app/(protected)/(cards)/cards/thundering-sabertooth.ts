@@ -11,10 +11,10 @@ export default defineCard({
   restriction: { sides: ['eclipse'] },
   rarity: 'uncommon',
   price: 200,
-  cost: 4,
+  cost: 3,
   tribe: 'beast',
-  attack: 6,
-  health: 8,
+  attack: 2,
+  health: 6,
   onEnter(ctx) {
     for (let count = ctx.engine.player(ctx.owner).traps.length; count > 0; count--) {
       summonCard(ctx, ctx.owner, 'sabertooth-cub')

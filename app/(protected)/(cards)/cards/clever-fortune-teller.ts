@@ -10,11 +10,11 @@ export default defineCard({
   restriction: {},
   rarity: 'uncommon',
   price: 220,
-  cost: 4,
+  cost: 3,
   tribe: 'drifter',
   keywords: ['quick'],
-  attack: 8,
-  health: 13,
+  attack: 5,
+  health: 9,
   ai: { value: 6 },
   art: {
     subject:

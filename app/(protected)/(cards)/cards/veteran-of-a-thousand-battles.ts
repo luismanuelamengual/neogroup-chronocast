@@ -13,8 +13,8 @@ export default defineCard({
   price: 450,
   cost: 6,
   tribe: 'colossus',
-  attack: 6,
-  health: 8,
+  attack: 5,
+  health: 7,
   onEnter(ctx) {
     const unit = self(ctx)
 

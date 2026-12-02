@@ -12,8 +12,8 @@ export default defineCard({
   price: 160,
   cost: 4,
   tribe: 'automaton',
-  attack: 4,
-  health: 9,
+  attack: 3,
+  health: 7,
   onEnter(ctx) {
     const count = artifactCount(ctx)
 

@@ -13,8 +13,8 @@ export default defineCard({
   price: 160,
   cost: 4,
   tribe: 'oracle',
-  attack: 5,
-  health: 7,
+  attack: 4,
+  health: 5,
   onEnter(ctx) {
     const count = tribeAllies(ctx, ctx.owner, 'oracle', true).length
 

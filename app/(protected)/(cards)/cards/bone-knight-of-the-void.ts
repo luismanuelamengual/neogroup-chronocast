@@ -17,7 +17,7 @@ export default defineCard({
   tribe: 'undead',
   keywords: ['retaliate'],
   attack: 2,
-  health: 8,
+  health: 5,
   onDeath(ctx) {
     if (discardSize(ctx, ctx.owner) >= 8) {
       summonCard(ctx, ctx.owner, 'risen-skeleton')

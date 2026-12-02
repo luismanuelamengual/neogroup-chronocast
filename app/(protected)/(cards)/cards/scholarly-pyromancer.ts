@@ -15,8 +15,8 @@ export default defineCard({
   cost: 4,
   tribe: 'magus',
   keywords: ['shield'],
-  attack: 4,
-  health: 8,
+  attack: 3,
+  health: 5,
   onEnter(ctx) {
     damageRandomAlly(ctx, ctx.opponent, 5)
   },

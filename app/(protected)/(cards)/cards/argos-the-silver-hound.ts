@@ -12,8 +12,8 @@ export default defineCard({
   price: 60,
   cost: 3,
   keywords: ['quick'],
-  attack: 3,
-  health: 6,
+  attack: 2,
+  health: 4,
   onEnter(ctx) {
     boostWeapon(ctx, ctx.owner, 1, 1)
   },

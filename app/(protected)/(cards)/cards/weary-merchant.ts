@@ -11,9 +11,9 @@ export default defineCard({
   restriction: {},
   rarity: 'uncommon',
   price: 180,
-  cost: 5,
-  attack: 6,
-  health: 8,
+  cost: 4,
+  attack: 5,
+  health: 6,
   onDeath(ctx) {
     gainEnergy(ctx, ctx.owner, 2)
     healAllAllies(ctx, ctx.owner, 2)

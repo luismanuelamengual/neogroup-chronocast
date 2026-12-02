@@ -10,11 +10,11 @@ export default defineCard({
   restriction: { factions: ['bronze'], sides: ['dawn'] },
   rarity: 'uncommon',
   price: 200,
-  cost: 4,
+  cost: 3,
   tribe: 'legionnaire',
   keywords: ['shield'],
-  attack: 6,
-  health: 10,
+  attack: 2,
+  health: 7,
   onEnter(ctx) {
     for (const unit of tribeAllies(ctx, ctx.owner, 'legionnaire', true)) {
       grantKeyword(ctx, unit, 'shield')

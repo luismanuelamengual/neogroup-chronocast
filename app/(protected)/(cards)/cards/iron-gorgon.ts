@@ -14,8 +14,8 @@ export default defineCard({
   price: 540,
   cost: 4,
   tribe: 'colossus',
-  attack: 6,
-  health: 11,
+  attack: 5,
+  health: 8,
   ability: {
     name: 'Inspire',
     text: 'An ally of yours gains +1 attack and +2 health.',

@@ -13,8 +13,8 @@ export default defineCard({
   price: 200,
   cost: 4,
   tribe: 'skyship',
-  attack: 6,
-  health: 11,
+  attack: 5,
+  health: 9,
   onPhaseStart(ctx) {
     if (artifactCount(ctx) >= 3) {
       damageRandomAlly(ctx, ctx.opponent, 2)

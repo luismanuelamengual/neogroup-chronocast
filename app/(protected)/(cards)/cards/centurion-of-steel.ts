@@ -10,11 +10,11 @@ export default defineCard({
   restriction: {},
   rarity: 'uncommon',
   price: 160,
-  cost: 5,
+  cost: 4,
   tribe: 'legionnaire',
   keywords: ['unique'],
-  attack: 4,
-  health: 8,
+  attack: 3,
+  health: 5,
   onAllyEnter(ctx, ally) {
     if (isTribe(ally, 'legionnaire')) {
       buff(ctx, ally, 1, 1)

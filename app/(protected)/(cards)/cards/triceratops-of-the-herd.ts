@@ -11,11 +11,11 @@ export default defineCard({
   rarity: 'uncommon',
   weak: ['ice'],
   price: 160,
-  cost: 4,
+  cost: 3,
   tribe: 'saurian',
   keywords: ['charge'],
-  attack: 4,
-  health: 6,
+  attack: 1,
+  health: 3,
   onEnter(ctx) {
     const count = tribeAllies(ctx, ctx.owner, 'saurian', true).length
 

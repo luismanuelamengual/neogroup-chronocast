@@ -17,7 +17,7 @@ export default defineCard({
   tribe: 'elemental',
   keywords: ['shield'],
   attack: 1,
-  health: 7,
+  health: 4,
   onDeath(ctx) {
     damageAllAllies(ctx, ctx.opponent, 1)
   },

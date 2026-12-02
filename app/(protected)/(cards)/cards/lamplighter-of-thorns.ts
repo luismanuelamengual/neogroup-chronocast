@@ -12,8 +12,8 @@ export default defineCard({
   rarity: 'uncommon',
   price: 180,
   cost: 4,
-  attack: 6,
-  health: 8,
+  attack: 5,
+  health: 7,
   onDeath(ctx) {
     damageRandomAlly(ctx, ctx.opponent, 5)
   },

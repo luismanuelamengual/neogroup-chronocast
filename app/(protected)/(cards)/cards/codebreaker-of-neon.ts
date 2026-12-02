@@ -13,8 +13,8 @@ export default defineCard({
   cost: 3,
   tribe: 'netrunner',
   keywords: ['quick'],
-  attack: 3,
-  health: 7,
+  attack: 2,
+  health: 5,
   onDeath(ctx) {
     buffTribe(ctx, ctx.owner, 'netrunner', 1, 1)
   },

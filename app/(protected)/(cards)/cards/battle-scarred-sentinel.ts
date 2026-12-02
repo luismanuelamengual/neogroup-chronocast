@@ -16,7 +16,7 @@ export default defineCard({
   tribe: 'colossus',
   keywords: ['guardian', 'retaliate'],
   attack: 4,
-  health: 12,
+  health: 10,
   onDamaged(ctx) {
     buffSelf(ctx, 2, 0)
   },

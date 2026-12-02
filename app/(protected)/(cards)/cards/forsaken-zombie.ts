@@ -12,10 +12,10 @@ export default defineCard({
   rarity: 'rare',
   resist: ['shadow', 'ice'],
   price: 410,
-  cost: 5,
+  cost: 4,
   tribe: 'undead',
-  attack: 5,
-  health: 8,
+  attack: 3,
+  health: 5,
   onEnter(ctx) {
     buffSelf(ctx, 2 * banishFromDiscard(ctx, ctx.owner, 2), 0)
   },

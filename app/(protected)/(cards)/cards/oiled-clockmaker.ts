@@ -15,7 +15,7 @@ export default defineCard({
   keywords: ['thorns'],
   thorns: 3,
   attack: 3,
-  health: 8,
+  health: 6,
   onAllyEnter(ctx, ally) {
     if (isTribe(ally, 'inventor')) {
       repairArmor(ctx, ctx.owner, 1)

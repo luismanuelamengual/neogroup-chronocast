@@ -14,7 +14,7 @@ export default defineCard({
   cost: 4,
   tribe: 'netrunner',
   attack: 4,
-  health: 12,
+  health: 11,
   onEnter(ctx) {
     destroyWeapon(ctx, ctx.opponent)
   },

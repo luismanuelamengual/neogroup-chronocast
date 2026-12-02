@@ -14,8 +14,8 @@ export default defineCard({
   price: 180,
   cost: 3,
   tribe: 'netrunner',
-  attack: 4,
-  health: 7,
+  attack: 3,
+  health: 6,
   onEnter(ctx) {
     poisonAllAllies(ctx, ctx.opponent, 1)
   },

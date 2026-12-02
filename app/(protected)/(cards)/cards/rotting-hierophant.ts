@@ -15,7 +15,7 @@ export default defineCard({
   tribe: 'cultist',
   keywords: ['poison'],
   attack: 3,
-  health: 5,
+  health: 4,
   onDeath(ctx) {
     summonCard(ctx, ctx.owner, 'risen-skeleton')
   },

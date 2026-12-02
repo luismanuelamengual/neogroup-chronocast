@@ -16,8 +16,8 @@ export default defineCard({
   cost: 5,
   tribe: 'fae',
   keywords: ['flying', 'shield', 'unique'],
-  attack: 5,
-  health: 10,
+  attack: 3,
+  health: 6,
   onEnter(ctx) {
     buffTribe(ctx, ctx.owner, 'fae', 2, 2, true)
   },

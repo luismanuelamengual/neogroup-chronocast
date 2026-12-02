@@ -14,7 +14,7 @@ export default defineCard({
   tribe: 'legionnaire',
   keywords: ['cleave'],
   attack: 1,
-  health: 2,
+  health: 1,
   onEnter(ctx) {
     const unit = self(ctx)
 

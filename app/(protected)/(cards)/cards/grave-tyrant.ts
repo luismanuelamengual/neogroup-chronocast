@@ -14,7 +14,7 @@ export default defineCard({
   tribe: 'horror',
   keywords: ['unique'],
   attack: 6,
-  health: 14,
+  health: 13,
   onEnter(ctx) {
     buffSelf(ctx, Math.min(8, Math.floor(discardSize(ctx, ctx.owner) / 2)), 0)
   },

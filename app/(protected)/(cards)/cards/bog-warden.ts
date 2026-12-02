@@ -11,10 +11,10 @@ export default defineCard({
   restriction: { factions: ['primal'], sides: ['eclipse'] },
   rarity: 'uncommon',
   price: 160,
-  cost: 5,
+  cost: 4,
   tribe: 'saurian',
   attack: 3,
-  health: 9,
+  health: 6,
   ability: {
     name: 'Sink',
     text: 'An enemy ally loses all its attack.',

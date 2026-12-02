@@ -14,8 +14,8 @@ export default defineCard({
   cost: 3,
   tribe: 'beast',
   keywords: ['stealth'],
-  attack: 3,
-  health: 7,
+  attack: 2,
+  health: 5,
   onAttack(ctx) {
     drainEnergy(ctx, ctx.opponent, 1)
   },

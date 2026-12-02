@@ -13,8 +13,8 @@ export default defineCard({
   price: 200,
   cost: 4,
   tribe: 'oracle',
-  attack: 7,
-  health: 9,
+  attack: 6,
+  health: 7,
   onAttack(ctx) {
     for (const unit of neighbors(ctx)) {
       buffThisPhase(ctx, unit, 1)

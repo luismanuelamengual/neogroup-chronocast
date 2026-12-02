@@ -10,11 +10,11 @@ export default defineCard({
   restriction: { sides: ['eclipse'] },
   rarity: 'rare',
   price: 420,
-  cost: 5,
+  cost: 4,
   tribe: 'fae',
   keywords: ['flying'],
-  attack: 6,
-  health: 12,
+  attack: 4,
+  health: 8,
   onEnter(ctx) {
     alliesToHand(ctx, ctx.owner, 1)
   },

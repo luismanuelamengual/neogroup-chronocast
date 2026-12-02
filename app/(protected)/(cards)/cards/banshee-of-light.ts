@@ -15,7 +15,7 @@ export default defineCard({
   cost: 3,
   tribe: 'undead',
   attack: 2,
-  health: 3,
+  health: 2,
   onAllyEnter(ctx, ally) {
     if (isTribe(ally, 'undead')) {
       buff(ctx, ally, 1, 1)

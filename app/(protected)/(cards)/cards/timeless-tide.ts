@@ -17,8 +17,8 @@ export default defineCard({
   cost: 5,
   tribe: 'elemental',
   keywords: ['flying', 'ranged'],
-  attack: 7,
-  health: 9,
+  attack: 6,
+  health: 8,
   onPhaseEnd(ctx) {
     damageRandomAlly(ctx, ctx.opponent, 2)
   },

@@ -12,12 +12,12 @@ export default defineCard({
   resist: ['acid'],
   weak: ['lightning'],
   price: 60,
-  cost: 4,
+  cost: 3,
   tribe: 'automaton',
   keywords: ['thorns', 'retaliate'],
   thorns: 3,
-  attack: 4,
-  health: 6,
+  attack: 2,
+  health: 4,
   onEnter(ctx) {
     damageRandomAlly(ctx, ctx.opponent, artifactCount(ctx))
   },

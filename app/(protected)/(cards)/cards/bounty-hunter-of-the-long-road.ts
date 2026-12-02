@@ -13,7 +13,7 @@ export default defineCard({
   cost: 4,
   keywords: ['charge'],
   attack: 3,
-  health: 10,
+  health: 8,
   onEnter(ctx) {
     destroyArmor(ctx, ctx.opponent)
   },

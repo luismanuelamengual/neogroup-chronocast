@@ -17,8 +17,8 @@ export default defineCard({
   cost: 4,
   tribe: 'drake',
   keywords: ['shield'],
-  attack: 5,
-  health: 10,
+  attack: 4,
+  health: 7,
   onEnter(ctx) {
     const toughest = alliesOf(ctx, ctx.opponent).sort((a, b) => b.health - a.health)[0]
 

@@ -11,11 +11,11 @@ export default defineCard({
   rarity: 'rare',
   element: 'time',
   price: 360,
-  cost: 5,
+  cost: 4,
   tribe: 'drifter',
   keywords: ['guardian'],
   attack: 1,
-  health: 5,
+  health: 2,
   ability: {
     name: 'Strike',
     text: 'Deal 4 time damage to an enemy slot.',

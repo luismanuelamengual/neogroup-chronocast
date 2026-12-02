@@ -11,10 +11,10 @@ export default defineCard({
   rarity: 'uncommon',
   resist: ['light'],
   price: 180,
-  cost: 4,
+  cost: 3,
   tribe: 'oracle',
-  attack: 6,
-  health: 8,
+  attack: 3,
+  health: 6,
   onEnter(ctx) {
     if (tribeAllies(ctx, ctx.owner, 'oracle', true).length > 0) {
       healAllAllies(ctx, ctx.owner, 4)

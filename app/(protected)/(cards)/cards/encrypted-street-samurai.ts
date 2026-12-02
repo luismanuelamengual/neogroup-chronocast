@@ -14,7 +14,7 @@ export default defineCard({
   cost: 3,
   tribe: 'enforcer',
   attack: 3,
-  health: 6,
+  health: 5,
   onDeath(ctx, unit) {
     const killer = killerOf(unit)
     const found = killer?.uid != null ? ctx.engine.findUnit(killer.uid) : null

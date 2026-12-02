@@ -11,11 +11,11 @@ export default defineCard({
   rarity: 'rare',
   resist: ['light'],
   price: 540,
-  cost: 5,
+  cost: 4,
   tribe: 'oracle',
   keywords: ['shield', 'unique'],
-  attack: 5,
-  health: 13,
+  attack: 3,
+  health: 7,
   onDeath(ctx) {
     buffAllies(ctx, ctx.owner, 1, 0, true)
   },

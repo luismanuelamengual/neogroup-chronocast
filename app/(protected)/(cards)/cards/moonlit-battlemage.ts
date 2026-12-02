@@ -11,10 +11,10 @@ export default defineCard({
   rarity: 'common',
   resist: ['arcane'],
   price: 40,
-  cost: 3,
+  cost: 2,
   tribe: 'magus',
-  attack: 3,
-  health: 3,
+  attack: 1,
+  health: 1,
   onAllyEnter(ctx, ally) {
     if (isTribe(ally, 'magus')) {
       buffSelf(ctx, 1, 0)

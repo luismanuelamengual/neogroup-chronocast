@@ -15,7 +15,7 @@ export default defineCard({
   cost: 5,
   tribe: 'beast',
   attack: 8,
-  health: 12,
+  health: 11,
   onDeath(ctx) {
     summonCard(ctx, ctx.owner, 'sabertooth-cub')
     summonCard(ctx, ctx.owner, 'sabertooth-cub')

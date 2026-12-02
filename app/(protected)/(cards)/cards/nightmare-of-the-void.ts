@@ -15,8 +15,8 @@ export default defineCard({
   price: 160,
   cost: 3,
   tribe: 'horror',
-  attack: 4,
-  health: 6,
+  attack: 3,
+  health: 4,
   onDeath(ctx) {
     buffTribe(ctx, ctx.owner, 'horror', 1, 1)
   },

@@ -5,18 +5,24 @@ export default defineCard({
   id: 'swift-stonethrower',
   type: 'ally',
   name: 'Swift Stonethrower',
-  text: 'At the start of each phase: it gains +1 attack and +1 health.',
+  text: 'Grow (2): it gains +2 attack and +2 health.',
   faction: 'primal',
   restriction: { factions: ['primal'], sides: ['dawn'] },
   rarity: 'epic',
   resist: ['ice'],
   price: 1400,
-  cost: 6,
+  cost: 5,
   tribe: 'caveborn',
-  attack: 6,
-  health: 19,
-  onPhaseStart(ctx) {
-    buffSelf(ctx, 1, 1)
+  attack: 7,
+  health: 13,
+  ability: {
+    name: 'Grow',
+    text: 'It gains +2 attack and +2 health.',
+    cost: 2,
+    activate(ctx) {
+      buffSelf(ctx, 2, 2)
+    },
+    ai: { tags: ['buff'] }
   },
   ai: { value: 7, tags: ['buff'] },
   art: {

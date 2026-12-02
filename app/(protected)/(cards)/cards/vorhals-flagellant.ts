@@ -10,11 +10,11 @@ export default defineCard({
   restriction: { factions: ['void'], sides: ['dawn'] },
   rarity: 'rare',
   price: 540,
-  cost: 5,
+  cost: 4,
   tribe: 'cultist',
   keywords: ['unique'],
-  attack: 6,
-  health: 12,
+  attack: 5,
+  health: 10,
   onAllyEnter(ctx, ally) {
     if (isTribe(ally, 'cultist')) {
       damageEnemyHero(ctx, 2, 'shadow')

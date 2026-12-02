@@ -12,11 +12,11 @@ export default defineCard({
   resist: ['earth'],
   weak: ['acid'],
   price: 600,
-  cost: 5,
+  cost: 4,
   tribe: 'colossus',
   keywords: ['guardian'],
-  attack: 7,
-  health: 14,
+  attack: 5,
+  health: 10,
   onEnter(ctx) {
     if (hasPanoply(ctx)) {
       destroyWeapon(ctx, ctx.opponent)

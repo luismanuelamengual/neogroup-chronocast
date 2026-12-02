@@ -13,11 +13,11 @@ export default defineCard({
   resist: ['fire'],
   weak: ['water'],
   price: 420,
-  cost: 5,
+  cost: 4,
   tribe: 'elemental',
   keywords: ['ranged'],
-  attack: 4,
-  health: 5,
+  attack: 3,
+  health: 4,
   onEnter(ctx) {
     burn(ctx, { player: ctx.opponent, slot: 'hero' }, 3)
   },

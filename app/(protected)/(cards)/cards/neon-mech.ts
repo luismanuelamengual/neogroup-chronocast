@@ -12,11 +12,11 @@ export default defineCard({
   element: 'lightning',
   weak: ['lightning'],
   price: 180,
-  cost: 5,
+  cost: 4,
   tribe: 'cyborg',
   keywords: ['quick'],
-  attack: 6,
-  health: 8,
+  attack: 5,
+  health: 7,
   onAttack(ctx) {
     damageEnemyHero(ctx, 2)
   },

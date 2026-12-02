@@ -14,7 +14,7 @@ export default defineCard({
   cost: 3,
   keywords: ['cleave'],
   attack: 3,
-  health: 4,
+  health: 3,
   onAttack(ctx, target) {
     const victim = unitAt(ctx, target)
 

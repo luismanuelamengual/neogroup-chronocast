@@ -15,8 +15,8 @@ export default defineCard({
   cost: 3,
   tribe: 'cyborg',
   keywords: ['quick'],
-  attack: 3,
-  health: 6,
+  attack: 2,
+  health: 4,
   onEnter(ctx) {
     if (enhancedAllies(ctx, ctx.owner).length > 0) {
       buffSelf(ctx, 2, 2)

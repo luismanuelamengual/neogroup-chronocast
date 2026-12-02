@@ -95,6 +95,10 @@ describe("the heroes' abilities", () => {
 
   it('Kora marks the ally she hits as Prey, and gains 1 energy when a trap of hers goes off', () => {
     const state = match('kora-wildfang', { b: ['faithful-wanderer'] })
+
+    // Sturdy enough to survive her hit.
+    state.players.b.allies[0]!.health = 20
+
     const { state: next, fails } = run(state, plan({ kind: 'heroAbility', targets: [{ player: 'b', slot: 0 }] }))
 
     expect(fails).toEqual([])
@@ -145,8 +149,8 @@ describe("the heroes' abilities", () => {
 
     expect(fails).toEqual([])
     expect(next.players.b.hero.health).toBe(health - 4)
-    expect(next.players.b.allies[0]!.health).toBe(8 - 4)
-    expect(next.players.b.allies[1]!.health).toBe(8 - 4)
+    expect(next.players.b.allies[0]!.health).toBe(6 - 4)
+    expect(next.players.b.allies[1]!.health).toBe(6 - 4)
 
     const twice = run(
       match('ilyra-starweaver', { b: ['faithful-wanderer'] }),
@@ -170,8 +174,8 @@ describe("the heroes' abilities", () => {
 
     armed.players.a.hero.weapon = { card: card(armed, 'centurions-gladius'), attack: 3, durability: 3 }
 
-    expect(run(bare).state.players.a.allies[0]!.attack).toBe(4)
-    expect(run(armed).state.players.a.allies[0]!.attack).toBe(5)
+    expect(run(bare).state.players.a.allies[0]!.attack).toBe(3)
+    expect(run(armed).state.players.a.allies[0]!.attack).toBe(4)
   })
 
   it("Taurus's Tribute takes 1 Chronos capacity from the rival and gives it to him", () => {
@@ -229,7 +233,7 @@ describe("the heroes' abilities", () => {
     expect(first.state.players.b.allies[0]).toBeNull()
     expect(first.state.players.a.allies[0]).toMatchObject({ uid, contract: { owner: 'b', untilPhase: 2 } })
     // It was ready, so it attacks for Brassmaw at once.
-    expect(first.state.players.b.hero.health).toBe(health - 4)
+    expect(first.state.players.b.hero.health).toBe(health - 3)
     expect(first.state.players.a.energy).toBe(10 - 4 + 1)
 
     // Still his all of phase 2; back to its owner when phase 3 starts.
@@ -535,6 +539,13 @@ describe("the heroes' abilities", () => {
 
   it("Varro's allies take 2 less damage and his side deals 3 more, only until the end of this phase", () => {
     const state = match('legate-varro', { a: ['faithful-wanderer'], b: ['faithful-wanderer'] })
+
+    // A 4/8 on each side, whatever the card's stats are now.
+    for (const side of [state.players.a, state.players.b]) {
+      side.allies[0]!.attack = 4
+      side.allies[0]!.health = 8
+    }
+
     const attack = (from: 'a' | 'b'): PlannedAction => ({
       kind: 'allyAttack',
       allyUid: state.players[from].allies[0]!.uid,

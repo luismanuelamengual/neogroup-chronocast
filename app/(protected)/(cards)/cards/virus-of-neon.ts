@@ -14,8 +14,8 @@ export default defineCard({
   cost: 3,
   tribe: 'netrunner',
   keywords: ['stealth'],
-  attack: 3,
-  health: 5,
+  attack: 2,
+  health: 4,
   onEnter(ctx) {
     gainEnergy(ctx, ctx.owner, enhancedAllies(ctx, ctx.owner).length)
   },

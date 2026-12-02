@@ -15,7 +15,7 @@ export default defineCard({
   tribe: 'automaton',
   keywords: ['charge'],
   attack: 2,
-  health: 7,
+  health: 5,
   ability: {
     name: 'Recruit',
     text: 'Draw the first Automaton of your deck.',

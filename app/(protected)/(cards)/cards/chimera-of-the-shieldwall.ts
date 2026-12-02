@@ -15,8 +15,8 @@ export default defineCard({
   cost: 6,
   tribe: 'colossus',
   keywords: ['guardian', 'retaliate'],
-  attack: 7,
-  health: 16,
+  attack: 6,
+  health: 14,
   onDeath(ctx) {
     buffAllies(ctx, ctx.owner, 0, 3)
   },

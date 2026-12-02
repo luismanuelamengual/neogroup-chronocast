@@ -12,11 +12,11 @@ export default defineCard({
   rarity: 'common',
   weak: ['wind'],
   price: 50,
-  cost: 3,
+  cost: 2,
   tribe: 'skyship',
   keywords: ['guardian'],
-  attack: 2,
-  health: 8,
+  attack: 1,
+  health: 1,
   onEnter(ctx) {
     rechargeRandom(ctx, 2)
   },

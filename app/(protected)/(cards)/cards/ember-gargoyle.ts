@@ -15,7 +15,7 @@ export default defineCard({
   tribe: 'horror',
   keywords: ['flying'],
   attack: 3,
-  health: 8,
+  health: 7,
   modifyDamage(ctx, target, amount) {
     return unitAt(ctx, target)?.uid === ctx.self.uid ? Math.max(0, amount - 2) : amount
   },

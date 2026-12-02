@@ -17,7 +17,7 @@ export default defineCard({
   tribe: 'automaton',
   keywords: ['guardian'],
   attack: 1,
-  health: 5,
+  health: 2,
   onAllyEnter(ctx, ally) {
     if (isTribe(ally, 'automaton')) {
       buff(ctx, ally, 1, 1)

@@ -14,7 +14,7 @@ export default defineCard({
   cost: 1,
   tribe: 'undead',
   attack: 3,
-  health: 2,
+  health: 1,
   ai: { value: 1 },
   art: {
     subject: 'a skeleton clawing its way out of a grave, dark end-of-time void style'

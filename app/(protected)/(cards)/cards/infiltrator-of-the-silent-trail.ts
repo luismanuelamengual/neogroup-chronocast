@@ -14,7 +14,7 @@ export default defineCard({
   cost: 2,
   tribe: 'netrunner',
   attack: 2,
-  health: 5,
+  health: 4,
   onDeath(ctx) {
     drainEnergy(ctx, ctx.opponent, 2)
   },

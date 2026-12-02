@@ -14,8 +14,8 @@ export default defineCard({
   cost: 3,
   tribe: 'caveborn',
   keywords: ['charge'],
-  attack: 3,
-  health: 7,
+  attack: 2,
+  health: 5,
   onAttack(ctx, target) {
     markPrey(ctx, target)
   },

@@ -11,10 +11,10 @@ export default defineCard({
   restriction: { sides: ['dawn'] },
   rarity: 'legendary',
   price: 2160,
-  cost: 5,
+  cost: 4,
   tribe: 'caveborn',
-  attack: 5,
-  health: 12,
+  attack: 4,
+  health: 9,
   onAttack(ctx, target) {
     const victim = unitAt(ctx, target)
 

@@ -11,10 +11,10 @@ export default defineCard({
   rarity: 'common',
   element: 'acid',
   price: 40,
-  cost: 3,
+  cost: 2,
   tribe: 'netrunner',
   keywords: ['ranged'],
-  attack: 2,
+  attack: 1,
   health: 3,
   onAllyEnter(ctx, ally) {
     if (isTribe(ally, 'netrunner')) {

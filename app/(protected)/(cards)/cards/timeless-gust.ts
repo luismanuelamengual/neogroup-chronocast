@@ -16,8 +16,8 @@ export default defineCard({
   cost: 3,
   tribe: 'elemental',
   keywords: ['guardian'],
-  attack: 4,
-  health: 7,
+  attack: 3,
+  health: 6,
   onDeath(ctx) {
     summonCard(ctx, ctx.owner, 'rift-spark')
   },

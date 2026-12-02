@@ -13,8 +13,8 @@ export default defineCard({
   price: 200,
   cost: 3,
   tribe: 'drifter',
-  attack: 4,
-  health: 11,
+  attack: 3,
+  health: 9,
   onEnter(ctx) {
     wearArmor(ctx, ctx.opponent, 2)
   },

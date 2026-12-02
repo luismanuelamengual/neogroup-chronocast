@@ -13,8 +13,8 @@ export default defineCard({
   cost: 5,
   tribe: 'cyborg',
   keywords: ['retaliate'],
-  attack: 6,
-  health: 14,
+  attack: 5,
+  health: 12,
   modifyDamage(ctx, target, amount) {
     return unitAt(ctx, target)?.uid === ctx.self.uid
       ? Math.max(0, amount - enhancedAllies(ctx, ctx.owner).length)

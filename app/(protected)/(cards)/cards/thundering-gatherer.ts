@@ -11,11 +11,11 @@ export default defineCard({
   rarity: 'uncommon',
   resist: ['ice'],
   price: 200,
-  cost: 4,
+  cost: 3,
   tribe: 'caveborn',
   keywords: ['charge'],
-  attack: 6,
-  health: 8,
+  attack: 3,
+  health: 6,
   onTrapTriggered(ctx) {
     damageRandomAlly(ctx, ctx.opponent, 2)
   },

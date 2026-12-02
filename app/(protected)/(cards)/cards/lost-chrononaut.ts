@@ -11,8 +11,8 @@ export default defineCard({
   rarity: 'uncommon',
   price: 220,
   cost: 3,
-  attack: 6,
-  health: 13,
+  attack: 4,
+  health: 8,
   ai: { value: 7 },
   art: {
     subject:

@@ -11,11 +11,11 @@ export default defineCard({
   restriction: { sides: ['eclipse'] },
   rarity: 'uncommon',
   price: 180,
-  cost: 4,
+  cost: 3,
   tribe: 'beast',
   keywords: ['retaliate'],
-  attack: 5,
-  health: 10,
+  attack: 2,
+  health: 6,
   onAllyEnter(ctx, ally) {
     if (isTribe(ally, 'beast')) {
       buffSelf(ctx, 1, 0)

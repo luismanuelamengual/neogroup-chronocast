@@ -10,10 +10,10 @@ export default defineCard({
   restriction: { sides: ['dawn'] },
   rarity: 'common',
   price: 60,
-  cost: 3,
+  cost: 2,
   tribe: 'netrunner',
-  attack: 4,
-  health: 4,
+  attack: 1,
+  health: 2,
   auraKeywords(ctx, unit) {
     return isEnhanced(unit) && !unit.hasAttacked ? ['stealth'] : []
   },

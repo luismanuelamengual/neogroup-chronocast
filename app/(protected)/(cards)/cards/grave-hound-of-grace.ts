@@ -17,7 +17,7 @@ export default defineCard({
   tribe: 'undead',
   keywords: ['retaliate'],
   attack: 4,
-  health: 13,
+  health: 11,
   onOwnAllyDeath(ctx) {
     buffSelf(ctx, 1, 0)
   },

@@ -14,8 +14,8 @@ export default defineCard({
   cost: 4,
   tribe: 'cultist',
   keywords: ['poison'],
-  attack: 4,
-  health: 9,
+  attack: 3,
+  health: 7,
   onEnter(ctx) {
     seekTribe(ctx, ctx.owner, 'cultist', 'top')
   },

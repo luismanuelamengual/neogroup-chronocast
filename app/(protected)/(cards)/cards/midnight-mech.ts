@@ -12,10 +12,10 @@ export default defineCard({
   element: 'shadow',
   weak: ['lightning'],
   price: 60,
-  cost: 3,
+  cost: 2,
   tribe: 'cyborg',
-  attack: 4,
-  health: 8,
+  attack: 2,
+  health: 4,
   onEnter(ctx) {
     seekTribe(ctx, ctx.owner, 'cyborg', 'top')
   },

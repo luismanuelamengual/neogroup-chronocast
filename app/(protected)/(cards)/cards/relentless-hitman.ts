@@ -14,8 +14,8 @@ export default defineCard({
   cost: 4,
   tribe: 'enforcer',
   keywords: ['guardian'],
-  attack: 3,
-  health: 11,
+  attack: 2,
+  health: 8,
   onDeath(ctx) {
     for (const unit of tribeAllies(ctx, ctx.owner, 'enforcer', true)) {
       buff(ctx, unit, 2, 0)

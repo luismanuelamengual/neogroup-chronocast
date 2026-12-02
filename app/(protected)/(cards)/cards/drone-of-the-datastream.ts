@@ -15,8 +15,8 @@ export default defineCard({
   cost: 3,
   tribe: 'cyborg',
   keywords: ['quick'],
-  attack: 2,
-  health: 6,
+  attack: 1,
+  health: 3,
   onDeath(ctx) {
     buffTribe(ctx, ctx.owner, 'cyborg', 1, 1)
   },

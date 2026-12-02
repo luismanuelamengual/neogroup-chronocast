@@ -10,11 +10,11 @@ export default defineCard({
   restriction: { heroes: ['chancellor-brassmaw'] },
   rarity: 'rare',
   price: 540,
-  cost: 4,
+  cost: 5,
   tribe: 'inventor',
   keywords: ['shield', 'unique'],
-  attack: 5,
-  health: 13,
+  attack: 4,
+  health: 10,
   onAllyEnter(ctx, ally) {
     if (isTribe(ally, 'inventor')) {
       buff(ctx, ally, 1, 1)

@@ -14,7 +14,7 @@ export default defineCard({
   tribe: 'beast',
   keywords: ['unique', 'retaliate'],
   attack: 5,
-  health: 15,
+  health: 14,
   onAllyEnter(ctx, ally) {
     if (isTribe(ally, 'beast')) {
       buff(ctx, ally, 1, 1)

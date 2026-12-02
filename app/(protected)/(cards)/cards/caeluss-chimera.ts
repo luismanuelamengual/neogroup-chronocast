@@ -15,8 +15,8 @@ export default defineCard({
   cost: 6,
   tribe: 'colossus',
   keywords: ['unique'],
-  attack: 7,
-  health: 6,
+  attack: 6,
+  health: 5,
   onAllyEnter(ctx, ally) {
     if (isTribe(ally, 'colossus')) {
       buff(ctx, ally, 2, 2)

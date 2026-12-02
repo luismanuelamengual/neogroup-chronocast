@@ -15,7 +15,7 @@ export default defineCard({
   cost: 4,
   tribe: 'oracle',
   attack: 3,
-  health: 11,
+  health: 8,
   ability: {
     name: 'Daze',
     text: 'Stun an enemy ally.',

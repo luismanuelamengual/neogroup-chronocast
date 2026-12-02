@@ -15,8 +15,8 @@ export default defineCard({
   cost: 3,
   tribe: 'cyborg',
   keywords: ['retaliate'],
-  attack: 3,
-  health: 6,
+  attack: 2,
+  health: 4,
   onDamaged(ctx) {
     const unit = self(ctx)
 

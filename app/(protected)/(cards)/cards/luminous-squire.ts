@@ -10,10 +10,10 @@ export default defineCard({
   restriction: { sides: ['dawn'] },
   rarity: 'common',
   price: 50,
-  cost: 4,
+  cost: 3,
   keywords: ['lifesteal'],
-  attack: 3,
-  health: 3,
+  attack: 1,
+  health: 1,
   onDeath(ctx) {
     buffAllies(ctx, ctx.owner, 1, 1)
   },

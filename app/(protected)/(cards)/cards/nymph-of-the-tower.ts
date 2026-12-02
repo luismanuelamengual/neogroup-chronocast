@@ -16,8 +16,8 @@ export default defineCard({
   cost: 5,
   tribe: 'fae',
   keywords: ['flying'],
-  attack: 8,
-  health: 15,
+  attack: 7,
+  health: 13,
   onOwnerPlay(ctx, card) {
     const unit = self(ctx)
     const ref = unit ? slotOf(ctx, unit) : null

@@ -12,10 +12,10 @@ export default defineCard({
   element: 'fire',
   resist: ['arcane'],
   price: 50,
-  cost: 4,
+  cost: 3,
   tribe: 'magus',
-  attack: 4,
-  health: 4,
+  attack: 2,
+  health: 3,
   ability: {
     name: 'Mend',
     text: 'An ally of yours heals 5.',

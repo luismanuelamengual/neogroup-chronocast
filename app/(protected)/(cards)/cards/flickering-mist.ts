@@ -13,11 +13,11 @@ export default defineCard({
   resist: ['water'],
   weak: ['lightning'],
   price: 140,
-  cost: 4,
+  cost: 3,
   tribe: 'elemental',
   keywords: ['flying'],
-  attack: 3,
-  health: 3,
+  attack: 1,
+  health: 1,
   onEnter(ctx) {
     const count = tribeAllies(ctx, ctx.owner, 'elemental', true).length
 

@@ -11,11 +11,11 @@ export default defineCard({
   restriction: { sides: ['eclipse'] },
   rarity: 'common',
   price: 50,
-  cost: 3,
+  cost: 2,
   tribe: 'beast',
   keywords: ['ranged'],
-  attack: 4,
-  health: 6,
+  attack: 2,
+  health: 4,
   onEnter(ctx) {
     seekType(ctx, ctx.owner, 'trap', 'top')
   },

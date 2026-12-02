@@ -12,11 +12,11 @@ export default defineCard({
   resist: ['arcane'],
   weak: ['shadow'],
   price: 200,
-  cost: 4,
+  cost: 3,
   tribe: 'fae',
   keywords: ['shield'],
-  attack: 6,
-  health: 10,
+  attack: 3,
+  health: 6,
   onOwnerPlay(ctx, card) {
     if (isSpell(card)) {
       damageRandomAlly(ctx, ctx.opponent, 1, 'fire')

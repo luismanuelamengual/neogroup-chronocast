@@ -13,8 +13,8 @@ export default defineCard({
   cost: 4,
   tribe: 'drifter',
   keywords: ['guardian', 'agile'],
-  attack: 3,
-  health: 10,
+  attack: 2,
+  health: 7,
   onPhaseStart(ctx) {
     for (const unit of tribeAllies(ctx, ctx.owner, 'drifter', true)) {
       const ref = slotOf(ctx, unit)

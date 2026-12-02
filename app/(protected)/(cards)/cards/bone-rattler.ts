@@ -12,8 +12,8 @@ export default defineCard({
   price: 60,
   cost: 3,
   tribe: 'undead',
-  attack: 3,
-  health: 5,
+  attack: 2,
+  health: 4,
   onDeath(ctx) {
     poison(ctx, { player: ctx.opponent, slot: 'hero' }, 3)
   },

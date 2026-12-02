@@ -12,8 +12,8 @@ export default defineCard({
   price: 60,
   cost: 1,
   tribe: 'magus',
-  attack: 2,
-  health: 2,
+  attack: 1,
+  health: 1,
   spellPower: 1,
   ai: { value: 2, tags: ['spellPower'] },
   art: {

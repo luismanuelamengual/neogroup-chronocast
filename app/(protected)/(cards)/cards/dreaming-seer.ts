@@ -14,8 +14,8 @@ export default defineCard({
   cost: 4,
   tribe: 'oracle',
   keywords: ['shield'],
-  attack: 5,
-  health: 6,
+  attack: 3,
+  health: 4,
   onPhaseStart(ctx) {
     if (ctx.engine.player(ctx.owner).hand.length < ctx.engine.player(ctx.opponent).hand.length) {
       healAllAllies(ctx, ctx.owner, 2)

@@ -14,7 +14,7 @@ export default defineCard({
   cost: 3,
   keywords: ['ranged'],
   attack: 3,
-  health: 10,
+  health: 8,
   onEnter(ctx) {
     seekType(ctx, ctx.owner, 'attachment', 'top')
   },

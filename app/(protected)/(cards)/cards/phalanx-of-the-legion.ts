@@ -14,8 +14,8 @@ export default defineCard({
   cost: 6,
   tribe: 'legionnaire',
   keywords: ['guardian', 'retaliate'],
-  attack: 7,
-  health: 15,
+  attack: 6,
+  health: 13,
   onEnter(ctx) {
     buffTribe(ctx, ctx.owner, 'legionnaire', 1, 2, true)
   },

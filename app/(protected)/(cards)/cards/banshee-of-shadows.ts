@@ -12,10 +12,10 @@ export default defineCard({
   element: 'sonic',
   resist: ['shadow', 'ice'],
   price: 60,
-  cost: 4,
+  cost: 3,
   tribe: 'undead',
-  attack: 6,
-  health: 7,
+  attack: 3,
+  health: 5,
   onEnter(ctx) {
     banishFromDiscard(ctx, ctx.opponent, 3)
   },

@@ -14,8 +14,8 @@ export default defineCard({
   cost: 4,
   tribe: 'caveborn',
   keywords: ['charge'],
-  attack: 5,
-  health: 6,
+  attack: 4,
+  health: 5,
   onEnter(ctx) {
     buffTribe(ctx, ctx.owner, 'caveborn', 1, 1, true)
   },

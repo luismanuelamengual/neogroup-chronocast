@@ -13,8 +13,8 @@ export default defineCard({
   price: 60,
   cost: 3,
   tribe: 'horror',
-  attack: 4,
-  health: 7,
+  attack: 3,
+  health: 6,
   ability: {
     name: 'Cold Gaze',
     text: 'An enemy ally loses Guardian and Retaliate this phase.',

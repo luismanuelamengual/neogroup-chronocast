@@ -12,7 +12,7 @@ describe('Arcana: the faction of the spells', () => {
 
     place(warm, 'b', 'cyborg-champion', 0)
     warm = playCard(warm, 'blast-of-the-arcanum', [{ player: 'b', slot: 0 }])
-    expect(warm.players.b.allies[0]!.health).toBe(14 - 9)
+    expect(warm.players.b.allies[0]!.health).toBe(12 - 9)
 
     let cold = match()
     const frozen = place(cold, 'b', 'cyborg-champion', 0)
@@ -27,14 +27,14 @@ describe('Arcana: the faction of the spells', () => {
 
     place(warm, 'b', 'cyborg-champion', 0)
     warm = playCard(warm, 'wise-stasis', [{ player: 'b', slot: 0 }])
-    expect(warm.players.b.allies[0]!.health).toBe(14)
+    expect(warm.players.b.allies[0]!.health).toBe(12)
 
     let cold = match()
     const frozen = place(cold, 'b', 'cyborg-champion', 0)
 
     frozen.frozenUntilPhase = cold.phase + 5
     cold = playCard(cold, 'wise-stasis', [{ player: 'b', slot: 0 }])
-    expect(cold.players.b.allies[0]!.health).toBe(14 - 4)
+    expect(cold.players.b.allies[0]!.health).toBe(12 - 4)
   })
 
   it('Arcane Mine hurts and freezes the enemy ally that is summoned', () => {
@@ -45,7 +45,7 @@ describe('Arcana: the faction of the spells', () => {
 
     const unit = state.players.b.allies.find(Boolean)!
 
-    expect(unit.health).toBe(14 - 3)
+    expect(unit.health).toBe(12 - 3)
     expect(unit.frozenUntilPhase ?? 0).toBeGreaterThanOrEqual(state.phase)
   })
 })

@@ -14,8 +14,8 @@ export default defineCard({
   cost: 4,
   tribe: 'legionnaire',
   keywords: ['charge'],
-  attack: 5,
-  health: 9,
+  attack: 4,
+  health: 8,
   onAttack(ctx) {
     for (const unit of tribeAllies(ctx, ctx.owner, 'legionnaire', true)) {
       buff(ctx, unit, 1, 0)

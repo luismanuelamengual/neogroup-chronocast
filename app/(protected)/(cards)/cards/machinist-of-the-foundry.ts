@@ -14,8 +14,8 @@ export default defineCard({
   cost: 3,
   tribe: 'inventor',
   keywords: ['shield'],
-  attack: 4,
-  health: 7,
+  attack: 3,
+  health: 6,
   onEnter(ctx) {
     for (const unit of tribeAllies(ctx, ctx.owner, 'inventor', true)) {
       grantKeyword(ctx, unit, 'shield')

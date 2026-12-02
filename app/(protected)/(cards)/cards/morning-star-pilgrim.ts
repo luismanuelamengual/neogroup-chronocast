@@ -12,8 +12,8 @@ export default defineCard({
   price: 50,
   cost: 4,
   tribe: 'drifter',
-  attack: 4,
-  health: 6,
+  attack: 3,
+  health: 5,
   onDeath(ctx) {
     healAllAllies(ctx, ctx.owner, 3)
     buffAllies(ctx, ctx.owner, 0, 1)

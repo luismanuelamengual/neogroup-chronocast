@@ -15,7 +15,7 @@ export default defineCard({
   cost: 1,
   tribe: 'horror',
   attack: 1,
-  health: 5,
+  health: 4,
   onEnter(ctx) {
     const unit = self(ctx)
 

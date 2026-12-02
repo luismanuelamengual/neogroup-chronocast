@@ -12,13 +12,13 @@ describe('Vacío: the faction of the discard pile', () => {
     let empty = match()
 
     empty = playCard(empty, 'pale-voidcaller')
-    expect(empty.players.a.allies.find(Boolean)!.attack).toBe(10)
+    expect(empty.players.a.allies.find(Boolean)!.attack).toBe(9)
 
     let full = match()
 
     fillDiscard(full, 'a', 'forsaken-zombie', 4)
     full = playCard(full, 'pale-voidcaller')
-    expect(full.players.a.allies.find(Boolean)!.attack).toBe(15)
+    expect(full.players.a.allies.find(Boolean)!.attack).toBe(14)
     expect(full.players.a.discard.length).toBeLessThanOrEqual(2)
   })
 
@@ -30,7 +30,7 @@ describe('Vacío: the faction of the discard pile', () => {
     state = playCard(state, 'sting-of-the-silent-trail')
 
     // Doubled to 6, and the start of the next phase takes 6 health and drops it to 5.
-    expect(state.players.b.allies[0]!.health).toBe(10 - 6)
+    expect(state.players.b.allies[0]!.health).toBe(8 - 6)
   })
 
   it('Grave Pact sacrifices an ally of yours and hits a random enemy ally with its attack', () => {
@@ -41,7 +41,7 @@ describe('Vacío: the faction of the discard pile', () => {
     state = playCard(state, 'grave-pact', [{ player: 'a', slot: 0 }])
 
     expect(state.players.a.allies[0]).toBeFalsy()
-    expect(state.players.b.allies[0]!.health).toBe(14 - 10)
+    expect(state.players.b.allies[0]!.health).toBe(12 - 9)
   })
 
   it('Deathless Sentinel comes back when it dies, if it can consume 3 cards', () => {

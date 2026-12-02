@@ -11,9 +11,9 @@ export default defineCard({
   restriction: { sides: ['dawn'] },
   rarity: 'common',
   price: 60,
-  cost: 4,
-  attack: 4,
-  health: 8,
+  cost: 3,
+  attack: 2,
+  health: 4,
   onAttack(ctx) {
     damageEnemyHero(ctx, 2)
   },

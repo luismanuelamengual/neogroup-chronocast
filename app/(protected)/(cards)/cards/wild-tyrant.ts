@@ -14,8 +14,8 @@ export default defineCard({
   price: 60,
   cost: 2,
   tribe: 'saurian',
-  attack: 2,
-  health: 7,
+  attack: 1,
+  health: 4,
   onEnter(ctx) {
     summonCard(ctx, ctx.owner, 'raptor-hatchling')
   },

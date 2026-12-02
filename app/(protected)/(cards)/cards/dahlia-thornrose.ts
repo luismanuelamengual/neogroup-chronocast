@@ -13,8 +13,8 @@ export default defineCard({
   price: 420,
   cost: 4,
   tribe: 'caveborn',
-  attack: 4,
-  health: 8,
+  attack: 3,
+  health: 6,
   ability: {
     name: 'Thorn Bind',
     text: "An enemy ally can't attack until the end of the next phase.",

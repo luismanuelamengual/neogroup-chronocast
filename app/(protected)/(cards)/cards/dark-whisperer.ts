@@ -12,8 +12,8 @@ export default defineCard({
   price: 50,
   cost: 2,
   tribe: 'oracle',
-  attack: 2,
-  health: 2,
+  attack: 1,
+  health: 1,
   onEnter(ctx) {
     gainEnergy(ctx, ctx.owner, drainEnergy(ctx, ctx.opponent, 1))
   },

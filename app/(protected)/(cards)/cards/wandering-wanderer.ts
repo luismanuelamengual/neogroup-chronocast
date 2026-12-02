@@ -12,8 +12,8 @@ export default defineCard({
   price: 60,
   cost: 3,
   keywords: ['agile'],
-  attack: 5,
-  health: 10,
+  attack: 4,
+  health: 8,
   ai: { value: 4 },
   art: {
     subject:

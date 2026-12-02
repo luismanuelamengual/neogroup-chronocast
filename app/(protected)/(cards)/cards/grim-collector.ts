@@ -13,7 +13,7 @@ export default defineCard({
   cost: 4,
   tribe: 'drifter',
   attack: 4,
-  health: 10,
+  health: 8,
   onPhaseEnd(ctx) {
     for (const unit of alliesOf(ctx, ctx.opponent)) {
       if (unit.health < unit.maxHealth) {

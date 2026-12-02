@@ -11,10 +11,10 @@ export default defineCard({
   restriction: { sides: ['eclipse'] },
   rarity: 'uncommon',
   price: 170,
-  cost: 4,
+  cost: 3,
   tribe: 'automaton',
   attack: 3,
-  health: 12,
+  health: 5,
   ability: {
     name: 'Extract',
     text: 'It takes 2 damage and you draw a card.',
