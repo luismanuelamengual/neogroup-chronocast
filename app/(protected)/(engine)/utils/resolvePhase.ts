@@ -32,6 +32,13 @@ export interface ResolutionFrame {
 export interface ResolveOptions {
   /** Also return a snapshot after each speed bracket (and after the end of the phase). */
   frames?: boolean
+  /**
+   * Keep resolving the remaining steps after a hero falls instead of ending the
+   * match there. The projection uses it: a hero that falls in the plan may well
+   * survive the real resolution (the rival can heal, block or kill first), so
+   * the actions after it must still be checked (Chronos, targets...).
+   */
+  playThrough?: boolean
 }
 
 /**
@@ -105,7 +112,7 @@ export function resolvePhase(
       frame(step, speed)
     }
 
-    if (engine.checkVictory()) {
+    if (!options.playThrough && engine.checkVictory()) {
       break
     }
   }

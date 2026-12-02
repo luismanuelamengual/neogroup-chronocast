@@ -63,6 +63,31 @@ describe('the projection', () => {
     expect(usedCards([...plan])).toEqual(new Set([fodder.uid, soldier.uid, other.uid]))
   })
 
+  it("keeps checking the plan after the rival's hero falls in it", () => {
+    const state = testMatch()
+    const attacker = place(state, 'a', 'test-soldier', 0)
+    const fodder = state.players.a.hand[0]
+    const soldier = give(state, 'a', 'test-soldier')
+    const other = give(state, 'a', 'test-soldier')
+
+    // The first attack would fell the rival's hero, but the rival may prevent it in the real resolution.
+    state.players.b.hero.health = 10
+
+    const plan = [
+      { kind: 'allyAttack', allyUid: attacker.uid, target: { player: 'b', slot: 'hero' } },
+      { kind: 'sacrifice', cardUid: fodder.uid },
+      { kind: 'play', cardUid: soldier.uid, slot: 1 },
+      { kind: 'play', cardUid: other.uid, slot: 2 }
+    ] as const
+    const { steps, board } = projectPlan(state, 'a', [...plan])
+
+    expect(board.players.b.hero.fallen).toBe(true)
+    expect(steps.map((step) => step.chronos)).toEqual([0, 1, 0, 0, 0, 0])
+    expect(steps.map((step) => step.failure)).toEqual([null, null, null, 'notEnoughChronos', null, null])
+    expect(board.players.a.allies[1]?.cardId).toBe('test-soldier')
+    expect(board.players.a.allies[2]).toBeFalsy()
+  })
+
   it("does not see the rival's face-down traps", () => {
     const state = testMatch()
     const soldier = place(state, 'a', 'test-soldier', 0)
