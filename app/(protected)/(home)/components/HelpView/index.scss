@@ -1,0 +1,157 @@
+// Help page: the header (back, title and tabs) on one row and the entries of
+// the tab in a grid that scrolls below it, always as tall as the display.
+.help-view {
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+  height: 100dvh;
+  padding: calc(10px + var(--safe-top)) calc(14px + var(--safe-right)) 0 calc(14px + var(--safe-left));
+  color: var(--color-text);
+
+  header {
+    display: flex;
+    flex-shrink: 0;
+    align-items: center;
+    gap: 12px;
+    min-width: 0;
+
+    h1 {
+      flex-shrink: 0;
+      margin: 0;
+      font-family: var(--font-title);
+      font-weight: 400;
+    }
+  }
+
+  &__tabs {
+    display: flex;
+    gap: 6px;
+    min-width: 0;
+    padding: 2px 2px 5px;
+    overflow-x: auto;
+    scrollbar-width: none;
+
+    &::-webkit-scrollbar {
+      display: none;
+    }
+  }
+
+  &__tab {
+    flex-shrink: 0;
+    min-height: 36px;
+    padding: 4px 14px;
+    border: 2px solid var(--color-outline);
+    border-radius: 999px;
+    background: white;
+    color: var(--color-text);
+    cursor: pointer;
+    font-family: var(--font-display);
+    font-size: 0.95rem;
+    white-space: nowrap;
+
+    &.active {
+      background: var(--color-gold);
+      box-shadow: 0 3px 0 var(--color-outline);
+    }
+  }
+
+  &__body {
+    display: flex;
+    flex: 1;
+    flex-direction: column;
+    gap: 12px;
+    min-height: 0;
+    padding-bottom: calc(14px + var(--safe-bottom));
+    overflow-y: auto;
+    overscroll-behavior: contain;
+  }
+
+  &__group h2 {
+    margin: 0 0 6px;
+    color: var(--color-text-secondary);
+    font-family: var(--font-display);
+    font-size: 0.95rem;
+    font-weight: 400;
+    letter-spacing: 0.02em;
+  }
+
+  &__entries {
+    display: grid;
+    grid-template-columns: repeat(auto-fill, minmax(250px, 1fr));
+    gap: 8px;
+    margin: 0;
+  }
+
+  &__entry {
+    padding: 8px 12px;
+    border: 2px solid var(--color-panel-border);
+    border-radius: 14px;
+    background: white;
+
+    dt {
+      display: flex;
+      align-items: center;
+      gap: 6px;
+      font-family: var(--font-display);
+      font-size: 1rem;
+    }
+
+    dd {
+      margin: 3px 0 0;
+      color: var(--color-text);
+      font-size: 0.85rem;
+      font-weight: 600;
+      line-height: 1.3;
+    }
+  }
+
+  &__icon {
+    width: 1.4em;
+    text-align: center;
+  }
+}
+
+// Phone in landscape (about 360 to 430 px tall): the tabs take the place of the
+// title, so all of them fit next to the back button, and the text is smaller so
+// more entries fit on screen.
+@media (orientation: landscape) and (max-height: 600px) {
+  .help-view {
+    gap: 8px;
+    padding-top: calc(8px + var(--safe-top));
+
+    header {
+      gap: 8px;
+
+      h1 {
+        display: none;
+      }
+    }
+
+    &__tabs {
+      gap: 5px;
+    }
+
+    &__tab {
+      min-height: 36px;
+      padding: 2px 10px;
+      font-size: 0.85rem;
+    }
+
+    &__entries {
+      grid-template-columns: repeat(auto-fill, minmax(220px, 1fr));
+      gap: 6px;
+    }
+
+    &__entry {
+      padding: 6px 10px;
+
+      dt {
+        font-size: 0.92rem;
+      }
+
+      dd {
+        font-size: 0.78rem;
+      }
+    }
+  }
+}

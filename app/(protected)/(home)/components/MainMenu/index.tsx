@@ -1,6 +1,9 @@
 'use client'
 
 import './index.scss'
+import HelpOutlineIcon from '@mui/icons-material/HelpOutlineOutlined'
+import IconButton from '@mui/material/IconButton'
+import Link from 'next/link'
 import { signOut } from 'next-auth/react'
 import { useEffect, useState } from 'react'
 import SoundButton from '@/app/(protected)/(art)/components/SoundButton'
@@ -65,6 +68,9 @@ export default function MainMenu({ gold, rating, progress }: MainMenuProps) {
       <header className="top-bar">
         <Logo size="small" />
         <div className="stats">
+          <IconButton className="help" size="small" component={Link} href="/help" aria-label={t('help.open')}>
+            <HelpOutlineIcon fontSize="small" />
+          </IconButton>
           <SoundButton className="sound" />
           <LevelBadge progress={progress} />
           <span className="stat gold" title={t('home.gold')}>

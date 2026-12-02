@@ -44,7 +44,8 @@ export const es = {
     match: 'Partida',
     ranking: 'Ranking',
     campaign: 'Campañas',
-    play: 'Jugar'
+    play: 'Jugar',
+    help: 'Ayuda'
   },
   pwa: {
     description:
@@ -1583,6 +1584,267 @@ export const es = {
     matches: { one: '{count} partida', other: '{count} partidas' },
     leagues: 'Ligas',
     note: 'Solo cuentan las partidas públicas: ganar suma hasta 30 de Prestigio y perder resta hasta 30.'
+  },
+  help: {
+    title: 'Ayuda',
+    back: 'Menú',
+    open: 'Ayuda: reglas y palabras clave',
+    or: 'o',
+    tabs: {
+      keywords: 'Palabras clave',
+      statuses: 'Estados',
+      combat: 'Combate',
+      elements: 'Elementos',
+      cards: 'Cartas',
+      rules: 'Reglas'
+    },
+    groups: {
+      keywords: 'Palabras clave',
+      terms: 'Mecánicas que nombran las cartas',
+      statuses: 'Estados y marcas',
+      combat: 'Ataques y daño',
+      elements: 'Elementos de daño',
+      damage: 'Cómo se calcula el daño',
+      types: 'Tipos de carta',
+      speeds: 'Velocidades',
+      rules: 'Reglas de la partida'
+    },
+    keywords: {
+      guardian:
+        'Los ataques de aliados y del arma del héroe dirigidos a tu héroe le pegan a él (si hay varios, al del slot más bajo). Los ataques A distancia pasan por encima, y las habilidades y el daño directo no se desvían. Con Sigilo no protege.',
+      quick: 'Sus ataques tienen velocidad Rápida: se resuelven antes que los Normales del mismo paso.',
+      charge: 'Puede atacar desde el paso siguiente al que entra, sin esperar a la fase que viene.',
+      ranged:
+        'Sus ataques pasan por encima de los Protectores, alcanzan a los Voladores y no reciben Represalia. Las Espinas sí lo lastiman.',
+      agile: 'Al moverse puede cambiar de lugar con cualquier aliado propio, no solo con un vecino.',
+      flying:
+        'Solo lo alcanzan los ataques de aliados Voladores o A distancia (y las armas a distancia). No recibe daño de Tierra y el Viento le hace el doble.',
+      stealth:
+        'No se lo puede atacar ni elegir como objetivo hasta que ataca: al atacar lo pierde. El daño Sónico también se lo quita.',
+      frenzy: 'Puede atacar dos veces por fase.',
+      poison: 'El daño que le hace a un aliado lo destruye, tenga la vida que tenga (un Escudo lo bloquea igual).',
+      lifesteal: 'Cura a su héroe tanto como el daño que hace.',
+      shield:
+        'Ignora el primer golpe que recibe y después se pierde. No frena el veneno, las quemaduras ni el daño de Sombra.',
+      thorns: 'Espinas X: quien lo ataca recibe X de daño, aunque el ataque sea A distancia.',
+      retaliate:
+        'Cuando lo golpea un ataque cuerpo a cuerpo, devuelve el golpe con su ataque. Un héroe con arma equipada siempre tiene Represalia.',
+      cleave: 'Su ataque también pega en los dos slots vecinos del objetivo.',
+      unique: 'Solo puede haber {max} copia en el mazo.',
+      echo: 'La primera vez que muere vuelve a tu mano en lugar de ir a la pila de descarte.',
+      resurge: 'Se puede jugar desde la pila de descarte, no solo desde la mano.'
+    },
+    terms: {
+      panoply: {
+        name: 'Panoplia',
+        text: 'Tu héroe tiene equipadas un arma y una armadura a la vez. Las cartas con Panoplia ganan su efecto extra mientras se cumple.'
+      },
+      consume: {
+        name: 'Consumir X',
+        text: 'Destierra X cartas de tu pila de descarte (salen del juego, los aliados quedan para lo último). Si la pila no tiene tantas, no se puede.'
+      },
+      channel: {
+        name: 'Canalizar',
+        text: 'Se activa cada vez que lanzás un hechizo propio (una habilidad de tipo Hechizo).'
+      },
+      spellPower: {
+        name: 'Poder mágico +X',
+        text: 'Tus hechizos que hacen daño hacen X más. Se suma el de todas tus cartas en juego.'
+      },
+      summon: {
+        name: 'Invocar',
+        text: 'Pone en juego una ficha: un aliado que solo crean otras cartas (no se colecciona ni va en mazos).'
+      }
+    },
+    statuses: {
+      poisoned: {
+        name: 'Envenenado X',
+        text: 'Al empezar cada fase pierde X de vida y el veneno baja 1. Si lo envenenan otra vez, se suma. Pasa escudos y armadura.'
+      },
+      burning: {
+        name: 'Quemándose X',
+        text: 'Al empezar cada fase pierde X de vida, durante las fases que diga la carta ({phases} si no dice). Una quemadura nueva no se suma: queda la más fuerte. Pasa escudos y armadura.'
+      },
+      frozen: {
+        name: 'Congelado',
+        text: 'No puede atacar, moverse ni usar habilidades por el resto de la fase (o las que diga la carta). Un héroe congelado no ataca ni usa su habilidad. El Hielo le hace el doble.'
+      },
+      stunned: {
+        name: 'Aturdido',
+        text: 'Un aliado aturdido no puede atacar, moverse ni usar su habilidad por el resto de la fase (o las que diga la carta).'
+      },
+      prey: {
+        name: 'Presa',
+        text: 'Los ataques A distancia del jugador que la marcó le hacen +{damage}. Dura hasta el final de la fase siguiente.'
+      },
+      notReady: {
+        name: 'Recién llegado',
+        text: 'Un aliado actúa desde la fase siguiente a la que entra. Con Embestida, desde el paso siguiente.'
+      },
+      disarmed: {
+        name: 'Desarmado',
+        text: 'Un adjunto o un efecto no lo deja atacar.'
+      },
+      silenced: {
+        name: 'Silenciado',
+        text: 'Un adjunto no lo deja usar su habilidad.'
+      },
+      disabled: {
+        name: 'Desactivado',
+        text: 'Un hackeo apaga un artefacto o una trampa del rival: no hace nada mientras dure.'
+      },
+      veiled: {
+        name: 'Oculto',
+        text: 'La habilidad de un héroe le da Sigilo a sus aliados (y a veces ataque) por un tiempo: atacar no lo revela. Un héroe oculto no puede ser atacado ni elegido como objetivo.'
+      },
+      contract: {
+        name: 'Bajo contrato',
+        text: 'El rival tomó el control de este aliado por un tiempo. Cuando termina, vuelve a su dueño.'
+      },
+      cleanse: {
+        name: 'Limpiar',
+        text: 'Algunas cartas quitan el veneno, las quemaduras y el congelamiento de un héroe o un aliado.'
+      }
+    },
+    combat: {
+      slots: {
+        name: 'Se ataca a slots',
+        text: 'Los ataques apuntan a slots, no a cartas: si el aliado se movió o murió antes, el ataque falla; si otro se movió ahí, el golpe lo recibe él.'
+      },
+      melee: {
+        name: 'Cuerpo a cuerpo',
+        text: 'El ataque normal de un aliado o del arma del héroe. Lo desvía el Protector, no alcanza a los Voladores y recibe Represalia.'
+      },
+      ranged: {
+        name: 'A distancia',
+        text: 'Aliados con A distancia y armas de tipo {weapons}. Pasan por encima del Protector, alcanzan a los Voladores, no reciben Represalia y le hacen +{damage} a su Presa.'
+      },
+      quick: {
+        name: 'Ataque rápido',
+        text: 'Los aliados con Rápido y las armas de tipo {weapons} atacan con velocidad Rápida.'
+      },
+      heroAttack: {
+        name: 'Ataque del héroe',
+        text: 'Solo con un arma equipada, una vez por fase. Cada ataque le quita 1 de durabilidad al arma; a 0 se rompe.'
+      },
+      heroRetaliate: {
+        name: 'Héroe con arma',
+        text: 'Tiene Represalia: contraataca a quien lo ataca cuerpo a cuerpo con el ataque del arma, sin gastar durabilidad.'
+      },
+      armor: {
+        name: 'Armadura',
+        text: 'Cada golpe al héroe pierde tanto daño como la reducción y le quita 1 de durabilidad (2 si es Ácido). A 0 se rompe. El veneno, las quemaduras y la Sombra la ignoran.'
+      },
+      noCounter: {
+        name: 'Sin respuesta',
+        text: 'Los aliados atacados no contraatacan, salvo los que tienen Represalia. Las Espinas lastiman siempre al atacante.'
+      },
+      abilities: {
+        name: 'Habilidades y efectos',
+        text: 'Su daño no lo desvía el Protector (salvo que la carta lo diga) y no recibe Represalia ni Espinas.'
+      },
+      attackOrAbility: {
+        name: 'Atacar o habilidad',
+        text: 'Un aliado que atacó no puede usar su habilidad en esa fase, y uno que usó su habilidad no puede atacar.'
+      }
+    },
+    elements: {
+      fire: 'El objetivo queda Quemándose {burn} durante {phases} fases.',
+      ice: 'Hace el doble a un objetivo Congelado.',
+      lightning: 'La mitad del daño salta a un aliado vecino al azar (no vuelve a saltar).',
+      shadow: 'Pasa escudos y armadura, y no la gasta.',
+      light: 'Cura a tu héroe la mitad del daño hecho. Hace el doble a No-muertos y Horrores.',
+      time: 'El objetivo pierde también vida máxima (no la recupera). Un golpe de {min} o más a un héroe le quita 1 Cronos.',
+      acid: 'Envenena 1. Contra un héroe, su armadura pierde 1 de durabilidad más.',
+      arcane: 'No se reduce: ignora resistencias y reducciones de daño.',
+      earth: 'Aturde a un aliado de {max} de ataque o menos. Los Voladores no reciben daño de Tierra.',
+      sonic: 'El objetivo pierde Sigilo (un héroe deja de estar Oculto).',
+      water: 'El aliado pierde 1 de ataque para siempre.',
+      wind: 'Hace el doble a los Voladores.'
+    },
+    damage: {
+      physical: {
+        name: 'Físico',
+        text: 'El daño de una carta sin elemento. No tiene regla extra. El veneno y las quemaduras no tienen elemento.'
+      },
+      resist: {
+        name: 'Resistente',
+        text: 'Recibe la mitad de ese elemento (redondeando hacia arriba). El Arcano lo ignora.'
+      },
+      weak: {
+        name: 'Vulnerable',
+        text: 'Recibe el doble de ese elemento.'
+      },
+      onHit: {
+        name: 'Regla del elemento',
+        text: 'Se aplica solo si el golpe hizo daño. El elemento de un aliado o un arma vale para sus ataques y su Represalia.'
+      }
+    },
+    types: {
+      hero: 'Está en juego desde el principio. Tiene vida, una pasiva y una habilidad que se paga con energía.',
+      ally: 'Se invoca en uno de tus {slots} slots de aliados. Ataca, se mueve y a veces tiene habilidad.',
+      ability: 'Efecto de un solo uso: daño, curación, robo o control. Las de tipo Hechizo suman el Poder mágico.',
+      weapon: 'Se equipa al héroe: le da ataque y tiene durabilidad (usos). Una nueva reemplaza a la anterior.',
+      armor:
+        'Se equipa al héroe: reduce el daño de cada golpe y tiene durabilidad (golpes). Una nueva reemplaza a la anterior.',
+      item: 'Consumible de un solo uso.',
+      attachment: 'Se adjunta a un aliado, propio o enemigo. Se descarta cuando ese aliado muere.',
+      artifact:
+        'Queda en uno de tus {slots} slots de soporte con un efecto continuo o una habilidad. Algunos tienen usos y se descartan al gastarlos.',
+      trap: 'Se pone boca abajo en uno de tus {slots} slots de soporte y se activa sola cuando se cumple su condición.'
+    },
+    speeds: {
+      instant: 'Moverse, Generar Cronos y las trampas. Va primero en el paso.',
+      fast: 'Los ataques con Rápido y las cartas Rápidas.',
+      normal: 'La mayoría de los ataques, invocaciones y habilidades.',
+      slow: 'Efectos grandes: van al final del paso, pero suelen ser más fuertes.'
+    },
+    rules: {
+      phase: {
+        name: 'Inicio de fase',
+        text: 'Cada uno roba {draw} carta (no en la primera fase), recarga sus Cronos y gana {energy} de energía. Después pegan el veneno y las quemaduras.'
+      },
+      planning: {
+        name: 'Programación',
+        text: 'Los dos arman a la vez una línea de tiempo de {actions} acciones en {seconds} segundos, sin ver la del otro.'
+      },
+      resolution: {
+        name: 'Resolución',
+        text: 'Los pasos se resuelven en orden. En cada paso, las acciones de los dos van de la más rápida a la más lenta; las de la misma velocidad son simultáneas.'
+      },
+      failed: {
+        name: 'Acción fallida',
+        text: 'Si al resolverse una acción ya no se puede hacer (el aliado murió, no alcanzan los Cronos), falla sin gastar nada y el paso se pierde.'
+      },
+      chronos: {
+        name: 'Generar Cronos',
+        text: 'Destierra una carta de la mano y suma +1 de capacidad de Cronos para siempre. Hasta {max} vez por fase.'
+      },
+      energy: {
+        name: 'Energía',
+        text: 'Se acumula de fase en fase (hasta {max}) y paga la habilidad del héroe, que cuesta {min} o más.'
+      },
+      move: {
+        name: 'Mover',
+        text: 'Un aliado va a un slot vacío o cambia de lugar con un vecino. Es la forma de esquivar ataques.'
+      },
+      hand: {
+        name: 'Mano',
+        text: 'Hasta {max} cartas. Lo que se roba de más va directo a la pila de descarte.'
+      },
+      fatigue: {
+        name: 'Fatiga',
+        text: 'Robar con el mazo vacío le hace {start} de daño al héroe, y {step} más cada vez.'
+      },
+      victory: {
+        name: 'Victoria',
+        text: 'Gana quien derrota al héroe rival; si los dos caen en el mismo paso, es empate. Al terminar la fase {limit} gana el héroe con más vida.'
+      },
+      deck: {
+        name: 'Mazo',
+        text: 'Entre {min} y {max} cartas con el héroe, hasta {copies} copias de cada una ({unique} si es Única).'
+      }
+    }
   },
   errors: {
     campaignNotFound: 'Esa campaña no existe',

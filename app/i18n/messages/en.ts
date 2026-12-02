@@ -41,7 +41,8 @@ export const en: Messages = {
     match: 'Match',
     ranking: 'Ranking',
     campaign: 'Campaigns',
-    play: 'Play'
+    play: 'Play',
+    help: 'Help'
   },
   pwa: {
     description:
@@ -1578,6 +1579,264 @@ export const en: Messages = {
     matches: { one: '{count} match', other: '{count} matches' },
     leagues: 'Leagues',
     note: 'Only public matches count: a win adds up to 30 Prestige and a loss takes up to 30.'
+  },
+  help: {
+    title: 'Help',
+    back: 'Menu',
+    open: 'Help: rules and keywords',
+    or: 'or',
+    tabs: {
+      keywords: 'Keywords',
+      statuses: 'Statuses',
+      combat: 'Combat',
+      elements: 'Elements',
+      cards: 'Cards',
+      rules: 'Rules'
+    },
+    groups: {
+      keywords: 'Keywords',
+      terms: 'Mechanics named by cards',
+      statuses: 'Statuses and marks',
+      combat: 'Attacks and damage',
+      elements: 'Damage elements',
+      damage: 'How damage is worked out',
+      types: 'Card types',
+      speeds: 'Speeds',
+      rules: 'Match rules'
+    },
+    keywords: {
+      guardian:
+        "Attacks of allies and of the hero's weapon aimed at your hero hit it instead (with several, the one in the lowest slot). Ranged attacks fly over it, and abilities and direct damage are not redirected. With Stealth it doesn't guard.",
+      quick: 'Its attacks have Fast speed: they resolve before the Normal ones of the same step.',
+      charge: 'Can attack from the step after it enters, without waiting for the next phase.',
+      ranged: 'Its attacks fly over Guardians, reach Flying allies and take no Retaliate. Thorns still hurt it.',
+      agile: 'When it moves it can swap places with any of your allies, not only a neighbor.',
+      flying:
+        'Only attacks of Flying or Ranged allies (and ranged weapons) can reach it. It takes no Earth damage, and Wind deals it double.',
+      stealth: "Can't be attacked or targeted until it attacks: attacking reveals it. Sonic damage also removes it.",
+      frenzy: 'Can attack twice per phase.',
+      poison: 'The damage it deals to an ally destroys it, whatever its health (a Shield still blocks it).',
+      lifesteal: 'Heals its hero as much as the damage it deals.',
+      shield: "Ignores the first hit it takes, then it's gone. It doesn't stop poison, burns or Shadow damage.",
+      thorns: 'Thorns X: whoever attacks it takes X damage, even with a Ranged attack.',
+      retaliate:
+        'When a melee attack hits it, it strikes back with its attack. A hero with a weapon equipped always has Retaliate.',
+      cleave: 'Its attack also hits both neighboring slots of the target.',
+      unique: 'Only {max} copy per deck.',
+      echo: 'The first time it dies it goes back to your hand instead of the discard pile.',
+      resurge: 'Can be played from the discard pile, not only from the hand.'
+    },
+    terms: {
+      panoply: {
+        name: 'Panoply',
+        text: 'Your hero has a weapon and an armor equipped at the same time. Cards with Panoply get their extra effect while it holds.'
+      },
+      consume: {
+        name: 'Consume X',
+        text: "Banishes X cards of your discard pile (they leave the match, allies last). If the pile doesn't have that many, it can't be done."
+      },
+      channel: {
+        name: 'Channel',
+        text: 'Triggers every time you cast a spell of yours (an ability of the Spell subtype).'
+      },
+      spellPower: {
+        name: 'Spell power +X',
+        text: 'Your spells that deal damage deal X more. It adds up from all your cards in play.'
+      },
+      summon: {
+        name: 'Summon',
+        text: "Puts a token into play: an ally that only other cards create (it isn't collected and doesn't go in decks)."
+      }
+    },
+    statuses: {
+      poisoned: {
+        name: 'Poisoned X',
+        text: 'At the start of each phase it loses X health and the poison drops by 1. Poisoning it again adds up. Goes past shields and armor.'
+      },
+      burning: {
+        name: 'Burning X',
+        text: "At the start of each phase it loses X health, for the phases the card says ({phases} if it doesn't). A new burn doesn't add up: the strongest one stays. Goes past shields and armor."
+      },
+      frozen: {
+        name: 'Frozen',
+        text: "Can't attack, move or use abilities for the rest of the phase (or the phases the card says). A frozen hero can't attack or use its ability. Ice deals it double."
+      },
+      stunned: {
+        name: 'Stunned',
+        text: "A stunned ally can't attack, move or use its ability for the rest of the phase (or the phases the card says)."
+      },
+      prey: {
+        name: 'Prey',
+        text: 'The ranged attacks of the player who marked it deal it +{damage}. Lasts until the end of the next phase.'
+      },
+      notReady: {
+        name: 'Just arrived',
+        text: 'An ally acts from the phase after it enters. With Charge, from the next step.'
+      },
+      disarmed: {
+        name: 'Disarmed',
+        text: "An attachment or an effect doesn't let it attack."
+      },
+      silenced: {
+        name: 'Silenced',
+        text: "An attachment doesn't let it use its ability."
+      },
+      disabled: {
+        name: 'Disabled',
+        text: 'A hack switches off an artifact or a trap of the rival: it does nothing while it lasts.'
+      },
+      veiled: {
+        name: 'Hidden',
+        text: "A hero's ability gives its allies Stealth (and sometimes attack) for a while: attacking doesn't reveal them. A hidden hero can't be attacked or targeted."
+      },
+      contract: {
+        name: 'Under contract',
+        text: 'The rival took control of this ally for a while. When it ends, it goes back to its owner.'
+      },
+      cleanse: {
+        name: 'Cleanse',
+        text: 'Some cards remove poison, burns and freezing from a hero or an ally.'
+      }
+    },
+    combat: {
+      slots: {
+        name: 'Attacks aim at slots',
+        text: 'Attacks aim at slots, not cards: if the ally moved away or died earlier, the attack misses; if another one moved there, it takes the hit.'
+      },
+      melee: {
+        name: 'Melee',
+        text: "The normal attack of an ally or of the hero's weapon. Guardians redirect it, it can't reach Flying allies and it takes Retaliate."
+      },
+      ranged: {
+        name: 'Ranged',
+        text: 'Allies with Ranged and weapons of the {weapons} subtypes. They fly over Guardians, reach Flying allies, take no Retaliate and deal +{damage} to their Prey.'
+      },
+      quick: {
+        name: 'Quick attack',
+        text: 'Allies with Quick and weapons of the {weapons} subtype attack at Fast speed.'
+      },
+      heroAttack: {
+        name: "Hero's attack",
+        text: 'Only with a weapon equipped, once per phase. Each attack takes 1 durability from the weapon; at 0 it breaks.'
+      },
+      heroRetaliate: {
+        name: 'Hero with a weapon',
+        text: "Has Retaliate: it strikes back at melee attackers with the weapon's attack, without wearing it down."
+      },
+      armor: {
+        name: 'Armor',
+        text: 'Each hit on the hero loses as much damage as the reduction and takes 1 durability (2 with Acid). At 0 it breaks. Poison, burns and Shadow ignore it.'
+      },
+      noCounter: {
+        name: 'No counterattack',
+        text: "Attacked allies don't strike back, except those with Retaliate. Thorns always hurt the attacker."
+      },
+      abilities: {
+        name: 'Abilities and effects',
+        text: "Guardians don't redirect their damage (unless the card says so), and it takes no Retaliate or Thorns."
+      },
+      attackOrAbility: {
+        name: 'Attack or ability',
+        text: "An ally that attacked can't use its ability that phase, and one that used its ability can't attack."
+      }
+    },
+    elements: {
+      fire: 'Leaves the target Burning {burn} for {phases} phases.',
+      ice: 'Deals double to a Frozen target.',
+      lightning: "Half of the damage jumps to a random neighboring ally (it doesn't jump again).",
+      shadow: 'Goes past shields and armor, without wearing it down.',
+      light: 'Heals your hero half of the damage dealt. Deals double to Undead and Horrors.',
+      time: 'The target also loses max health (it never gets it back). A hit of {min} or more on a hero takes 1 Chronos.',
+      acid: 'Poisons 1. Against a hero, its armor loses 1 more durability.',
+      arcane: "Can't be reduced: ignores resistances and damage reductions.",
+      earth: 'Stuns an ally with {max} attack or less. Flying allies take no Earth damage.',
+      sonic: 'The target loses Stealth (a hero stops being Hidden).',
+      water: 'The ally loses 1 attack for good.',
+      wind: 'Deals double to Flying allies.'
+    },
+    damage: {
+      physical: {
+        name: 'Physical',
+        text: 'The damage of a card without an element. No extra rule. Poison and burns have no element.'
+      },
+      resist: {
+        name: 'Resistant',
+        text: 'Takes half of that element (rounded up). Arcane ignores it.'
+      },
+      weak: {
+        name: 'Vulnerable',
+        text: 'Takes double of that element.'
+      },
+      onHit: {
+        name: "Element's rule",
+        text: 'Applies only if the hit dealt damage. The element of an ally or a weapon goes for its attacks and its Retaliate.'
+      }
+    },
+    types: {
+      hero: 'In play from the start. Has health, a passive and an ability paid with energy.',
+      ally: 'Summoned into one of your {slots} ally slots. Attacks, moves and sometimes has an ability.',
+      ability: 'One-time effect: damage, healing, draw or control. Those of the Spell subtype add spell power.',
+      weapon: 'Equipped to the hero: gives it attack and has durability (uses). A new one replaces the old one.',
+      armor:
+        'Equipped to the hero: reduces the damage of each hit and has durability (hits). A new one replaces the old one.',
+      item: 'One-time consumable.',
+      attachment: 'Attached to an ally, yours or an enemy. Discarded when that ally dies.',
+      artifact:
+        'Stays in one of your {slots} support slots with a lasting effect or an ability. Some have uses and are discarded when they run out.',
+      trap: 'Set face down in one of your {slots} support slots; it triggers by itself when its condition is met.'
+    },
+    speeds: {
+      instant: 'Moving, Generate Chronos and traps. Goes first in the step.',
+      fast: 'Attacks with Quick and Fast cards.',
+      normal: 'Most attacks, summons and abilities.',
+      slow: 'Big effects: they go last in the step, but are usually stronger.'
+    },
+    rules: {
+      phase: {
+        name: 'Phase start',
+        text: 'Each player draws {draw} card (not in the first phase), refills their Chronos and gains {energy} energy. Then poison and burns hurt.'
+      },
+      planning: {
+        name: 'Planning',
+        text: "Both players build a timeline of {actions} actions at the same time, in {seconds} seconds, without seeing the other's."
+      },
+      resolution: {
+        name: 'Resolution',
+        text: 'The steps resolve in order. In each step, the actions of both players go from fastest to slowest; those of the same speed are simultaneous.'
+      },
+      failed: {
+        name: 'Failed action',
+        text: "If an action can't be done anymore when it resolves (the ally died, not enough Chronos), it fails without spending anything and the step is lost."
+      },
+      chronos: {
+        name: 'Generate Chronos',
+        text: 'Banishes a card of the hand and adds +1 Chronos capacity for good. Up to {max} time per phase.'
+      },
+      energy: {
+        name: 'Energy',
+        text: "Builds up from phase to phase (up to {max}) and pays for the hero's ability, which costs {min} or more."
+      },
+      move: {
+        name: 'Move',
+        text: 'An ally goes to an empty slot or swaps places with a neighbor. It is the way to dodge attacks.'
+      },
+      hand: {
+        name: 'Hand',
+        text: 'Up to {max} cards. Extra draws go straight to the discard pile.'
+      },
+      fatigue: {
+        name: 'Fatigue',
+        text: 'Drawing from an empty deck deals {start} damage to the hero, and {step} more each time.'
+      },
+      victory: {
+        name: 'Victory',
+        text: 'Whoever defeats the rival hero wins; if both fall in the same step, it is a draw. When phase {limit} ends, the hero with more health wins.'
+      },
+      deck: {
+        name: 'Deck',
+        text: 'Between {min} and {max} cards with the hero, up to {copies} copies of each ({unique} if Unique).'
+      }
+    }
   },
   errors: {
     campaignNotFound: 'That campaign does not exist',
