@@ -138,12 +138,12 @@ describe('the card catalog', () => {
     }
   })
 
-  it('the catalog has the 926 collectible cards of the plan, by rarity (docs/PLAN.md sections 5 and 8.1, docs/FACTIONS.md)', () => {
+  it('the catalog has the 930 collectible cards of the plan, by rarity (docs/PLAN.md sections 5 and 8.1, docs/FACTIONS.md)', () => {
     // The retired types (locations, for now) count: they are still part of the plan.
     const collectible = ALL_CARDS.filter((card) => !card.boss && !card.token)
     const count = (rarity: string) => collectible.filter((card) => card.rarity === rarity).length
 
-    expect(collectible.length).toBe(926)
+    expect(collectible.length).toBe(930)
     expect(HEROES.length).toBe(12)
     expect([
       count('common'),
@@ -153,7 +153,7 @@ describe('the card catalog', () => {
       count('legendary'),
       count('exotic'),
       count('mythic')
-    ]).toEqual([309, 250, 185, 99, 63, 14, 6])
+    ]).toEqual([309, 250, 186, 101, 63, 15, 6])
   })
 
   it('leaves the retired types out of what players can own (the campaign rewards stay)', () => {

@@ -701,6 +701,11 @@ export const CARDS_ES: Record<string, CardTranslation> = {
     flavor: 'Una mirada, y el guardia más valiente se hace a un lado.',
     ability: { name: 'Mirada Fría', text: 'Un aliado enemigo pierde Protector y Represalia en esta fase.' }
   },
+  'concussion-maul': {
+    name: 'Mazo Conmocionador',
+    text: 'Cuando el héroe ataca a un aliado con él: aturde a ese aliado.',
+    flavor: 'No necesita matar. Necesita que te detengas.'
+  },
   'copper-glider': {
     name: 'Planeador de Cobre',
     text: 'Al entrar: invoca un Dron de Engranajes. Al morir: invoca un Dron de Engranajes.'
@@ -2287,6 +2292,11 @@ export const CARDS_ES: Record<string, CardTranslation> = {
     text: 'Al equiparla: el héroe enemigo pierde 2 de energía.',
     flavor: 'Más oscuro que la noche en la que se esconde.'
   },
+  'null-edge': {
+    name: 'Filo Nulo',
+    text: 'Cuando el héroe golpea a un aliado con él y no lo mata: ese aliado pierde todo su ataque.',
+    flavor: 'No corta la carne. Corta las ganas de pelear.'
+  },
   'nymph-of-grace': { name: 'Ninfa del Pantano', text: 'Al entrar: los otros aliados ganan +2 de vida.' },
   'nymph-of-the-ancestors': { name: 'Ninfa de los Ancestros', text: 'Al morir: invoca un Espíritu Guardián.' },
   'nymph-of-the-tower': {
@@ -2390,7 +2400,7 @@ export const CARDS_ES: Record<string, CardTranslation> = {
   'optic-implant': { name: 'Implante Óptico', text: 'Se adjunta a un aliado propio: gana +1 de ataque y A distancia.' },
   'orb-of-flame': {
     name: 'Orbe de Llamas',
-    text: 'Cuando el héroe ataca con él: quema al objetivo (2).',
+    text: 'Cuando el héroe ataca con él: quema al objetivo (3).',
     flavor: 'Un pequeño sol que obedece.'
   },
   'orb-of-storms': {
@@ -3304,6 +3314,11 @@ export const CARDS_ES: Record<string, CardTranslation> = {
     text: 'Al morir: hace 3 de daño de sombra a quien lo mató.',
     flavor: 'Guarda rencor más tiempo del que guardó una vida.'
   },
+  'staff-of-the-long-winter': {
+    name: 'Báculo del Largo Invierno',
+    text: 'Cuando el héroe ataca con él: congela al objetivo.',
+    flavor: 'Héroes y bestias por igual aprenden a quedarse quietos.'
+  },
   'stalkers-eye': {
     name: 'Ojo del Acechador',
     text: 'Un aliado enemigo queda como Presa. Rápida.'
@@ -3782,6 +3797,11 @@ export const CARDS_ES: Record<string, CardTranslation> = {
   'varros-legion-standard': {
     name: 'Estandarte de la Legión de Varro',
     text: 'Los ataques de los Legionarios que tengan un aliado al lado hacen 2 de daño más.'
+  },
+  'venom-dart-blowgun': {
+    name: 'Cerbatana de Dardos Venenosos',
+    text: 'Cuando el héroe ataca con ella: envenena al objetivo (3).',
+    flavor: 'Un soplido. Un dardo. Después, la larga espera.'
   },
   'venom-of-the-hunt': {
     name: 'Veneno de la Cacería',

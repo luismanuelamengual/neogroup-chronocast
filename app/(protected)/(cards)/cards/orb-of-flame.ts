@@ -6,19 +6,19 @@ export default defineCard({
   type: 'weapon',
   subtype: 'orb',
   name: 'Orb of Flame',
-  text: 'When your hero attacks with it: burn the target (2).',
+  text: 'When your hero attacks with it: burn the target (3).',
   flavor: 'A small sun that obeys.',
   faction: 'arcane',
   restriction: { factions: ['arcane'], sides: ['eclipse'] },
-  rarity: 'legendary',
+  rarity: 'exotic',
   element: 'fire',
-  price: 2160,
+  price: 3160,
   cost: 5,
   keywords: ['ranged'],
   attack: 3,
   durability: 3,
   onAttack(ctx, target) {
-    burn(ctx, target, 2)
+    burn(ctx, target, 3)
   },
   ai: { value: 3 },
   art: {
