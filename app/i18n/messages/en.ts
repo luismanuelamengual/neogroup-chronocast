@@ -649,6 +649,7 @@ export const en: Messages = {
       weapon: "Hero's weapon\n🗡️ {attack} attack · {durability} uses",
       armor: "Hero's armor\n🛡️ -{reduction} damage per hit · {durability} hits",
       ally: 'Attached to the ally',
+      hero: 'Attached to the hero',
       artifact: 'Artifact in play',
       trap: 'Face-down trap'
     },
@@ -1721,7 +1722,7 @@ export const en: Messages = {
       },
       heroRetaliate: {
         name: 'Hero with a weapon',
-        text: "Has Retaliate: it strikes back at melee attackers with the weapon's attack, without wearing it down."
+        text: "Has Retaliate: it strikes back at melee attackers with the weapon's attack. Each strike back takes 1 durability from the weapon, unless the weapon says otherwise."
       },
       armor: {
         name: 'Armor',

@@ -1517,7 +1517,7 @@ export const CARDS_ES: Record<string, CardTranslation> = {
   },
   'harpoon-of-the-quarry': {
     name: 'Arpón de la Presa',
-    text: 'Al equiparla: hace 4 de daño a un aliado enemigo al azar.',
+    text: 'Al equiparla: hace 4 de daño a un aliado enemigo al azar. La Represalia de tu héroe con ella no le gasta durabilidad.',
     flavor: 'Con púas para la presa más grande.'
   },
   'hatchet-of-dawn': {
@@ -1951,6 +1951,11 @@ export const CARDS_ES: Record<string, CardTranslation> = {
   'lightbringer-squire': {
     name: 'Escudero Portaluz',
     text: 'Al entrar: hace 2 de daño de luz al héroe enemigo y 2 a un aliado enemigo al azar.'
+  },
+  'lone-wolf-pelt': {
+    name: 'Piel del Lobo Solitario',
+    text: 'Adjúntala a tu héroe: al empezar cada fase, si no hay aliados propios, tu héroe se cura 3.',
+    flavor: 'La manada ya no está. El lobo sí.'
   },
   'lonely-howl': {
     name: 'Aullido Solitario',

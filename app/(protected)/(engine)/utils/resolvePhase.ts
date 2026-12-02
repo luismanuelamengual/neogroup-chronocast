@@ -439,6 +439,18 @@ function playCard(
     }
 
     case 'attachment': {
+      // On the hero: no target, it just goes behind it.
+      if (definition.onHero) {
+        const hero = engine.player(player).hero
+
+        pay()
+        hero.attachments = [...(hero.attachments ?? []), { uid: card.uid, cardId: card.cardId, owner: player }]
+        engine.emit({ type: 'attach', player, cardId: definition.id, target: { player, slot: 'hero' } })
+        definition.onPlay?.(engine.context(player, card, targets))
+
+        return null
+      }
+
       const target = targets[0]
       const host = target ? engine.targetUnit(target) : null
 
@@ -561,12 +573,18 @@ function strike(engine: MatchEngine, striker: Striker, target: SlotRef): void {
     engine.emit({ type: 'attack', attacker: striker.ref, target: aimed })
     engine.damageHero(enemy, striker.amount + bonus, source)
 
-    // A hero with a weapon has retaliate: it strikes back at melee attackers with its weapon's attack
-    // (without wearing it down: only its own attacks cost durability).
+    // A hero with a weapon has retaliate: it strikes back at melee attackers with its weapon's attack,
+    // which wears the weapon down by 1 (as an attack does), unless the weapon says otherwise.
     const weapon = engine.player(enemy).hero.weapon
 
     if (!striker.ranged && weapon) {
-      hitAttacker(weapon.attack, null, getCard(weapon.card.cardId).element)
+      const definition = getCard(weapon.card.cardId)
+
+      hitAttacker(weapon.attack, null, definition.element)
+
+      if (!definition.effortlessRetaliate) {
+        engine.wearWeapon(enemy, 1)
+      }
     }
 
     return

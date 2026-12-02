@@ -6,7 +6,7 @@ export default defineCard({
   type: 'weapon',
   subtype: 'harpoon',
   name: 'Harpoon of the Quarry',
-  text: 'When it is equipped: deal 4 damage to a random enemy ally.',
+  text: "When it is equipped: deal 4 damage to a random enemy ally. Your hero's Retaliate with it doesn't wear it down.",
   flavor: 'Barbed for the biggest prey.',
   faction: 'primal',
   restriction: { factions: ['primal'], sides: ['eclipse'] },
@@ -15,6 +15,7 @@ export default defineCard({
   cost: 4,
   attack: 4,
   durability: 4,
+  effortlessRetaliate: true,
   onPlay(ctx) {
     damageRandomAlly(ctx, ctx.opponent, 4)
   },

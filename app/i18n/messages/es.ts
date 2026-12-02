@@ -654,6 +654,7 @@ export const es = {
       weapon: 'Arma del héroe\n🗡️ {attack} de ataque · {durability} usos',
       armor: 'Armadura del héroe\n🛡️ -{reduction} de daño por golpe · {durability} golpes',
       ally: 'Adjunta al aliado',
+      hero: 'Adjunta al héroe',
       artifact: 'Artefacto en juego',
       trap: 'Trampa boca abajo'
     },
@@ -1729,7 +1730,7 @@ export const es = {
       },
       heroRetaliate: {
         name: 'Héroe con arma',
-        text: 'Tiene Represalia: contraataca a quien lo ataca cuerpo a cuerpo con el ataque del arma, sin gastar durabilidad.'
+        text: 'Tiene Represalia: contraataca a quien lo ataca cuerpo a cuerpo con el ataque del arma. Cada contraataque le quita 1 de durabilidad al arma, salvo que el arma diga lo contrario.'
       },
       armor: {
         name: 'Armadura',

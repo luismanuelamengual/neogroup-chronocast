@@ -71,6 +71,10 @@ export function cardScore(card: CardDefinition, findToken?: TokenLookup): CardSc
       const durability = card.durability ?? 1
 
       add(`Weapon ${attack}×${durability}`, attack * durability * W.WEAPON_DAMAGE + attack * W.WEAPON_ATTACK)
+
+      if (card.effortlessRetaliate) {
+        add('Retaliate without wear', attack * W.EFFORTLESS_RETALIATE * W.WEAPON_DAMAGE)
+      }
       break
     }
 
@@ -139,6 +143,11 @@ export function cardScore(card: CardDefinition, findToken?: TokenLookup): CardSc
   const context: EffectContext = { card, ability: false, findToken }
 
   for (const sentence of sentencesOf(card.text)) {
+    // A reminder of a flag already valued above (`effortlessRetaliate`).
+    if (card.effortlessRetaliate && /retaliate .*doesn't wear it down/i.test(sentence)) {
+      continue
+    }
+
     const effect = sentenceValue(sentence, context)
 
     if (effect == null) {

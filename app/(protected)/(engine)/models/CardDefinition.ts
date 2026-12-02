@@ -147,6 +147,10 @@ export interface CardDefinition {
   attackElement?: Element
   /** Allies: the damage of their thorns is of this element. */
   thornsElement?: Element
+  /** Weapons: the hero's retaliate with it doesn't wear it down. */
+  effortlessRetaliate?: boolean
+  /** Attachments: it goes on its owner's hero (it takes no target) and stays there for the rest of the match. */
+  onHero?: boolean
   /** Allies: their stealth isn't lost by attacking (sonic damage still breaks it). */
   persistentStealth?: boolean
   /** Attachments: the rival can't attach cards to the ally it is on. */

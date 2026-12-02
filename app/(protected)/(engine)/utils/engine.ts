@@ -1658,6 +1658,8 @@ export class MatchEngine {
       cards.push(state.hero.armor.card)
     }
 
+    cards.push(...(state.hero.attachments ?? []))
+
     if (state.location) {
       cards.push(state.location)
     }

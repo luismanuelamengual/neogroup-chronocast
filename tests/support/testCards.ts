@@ -83,6 +83,17 @@ export const TEST_CARDS: CardDefinition[] = [
   }),
   defineCard({
     ...base,
+    id: 'test-parry-blade',
+    type: 'weapon',
+    subtype: 'sword',
+    name: 'Test Parry Blade',
+    cost: 1,
+    attack: 4,
+    durability: 2,
+    effortlessRetaliate: true
+  }),
+  defineCard({
+    ...base,
     id: 'test-plate',
     type: 'armor',
     subtype: 'plate',

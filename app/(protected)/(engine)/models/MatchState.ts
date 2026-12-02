@@ -111,6 +111,8 @@ export interface HeroState extends Afflictions {
    */
   armor: { card: CardInstance; reduction: number; durability: number } | null
   weapon: { card: CardInstance; attack: number; durability: number } | null
+  /** Attachments on the hero (shown behind it, after its weapon and armor). */
+  attachments?: CardInstance[]
   attackedThisPhase: boolean
   abilityUsedThisPhase: boolean
   /** Reached 0 health during the current step. */

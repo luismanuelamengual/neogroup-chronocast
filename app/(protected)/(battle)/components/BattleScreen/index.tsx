@@ -1023,10 +1023,12 @@ export default function BattleScreen({
         note: note(
           card.kind === 'weapon' && hero.weapon
             ? t('battle.attached.weapon', { attack: hero.weapon.attack, durability: hero.weapon.durability })
-            : t('battle.attached.armor', {
-                reduction: hero.armor?.reduction ?? 0,
-                durability: hero.armor?.durability ?? 0
-              })
+            : card.kind === 'armor'
+              ? t('battle.attached.armor', {
+                  reduction: hero.armor?.reduction ?? 0,
+                  durability: hero.armor?.durability ?? 0
+                })
+              : t('battle.attached.hero')
         )
       }))
     ]
@@ -1605,7 +1607,7 @@ interface AttachedCard {
   kind: 'weapon' | 'armor' | 'ally'
 }
 
-/** The hero's weapon and armor, in the order they show behind it. */
+/** The hero's weapon, armor and attachments, in the order they show behind it. */
 function heroAttachments(hero: HeroState): AttachedCard[] {
   const cards: AttachedCard[] = []
 
@@ -1615,6 +1617,10 @@ function heroAttachments(hero: HeroState): AttachedCard[] {
 
   if (hero.armor) {
     cards.push({ cardId: hero.armor.card.cardId, kind: 'armor' })
+  }
+
+  for (const card of hero.attachments ?? []) {
+    cards.push({ cardId: card.cardId, kind: 'ally' })
   }
 
   return cards

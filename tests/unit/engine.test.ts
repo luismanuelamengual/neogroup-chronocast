@@ -419,8 +419,33 @@ describe('keywords', () => {
 
     expect(next.players.b.hero.health).toBe(state.players.b.hero.health - 10)
     expect(next.players.a.allies[0]?.health).toBe(13)
-    // Striking back does not wear the weapon down.
-    expect(next.players.b.hero.weapon?.durability).toBe(2)
+    // Striking back wears the weapon down, like an attack.
+    expect(next.players.b.hero.weapon?.durability).toBe(1)
+  })
+
+  it('striking back can break the weapon', () => {
+    const state = richMatch()
+    const soldier = place(state, 'a', 'test-soldier', 0)
+
+    state.players.b.hero.weapon = { card: { uid: 901, cardId: 'test-sword' }, attack: 7, durability: 1 }
+
+    const { state: next } = run(state, timeline({ kind: 'allyAttack', allyUid: soldier.uid, target: HERO_B }))
+
+    expect(next.players.a.allies[0]?.health).toBe(13)
+    expect(next.players.b.hero.weapon).toBeNull()
+    expect(next.players.b.discard.some((card) => card.uid === 901)).toBe(true)
+  })
+
+  it('a weapon with effortless retaliate strikes back without wearing down', () => {
+    const state = richMatch()
+    const soldier = place(state, 'a', 'test-soldier', 0)
+
+    state.players.b.hero.weapon = { card: { uid: 901, cardId: 'test-parry-blade' }, attack: 4, durability: 1 }
+
+    const { state: next } = run(state, timeline({ kind: 'allyAttack', allyUid: soldier.uid, target: HERO_B }))
+
+    expect(next.players.a.allies[0]?.health).toBe(16)
+    expect(next.players.b.hero.weapon?.durability).toBe(1)
   })
 
   it('a hero with a weapon does not strike back at ranged attackers', () => {
@@ -442,7 +467,7 @@ describe('keywords', () => {
     expect(next.players.a.allies[0]?.health).toBe(20)
   })
 
-  it('two armed heroes trade blows: the attacker loses durability, the defender does not', () => {
+  it('two armed heroes trade blows: both weapons lose durability', () => {
     const state = richMatch()
 
     state.players.a.hero.weapon = { card: { uid: 900, cardId: 'test-sword' }, attack: 10, durability: 3 }
@@ -453,7 +478,7 @@ describe('keywords', () => {
     expect(next.players.b.hero.health).toBe(state.players.b.hero.health - 10)
     expect(next.players.a.hero.health).toBe(state.players.a.hero.health - 4)
     expect(next.players.a.hero.weapon?.durability).toBe(2)
-    expect(next.players.b.hero.weapon?.durability).toBe(3)
+    expect(next.players.b.hero.weapon?.durability).toBe(2)
   })
 
   it('thorns hurt even ranged attackers', () => {
