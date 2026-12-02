@@ -10,10 +10,10 @@ export default defineCard({
   restriction: { factions: ['void'], sides: ['dawn'] },
   rarity: 'common',
   price: 40,
-  cost: 3,
+  cost: 2,
   tribe: 'cultist',
   attack: 1,
-  health: 3,
+  health: 2,
   onAllyEnter(ctx, ally) {
     if (isTribe(ally, 'cultist')) {
       buff(ctx, ally, 1, 1)

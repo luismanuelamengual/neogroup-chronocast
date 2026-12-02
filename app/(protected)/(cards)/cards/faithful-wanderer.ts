@@ -11,11 +11,11 @@ export default defineCard({
   restriction: {},
   rarity: 'common',
   price: 60,
-  cost: 4,
+  cost: 3,
   tribe: 'drifter',
   keywords: ['ranged'],
   attack: 4,
-  health: 9,
+  health: 8,
   onEnter(ctx) {
     seekTribe(ctx, ctx.owner, 'drifter', 'top')
   },

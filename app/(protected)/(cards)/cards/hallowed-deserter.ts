@@ -11,7 +11,7 @@ export default defineCard({
   rarity: 'rare',
   element: 'light',
   price: 480,
-  cost: 5,
+  cost: 6,
   keywords: ['shield'],
   attack: 4,
   health: 9,

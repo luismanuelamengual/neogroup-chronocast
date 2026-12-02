@@ -12,7 +12,7 @@ export default defineCard({
   rarity: 'uncommon',
   price: 160,
   cost: 3,
-  attack: 4,
+  attack: 5,
   durability: 3,
   attackBonus(ctx, attacker) {
     return attacker.player === ctx.owner && attacker.slot === 'hero' ? Math.floor(discardSize(ctx, ctx.owner) / 5) : 0

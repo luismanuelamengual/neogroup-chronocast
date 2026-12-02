@@ -12,11 +12,11 @@ export default defineCard({
   resist: ['acid'],
   weak: ['lightning'],
   price: 490,
-  cost: 5,
+  cost: 6,
   tribe: 'automaton',
   keywords: ['shield'],
   attack: 4,
-  health: 9,
+  health: 10,
   onPhaseEnd(ctx) {
     const unit = self(ctx)
     const ref = unit ? slotOf(ctx, unit) : null

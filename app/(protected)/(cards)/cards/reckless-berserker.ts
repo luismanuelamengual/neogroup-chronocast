@@ -10,9 +10,9 @@ export default defineCard({
   restriction: { sides: ['dawn'] },
   rarity: 'common',
   price: 60,
-  cost: 4,
+  cost: 3,
   tribe: 'colossus',
-  attack: 7,
+  attack: 4,
   health: 6,
   onAttack(ctx) {
     const me = self(ctx)

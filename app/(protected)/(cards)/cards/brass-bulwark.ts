@@ -13,7 +13,7 @@ export default defineCard({
   price: 60,
   cost: 2,
   armor: 1,
-  durability: 4,
+  durability: 5,
   onPhaseStart(ctx) {
     if (artifactCount(ctx) >= 3) {
       repairArmor(ctx, ctx.owner, 1)

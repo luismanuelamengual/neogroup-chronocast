@@ -11,10 +11,10 @@ export default defineCard({
   rarity: 'common',
   weak: ['lightning'],
   price: 60,
-  cost: 4,
+  cost: 3,
   tribe: 'cyborg',
   keywords: ['stealth'],
-  attack: 5,
+  attack: 4,
   health: 9,
   onEnter(ctx) {
     drainEnergy(ctx, ctx.opponent, 1)

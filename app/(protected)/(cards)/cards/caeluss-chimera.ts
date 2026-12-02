@@ -12,10 +12,10 @@ export default defineCard({
   resist: ['earth'],
   weak: ['acid'],
   price: 540,
-  cost: 5,
+  cost: 6,
   tribe: 'colossus',
   keywords: ['unique'],
-  attack: 5,
+  attack: 7,
   health: 6,
   onAllyEnter(ctx, ally) {
     if (isTribe(ally, 'colossus')) {

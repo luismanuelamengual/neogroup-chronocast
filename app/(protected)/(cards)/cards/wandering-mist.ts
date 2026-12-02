@@ -13,11 +13,11 @@ export default defineCard({
   resist: ['water'],
   weak: ['lightning'],
   price: 50,
-  cost: 4,
+  cost: 3,
   tribe: 'elemental',
   keywords: ['shield'],
   attack: 2,
-  health: 4,
+  health: 3,
   onAllyEnter(ctx, ally) {
     if (isTribe(ally, 'elemental')) {
       buff(ctx, ally, 1, 1)

@@ -14,7 +14,7 @@ export default defineCard({
   price: 2160,
   cost: 3,
   armor: 2,
-  durability: 6,
+  durability: 7,
   onOwnAllyDeath(ctx) {
     draw(ctx, ctx.owner, 1)
   },

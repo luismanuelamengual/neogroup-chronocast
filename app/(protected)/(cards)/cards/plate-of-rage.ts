@@ -14,7 +14,7 @@ export default defineCard({
   price: 40,
   cost: 2,
   armor: 1,
-  durability: 4,
+  durability: 5,
   onPhaseStart(ctx) {
     if (ctx.engine.player(ctx.owner).hero.weapon) {
       damageEnemyHero(ctx, 1)

@@ -14,7 +14,7 @@ export default defineCard({
   price: 50,
   cost: 2,
   armor: 2,
-  durability: 3,
+  durability: 4,
   onOwnAllyDeath(ctx) {
     repairArmor(ctx, ctx.owner, 1)
   },

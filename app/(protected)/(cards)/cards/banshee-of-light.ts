@@ -12,9 +12,9 @@ export default defineCard({
   element: 'sonic',
   resist: ['shadow', 'ice'],
   price: 50,
-  cost: 4,
+  cost: 3,
   tribe: 'undead',
-  attack: 3,
+  attack: 2,
   health: 3,
   onAllyEnter(ctx, ally) {
     if (isTribe(ally, 'undead')) {

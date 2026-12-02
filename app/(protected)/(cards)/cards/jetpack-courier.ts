@@ -9,10 +9,10 @@ export default defineCard({
   restriction: { sides: ['eclipse'] },
   rarity: 'common',
   price: 60,
-  cost: 3,
+  cost: 2,
   tribe: 'cyborg',
   attack: 3,
-  health: 8,
+  health: 5,
   auraKeywords(ctx, unit) {
     return unit.uid === ctx.self.uid && (unit.attachments?.length ?? 0) >= 2 ? ['flying'] : []
   },

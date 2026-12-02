@@ -10,11 +10,11 @@ export default defineCard({
   restriction: { factions: ['neon'], sides: ['dawn'] },
   rarity: 'common',
   price: 50,
-  cost: 4,
+  cost: 3,
   tribe: 'enforcer',
   keywords: ['unique'],
-  attack: 5,
-  health: 7,
+  attack: 4,
+  health: 6,
   onDeath(ctx) {
     buffTribe(ctx, ctx.owner, 'enforcer', 1, 1)
   },

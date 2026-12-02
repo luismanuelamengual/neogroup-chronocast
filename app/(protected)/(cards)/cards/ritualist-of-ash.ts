@@ -11,9 +11,9 @@ export default defineCard({
   rarity: 'legendary',
   element: 'fire',
   price: 2400,
-  cost: 5,
+  cost: 6,
   tribe: 'cultist',
-  attack: 8,
+  attack: 10,
   health: 13,
   onEnter(ctx) {
     if (sacrificeAlly(ctx)) {

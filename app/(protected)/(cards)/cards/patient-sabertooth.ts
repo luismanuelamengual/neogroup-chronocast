@@ -10,10 +10,10 @@ export default defineCard({
   restriction: { sides: ['eclipse'] },
   rarity: 'legendary',
   price: 2400,
-  cost: 5,
+  cost: 6,
   tribe: 'beast',
   keywords: ['stealth', 'ranged', 'unique'],
-  attack: 7,
+  attack: 9,
   health: 9,
   onEnter(ctx) {
     summonCard(ctx, ctx.owner, 'sabertooth-cub')

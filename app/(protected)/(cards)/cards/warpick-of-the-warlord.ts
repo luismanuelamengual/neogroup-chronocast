@@ -14,7 +14,7 @@ export default defineCard({
   price: 40,
   cost: 2,
   attack: 2,
-  durability: 2,
+  durability: 3,
   onPlay(ctx) {
     repairArmor(ctx, ctx.owner, 2)
   },

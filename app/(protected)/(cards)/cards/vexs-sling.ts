@@ -14,7 +14,7 @@ export default defineCard({
   price: 1100,
   cost: 4,
   keywords: ['unique'],
-  attack: 5,
+  attack: 6,
   durability: 4,
   onAttack(ctx) {
     if (enhancedAllies(ctx, ctx.owner).length >= 2) {

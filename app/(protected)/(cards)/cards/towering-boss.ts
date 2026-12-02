@@ -10,11 +10,11 @@ export default defineCard({
   restriction: {},
   rarity: 'common',
   price: 50,
-  cost: 4,
+  cost: 3,
   tribe: 'enforcer',
   keywords: ['guardian'],
   attack: 1,
-  health: 7,
+  health: 6,
   onEnter(ctx) {
     buffTribe(ctx, ctx.owner, 'enforcer', 1, 1, true)
   },

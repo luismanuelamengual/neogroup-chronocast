@@ -13,7 +13,7 @@ export default defineCard({
   rarity: 'uncommon',
   price: 160,
   cost: 3,
-  attack: 4,
+  attack: 5,
   durability: 3,
   onAttack(ctx) {
     boostWeapon(ctx, ctx.owner, 1, 0)

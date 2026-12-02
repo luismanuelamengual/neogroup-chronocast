@@ -14,7 +14,7 @@ export default defineCard({
   price: 60,
   cost: 3,
   armor: 2,
-  durability: 5,
+  durability: 6,
   onPlay(ctx) {
     seekSubtype(ctx, ctx.owner, 'bow', 'top')
   },

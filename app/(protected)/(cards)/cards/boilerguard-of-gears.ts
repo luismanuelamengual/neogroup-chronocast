@@ -12,10 +12,10 @@ export default defineCard({
   resist: ['acid'],
   weak: ['lightning'],
   price: 2400,
-  cost: 5,
+  cost: 6,
   tribe: 'automaton',
   keywords: ['shield'],
-  attack: 9,
+  attack: 10,
   health: 11,
   ability: {
     name: 'Daze',

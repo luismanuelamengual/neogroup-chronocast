@@ -14,7 +14,7 @@ export default defineCard({
   price: 410,
   cost: 3,
   armor: 2,
-  durability: 5,
+  durability: 6,
   onPlay(ctx) {
     for (const unit of tribeAllies(ctx, ctx.owner, 'colossus')) {
       grantKeyword(ctx, unit, 'guardian')

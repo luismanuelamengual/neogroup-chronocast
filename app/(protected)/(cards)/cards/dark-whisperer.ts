@@ -10,10 +10,10 @@ export default defineCard({
   restriction: {},
   rarity: 'common',
   price: 50,
-  cost: 3,
+  cost: 2,
   tribe: 'oracle',
   attack: 2,
-  health: 5,
+  health: 2,
   onEnter(ctx) {
     gainEnergy(ctx, ctx.owner, drainEnergy(ctx, ctx.opponent, 1))
   },

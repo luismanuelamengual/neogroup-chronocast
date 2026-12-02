@@ -11,9 +11,9 @@ export default defineCard({
   restriction: {},
   rarity: 'uncommon',
   price: 160,
-  cost: 4,
-  attack: 5,
-  health: 7,
+  cost: 3,
+  attack: 4,
+  health: 6,
   onDamaged(ctx) {
     healAllAllies(ctx, ctx.owner, 2)
   },

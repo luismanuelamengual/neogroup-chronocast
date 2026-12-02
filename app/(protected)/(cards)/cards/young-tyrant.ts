@@ -12,9 +12,9 @@ export default defineCard({
   rarity: 'common',
   weak: ['ice'],
   price: 40,
-  cost: 3,
+  cost: 2,
   tribe: 'saurian',
-  attack: 3,
+  attack: 2,
   health: 3,
   onAttack(ctx, target) {
     const unit = unitAt(ctx, target)

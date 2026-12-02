@@ -11,10 +11,10 @@ export default defineCard({
   rarity: 'rare',
   weak: ['ice'],
   price: 600,
-  cost: 5,
+  cost: 6,
   tribe: 'saurian',
   keywords: ['stealth'],
-  attack: 7,
+  attack: 9,
   health: 12,
   onAttack(ctx, target) {
     if (target.slot !== 'hero') {

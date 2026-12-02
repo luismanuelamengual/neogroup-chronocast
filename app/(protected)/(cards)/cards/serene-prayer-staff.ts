@@ -14,7 +14,7 @@ export default defineCard({
   price: 140,
   cost: 2,
   attack: 3,
-  durability: 2,
+  durability: 3,
   onPlay(ctx) {
     for (const unit of tribeAllies(ctx, ctx.owner, 'magus')) {
       const ref = slotOf(ctx, unit)

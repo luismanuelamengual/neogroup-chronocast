@@ -10,10 +10,10 @@ export default defineCard({
   restriction: { sides: ['eclipse'] },
   rarity: 'common',
   price: 60,
-  cost: 4,
+  cost: 3,
   tribe: 'undead',
   attack: 3,
-  health: 8,
+  health: 5,
   onDeath(ctx) {
     poison(ctx, { player: ctx.opponent, slot: 'hero' }, 3)
   },

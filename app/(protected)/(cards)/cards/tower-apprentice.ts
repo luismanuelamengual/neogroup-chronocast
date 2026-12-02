@@ -10,10 +10,10 @@ export default defineCard({
   restriction: { factions: ['arcane'] },
   rarity: 'common',
   price: 60,
-  cost: 2,
+  cost: 1,
   tribe: 'magus',
   attack: 2,
-  health: 3,
+  health: 2,
   spellPower: 1,
   ai: { value: 2, tags: ['spellPower'] },
   art: {

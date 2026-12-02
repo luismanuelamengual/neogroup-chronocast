@@ -14,7 +14,7 @@ export default defineCard({
   element: 'ice',
   price: 1200,
   cost: 4,
-  attack: 5,
+  attack: 6,
   durability: 3,
   onAttack(ctx, target) {
     if (target.slot !== 'hero') {

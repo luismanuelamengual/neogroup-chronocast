@@ -12,11 +12,11 @@ export default defineCard({
   element: 'sonic',
   weak: ['lightning'],
   price: 140,
-  cost: 4,
+  cost: 3,
   tribe: 'cyborg',
   keywords: ['quick'],
   attack: 2,
-  health: 8,
+  health: 6,
   onDeath(ctx) {
     buffTribe(ctx, ctx.owner, 'cyborg', 1, 1)
   },

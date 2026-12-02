@@ -11,11 +11,11 @@ export default defineCard({
   rarity: 'common',
   resist: ['ice'],
   price: 60,
-  cost: 4,
+  cost: 3,
   tribe: 'caveborn',
   keywords: ['charge'],
   attack: 3,
-  health: 8,
+  health: 7,
   onAttack(ctx, target) {
     markPrey(ctx, target)
   },

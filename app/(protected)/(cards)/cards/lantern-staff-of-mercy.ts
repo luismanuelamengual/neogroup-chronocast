@@ -13,7 +13,7 @@ export default defineCard({
   rarity: 'rare',
   price: 420,
   cost: 3,
-  attack: 4,
+  attack: 5,
   durability: 4,
   onAttack(ctx) {
     const unit = randomAlly(ctx, ctx.owner)

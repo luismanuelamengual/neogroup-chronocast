@@ -15,7 +15,7 @@ export default defineCard({
   price: 50,
   cost: 2,
   keywords: ['poison'],
-  attack: 2,
+  attack: 3,
   durability: 2,
   onAttack(ctx, target) {
     const unit = unitAt(ctx, target)

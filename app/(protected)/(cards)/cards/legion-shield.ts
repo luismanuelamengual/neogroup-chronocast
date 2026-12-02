@@ -13,7 +13,7 @@ export default defineCard({
   rarity: 'uncommon',
   price: 150,
   cost: 3,
-  durability: 4,
+  durability: 5,
   armor: 2,
   onPlay(ctx) {
     buffTribe(ctx, ctx.owner, 'legionnaire', 0, 2)

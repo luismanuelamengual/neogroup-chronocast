@@ -12,11 +12,11 @@ export default defineCard({
   resist: ['fire'],
   weak: ['ice'],
   price: 60,
-  cost: 4,
+  cost: 3,
   tribe: 'drake',
   keywords: ['flying'],
   attack: 4,
-  health: 9,
+  health: 8,
   onEnter(ctx) {
     seekTribe(ctx, ctx.owner, 'drake', 'top')
   },

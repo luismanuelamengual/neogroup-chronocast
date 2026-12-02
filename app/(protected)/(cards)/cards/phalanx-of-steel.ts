@@ -10,11 +10,11 @@ export default defineCard({
   restriction: {},
   rarity: 'common',
   price: 50,
-  cost: 2,
+  cost: 1,
   tribe: 'legionnaire',
   keywords: ['cleave'],
   attack: 1,
-  health: 6,
+  health: 2,
   onEnter(ctx) {
     const unit = self(ctx)
 

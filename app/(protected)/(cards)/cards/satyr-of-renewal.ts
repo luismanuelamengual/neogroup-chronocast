@@ -12,9 +12,9 @@ export default defineCard({
   resist: ['arcane'],
   weak: ['shadow'],
   price: 50,
-  cost: 4,
+  cost: 3,
   tribe: 'fae',
-  attack: 3,
+  attack: 2,
   health: 5,
   onPhaseStart(ctx) {
     for (const unit of tribeAllies(ctx, ctx.owner, 'fae')) {

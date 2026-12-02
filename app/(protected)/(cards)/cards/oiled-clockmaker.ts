@@ -10,12 +10,12 @@ export default defineCard({
   restriction: { factions: ['clockwork'], sides: ['dawn'] },
   rarity: 'common',
   price: 60,
-  cost: 4,
+  cost: 3,
   tribe: 'inventor',
   keywords: ['thorns'],
   thorns: 3,
   attack: 3,
-  health: 10,
+  health: 8,
   onAllyEnter(ctx, ally) {
     if (isTribe(ally, 'inventor')) {
       repairArmor(ctx, ctx.owner, 1)

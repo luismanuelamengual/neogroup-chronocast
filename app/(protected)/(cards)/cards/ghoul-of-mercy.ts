@@ -12,9 +12,9 @@ export default defineCard({
   rarity: 'rare',
   resist: ['shadow', 'ice'],
   price: 600,
-  cost: 5,
+  cost: 6,
   tribe: 'undead',
-  attack: 9,
+  attack: 10,
   health: 12,
   onDeath(ctx) {
     for (const unit of tribeAllies(ctx, ctx.owner, 'undead', true)) {

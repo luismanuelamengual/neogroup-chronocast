@@ -11,10 +11,10 @@ export default defineCard({
   restriction: { factions: ['clockwork'], sides: ['dawn'] },
   rarity: 'uncommon',
   price: 160,
-  cost: 4,
+  cost: 3,
   tribe: 'inventor',
   keywords: ['shield'],
-  attack: 5,
+  attack: 4,
   health: 7,
   onEnter(ctx) {
     for (const unit of tribeAllies(ctx, ctx.owner, 'inventor', true)) {

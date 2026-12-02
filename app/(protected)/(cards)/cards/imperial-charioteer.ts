@@ -10,11 +10,11 @@ export default defineCard({
   restriction: { factions: ['bronze'], sides: ['dawn'] },
   rarity: 'uncommon',
   price: 160,
-  cost: 4,
+  cost: 3,
   tribe: 'legionnaire',
   keywords: ['guardian', 'retaliate'],
   attack: 2,
-  health: 10,
+  health: 7,
   onDeath(ctx) {
     buffTribe(ctx, ctx.owner, 'legionnaire', 1, 1)
   },

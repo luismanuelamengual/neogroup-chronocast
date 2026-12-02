@@ -12,7 +12,7 @@ export default defineCard({
   rarity: 'common',
   price: 50,
   cost: 3,
-  durability: 4,
+  durability: 5,
   armor: 1,
   modifyDamage(ctx, target, amount) {
     return target.player === ctx.owner && target.slot === 'hero' ? amount - Math.min(3, artifactCount(ctx)) : amount

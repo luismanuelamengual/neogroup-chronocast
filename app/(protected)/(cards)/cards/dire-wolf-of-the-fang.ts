@@ -10,11 +10,11 @@ export default defineCard({
   restriction: { factions: ['primal'] },
   rarity: 'common',
   price: 50,
-  cost: 4,
+  cost: 3,
   tribe: 'beast',
   keywords: ['charge'],
   attack: 2,
-  health: 5,
+  health: 2,
   onEnter(ctx) {
     const count = tribeAllies(ctx, ctx.owner, 'beast', true).length
 

@@ -14,7 +14,7 @@ export default defineCard({
   price: 120,
   cost: 3,
   armor: 1,
-  durability: 4,
+  durability: 5,
   onPlay(ctx) {
     for (const unit of tribeAllies(ctx, ctx.owner, 'fae')) {
       buff(ctx, unit, 1, 2)

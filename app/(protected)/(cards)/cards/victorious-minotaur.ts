@@ -13,11 +13,11 @@ export default defineCard({
   resist: ['earth'],
   weak: ['acid'],
   price: 140,
-  cost: 4,
+  cost: 3,
   tribe: 'colossus',
   keywords: ['guardian', 'retaliate'],
   attack: 2,
-  health: 8,
+  health: 4,
   onDamaged(ctx) {
     for (const unit of tribeAllies(ctx, ctx.owner, 'colossus', true)) {
       buff(ctx, unit, 1, 0)

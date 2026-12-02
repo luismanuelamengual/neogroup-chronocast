@@ -14,7 +14,7 @@ export default defineCard({
   cost: 3,
   keywords: ['ranged', 'unique'],
   attack: 5,
-  durability: 4,
+  durability: 5,
   onPlay(ctx) {
     for (const unit of tribeAllies(ctx, ctx.owner, 'saurian')) {
       buff(ctx, unit, 1, 2)

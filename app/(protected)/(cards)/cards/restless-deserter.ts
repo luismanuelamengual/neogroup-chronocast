@@ -11,10 +11,10 @@ export default defineCard({
   restriction: {},
   rarity: 'common',
   price: 60,
-  cost: 4,
+  cost: 3,
   keywords: ['guardian', 'retaliate'],
   attack: 3,
-  health: 10,
+  health: 6,
   onEnter(ctx) {
     gainEnergy(ctx, ctx.owner, 1)
   },

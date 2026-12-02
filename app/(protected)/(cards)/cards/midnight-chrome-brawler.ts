@@ -12,10 +12,10 @@ export default defineCard({
   element: 'shadow',
   weak: ['lightning'],
   price: 160,
-  cost: 4,
+  cost: 3,
   tribe: 'cyborg',
   keywords: ['retaliate'],
-  attack: 5,
+  attack: 3,
   health: 6,
   onDamaged(ctx) {
     const unit = self(ctx)

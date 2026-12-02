@@ -12,9 +12,9 @@ export default defineCard({
   element: 'acid',
   weak: ['ice'],
   price: 180,
-  cost: 4,
+  cost: 3,
   tribe: 'saurian',
-  attack: 5,
+  attack: 3,
   health: 9,
   onEnter(ctx) {
     for (const unit of tribeAllies(ctx, ctx.owner, 'saurian', true)) {

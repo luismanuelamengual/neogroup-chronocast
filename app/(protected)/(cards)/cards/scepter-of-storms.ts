@@ -16,7 +16,7 @@ export default defineCard({
   cost: 2,
   keywords: ['ranged'],
   attack: 2,
-  durability: 2,
+  durability: 3,
   onOwnerPlay(ctx, card) {
     if (isSpell(card)) {
       repairWeapon(ctx, ctx.owner, 1)

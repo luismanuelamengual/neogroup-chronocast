@@ -12,9 +12,9 @@ export default defineCard({
   rarity: 'common',
   weak: ['ice'],
   price: 60,
-  cost: 3,
+  cost: 2,
   tribe: 'saurian',
-  attack: 3,
+  attack: 2,
   health: 7,
   onEnter(ctx) {
     summonCard(ctx, ctx.owner, 'raptor-hatchling')

@@ -14,7 +14,7 @@ export default defineCard({
   price: 420,
   cost: 3,
   keywords: ['unique'],
-  attack: 5,
+  attack: 6,
   durability: 4,
   onAttack(ctx) {
     const candidates = tribeAllies(ctx, ctx.owner, 'netrunner')

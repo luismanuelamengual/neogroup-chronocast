@@ -14,7 +14,7 @@ export default defineCard({
   price: 40,
   cost: 2,
   keywords: ['lifesteal'],
-  attack: 1,
+  attack: 2,
   durability: 2,
   onAttack(ctx) {
     for (const unit of alliesOf(ctx, ctx.owner)) {

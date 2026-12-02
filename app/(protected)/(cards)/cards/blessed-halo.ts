@@ -14,7 +14,7 @@ export default defineCard({
   price: 140,
   cost: 3,
   armor: 2,
-  durability: 3,
+  durability: 5,
   onPlay(ctx) {
     buffAllies(ctx, ctx.owner, 0, 1)
   },

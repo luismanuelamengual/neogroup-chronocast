@@ -14,7 +14,7 @@ export default defineCard({
   price: 1100,
   cost: 4,
   armor: 3,
-  durability: 4,
+  durability: 5,
   onPlay(ctx) {
     const unit = randomAlly(ctx, ctx.opponent)
 

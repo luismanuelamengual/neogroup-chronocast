@@ -12,7 +12,7 @@ export default defineCard({
   rarity: 'uncommon',
   price: 150,
   cost: 3,
-  durability: 3,
+  durability: 4,
   armor: 2,
   onPhaseStart(ctx) {
     if (consume(ctx, 1)) {

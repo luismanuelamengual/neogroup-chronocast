@@ -14,10 +14,10 @@ export default defineCard({
   resist: ['fire'],
   weak: ['ice'],
   price: 520,
-  cost: 5,
+  cost: 6,
   tribe: 'drake',
   keywords: ['flying'],
-  attack: 7,
+  attack: 9,
   health: 9,
   onDeath(ctx, unit) {
     const killer = killerOf(unit)

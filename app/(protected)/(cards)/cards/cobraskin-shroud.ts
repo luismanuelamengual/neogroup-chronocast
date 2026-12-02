@@ -14,7 +14,7 @@ export default defineCard({
   price: 160,
   cost: 3,
   armor: 1,
-  durability: 5,
+  durability: 6,
   onPlay(ctx) {
     drainChronosCapacity(ctx, ctx.owner, 1)
     drainChronosCapacity(ctx, ctx.opponent, 1)

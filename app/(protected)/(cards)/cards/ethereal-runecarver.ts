@@ -12,11 +12,11 @@ export default defineCard({
   element: 'arcane',
   resist: ['arcane'],
   price: 50,
-  cost: 3,
+  cost: 2,
   tribe: 'magus',
   keywords: ['ranged'],
   attack: 2,
-  health: 4,
+  health: 3,
   onEnter(ctx) {
     seekTribe(ctx, ctx.owner, 'magus', 'top')
   },

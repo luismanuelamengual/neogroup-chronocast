@@ -14,7 +14,7 @@ export default defineCard({
   price: 160,
   cost: 3,
   attack: 2,
-  durability: 5,
+  durability: 6,
   ability: {
     name: 'Ponder',
     text: 'Draw a card.',

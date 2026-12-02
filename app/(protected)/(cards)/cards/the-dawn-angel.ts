@@ -12,10 +12,10 @@ export default defineCard({
   price: 2320,
   resist: ['arcane'],
   weak: ['shadow'],
-  cost: 5,
+  cost: 6,
   tribe: 'fae',
   keywords: ['flying', 'shield', 'unique'],
-  attack: 7,
+  attack: 9,
   health: 13,
   onEnter(ctx) {
     reviveFromDiscard(ctx, ctx.owner)

@@ -13,11 +13,11 @@ export default defineCard({
   element: 'shadow',
   resist: ['shadow', 'ice'],
   price: 50,
-  cost: 4,
+  cost: 3,
   tribe: 'undead',
   keywords: ['retaliate'],
   attack: 2,
-  health: 9,
+  health: 8,
   onDeath(ctx) {
     if (discardSize(ctx, ctx.owner) >= 8) {
       summonCard(ctx, ctx.owner, 'risen-skeleton')

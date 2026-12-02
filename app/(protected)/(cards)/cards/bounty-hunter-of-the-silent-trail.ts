@@ -10,9 +10,9 @@ export default defineCard({
   restriction: {},
   rarity: 'uncommon',
   price: 140,
-  cost: 4,
+  cost: 3,
   keywords: ['quick'],
-  attack: 3,
+  attack: 2,
   health: 6,
   onDeath(ctx) {
     const unit = randomAlly(ctx, ctx.opponent)

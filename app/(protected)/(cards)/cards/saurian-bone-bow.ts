@@ -13,7 +13,7 @@ export default defineCard({
   price: 400,
   cost: 4,
   attack: 4,
-  durability: 3,
+  durability: 4,
   preyBonus: 3,
   ai: { value: 4, tags: ['prey'] },
   art: {

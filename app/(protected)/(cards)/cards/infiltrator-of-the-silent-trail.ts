@@ -11,10 +11,10 @@ export default defineCard({
   restriction: { sides: ['dawn'] },
   rarity: 'common',
   price: 50,
-  cost: 3,
+  cost: 2,
   tribe: 'netrunner',
   attack: 2,
-  health: 8,
+  health: 5,
   onDeath(ctx) {
     drainEnergy(ctx, ctx.opponent, 2)
   },

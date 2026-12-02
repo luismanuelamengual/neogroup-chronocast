@@ -145,8 +145,8 @@ describe("the heroes' abilities", () => {
 
     expect(fails).toEqual([])
     expect(next.players.b.hero.health).toBe(health - 4)
-    expect(next.players.b.allies[0]!.health).toBe(9 - 4)
-    expect(next.players.b.allies[1]!.health).toBe(9 - 4)
+    expect(next.players.b.allies[0]!.health).toBe(8 - 4)
+    expect(next.players.b.allies[1]!.health).toBe(8 - 4)
 
     const twice = run(
       match('ilyra-starweaver', { b: ['faithful-wanderer'] }),
@@ -543,15 +543,15 @@ describe("the heroes' abilities", () => {
     const first = resolvePhase(state, { a: plan(ability(), attack('a')), b: plan({ kind: 'wait' }, attack('b')) }).state
 
     // 4 attack: 4 + 3 to the rival's ally, 4 - 2 to Varro's.
-    expect(first.players.b.allies[0]!.health).toBe(9 - 7)
-    expect(first.players.a.allies[0]!.health).toBe(9 - 2)
+    expect(first.players.b.allies[0]!.health).toBe(8 - 7)
+    expect(first.players.a.allies[0]!.health).toBe(8 - 2)
     // Gone when the next phase starts: the same attacks deal their plain 4.
     expect(first.players.a.boons).toEqual([])
 
     const second = resolvePhase(first, { a: plan(attack('a')), b: plan(attack('b')) }).state
 
     expect(second.players.b.allies[0]).toBeNull()
-    expect(second.players.a.allies[0]!.health).toBe(9 - 2 - 4)
+    expect(second.players.a.allies[0]!.health).toBe(8 - 2 - 4)
   })
 
   it('Malachar deals 1 shadow damage to the enemy hero each time he plays a spell', () => {

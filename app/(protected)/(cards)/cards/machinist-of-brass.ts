@@ -10,10 +10,10 @@ export default defineCard({
   restriction: { factions: ['clockwork'], sides: ['dawn'] },
   rarity: 'common',
   price: 50,
-  cost: 4,
+  cost: 3,
   tribe: 'inventor',
-  attack: 4,
-  health: 6,
+  attack: 3,
+  health: 5,
   ability: {
     name: 'Inspire',
     text: 'An ally of yours gains +1 attack and +2 health.',

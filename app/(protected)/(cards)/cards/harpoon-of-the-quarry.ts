@@ -14,7 +14,7 @@ export default defineCard({
   price: 160,
   cost: 4,
   attack: 4,
-  durability: 4,
+  durability: 6,
   effortlessRetaliate: true,
   onPlay(ctx) {
     damageRandomAlly(ctx, ctx.opponent, 4)

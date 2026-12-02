@@ -11,10 +11,10 @@ export default defineCard({
   rarity: 'common',
   resist: ['light'],
   price: 50,
-  cost: 3,
+  cost: 2,
   tribe: 'oracle',
   attack: 3,
-  health: 6,
+  health: 5,
   onEnter(ctx) {
     seekTribe(ctx, ctx.owner, 'oracle', 'top')
   },

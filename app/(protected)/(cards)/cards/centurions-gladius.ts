@@ -12,7 +12,7 @@ export default defineCard({
   rarity: 'rare',
   price: 450,
   cost: 3,
-  attack: 3,
+  attack: 4,
   durability: 3,
   attackBonus(ctx, attacker) {
     return attacker.slot === 'hero' && hasPanoply(ctx) ? 2 : 0

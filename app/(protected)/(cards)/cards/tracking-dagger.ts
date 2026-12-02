@@ -13,7 +13,7 @@ export default defineCard({
   rarity: 'exotic',
   price: 3160,
   cost: 6,
-  attack: 4,
+  attack: 5,
   durability: 4,
   onAttack(ctx, target) {
     if (target.slot !== 'hero') {

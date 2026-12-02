@@ -13,11 +13,11 @@ export default defineCard({
   resist: ['fire'],
   weak: ['ice'],
   price: 160,
-  cost: 4,
+  cost: 3,
   tribe: 'drake',
   keywords: ['shield'],
   attack: 2,
-  health: 9,
+  health: 7,
   onDeath(ctx) {
     damageRandomAlly(ctx, ctx.opponent, 4)
   },

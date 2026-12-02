@@ -11,8 +11,8 @@ export default defineCard({
   restriction: {},
   rarity: 'uncommon',
   price: 160,
-  cost: 4,
-  attack: 5,
+  cost: 3,
+  attack: 3,
   health: 6,
   onEnter(ctx) {
     if (alliesOf(ctx, ctx.owner).length < alliesOf(ctx, ctx.opponent).length) {

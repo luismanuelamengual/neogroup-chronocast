@@ -12,10 +12,10 @@ export default defineCard({
   resist: ['earth'],
   weak: ['acid'],
   price: 40,
-  cost: 4,
+  cost: 3,
   tribe: 'colossus',
   keywords: ['shield'],
-  attack: 3,
+  attack: 2,
   health: 3,
   onEnter(ctx) {
     buffTribe(ctx, ctx.owner, 'colossus', 1, 1, true)

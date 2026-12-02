@@ -11,9 +11,9 @@ export default defineCard({
   restriction: {},
   rarity: 'uncommon',
   price: 200,
-  cost: 4,
+  cost: 3,
   tribe: 'drifter',
-  attack: 6,
+  attack: 4,
   health: 11,
   onEnter(ctx) {
     wearArmor(ctx, ctx.opponent, 2)

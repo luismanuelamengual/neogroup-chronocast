@@ -12,10 +12,10 @@ export default defineCard({
   rarity: 'uncommon',
   element: 'acid',
   price: 180,
-  cost: 4,
+  cost: 3,
   tribe: 'netrunner',
   attack: 4,
-  health: 9,
+  health: 7,
   onEnter(ctx) {
     poisonAllAllies(ctx, ctx.opponent, 1)
   },

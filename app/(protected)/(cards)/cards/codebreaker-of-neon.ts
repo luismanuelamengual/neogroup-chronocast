@@ -10,10 +10,10 @@ export default defineCard({
   restriction: { factions: ['neon'], sides: ['dawn'] },
   rarity: 'uncommon',
   price: 180,
-  cost: 4,
+  cost: 3,
   tribe: 'netrunner',
   keywords: ['quick'],
-  attack: 5,
+  attack: 3,
   health: 7,
   onDeath(ctx) {
     buffTribe(ctx, ctx.owner, 'netrunner', 1, 1)

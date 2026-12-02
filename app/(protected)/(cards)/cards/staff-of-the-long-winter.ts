@@ -13,7 +13,7 @@ export default defineCard({
   rarity: 'epic',
   price: 1250,
   cost: 4,
-  attack: 4,
+  attack: 5,
   durability: 3,
   onAttack(ctx, target) {
     freeze(ctx, target)

@@ -10,10 +10,10 @@ export default defineCard({
   restriction: { sides: ['dawn'] },
   rarity: 'uncommon',
   price: 160,
-  cost: 4,
+  cost: 3,
   tribe: 'oracle',
   attack: 3,
-  health: 7,
+  health: 4,
   onPhaseStart(ctx) {
     const hurt = alliesOf(ctx, ctx.owner).sort((a, b) => b.maxHealth - b.health - (a.maxHealth - a.health))[0]
     const ref = hurt ? slotOf(ctx, hurt) : null

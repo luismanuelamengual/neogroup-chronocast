@@ -11,9 +11,9 @@ export default defineCard({
   rarity: 'uncommon',
   element: 'wind',
   price: 140,
-  cost: 4,
+  cost: 3,
   tribe: 'netrunner',
-  attack: 4,
+  attack: 2,
   health: 3,
   ability: {
     name: 'Daze',

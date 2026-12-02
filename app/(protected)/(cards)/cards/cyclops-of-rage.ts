@@ -12,10 +12,10 @@ export default defineCard({
   resist: ['earth'],
   weak: ['acid'],
   price: 60,
-  cost: 4,
+  cost: 3,
   tribe: 'colossus',
   attack: 4,
-  health: 9,
+  health: 8,
   onEnter(ctx) {
     damageEnemyHero(ctx, 1 * tribeAllies(ctx, ctx.owner, 'colossus').length)
   },

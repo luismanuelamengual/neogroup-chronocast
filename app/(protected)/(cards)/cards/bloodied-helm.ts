@@ -14,7 +14,7 @@ export default defineCard({
   price: 1200,
   cost: 4,
   armor: 3,
-  durability: 4,
+  durability: 5,
   onPlay(ctx) {
     for (const unit of tribeAllies(ctx, ctx.owner, 'colossus')) {
       const ref = slotOf(ctx, unit)

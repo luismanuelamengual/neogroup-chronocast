@@ -14,7 +14,7 @@ export default defineCard({
   price: 480,
   cost: 4,
   attack: 5,
-  durability: 4,
+  durability: 5,
   onPlay(ctx) {
     destroyArmor(ctx, ctx.opponent)
   },

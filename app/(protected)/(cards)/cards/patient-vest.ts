@@ -14,7 +14,7 @@ export default defineCard({
   price: 420,
   cost: 3,
   armor: 3,
-  durability: 3,
+  durability: 4,
   modifyDamage(ctx, target, amount) {
     const unit = target.slot !== 'hero' && isAllyOf(ctx, target, ctx.owner) ? unitAt(ctx, target) : null
 

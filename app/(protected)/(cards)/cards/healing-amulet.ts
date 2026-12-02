@@ -14,7 +14,7 @@ export default defineCard({
   price: 2300,
   cost: 3,
   armor: 4,
-  durability: 4,
+  durability: 5,
   onPhaseStart(ctx) {
     healAllAllies(ctx, ctx.owner, 1)
   },

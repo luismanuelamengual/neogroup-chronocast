@@ -12,9 +12,9 @@ export default defineCard({
   rarity: 'uncommon',
   element: 'time',
   price: 180,
-  cost: 4,
+  cost: 3,
   keywords: ['ranged'],
-  attack: 5,
+  attack: 3,
   health: 6,
   onDeath(ctx) {
     discardRandom(ctx, ctx.opponent)

@@ -11,10 +11,10 @@ export default defineCard({
   restriction: { sides: ['eclipse'] },
   rarity: 'rare',
   price: 450,
-  cost: 5,
+  cost: 6,
   tribe: 'colossus',
-  attack: 5,
-  health: 7,
+  attack: 6,
+  health: 8,
   onEnter(ctx) {
     const unit = self(ctx)
 

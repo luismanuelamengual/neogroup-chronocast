@@ -11,9 +11,9 @@ export default defineCard({
   restriction: { factions: ['neon'], sides: ['dawn'] },
   rarity: 'uncommon',
   price: 160,
-  cost: 4,
+  cost: 3,
   tribe: 'enforcer',
-  attack: 5,
+  attack: 3,
   health: 6,
   onDeath(ctx, unit) {
     const killer = killerOf(unit)

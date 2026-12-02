@@ -10,11 +10,11 @@ export default defineCard({
   restriction: { factions: ['primal'] },
   rarity: 'legendary',
   price: 2320,
-  cost: 5,
+  cost: 6,
   tribe: 'beast',
   keywords: ['unique', 'retaliate'],
   attack: 5,
-  health: 14,
+  health: 15,
   onAllyEnter(ctx, ally) {
     if (isTribe(ally, 'beast')) {
       buff(ctx, ally, 1, 1)

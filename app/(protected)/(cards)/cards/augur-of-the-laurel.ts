@@ -11,11 +11,11 @@ export default defineCard({
   rarity: 'common',
   resist: ['light'],
   price: 50,
-  cost: 4,
+  cost: 3,
   tribe: 'oracle',
   keywords: ['guardian'],
   attack: 1,
-  health: 7,
+  health: 4,
   onPhaseStart(ctx) {
     for (const unit of neighbors(ctx)) {
       const ref = slotOf(ctx, unit)

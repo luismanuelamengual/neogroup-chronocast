@@ -12,11 +12,11 @@ export default defineCard({
   resist: ['earth'],
   weak: ['acid'],
   price: 1400,
-  cost: 5,
+  cost: 6,
   tribe: 'colossus',
   keywords: ['guardian', 'retaliate'],
-  attack: 6,
-  health: 15,
+  attack: 7,
+  health: 16,
   onDeath(ctx) {
     buffAllies(ctx, ctx.owner, 0, 3)
   },

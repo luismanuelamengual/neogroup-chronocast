@@ -13,7 +13,7 @@ export default defineCard({
   rarity: 'epic',
   price: 1200,
   cost: 4,
-  attack: 3,
+  attack: 4,
   durability: 4,
   onAttack(ctx, target) {
     const victim = unitAt(ctx, target)

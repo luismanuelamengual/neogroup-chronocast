@@ -10,9 +10,9 @@ export default defineCard({
   restriction: { sides: ['dawn'] },
   rarity: 'common',
   price: 60,
-  cost: 3,
+  cost: 2,
   tribe: 'legionnaire',
-  attack: 3,
+  attack: 2,
   health: 4,
   onEnter(ctx) {
     repairGear(ctx, ctx.owner, 1)

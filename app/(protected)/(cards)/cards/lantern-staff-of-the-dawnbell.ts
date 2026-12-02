@@ -15,7 +15,7 @@ export default defineCard({
   cost: 3,
   keywords: ['lifesteal'],
   attack: 4,
-  durability: 3,
+  durability: 7,
   onPlay(ctx) {
     for (const unit of tribeAllies(ctx, ctx.owner, 'magus')) {
       grantKeyword(ctx, unit, 'lifesteal')

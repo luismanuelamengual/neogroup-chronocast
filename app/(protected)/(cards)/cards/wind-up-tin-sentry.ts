@@ -12,10 +12,10 @@ export default defineCard({
   resist: ['acid'],
   weak: ['lightning'],
   price: 60,
-  cost: 4,
+  cost: 3,
   tribe: 'automaton',
   keywords: ['shield'],
-  attack: 6,
+  attack: 4,
   health: 7,
   onEnter(ctx) {
     seekTribe(ctx, ctx.owner, 'automaton', 'top')

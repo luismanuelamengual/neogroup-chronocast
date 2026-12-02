@@ -13,7 +13,7 @@ export default defineCard({
   price: 420,
   cost: 4,
   keywords: ['ranged', 'unique'],
-  attack: 5,
+  attack: 7,
   durability: 4,
   onAttack(ctx, target) {
     const unit = unitAt(ctx, target)

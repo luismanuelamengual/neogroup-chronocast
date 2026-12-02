@@ -13,7 +13,7 @@ export default defineCard({
   rarity: 'common',
   price: 50,
   cost: 2,
-  attack: 3,
+  attack: 4,
   durability: 2,
   onAttack(ctx) {
     wearArmor(ctx, ctx.opponent, 1)

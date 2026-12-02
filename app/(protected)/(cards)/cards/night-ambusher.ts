@@ -10,10 +10,10 @@ export default defineCard({
   restriction: { sides: ['dawn'] },
   rarity: 'rare',
   price: 420,
-  cost: 5,
+  cost: 6,
   tribe: 'netrunner',
   keywords: ['stealth'],
-  attack: 5,
+  attack: 6,
   health: 4,
   attackBonus(ctx, attacker, target) {
     const prey = unitAt(ctx, target)

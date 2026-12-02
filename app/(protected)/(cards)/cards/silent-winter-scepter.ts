@@ -15,7 +15,7 @@ export default defineCard({
   cost: 3,
   element: 'ice',
   attack: 2,
-  durability: 5,
+  durability: 6,
   onAnyAllyEnter(ctx, ally) {
     freezeAlly(ctx, ally, 2)
   },

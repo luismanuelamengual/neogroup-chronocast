@@ -11,7 +11,7 @@ export default defineCard({
   rarity: 'uncommon',
   price: 150,
   cost: 3,
-  durability: 4,
+  durability: 5,
   armor: 1,
   spellPower: 1,
   freezingSpells: true,

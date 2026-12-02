@@ -12,10 +12,10 @@ export default defineCard({
   resist: ['fire'],
   weak: ['ice'],
   price: 40,
-  cost: 3,
+  cost: 2,
   tribe: 'drake',
   attack: 1,
-  health: 3,
+  health: 2,
   onAllyEnter(ctx, ally) {
     if (isTribe(ally, 'drake')) {
       buff(ctx, ally, 1, 1)

@@ -14,7 +14,7 @@ export default defineCard({
   price: 50,
   cost: 3,
   armor: 2,
-  durability: 3,
+  durability: 4,
   onPlay(ctx) {
     for (const unit of alliesOf(ctx, ctx.owner)) {
       buffThisPhase(ctx, unit, 1)

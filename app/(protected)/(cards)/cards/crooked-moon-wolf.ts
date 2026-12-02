@@ -11,9 +11,9 @@ export default defineCard({
   restriction: { factions: ['primal'] },
   rarity: 'common',
   price: 60,
-  cost: 4,
+  cost: 3,
   tribe: 'beast',
-  attack: 5,
+  attack: 3,
   health: 8,
   onPhaseStart(ctx) {
     const unit = self(ctx)

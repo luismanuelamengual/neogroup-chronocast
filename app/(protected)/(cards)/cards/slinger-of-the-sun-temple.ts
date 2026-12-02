@@ -12,10 +12,10 @@ export default defineCard({
   rarity: 'common',
   element: 'light',
   price: 60,
-  cost: 4,
+  cost: 3,
   tribe: 'legionnaire',
   attack: 3,
-  health: 7,
+  health: 5,
   onEnter(ctx) {
     summonCard(ctx, ctx.owner, 'hoplite-conscript')
   },

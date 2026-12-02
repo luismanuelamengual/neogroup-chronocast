@@ -10,10 +10,10 @@ export default defineCard({
   restriction: { factions: ['neon'] },
   rarity: 'common',
   price: 60,
-  cost: 4,
+  cost: 3,
   tribe: 'cyborg',
   attack: 4,
-  health: 10,
+  health: 8,
   attackBonus(ctx, attacker) {
     const unit = self(ctx)
 

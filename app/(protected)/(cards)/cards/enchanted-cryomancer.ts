@@ -11,11 +11,11 @@ export default defineCard({
   rarity: 'common',
   resist: ['arcane'],
   price: 60,
-  cost: 4,
+  cost: 3,
   tribe: 'magus',
   keywords: ['ranged'],
-  attack: 3,
-  health: 6,
+  attack: 2,
+  health: 5,
   onEnter(ctx) {
     const frozen = alliesOf(ctx, ctx.opponent).find((unit) => ctx.engine.isFrozen(unit))
 

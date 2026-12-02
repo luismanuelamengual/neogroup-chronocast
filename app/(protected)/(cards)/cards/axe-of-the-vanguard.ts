@@ -13,7 +13,7 @@ export default defineCard({
   rarity: 'epic',
   price: 1210,
   cost: 4,
-  attack: 5,
+  attack: 6,
   durability: 3,
   onAttack(ctx, target) {
     for (const ref of slotsNextTo(ctx, target)) {

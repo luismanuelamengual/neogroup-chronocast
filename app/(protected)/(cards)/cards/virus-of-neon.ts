@@ -11,11 +11,11 @@ export default defineCard({
   rarity: 'uncommon',
   element: 'acid',
   price: 160,
-  cost: 4,
+  cost: 3,
   tribe: 'netrunner',
   keywords: ['stealth'],
   attack: 3,
-  health: 8,
+  health: 5,
   onEnter(ctx) {
     gainEnergy(ctx, ctx.owner, enhancedAllies(ctx, ctx.owner).length)
   },

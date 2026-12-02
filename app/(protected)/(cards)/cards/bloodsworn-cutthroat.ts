@@ -10,10 +10,10 @@ export default defineCard({
   restriction: {},
   rarity: 'common',
   price: 50,
-  cost: 4,
+  cost: 3,
   tribe: 'enforcer',
   keywords: ['stealth'],
-  attack: 4,
+  attack: 3,
   health: 3,
   onAttack(ctx, target) {
     const victim = unitAt(ctx, target)

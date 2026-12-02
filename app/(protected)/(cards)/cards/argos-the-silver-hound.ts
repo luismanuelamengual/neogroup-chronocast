@@ -10,9 +10,9 @@ export default defineCard({
   restriction: { factions: ['bronze'] },
   rarity: 'common',
   price: 60,
-  cost: 4,
+  cost: 3,
   keywords: ['quick'],
-  attack: 4,
+  attack: 3,
   health: 6,
   onEnter(ctx) {
     boostWeapon(ctx, ctx.owner, 1, 1)

@@ -13,7 +13,7 @@ export default defineCard({
   price: 1100,
   cost: 4,
   keywords: ['ranged', 'unique'],
-  attack: 5,
+  attack: 6,
   durability: 4,
   onAttack(ctx) {
     for (const unit of tribeAllies(ctx, ctx.owner, 'caveborn')) {

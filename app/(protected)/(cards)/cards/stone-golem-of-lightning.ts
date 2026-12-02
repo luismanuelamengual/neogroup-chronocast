@@ -13,10 +13,10 @@ export default defineCard({
   resist: ['earth'],
   weak: ['wind'],
   price: 2400,
-  cost: 5,
+  cost: 6,
   tribe: 'elemental',
   keywords: ['retaliate'],
-  attack: 7,
+  attack: 9,
   health: 14,
   onEnter(ctx) {
     damage(ctx, { player: ctx.opponent, slot: 'hero' }, 7, 'earth')

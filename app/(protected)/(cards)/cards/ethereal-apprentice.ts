@@ -12,10 +12,10 @@ export default defineCard({
   element: 'arcane',
   resist: ['arcane'],
   price: 60,
-  cost: 4,
+  cost: 3,
   tribe: 'magus',
   attack: 2,
-  health: 10,
+  health: 6,
   onEnter(ctx) {
     const victim = randomAlly(ctx, ctx.opponent)
     const ref = victim && slotOf(ctx, victim)

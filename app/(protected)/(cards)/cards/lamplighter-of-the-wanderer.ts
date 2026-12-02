@@ -10,11 +10,11 @@ export default defineCard({
   restriction: {},
   rarity: 'common',
   price: 50,
-  cost: 4,
+  cost: 3,
   tribe: 'drifter',
   keywords: ['charge'],
-  attack: 3,
-  health: 5,
+  attack: 2,
+  health: 4,
   onEnter(ctx) {
     buffTribe(ctx, ctx.owner, 'drifter', 1, 1, true)
   },

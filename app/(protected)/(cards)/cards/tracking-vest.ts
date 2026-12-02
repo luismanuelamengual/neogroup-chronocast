@@ -14,7 +14,7 @@ export default defineCard({
   price: 160,
   cost: 2,
   armor: 2,
-  durability: 5,
+  durability: 6,
   onPlay(ctx) {
     const prey = randomAlly(ctx, ctx.opponent)
 

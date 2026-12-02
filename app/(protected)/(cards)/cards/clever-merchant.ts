@@ -11,10 +11,10 @@ export default defineCard({
   restriction: {},
   rarity: 'uncommon',
   price: 140,
-  cost: 4,
+  cost: 3,
   tribe: 'drifter',
   attack: 3,
-  health: 6,
+  health: 5,
   onEnter(ctx) {
     destroyArtifact(ctx, ctx.opponent)
   },

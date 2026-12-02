@@ -14,7 +14,7 @@ export default defineCard({
   price: 150,
   cost: 3,
   attack: 3,
-  durability: 3,
+  durability: 4,
   attackBonus(ctx) {
     return enhancedAllies(ctx, ctx.owner).length > 0 ? 2 : 0
   },

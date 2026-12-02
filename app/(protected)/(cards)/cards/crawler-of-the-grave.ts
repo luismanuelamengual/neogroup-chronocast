@@ -12,9 +12,9 @@ export default defineCard({
   resist: ['shadow'],
   weak: ['sonic'],
   price: 50,
-  cost: 2,
+  cost: 1,
   tribe: 'horror',
-  attack: 3,
+  attack: 1,
   health: 5,
   onEnter(ctx) {
     const unit = self(ctx)

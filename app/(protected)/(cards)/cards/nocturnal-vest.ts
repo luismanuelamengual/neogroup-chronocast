@@ -14,7 +14,7 @@ export default defineCard({
   price: 140,
   cost: 3,
   armor: 2,
-  durability: 4,
+  durability: 5,
   onPlay(ctx) {
     drainEnergy(ctx, ctx.opponent, 2)
   },

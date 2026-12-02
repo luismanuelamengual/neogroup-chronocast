@@ -13,13 +13,13 @@ export const ALLY_ATTACK = 9
 export const ALLY_HEALTH = 4
 
 /** Weapons: per point of damage over their life (attack × durability), plus per point of attack. */
-export const WEAPON_DAMAGE = 2.6
+export const WEAPON_DAMAGE = 2.1
 export const WEAPON_ATTACK = 2
 /** Weapons whose hero's retaliate doesn't wear them down: about this many points of durability saved. */
 export const EFFORTLESS_RETALIATE = 1.5
 
 /** Armors: per point of damage they stop over their life (armor × durability), plus per point of armor. */
-export const ARMOR_BLOCK = 5
+export const ARMOR_BLOCK = 4.5
 export const ARMOR_POINT = 2
 
 /**

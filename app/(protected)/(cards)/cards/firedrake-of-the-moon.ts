@@ -13,11 +13,11 @@ export default defineCard({
   resist: ['fire'],
   weak: ['ice'],
   price: 60,
-  cost: 4,
+  cost: 3,
   tribe: 'drake',
   keywords: ['flying'],
   attack: 2,
-  health: 6,
+  health: 3,
   onAllyEnter(ctx, ally) {
     if (isTribe(ally, 'drake')) {
       damageRandomAlly(ctx, ctx.opponent, 2, 'fire')

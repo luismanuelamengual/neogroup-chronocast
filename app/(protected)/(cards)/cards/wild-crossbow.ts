@@ -14,7 +14,7 @@ export default defineCard({
   price: 1280,
   cost: 4,
   attack: 6,
-  durability: 4,
+  durability: 5,
   onPlay(ctx) {
     for (const unit of alliesOf(ctx, ctx.opponent)) {
       if (isPrey(ctx, unit)) {

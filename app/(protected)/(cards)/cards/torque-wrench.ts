@@ -12,7 +12,7 @@ export default defineCard({
   rarity: 'uncommon',
   price: 170,
   cost: 2,
-  attack: 3,
+  attack: 4,
   durability: 3,
   onAttack(ctx) {
     rechargeRandom(ctx, 1)

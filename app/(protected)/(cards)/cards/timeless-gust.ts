@@ -13,11 +13,11 @@ export default defineCard({
   resist: ['wind'],
   weak: ['ice'],
   price: 200,
-  cost: 4,
+  cost: 3,
   tribe: 'elemental',
   keywords: ['guardian'],
   attack: 4,
-  health: 11,
+  health: 7,
   onDeath(ctx) {
     summonCard(ctx, ctx.owner, 'rift-spark')
   },

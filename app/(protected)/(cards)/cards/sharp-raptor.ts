@@ -11,9 +11,9 @@ export default defineCard({
   rarity: 'uncommon',
   weak: ['ice'],
   price: 200,
-  cost: 4,
+  cost: 3,
   tribe: 'saurian',
-  attack: 7,
+  attack: 4,
   health: 9,
   onDeath(ctx) {
     buffTribe(ctx, ctx.owner, 'saurian', 1, 1)

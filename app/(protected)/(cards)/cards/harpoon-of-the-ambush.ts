@@ -14,7 +14,7 @@ export default defineCard({
   price: 1210,
   cost: 4,
   keywords: ['ranged'],
-  attack: 4,
+  attack: 5,
   durability: 3,
   onAttack(ctx, target) {
     if (target.slot !== 'hero') {

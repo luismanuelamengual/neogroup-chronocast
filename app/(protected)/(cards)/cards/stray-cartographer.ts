@@ -11,9 +11,9 @@ export default defineCard({
   restriction: {},
   rarity: 'common',
   price: 40,
-  cost: 2,
-  attack: 2,
-  health: 5,
+  cost: 1,
+  attack: 1,
+  health: 3,
   onEnter(ctx) {
     seekType(ctx, ctx.owner, 'item', 'top')
   },

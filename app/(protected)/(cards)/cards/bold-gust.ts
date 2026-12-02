@@ -13,9 +13,9 @@ export default defineCard({
   resist: ['wind'],
   weak: ['ice'],
   price: 600,
-  cost: 5,
+  cost: 6,
   tribe: 'elemental',
-  attack: 8,
+  attack: 10,
   health: 10,
   onEnter(ctx) {
     const unit = randomAlly(ctx, ctx.opponent)

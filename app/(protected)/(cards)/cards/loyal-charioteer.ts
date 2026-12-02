@@ -11,11 +11,11 @@ export default defineCard({
   restriction: { factions: ['bronze'], sides: ['dawn'] },
   rarity: 'common',
   price: 50,
-  cost: 4,
+  cost: 3,
   tribe: 'legionnaire',
   keywords: ['guardian', 'retaliate'],
   attack: 2,
-  health: 8,
+  health: 5,
   onEnter(ctx) {
     for (const unit of neighbors(ctx)) {
       grantKeyword(ctx, unit, 'guardian')

@@ -12,10 +12,10 @@ export default defineCard({
   rarity: 'common',
   weak: ['ice'],
   price: 50,
-  cost: 2,
+  cost: 1,
   tribe: 'saurian',
-  attack: 3,
-  health: 7,
+  attack: 1,
+  health: 5,
   onDeath(ctx) {
     const prey = randomAlly(ctx, ctx.opponent)
 

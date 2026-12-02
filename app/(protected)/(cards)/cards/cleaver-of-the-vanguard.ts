@@ -13,7 +13,7 @@ export default defineCard({
   rarity: 'uncommon',
   price: 160,
   cost: 3,
-  attack: 4,
+  attack: 5,
   durability: 4,
   onAttack(ctx) {
     repairArmor(ctx, ctx.owner, 1)

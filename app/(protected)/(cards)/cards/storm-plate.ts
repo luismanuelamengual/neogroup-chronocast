@@ -15,7 +15,7 @@ export default defineCard({
   cost: 3,
   keywords: ['unique'],
   armor: 3,
-  durability: 4,
+  durability: 5,
   onPhaseStart(ctx) {
     damageRandomAlly(ctx, ctx.opponent, 2)
   },

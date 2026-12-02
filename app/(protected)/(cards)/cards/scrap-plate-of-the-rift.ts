@@ -14,7 +14,7 @@ export default defineCard({
   price: 40,
   cost: 2,
   armor: 1,
-  durability: 4,
+  durability: 5,
   onPlay(ctx) {
     summonCard(ctx, ctx.owner, 'cog-drone')
   },

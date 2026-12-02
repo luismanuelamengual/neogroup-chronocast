@@ -14,7 +14,7 @@ export default defineCard({
   price: 520,
   cost: 3,
   attack: 6,
-  durability: 4,
+  durability: 5,
   onAttack(ctx, target) {
     if (target.slot !== 'hero' && hasPanoply(ctx)) {
       stunAt(ctx, target)

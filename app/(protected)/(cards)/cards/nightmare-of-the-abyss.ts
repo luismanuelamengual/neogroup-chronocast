@@ -13,9 +13,9 @@ export default defineCard({
   resist: ['shadow'],
   weak: ['sonic'],
   price: 160,
-  cost: 4,
+  cost: 3,
   tribe: 'horror',
-  attack: 4,
+  attack: 2,
   health: 5,
   onEnter(ctx) {
     poison(ctx, { player: ctx.opponent, slot: 'hero' }, 3)

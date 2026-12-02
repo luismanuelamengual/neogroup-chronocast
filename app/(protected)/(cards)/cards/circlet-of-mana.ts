@@ -14,7 +14,7 @@ export default defineCard({
   price: 1280,
   cost: 4,
   armor: 4,
-  durability: 4,
+  durability: 5,
   onOwnerPlay(ctx, card) {
     if (isSpell(card)) {
       healAllAllies(ctx, ctx.owner, 2)

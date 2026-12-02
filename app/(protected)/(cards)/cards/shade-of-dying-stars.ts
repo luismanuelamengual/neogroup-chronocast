@@ -14,9 +14,9 @@ export default defineCard({
   resist: ['shadow'],
   weak: ['sonic'],
   price: 200,
-  cost: 4,
+  cost: 3,
   tribe: 'horror',
-  attack: 6,
+  attack: 4,
   health: 12,
   onEnemyAllyDeath(ctx) {
     damageEnemyHero(ctx, 1, 'shadow')

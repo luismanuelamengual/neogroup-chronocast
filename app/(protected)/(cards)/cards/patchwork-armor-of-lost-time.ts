@@ -14,7 +14,7 @@ export default defineCard({
   price: 360,
   cost: 2,
   armor: 2,
-  durability: 5,
+  durability: 6,
   onArtifactLeave(ctx) {
     repairArmor(ctx, ctx.owner, 1)
   },

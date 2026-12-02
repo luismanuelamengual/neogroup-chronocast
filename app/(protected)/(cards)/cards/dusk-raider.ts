@@ -10,11 +10,11 @@ export default defineCard({
   restriction: { sides: ['eclipse'] },
   rarity: 'common',
   price: 50,
-  cost: 3,
+  cost: 2,
   tribe: 'beast',
   keywords: ['charge'],
-  attack: 4,
-  health: 6,
+  attack: 3,
+  health: 5,
   onEnter(ctx) {
     discardRandom(ctx, ctx.opponent)
     discardRandom(ctx, ctx.owner)

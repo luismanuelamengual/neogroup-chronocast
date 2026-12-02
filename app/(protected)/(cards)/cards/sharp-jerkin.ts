@@ -14,7 +14,7 @@ export default defineCard({
   price: 540,
   cost: 3,
   armor: 4,
-  durability: 4,
+  durability: 5,
   onPlay(ctx) {
     seekType(ctx, ctx.owner, 'attachment', 'top')
   },

@@ -13,9 +13,9 @@ export default defineCard({
   resist: ['earth'],
   weak: ['wind'],
   price: 60,
-  cost: 4,
+  cost: 3,
   tribe: 'elemental',
-  attack: 5,
+  attack: 3,
   health: 6,
   onEnter(ctx) {
     repairArmor(ctx, ctx.owner, 2)

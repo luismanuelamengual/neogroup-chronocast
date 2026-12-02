@@ -15,7 +15,7 @@ export default defineCard({
   price: 140,
   cost: 3,
   attack: 3,
-  durability: 3,
+  durability: 4,
   onPlay(ctx) {
     const [strongest] = alliesOf(ctx, ctx.opponent).sort(
       (one, other) => ctx.engine.attackOf(other) - ctx.engine.attackOf(one)

@@ -14,7 +14,7 @@ export default defineCard({
   element: 'lightning',
   price: 420,
   cost: 3,
-  attack: 4,
+  attack: 5,
   durability: 3,
   onAttack(ctx) {
     damageRandomAlly(ctx, ctx.opponent, 2, 'lightning')

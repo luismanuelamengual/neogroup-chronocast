@@ -14,7 +14,7 @@ export default defineCard({
   price: 1100,
   cost: 5,
   keywords: ['unique'],
-  attack: 5,
+  attack: 6,
   durability: 4,
   onAttack(ctx) {
     for (const unit of tribeAllies(ctx, ctx.owner, 'inventor')) {

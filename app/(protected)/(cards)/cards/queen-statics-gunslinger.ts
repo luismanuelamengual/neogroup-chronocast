@@ -11,11 +11,11 @@ export default defineCard({
   rarity: 'rare',
   element: 'lightning',
   price: 540,
-  cost: 5,
+  cost: 6,
   tribe: 'enforcer',
   keywords: ['unique'],
   attack: 6,
-  health: 14,
+  health: 17,
   onDeath(ctx) {
     buffTribe(ctx, ctx.owner, 'enforcer', 1, 1)
   },

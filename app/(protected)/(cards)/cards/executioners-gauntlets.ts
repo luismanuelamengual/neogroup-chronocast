@@ -14,7 +14,7 @@ export default defineCard({
   price: 2160,
   cost: 3,
   armor: 3,
-  durability: 5,
+  durability: 6,
   ability: {
     name: 'Sentence',
     text: 'An enemy ally loses all its attack.',

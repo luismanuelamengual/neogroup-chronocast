@@ -13,11 +13,11 @@ export default defineCard({
   resist: ['shadow'],
   weak: ['sonic'],
   price: 50,
-  cost: 4,
+  cost: 3,
   tribe: 'horror',
   keywords: ['unique'],
   attack: 2,
-  health: 9,
+  health: 5,
   onEnter(ctx) {
     damageEnemyHero(ctx, 1 * tribeAllies(ctx, ctx.owner, 'horror').length)
   },

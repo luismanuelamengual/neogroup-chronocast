@@ -15,7 +15,7 @@ export default defineCard({
   cost: 3,
   keywords: ['lifesteal'],
   attack: 4,
-  durability: 4,
+  durability: 5,
   onAttack(ctx, target) {
     const victim = unitAt(ctx, target)
 

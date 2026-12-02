@@ -11,11 +11,11 @@ export default defineCard({
   restriction: { sides: ['eclipse'] },
   rarity: 'common',
   price: 60,
-  cost: 4,
+  cost: 3,
   tribe: 'automaton',
   keywords: ['charge'],
   attack: 2,
-  health: 8,
+  health: 7,
   ability: {
     name: 'Recruit',
     text: 'Draw the first Automaton of your deck.',

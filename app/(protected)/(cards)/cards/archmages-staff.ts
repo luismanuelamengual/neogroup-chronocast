@@ -13,7 +13,7 @@ export default defineCard({
   price: 160,
   cost: 3,
   attack: 3,
-  durability: 4,
+  durability: 5,
   spellPower: 2,
   onPlay(ctx) {
     seek(ctx, ctx.owner, isSpell)

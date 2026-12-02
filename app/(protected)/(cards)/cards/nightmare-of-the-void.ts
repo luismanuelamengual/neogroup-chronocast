@@ -13,10 +13,10 @@ export default defineCard({
   resist: ['shadow'],
   weak: ['sonic'],
   price: 160,
-  cost: 4,
+  cost: 3,
   tribe: 'horror',
-  attack: 5,
-  health: 7,
+  attack: 4,
+  health: 6,
   onDeath(ctx) {
     buffTribe(ctx, ctx.owner, 'horror', 1, 1)
   },

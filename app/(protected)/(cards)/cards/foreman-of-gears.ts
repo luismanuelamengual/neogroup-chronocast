@@ -11,9 +11,9 @@ export default defineCard({
   restriction: { factions: ['clockwork'], sides: ['dawn'] },
   rarity: 'common',
   price: 70,
-  cost: 4,
+  cost: 3,
   tribe: 'inventor',
-  attack: 6,
+  attack: 4,
   health: 11,
   onEnter(ctx) {
     wearWeapon(ctx, ctx.opponent, 1)

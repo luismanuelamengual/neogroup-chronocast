@@ -14,7 +14,7 @@ export default defineCard({
   price: 480,
   cost: 3,
   armor: 3,
-  durability: 4,
+  durability: 5,
   onTrapTriggered(ctx) {
     repairArmor(ctx, ctx.owner, 2)
   },

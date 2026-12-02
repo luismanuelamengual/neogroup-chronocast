@@ -11,10 +11,10 @@ export default defineCard({
   restriction: { factions: ['primal'] },
   rarity: 'common',
   price: 70,
-  cost: 4,
+  cost: 3,
   tribe: 'beast',
-  attack: 6,
-  health: 10,
+  attack: 5,
+  health: 9,
   onEnter(ctx) {
     const prey = randomAlly(ctx, ctx.opponent)
 

@@ -11,12 +11,12 @@ export default defineCard({
   restriction: { sides: ['dawn'] },
   rarity: 'epic',
   price: 1300,
-  cost: 5,
+  cost: 6,
   tribe: 'enforcer',
   keywords: ['thorns', 'retaliate'],
   thorns: 4,
-  attack: 6,
-  health: 11,
+  attack: 7,
+  health: 12,
   onAttack(ctx, target) {
     if (target.slot !== 'hero') {
       poison(ctx, target, 2)

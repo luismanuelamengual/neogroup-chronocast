@@ -167,7 +167,7 @@ describe('keywords, stealth and wards', () => {
     const iris = place(state, 'a', 'iris-shadehunter', 0)
     const next = run(state, timeline({ kind: 'allyAttack', allyUid: iris.uid, target: HERO_B })).state
 
-    expect(next.players.b.hero.health).toBe(44)
+    expect(next.players.b.hero.health).toBe(46)
     expect(next.players.a.allies[0]?.keywords).toContain('stealth')
   })
 

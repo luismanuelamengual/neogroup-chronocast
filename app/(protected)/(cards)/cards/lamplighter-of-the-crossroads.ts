@@ -10,10 +10,10 @@ export default defineCard({
   restriction: { sides: ['dawn'] },
   rarity: 'uncommon',
   price: 140,
-  cost: 4,
+  cost: 3,
   keywords: ['guardian'],
   attack: 2,
-  health: 7,
+  health: 5,
   onDeath(ctx) {
     summonCard(ctx, ctx.owner, 'rift-spark')
   },

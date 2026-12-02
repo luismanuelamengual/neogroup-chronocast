@@ -42,6 +42,6 @@ describe('Lone hero', () => {
 
     expect(state.players.a.hero.weapon?.card.cardId).toBe('harpoon-of-the-quarry')
     expect(state.players.b.allies[0]?.health).toBe(20 - 4)
-    expect(state.players.a.hero.weapon?.durability).toBe(4)
+    expect(state.players.a.hero.weapon?.durability).toBe(6)
   })
 })

@@ -15,7 +15,7 @@ export default defineCard({
   cost: 3,
   keywords: ['unique'],
   attack: 5,
-  durability: 4,
+  durability: 5,
   onPlay(ctx) {
     for (const unit of tribeAllies(ctx, ctx.owner, 'legionnaire')) {
       buff(ctx, unit, 1, 1)

@@ -13,10 +13,10 @@ export default defineCard({
   resist: ['arcane'],
   weak: ['shadow'],
   price: 2300,
-  cost: 5,
+  cost: 6,
   tribe: 'fae',
   keywords: ['flying'],
-  attack: 6,
+  attack: 8,
   health: 11,
   onPhaseEnd(ctx) {
     const unit = randomAlly(ctx, ctx.opponent)

@@ -10,10 +10,10 @@ export default defineCard({
   restriction: { sides: ['dawn'] },
   rarity: 'common',
   price: 60,
-  cost: 3,
+  cost: 2,
   tribe: 'cultist',
   attack: 3,
-  health: 7,
+  health: 6,
   onEnter(ctx) {
     seekSubtype(ctx, ctx.owner, 'curse', 'top')
   },

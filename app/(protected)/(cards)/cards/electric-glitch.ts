@@ -11,10 +11,10 @@ export default defineCard({
   rarity: 'rare',
   element: 'lightning',
   price: 600,
-  cost: 5,
+  cost: 6,
   tribe: 'netrunner',
   keywords: ['ranged'],
-  attack: 9,
+  attack: 11,
   health: 11,
   onPhaseEnd(ctx) {
     damageEnemyHero(ctx, 1)

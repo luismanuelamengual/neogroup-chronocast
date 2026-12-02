@@ -13,7 +13,7 @@ export default defineCard({
   price: 60,
   cost: 2,
   attack: 1,
-  durability: 3,
+  durability: 4,
   targets: ['friendlyAlly'],
   onPlay(ctx) {
     const chosen = ctx.targets[0]?.player === ctx.owner ? unitAt(ctx, ctx.targets[0]) : null

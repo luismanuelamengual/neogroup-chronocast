@@ -15,7 +15,7 @@ export default defineCard({
   cost: 3,
   keywords: ['unique'],
   attack: 6,
-  durability: 3,
+  durability: 4,
   onPlay(ctx) {
     stunRandomAlly(ctx, ctx.opponent)
   },

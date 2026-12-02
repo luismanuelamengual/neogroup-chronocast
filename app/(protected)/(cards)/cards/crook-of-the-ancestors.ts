@@ -12,7 +12,7 @@ export default defineCard({
   rarity: 'epic',
   price: 1100,
   cost: 4,
-  attack: 4,
+  attack: 5,
   durability: 4,
   onAttack(ctx) {
     healAllAllies(

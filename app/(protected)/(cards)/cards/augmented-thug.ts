@@ -11,11 +11,11 @@ export default defineCard({
   restriction: { factions: ['neon'], sides: ['dawn'] },
   rarity: 'common',
   price: 50,
-  cost: 3,
+  cost: 2,
   tribe: 'enforcer',
   keywords: ['stealth'],
   attack: 1,
-  health: 6,
+  health: 3,
   onEnter(ctx) {
     for (const unit of tribeAllies(ctx, ctx.owner, 'enforcer', true)) {
       grantKeyword(ctx, unit, 'stealth')

@@ -13,7 +13,7 @@ export default defineCard({
   price: 60,
   cost: 2,
   armor: 2,
-  durability: 5,
+  durability: 6,
   ai: { value: 3 },
   art: {
     subject:

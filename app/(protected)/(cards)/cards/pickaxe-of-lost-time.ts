@@ -15,7 +15,7 @@ export default defineCard({
   price: 3240,
   cost: 5,
   attack: 5,
-  durability: 4,
+  durability: 5,
   attackBonus(ctx, attacker) {
     return attacker.player === ctx.owner && attacker.slot === 'hero' ? Math.min(6, 2 * artifactCount(ctx)) : 0
   },

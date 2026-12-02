@@ -11,10 +11,10 @@ export default defineCard({
   rarity: 'epic',
   resist: ['ice'],
   price: 1400,
-  cost: 5,
+  cost: 6,
   tribe: 'caveborn',
   attack: 6,
-  health: 15,
+  health: 19,
   onPhaseStart(ctx) {
     buffSelf(ctx, 1, 1)
   },

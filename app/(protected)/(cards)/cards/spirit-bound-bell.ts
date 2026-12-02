@@ -15,7 +15,7 @@ export default defineCard({
   cost: 1,
   keywords: ['lifesteal'],
   attack: 2,
-  durability: 2,
+  durability: 3,
   ai: { value: 2 },
   art: {
     subject:

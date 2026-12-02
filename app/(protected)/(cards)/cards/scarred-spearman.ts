@@ -11,11 +11,11 @@ export default defineCard({
   rarity: 'rare',
   resist: ['ice'],
   price: 600,
-  cost: 5,
+  cost: 6,
   tribe: 'caveborn',
   keywords: ['guardian', 'retaliate'],
   attack: 6,
-  health: 14,
+  health: 15,
   onTrapTriggered(ctx) {
     const me = self(ctx)
     const ref = me ? slotOf(ctx, me) : null

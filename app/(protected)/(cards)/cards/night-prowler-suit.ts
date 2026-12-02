@@ -14,7 +14,7 @@ export default defineCard({
   price: 60,
   cost: 3,
   armor: 1,
-  durability: 3,
+  durability: 4,
   modifyDamage(ctx, target, amount, source) {
     if (
       amount > 0 &&

@@ -14,7 +14,7 @@ export default defineCard({
   price: 1300,
   cost: 4,
   attack: 6,
-  durability: 4,
+  durability: 5,
   onPlay(ctx) {
     for (const unit of tribeAllies(ctx, ctx.owner, 'drake')) {
       buff(ctx, unit, 2, 2)

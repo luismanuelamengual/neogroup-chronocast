@@ -14,7 +14,7 @@ export default defineCard({
   price: 490,
   cost: 3,
   armor: 3,
-  durability: 4,
+  durability: 5,
   onPlay(ctx) {
     for (const unit of tribeAllies(ctx, ctx.owner, 'drake')) {
       grantKeyword(ctx, unit, 'flying')

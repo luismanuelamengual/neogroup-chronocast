@@ -11,10 +11,10 @@ export default defineCard({
   restriction: { factions: ['void'], sides: ['dawn'] },
   rarity: 'common',
   price: 60,
-  cost: 4,
+  cost: 3,
   tribe: 'cultist',
   keywords: ['poison'],
-  attack: 5,
+  attack: 3,
   health: 5,
   onDeath(ctx) {
     summonCard(ctx, ctx.owner, 'risen-skeleton')

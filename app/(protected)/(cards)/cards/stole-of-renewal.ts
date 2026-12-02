@@ -14,7 +14,7 @@ export default defineCard({
   price: 480,
   cost: 3,
   armor: 3,
-  durability: 4,
+  durability: 5,
   onOwnerPlay(ctx, card) {
     const unit = isSpell(card) ? randomAlly(ctx, ctx.owner) : null
     const ref = unit ? slotOf(ctx, unit) : null
