@@ -1,12 +1,12 @@
 import { defineCard } from '@/app/(protected)/(cards)/utils/defineCard'
-import { healHero, unitAt } from '@/app/(protected)/(engine)/effects'
+import { gainEnergy, unitAt } from '@/app/(protected)/(engine)/effects'
 
 export default defineCard({
   id: 'soulseeker-bow',
   type: 'weapon',
   subtype: 'bow',
   name: 'Soulseeker Bow',
-  text: 'When an attack of your hero with it kills an ally: your hero heals 6.',
+  text: 'When an attack of your hero with it kills an ally: your hero gains 3 energy.',
   flavor: 'Every arrow comes back with something.',
   faction: 'primal',
   restriction: { factions: ['primal', 'void'] },
@@ -21,12 +21,12 @@ export default defineCard({
     if (victim) {
       ctx.engine.afterDamage(() => {
         if (!ctx.engine.findUnit(victim.uid)) {
-          healHero(ctx, 6)
+          gainEnergy(ctx, ctx.owner, 3)
         }
       })
     }
   },
-  ai: { value: 5, tags: ['heal'] },
+  ai: { value: 5, tags: ['energy'] },
   art: {
     subject:
       'Soulseeker Bow: a recurve bow carved from pale bone with glowing ghostly feathers on its string, on a mossy rock, teal accents, prehistoric jungle era style'

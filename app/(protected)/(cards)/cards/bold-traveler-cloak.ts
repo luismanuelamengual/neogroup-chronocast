@@ -1,12 +1,12 @@
 import { defineCard } from '@/app/(protected)/(cards)/utils/defineCard'
-import { healHero } from '@/app/(protected)/(engine)/effects'
+import { repairArmor } from '@/app/(protected)/(engine)/effects'
 
 export default defineCard({
   id: 'bold-traveler-cloak',
   type: 'armor',
   subtype: 'leather',
   name: 'Bold Traveler Cloak',
-  text: 'When a trap of yours goes off: your hero heals 4.',
+  text: 'When a trap of yours goes off: your armor gains +2 durability.',
   flavor: 'It has seen every era and complained in each one.',
   faction: 'primal',
   restriction: { sides: ['dawn'] },
@@ -16,7 +16,7 @@ export default defineCard({
   armor: 3,
   durability: 4,
   onTrapTriggered(ctx) {
-    healHero(ctx, 4)
+    repairArmor(ctx, ctx.owner, 2)
   },
   ai: { value: 5 },
   art: {

@@ -186,7 +186,7 @@ Todas las constantes de esta sección viven en `(engine)/data/rules.ts` (`STARTI
 | `stealth`   | Sigilo             | No se lo puede elegir como objetivo hasta que ataque                             |
 | `frenzy`    | Furia              | Puede atacar dos veces por fase                                                  |
 | `poison`    | Veneno             | El daño que hace a un aliado lo destruye                                         |
-| `lifesteal` | Robo de vida       | Cura al héroe tanto como el daño que hace                                        |
+| `lifesteal` | Robo de vida       | Se cura un tercio del daño que hace (con un arma, el héroe)                      |
 | `shield`    | Escudo             | Ignora el primer daño que recibe                                                 |
 | `thorns`    | Espinas X          | Quien lo ataca recibe X de daño                                                  |
 | `retaliate` | Represalia         | Cuando lo golpea un ataque cuerpo a cuerpo, contraataca con su ataque            |

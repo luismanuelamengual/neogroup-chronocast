@@ -1,11 +1,11 @@
 import { defineCard } from '@/app/(protected)/(cards)/utils/defineCard'
-import { healHero, stunRandomAlly } from '@/app/(protected)/(engine)/effects'
+import { healAllAllies, stunRandomAlly } from '@/app/(protected)/(engine)/effects'
 
 export default defineCard({
   id: 'wandering-gust',
   type: 'ally',
   name: 'Wandering Gust',
-  text: 'When it enters: stun a random enemy ally. When it dies: your hero heals 3.',
+  text: 'When it enters: stun a random enemy ally. When it dies: your allies heal 3.',
   faction: 'neutral',
   restriction: { sides: ['eclipse'] },
   rarity: 'rare',
@@ -22,7 +22,7 @@ export default defineCard({
     stunRandomAlly(ctx, ctx.opponent)
   },
   onDeath(ctx) {
-    healHero(ctx, 3)
+    healAllAllies(ctx, ctx.owner, 3)
   },
   ai: { value: 5, tags: ['control'] },
   art: {

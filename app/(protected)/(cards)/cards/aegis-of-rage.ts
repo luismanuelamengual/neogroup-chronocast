@@ -1,12 +1,12 @@
 import { defineCard } from '@/app/(protected)/(cards)/utils/defineCard'
-import { alliesOf, healHero } from '@/app/(protected)/(engine)/effects'
+import { alliesOf, healAllAllies } from '@/app/(protected)/(engine)/effects'
 
 export default defineCard({
   id: 'aegis-of-rage',
   type: 'ability',
   subtype: 'instinct',
   name: 'Aegis of Rage',
-  text: 'Your hero heals 3 for each enemy ally. Instant.',
+  text: 'Your allies heal 2 for each enemy ally. Instant.',
   flavor: 'The angrier the blow, the stronger the shield.',
   faction: 'neutral',
   restriction: {},
@@ -15,7 +15,7 @@ export default defineCard({
   cost: 2,
   speed: 'instant',
   onPlay(ctx) {
-    healHero(ctx, 3 * alliesOf(ctx, ctx.opponent).length)
+    healAllAllies(ctx, ctx.owner, 2 * alliesOf(ctx, ctx.opponent).length)
   },
   ai: { value: 2, tags: ['defense'] },
   art: {

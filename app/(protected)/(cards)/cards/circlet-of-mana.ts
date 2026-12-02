@@ -1,12 +1,12 @@
 import { defineCard } from '@/app/(protected)/(cards)/utils/defineCard'
-import { healHero, isSpell } from '@/app/(protected)/(engine)/effects'
+import { healAllAllies, isSpell } from '@/app/(protected)/(engine)/effects'
 
 export default defineCard({
   id: 'circlet-of-mana',
   type: 'armor',
   subtype: 'circlet',
   name: 'Circlet of Mana',
-  text: 'Spell power +1. Channel: when you cast a spell, your hero heals 2.',
+  text: 'Spell power +1. Channel: when you cast a spell, your allies heal 2.',
   flavor: 'It hums when spells are near.',
   faction: 'arcane',
   restriction: { sides: ['dawn'] },
@@ -17,7 +17,7 @@ export default defineCard({
   durability: 4,
   onOwnerPlay(ctx, card) {
     if (isSpell(card)) {
-      healHero(ctx, 2)
+      healAllAllies(ctx, ctx.owner, 2)
     }
   },
   spellPower: 1,

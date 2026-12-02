@@ -1,12 +1,12 @@
 import { defineCard } from '@/app/(protected)/(cards)/utils/defineCard'
-import { healAllAllies, healHero, repairArmor } from '@/app/(protected)/(engine)/effects'
+import { draw, healAllAllies, repairArmor } from '@/app/(protected)/(engine)/effects'
 
 export default defineCard({
   id: 'guard-of-the-ancestors',
   type: 'ability',
   subtype: 'gadget',
   name: 'Guard of the Ancestors',
-  text: 'Your armor gains +4 durability, your hero heals 8 and your allies heal 2.',
+  text: 'Your armor gains +4 durability, your allies heal 4 and draw a card.',
   flavor: 'The dead stand guard for the living.',
   faction: 'clockwork',
   restriction: { factions: ['clockwork'], sides: ['dawn'] },
@@ -15,8 +15,8 @@ export default defineCard({
   cost: 4,
   onPlay(ctx) {
     repairArmor(ctx, ctx.owner, 4)
-    healHero(ctx, 8)
-    healAllAllies(ctx, ctx.owner, 2)
+    healAllAllies(ctx, ctx.owner, 4)
+    draw(ctx, ctx.owner, 1)
   },
   ai: { value: 5, tags: ['repair', 'defense'] },
   art: {

@@ -1,12 +1,12 @@
 import { defineCard } from '@/app/(protected)/(cards)/utils/defineCard'
-import { healHero } from '@/app/(protected)/(engine)/effects'
+import { buff } from '@/app/(protected)/(engine)/effects'
 
 export default defineCard({
   id: 'manacle-of-the-hawk',
   type: 'attachment',
   subtype: 'curse',
   name: 'Manacle of the Hawk',
-  text: 'Attach to an enemy ally: each time it attacks, your hero heals 3.',
+  text: 'Attach to an enemy ally: each time it attacks, it loses 2 attack.',
   faction: 'void',
   restriction: { factions: ['void'] },
   rarity: 'uncommon',
@@ -14,8 +14,8 @@ export default defineCard({
   price: 180,
   cost: 2,
   targets: ['enemyAlly'],
-  onHostAttack(ctx) {
-    healHero(ctx, 3)
+  onHostAttack(ctx, unit) {
+    buff(ctx, unit, -2, 0)
   },
   ai: { value: 4, tags: ['removal'] },
   art: {

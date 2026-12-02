@@ -40,7 +40,7 @@ export const CARDS_ES: Record<string, CardTranslation> = {
   },
   'aegis-of-rage': {
     name: 'Égida de la Ira',
-    text: 'El héroe se cura 3 por cada aliado enemigo. Instantánea.',
+    text: 'Los aliados se curan 2 por cada aliado enemigo. Instantánea.',
     flavor: 'Cuanto más furioso el golpe, más fuerte el escudo.'
   },
   'aegis-of-the-first-fire': {
@@ -85,7 +85,7 @@ export const CARDS_ES: Record<string, CardTranslation> = {
   },
   'amber-eyed-blessing': {
     name: 'Bendición de Ojos de Ámbar',
-    text: 'El héroe se cura 3 por cada aliado propio.',
+    text: 'Los aliados ganan +2 de vida.',
     flavor: 'Los viejos espíritus miran con ojos de ámbar.'
   },
   'amber-eyed-wolf-pup': {
@@ -337,7 +337,7 @@ export const CARDS_ES: Record<string, CardTranslation> = {
   },
   'blessed-halo': {
     name: 'Halo Bendito',
-    text: 'Al equiparlo: el héroe se cura 2 por cada aliado propio.',
+    text: 'Al equiparlo: los aliados ganan +1 de vida.',
     flavor: 'Más pesado de lo que parece, más liviano de lo que se siente.'
   },
   'blessed-idol': {
@@ -347,7 +347,7 @@ export const CARDS_ES: Record<string, CardTranslation> = {
   },
   'blessed-secret': {
     name: 'Secreto Cromado',
-    text: 'El héroe se cura 3 y los aliados Mejorados se curan 3.',
+    text: 'Los aliados Mejorados se curan 5 y ganan +1 de vida.',
     flavor: 'Los dioses también guardan secretos.'
   },
   bloodclock: {
@@ -366,7 +366,7 @@ export const CARDS_ES: Record<string, CardTranslation> = {
   },
   'bloodied-glaive': {
     name: 'Guja Ensangrentada',
-    text: 'Cuando el héroe ataca con ella: si la pila tiene 10 cartas o más, el héroe se cura 3.',
+    text: 'Cuando el héroe ataca con ella: si la pila tiene 10 cartas o más, hace 2 de daño de sombra al héroe enemigo.',
     flavor: 'La limpiaron una vez. Nunca más.'
   },
   'bloodied-helm': {
@@ -398,7 +398,7 @@ export const CARDS_ES: Record<string, CardTranslation> = {
   },
   'bold-blessing': {
     name: 'Bendición Audaz',
-    text: 'El héroe se cura 10. Los aliados Protectores ganan +2 de vida.',
+    text: 'Los aliados se curan 5. Los aliados Protectores ganan +3 de vida.',
     flavor: 'La fortuna favorece a los ruidosos.'
   },
   'bold-gust': { name: 'Ráfaga Audaz', text: 'Al entrar: devuelve un aliado enemigo al azar a la mano de su dueño.' },
@@ -408,7 +408,7 @@ export const CARDS_ES: Record<string, CardTranslation> = {
   },
   'bold-traveler-cloak': {
     name: 'Capa de Viajero Audaz',
-    text: 'Cuando se activa una trampa propia: el héroe se cura 4.',
+    text: 'Cuando se activa una trampa propia: la armadura gana +2 de durabilidad.',
     flavor: 'Vio todas las eras y se quejó en cada una.'
   },
   'bone-collector': {
@@ -509,7 +509,7 @@ export const CARDS_ES: Record<string, CardTranslation> = {
   },
   'brave-secret': {
     name: 'Secreto Valiente',
-    text: 'Toma una carta al azar de la mano del rival. El héroe se cura 5.',
+    text: 'Toma una carta al azar de la mano del rival. El héroe gana 2 de energía.',
     flavor: 'El coraje es más fácil cuando nadie sabe.'
   },
   'brave-squire': {
@@ -553,7 +553,7 @@ export const CARDS_ES: Record<string, CardTranslation> = {
   },
   'campfire-tales': {
     name: 'Relatos de Fogata',
-    text: 'Los aliados se curan 4 y el héroe se cura 4.',
+    text: 'Los aliados se curan 6 y el héroe gana 1 de energía.',
     flavor: 'Cada cicatriz tiene una historia que vale contar.'
   },
   'carrion-feaster': {
@@ -607,7 +607,7 @@ export const CARDS_ES: Record<string, CardTranslation> = {
   },
   chronometer: {
     name: 'Cronómetro',
-    text: 'Al empezar cada fase: si hay 4 artefactos propios o más, hace 2 de daño al héroe enemigo y el héroe se cura 2.'
+    text: 'Al empezar cada fase: si hay 4 artefactos propios o más, hace 2 de daño al héroe enemigo y los aliados se curan 2.'
   },
   'circlet-of-flame': {
     name: 'Diadema de Llamas',
@@ -616,7 +616,7 @@ export const CARDS_ES: Record<string, CardTranslation> = {
   },
   'circlet-of-mana': {
     name: 'Diadema de Maná',
-    text: 'Poder mágico +1. Canalizar: cuando se lanza un hechizo propio, el héroe se cura 2.',
+    text: 'Poder mágico +1. Canalizar: cuando se lanza un hechizo propio, los aliados se curan 2.',
     flavor: 'Zumba cuando hay hechizos cerca.'
   },
   'clan-moon': {
@@ -754,7 +754,7 @@ export const CARDS_ES: Record<string, CardTranslation> = {
   },
   'crook-of-the-ancestors': {
     name: 'Báculo de los Ancestros',
-    text: 'Cuando el héroe ataca con él: el héroe se cura 2 por cada aliado enemigo congelado.'
+    text: 'Cuando el héroe ataca con él: los aliados se curan 1 por cada aliado enemigo congelado.'
   },
   'crooked-moon-wolf': {
     name: 'Lobo de la Luna Torcida',
@@ -862,7 +862,7 @@ export const CARDS_ES: Record<string, CardTranslation> = {
   'dawnlight-sentinel': { name: 'Centinela de la Luz del Alba', text: 'Al terminar cada fase: se cura por completo.' },
   'dawns-hope': {
     name: 'Esperanza del Alba',
-    text: 'Roba cartas hasta tener tantas como el rival (hasta 3). Si no roba ninguna, el héroe se cura 6.',
+    text: 'Roba cartas hasta tener tantas como el rival (hasta 3). Si no roba ninguna, el héroe gana 2 de energía.',
     flavor: 'La hora más oscura es la que llega justo antes de la luz.'
   },
   'dawnwing-griffin': {
@@ -958,7 +958,7 @@ export const CARDS_ES: Record<string, CardTranslation> = {
   },
   'dreaming-seer': {
     name: 'Vidente Soñador',
-    text: 'Al empezar cada fase: si hay menos cartas en la mano que en la del rival, el héroe se cura 2.'
+    text: 'Al empezar cada fase: si hay menos cartas en la mano que en la del rival, los aliados se curan 2.'
   },
   'drone-of-the-datastream': {
     name: 'Dron del Flujo de Datos',
@@ -1050,7 +1050,7 @@ export const CARDS_ES: Record<string, CardTranslation> = {
   },
   'enchantress-of-the-tower': {
     name: 'Encantadora de la Torre',
-    text: 'Al entrar: si hay poder mágico, el héroe se cura 3.',
+    text: 'Al entrar: si hay poder mágico, gana +1 de ataque y +2 de vida.',
     flavor: 'Sus canciones unen piedra y luz de estrellas.'
   },
   'encrypted-mech': { name: 'Mecha Encriptado', text: 'Al entrar: el héroe enemigo pierde 1 de energía.' },
@@ -1196,7 +1196,7 @@ export const CARDS_ES: Record<string, CardTranslation> = {
   },
   'flask-of-the-wanderer': {
     name: 'Frasco del Errante',
-    text: 'El héroe se cura 6. Roba el primer artefacto del mazo.',
+    text: 'Los aliados se curan 4. Roba el primer artefacto del mazo.',
     flavor: 'Nunca vacía, nunca la misma bebida dos veces.'
   },
   'flickering-bolt': {
@@ -1383,7 +1383,10 @@ export const CARDS_ES: Record<string, CardTranslation> = {
     text: 'Al terminar cada fase: los aliados se curan 2.',
     flavor: 'Sus canciones curan lo que las espadas no.'
   },
-  'gentle-return': { name: 'Regreso Gentil', text: 'El héroe se cura 1 por cada carta de la pila (hasta 10). Lenta.' },
+  'gentle-return': {
+    name: 'Regreso Gentil',
+    text: 'Los aliados se curan 1 por cada carta de la pila (hasta 8). Lenta.'
+  },
   'gentle-ward': {
     name: 'Guarda Gentil',
     text: 'Cuando ataca un aliado enemigo: le hace 7 de daño de luz.',
@@ -1471,7 +1474,7 @@ export const CARDS_ES: Record<string, CardTranslation> = {
   },
   'guard-of-the-ancestors': {
     name: 'Guardia de los Ancestros',
-    text: 'La armadura gana +4 de durabilidad, el héroe se cura 8 y los aliados se curan 2.',
+    text: 'La armadura gana +4 de durabilidad, los aliados se curan 4 y roba una carta.',
     flavor: 'Los muertos montan guardia por los vivos.'
   },
   'guard-of-the-warlord': {
@@ -1514,12 +1517,12 @@ export const CARDS_ES: Record<string, CardTranslation> = {
   },
   'hatchet-of-dawn': {
     name: 'Hachuela del Alba',
-    text: 'Cuando el héroe ataca con ella: el héroe se cura 2.',
+    text: 'Cuando el héroe ataca con ella: los aliados se curan 1.',
     flavor: 'Corta las últimas sombras de la noche.'
   },
   'healing-amulet': {
     name: 'Amuleto Sanador',
-    text: 'Poder mágico +1. Al empezar cada fase: el héroe se cura 2.',
+    text: 'Poder mágico +1. Al empezar cada fase: los aliados se curan 1.',
     flavor: 'Tibio al tacto, incluso en invierno.'
   },
   'healing-muster': {
@@ -1708,7 +1711,7 @@ export const CARDS_ES: Record<string, CardTranslation> = {
   },
   'insight-of-still-waters': {
     name: 'Revelación de las Aguas Quietas',
-    text: 'El héroe se cura 4, u 8 si no hay aliados propios.',
+    text: 'Roba una carta. Si no hay aliados propios, el héroe gana 1 de energía.',
     flavor: 'El agua quieta muestra el futuro más claro.'
   },
   'insight-of-the-warlord': {
@@ -1732,7 +1735,7 @@ export const CARDS_ES: Record<string, CardTranslation> = {
   },
   'iron-terminal': {
     name: 'Terminal de Hierro',
-    text: 'Al empezar cada fase: el héroe se cura 3. (4 usos)',
+    text: 'Al empezar cada fase: la armadura gana +1 de durabilidad y los aliados se curan 1. (4 usos)',
     flavor: 'Hardware viejo, todavía peligroso.'
   },
   'ironsteam-exosuit': { name: 'Exotraje Ironsteam', text: 'Al empezar cada fase: se gana 1 Cronos en esta fase.' },
@@ -1896,7 +1899,7 @@ export const CARDS_ES: Record<string, CardTranslation> = {
   },
   'leech-of-lost-time': {
     name: 'Sanguijuela del Tiempo Perdido',
-    text: 'Se adjunta a un aliado enemigo: tiene -1 de ataque. Al empezar cada fase: recibe 1 de daño de sombra y el héroe se cura 1.'
+    text: 'Se adjunta a un aliado enemigo: tiene -1 de ataque. Al empezar cada fase: recibe 1 de daño de sombra y los aliados se curan 1.'
   },
   'leech-of-mercy': {
     name: 'Sanguijuela de la Misericordia',
@@ -1905,7 +1908,7 @@ export const CARDS_ES: Record<string, CardTranslation> = {
   },
   'leech-of-runes': {
     name: 'Sanguijuela de las Runas',
-    text: 'Se adjunta a un aliado enemigo: cada vez que recibe daño, el héroe se cura 2.',
+    text: 'Se adjunta a un aliado enemigo: cada vez que recibe daño, los aliados se curan 1.',
     flavor: 'Se alimenta de magia, runa por runa.'
   },
   'leech-of-the-quarry': {
@@ -1946,7 +1949,7 @@ export const CARDS_ES: Record<string, CardTranslation> = {
   },
   'lonely-howl': {
     name: 'Aullido Solitario',
-    text: 'Al empezar cada fase, si no hay aliados propios: el héroe se cura 4. (6 usos)',
+    text: 'Al empezar cada fase, si no hay aliados propios: hace 3 de daño al héroe enemigo. (6 usos)',
     flavor: 'Solo, pero nunca en silencio.'
   },
   'longbow-of-the-hawk': {
@@ -1994,7 +1997,7 @@ export const CARDS_ES: Record<string, CardTranslation> = {
   },
   'luminous-resurrection': {
     name: 'Resurrección Luminosa',
-    text: 'Un aliado al azar de la pila de descarte vuelve al juego y el héroe se cura 4. Lenta.'
+    text: 'Un aliado al azar de la pila de descarte vuelve al juego y los aliados se curan 3. Lenta.'
   },
   'luminous-squire': { name: 'Escudero Luminoso', text: 'Al morir: los aliados ganan +1 de ataque y +1 de vida.' },
   'machinist-of-brass': {
@@ -2043,7 +2046,7 @@ export const CARDS_ES: Record<string, CardTranslation> = {
   },
   'manacle-of-the-hawk': {
     name: 'Grillete del Halcón',
-    text: 'Se adjunta a un aliado enemigo: cada vez que ataca, el héroe se cura 3.'
+    text: 'Se adjunta a un aliado enemigo: cada vez que ataca, pierde 2 de ataque.'
   },
   'map-of-the-long-road': {
     name: 'Mapa del Largo Camino',
@@ -2197,7 +2200,7 @@ export const CARDS_ES: Record<string, CardTranslation> = {
   },
   'morning-star-pilgrim': {
     name: 'Peregrina del Lucero',
-    text: 'Al morir: los aliados ganan +1 de vida y el héroe se cura 3.'
+    text: 'Al morir: los aliados se curan 3 y ganan +1 de vida.'
   },
   'nameless-saddle': {
     name: 'Montura Sin Nombre',
@@ -2291,14 +2294,20 @@ export const CARDS_ES: Record<string, CardTranslation> = {
     text: 'Canalizar: cuando se lanza un hechizo propio, se cura 3.',
     flavor: 'Le canta al musgo de las piedras viejas.'
   },
-  'nysas-bow': { name: 'Arco de Nysa', text: 'Cuando el héroe ataca a una Presa con él: el héroe se cura 3.' },
+  'nysas-bow': {
+    name: 'Arco de Nysa',
+    text: 'Cuando el héroe ataca a una Presa con él: hace 2 de daño al héroe enemigo.'
+  },
   'nyx-hollowsong': {
     name: 'Nyx Hollowsong',
     text: 'Debilitación Total (5): todos los aliados enemigos tienen -3 de ataque. Cuando muere un aliado enemigo con una maldición, el héroe se cura 3.',
     flavor: 'Su canto llega a los muertos. Siempre vuelven a escuchar.',
     ability: { name: 'Debilitación Total', text: 'Todos los aliados enemigos tienen -3 de ataque.' }
   },
-  'nyxs-idol': { name: 'Ídolo de Nyx', text: 'Al empezar cada fase: el héroe se cura 3 y los aliados se curan 2.' },
+  'nyxs-idol': {
+    name: 'Ídolo de Nyx',
+    text: 'Al empezar cada fase: los aliados se curan 2 y cada aliado enemigo con una maldición recibe 1 de daño de sombra.'
+  },
 
   'nyxs-lantern-of-return': {
     name: 'Farol del Retorno de Nyx',
@@ -2311,7 +2320,7 @@ export const CARDS_ES: Record<string, CardTranslation> = {
   },
   'obelisk-of-the-grave': {
     name: 'Obelisco de la Tumba',
-    text: 'Cuando muere un aliado propio: el héroe se cura 3. (4 usos)'
+    text: 'Cuando muere un aliado propio: el héroe gana 1 de energía. (4 usos)'
   },
   'offering-lamb': {
     name: 'Cordero del Sacrificio',
@@ -2328,7 +2337,7 @@ export const CARDS_ES: Record<string, CardTranslation> = {
   },
   'old-blessing': {
     name: 'Bendición Vieja',
-    text: 'El héroe se cura 6. Roba la primera trampa del mazo.',
+    text: 'Los aliados se curan 4. Roba la primera trampa del mazo.',
     flavor: 'Más vieja que los dioses que la dieron.'
   },
   'old-cartographer': {
@@ -2485,7 +2494,7 @@ export const CARDS_ES: Record<string, CardTranslation> = {
   },
   'phalanx-oath': {
     name: 'Juramento de la Falange',
-    text: 'Al empezar cada fase, si hay al menos un aliado propio: el héroe se cura 2.',
+    text: 'Al empezar cada fase: los aliados se curan 1.',
     flavor: 'Juntos resistimos. Solos caemos.'
   },
   'phalanx-of-bronze': {
@@ -2762,7 +2771,7 @@ export const CARDS_ES: Record<string, CardTranslation> = {
   },
   'relic-of-the-ancestors': {
     name: 'Reliquia de los Ancestros',
-    text: 'Al empezar cada fase: el héroe se cura 1 y hace 1 de daño de luz al héroe enemigo.'
+    text: 'Al empezar cada fase: los aliados se curan 1 y hace 1 de daño de luz al héroe enemigo.'
   },
   'repair-bay': { name: 'Taller de Reparación', text: 'Al empezar cada fase: los aliados se curan 2. (3 usos)' },
   'respite-of-mercy': {
@@ -2816,7 +2825,7 @@ export const CARDS_ES: Record<string, CardTranslation> = {
   'rift-spark': { name: 'Chispa de la Grieta', flavor: 'Un pedacito de la Grieta, muy vivo.' },
   'rift-touched-idol': {
     name: 'Ídolo Tocado por la Grieta',
-    text: 'Al empezar cada fase: el héroe se cura 2 por cada aliado Protector propio. (3 usos)',
+    text: 'Al empezar cada fase: los aliados Protectores propios ganan +3 de vida. (3 usos)',
     flavor: 'Venerado en siete eras a la vez.'
   },
   'rift-touched-squire': {
@@ -3053,7 +3062,7 @@ export const CARDS_ES: Record<string, CardTranslation> = {
   },
   'sharp-blessing': {
     name: 'Bendición Afilada',
-    text: 'Se adjunta a un aliado propio: gana +1 de ataque y +4 de vida. Cuando ese aliado muere: el héroe se cura 4.'
+    text: 'Se adjunta a un aliado propio: gana +1 de ataque y +4 de vida. Cuando ese aliado muere: los aliados ganan +1 de vida.'
   },
   'sharp-boar': {
     name: 'Jabalí Afilado',
@@ -3207,7 +3216,7 @@ export const CARDS_ES: Record<string, CardTranslation> = {
   },
   'soul-tithe': {
     name: 'Diezmo de Almas',
-    text: 'Cada jugador destierra las últimas 3 cartas de su pila. El héroe se cura 2 por cada carta enemiga desterrada.'
+    text: 'Cada jugador destierra las últimas 3 cartas de su pila. Hace 2 de daño de sombra al héroe enemigo por cada carta enemiga desterrada.'
   },
   'soulreaper-scythe': {
     name: 'Guadaña Segadora de Almas',
@@ -3215,7 +3224,7 @@ export const CARDS_ES: Record<string, CardTranslation> = {
   },
   'soulseeker-bow': {
     name: 'Arco Buscaalmas',
-    text: 'Cuando un ataque del héroe con él mata a un aliado: el héroe se cura 6.',
+    text: 'Cuando un ataque del héroe con él mata a un aliado: el héroe gana 3 de energía.',
     flavor: 'Cada flecha vuelve con algo.'
   },
   'spark-of-dusk': {
@@ -3519,7 +3528,7 @@ export const CARDS_ES: Record<string, CardTranslation> = {
   },
   'temple-keeper-of-the-laurel': {
     name: 'Guardiana del Templo del Laurel',
-    text: 'Al entrar: si hay otro Oráculo propio, el héroe se cura 4.'
+    text: 'Al entrar: si hay otro Oráculo propio, los aliados se curan 4.'
   },
   'temple-keeper-of-the-sun-temple': {
     name: 'Guardián del Templo del Sol',
@@ -3735,12 +3744,12 @@ export const CARDS_ES: Record<string, CardTranslation> = {
   },
   'unbroken-merchant': {
     name: 'Mercader Invicto',
-    text: 'Cuando mata a un aliado: el héroe se cura 3.',
+    text: 'Cuando mata a un aliado: gana +1 de ataque y +1 de vida.',
     flavor: 'Lo robaron nueve veces. Sigue abierto.'
   },
   'unbroken-plan': {
     name: 'Plan Invicto',
-    text: 'Roba el primer Errante del mazo y el héroe se cura 3.',
+    text: 'Roba el primer Errante del mazo y el héroe gana 1 de energía.',
     flavor: 'El plan sobrevivió al contacto con el enemigo.'
   },
   'unstable-shard': {
@@ -3841,7 +3850,7 @@ export const CARDS_ES: Record<string, CardTranslation> = {
   },
   'victors-rampage': {
     name: 'Furia del Vencedor',
-    text: 'Cuando muere un aliado enemigo: el héroe se cura 4. (6 usos)',
+    text: 'Cuando muere un aliado enemigo: los aliados se curan 2. (6 usos)',
     flavor: 'Cada enemigo caído es un respiro de vida.'
   },
   'vigor-of-dusk': {
@@ -3914,7 +3923,7 @@ export const CARDS_ES: Record<string, CardTranslation> = {
   },
   'wandering-gust': {
     name: 'Ráfaga Errante',
-    text: 'Al entrar: aturde a un aliado enemigo al azar. Al morir: el héroe se cura 3.'
+    text: 'Al entrar: aturde a un aliado enemigo al azar. Al morir: los aliados se curan 3.'
   },
   'wandering-mist': {
     name: 'Neblina Errante',
@@ -3973,7 +3982,7 @@ export const CARDS_ES: Record<string, CardTranslation> = {
   },
   'weary-merchant': {
     name: 'Mercader Cansada',
-    text: 'Al morir: el héroe gana 2 de energía y se cura 2.',
+    text: 'Al morir: el héroe gana 2 de energía y los aliados se curan 2.',
     flavor: 'Vendió todo menos su descanso.'
   },
   'weary-plan': {

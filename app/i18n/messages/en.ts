@@ -1616,7 +1616,7 @@ export const en: Messages = {
       stealth: "Can't be attacked or targeted until it attacks: attacking reveals it. Sonic damage also removes it.",
       frenzy: 'Can attack twice per phase.',
       poison: 'The damage it deals to an ally destroys it, whatever its health (a Shield still blocks it).',
-      lifesteal: 'Heals its hero as much as the damage it deals.',
+      lifesteal: 'Heals itself a third of the damage it deals.',
       shield: "Ignores the first hit it takes, then it's gone. It doesn't stop poison, burns or Shadow damage.",
       thorns: 'Thorns X: whoever attacks it takes X damage, even with a Ranged attack.',
       retaliate:

@@ -1,12 +1,12 @@
 import { defineCard } from '@/app/(protected)/(cards)/utils/defineCard'
-import { alliesOf, healHero } from '@/app/(protected)/(engine)/effects'
+import { buffAllies } from '@/app/(protected)/(engine)/effects'
 
 export default defineCard({
   id: 'blessed-halo',
   type: 'armor',
   subtype: 'helm',
   name: 'Blessed Halo',
-  text: 'When it is equipped: your hero heals 2 for each ally of yours.',
+  text: 'When it is equipped: your allies gain +1 health.',
   flavor: 'Heavier than it looks, lighter than it feels.',
   faction: 'bronze',
   restriction: { factions: ['bronze'], sides: ['dawn'] },
@@ -16,7 +16,7 @@ export default defineCard({
   armor: 2,
   durability: 3,
   onPlay(ctx) {
-    healHero(ctx, 2 * alliesOf(ctx, ctx.owner).length)
+    buffAllies(ctx, ctx.owner, 0, 1)
   },
   ai: { value: 2 },
   art: {

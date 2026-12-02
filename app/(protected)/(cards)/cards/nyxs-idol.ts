@@ -1,11 +1,11 @@
 import { defineCard } from '@/app/(protected)/(cards)/utils/defineCard'
-import { healAllAllies, healHero } from '@/app/(protected)/(engine)/effects'
+import { alliesOf, damageAlly, healAllAllies, isCursed } from '@/app/(protected)/(engine)/effects'
 
 export default defineCard({
   id: 'nyxs-idol',
   type: 'artifact',
   name: "Nyx's Idol",
-  text: 'At the start of each phase: your hero heals 3 and your allies heal 2.',
+  text: 'At the start of each phase: your allies heal 2 and each enemy ally with a curse takes 1 shadow damage.',
   faction: 'void',
   restriction: { heroes: ['nyx-hollowsong'] },
   rarity: 'legendary',
@@ -13,8 +13,11 @@ export default defineCard({
   cost: 4,
   keywords: ['unique'],
   onPhaseStart(ctx) {
-    healHero(ctx, 3)
     healAllAllies(ctx, ctx.owner, 2)
+
+    for (const unit of alliesOf(ctx, ctx.opponent).filter((enemy) => isCursed(enemy))) {
+      damageAlly(ctx, unit, 1, 'shadow')
+    }
   },
   ai: { value: 5 },
   art: {

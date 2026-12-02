@@ -40,7 +40,7 @@ export const KEYWORDS: Record<Keyword, { flat: number; perAttack?: number }> = {
   stealth: { flat: 10 },
   frenzy: { flat: 0, perAttack: 6 },
   poison: { flat: 14 },
-  lifesteal: { flat: 2, perAttack: 2 },
+  lifesteal: { flat: 1, perAttack: 0.5 },
   shield: { flat: 10 },
   thorns: { flat: 0 },
   retaliate: { flat: 2, perAttack: 3 },

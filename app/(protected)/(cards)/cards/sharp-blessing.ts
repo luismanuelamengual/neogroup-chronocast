@@ -1,12 +1,12 @@
 import { defineCard } from '@/app/(protected)/(cards)/utils/defineCard'
-import { healHero } from '@/app/(protected)/(engine)/effects'
+import { buffAllies } from '@/app/(protected)/(engine)/effects'
 
 export default defineCard({
   id: 'sharp-blessing',
   type: 'attachment',
   subtype: 'charm',
   name: 'Sharp Blessing',
-  text: 'Attach to an ally of yours: it gains +1 attack and +4 health. When that ally dies: your hero heals 4.',
+  text: 'Attach to an ally of yours: it gains +1 attack and +4 health. When that ally dies: your allies gain +1 health.',
   faction: 'neutral',
   restriction: {},
   rarity: 'rare',
@@ -17,7 +17,7 @@ export default defineCard({
   health: 4,
   targets: ['friendlyAlly'],
   onHostDeath(ctx) {
-    healHero(ctx, 4)
+    buffAllies(ctx, ctx.owner, 0, 1)
   },
   ai: { value: 3, tags: ['buff'] },
   art: {

@@ -1,11 +1,11 @@
 import { defineCard } from '@/app/(protected)/(cards)/utils/defineCard'
-import { healHero, spellPowerOf } from '@/app/(protected)/(engine)/effects'
+import { buffSelf, spellPowerOf } from '@/app/(protected)/(engine)/effects'
 
 export default defineCard({
   id: 'enchantress-of-the-tower',
   type: 'ally',
   name: 'Enchantress of the Tower',
-  text: 'When it enters: if you have spell power, your hero heals 3.',
+  text: 'When it enters: if you have spell power, it gains +1 attack and +2 health.',
   flavor: 'Her songs bind stone and starlight.',
   faction: 'arcane',
   restriction: { factions: ['arcane'], sides: ['dawn'] },
@@ -19,7 +19,7 @@ export default defineCard({
   health: 3,
   onEnter(ctx) {
     if (spellPowerOf(ctx, ctx.owner) > 0) {
-      healHero(ctx, 3)
+      buffSelf(ctx, 1, 2)
     }
   },
   ai: { value: 2 },

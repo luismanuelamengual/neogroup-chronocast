@@ -1,12 +1,12 @@
 import { defineCard } from '@/app/(protected)/(cards)/utils/defineCard'
-import { healHero } from '@/app/(protected)/(engine)/effects'
+import { healAllAllies } from '@/app/(protected)/(engine)/effects'
 
 export default defineCard({
   id: 'hatchet-of-dawn',
   type: 'weapon',
   subtype: 'axe',
   name: 'Hatchet of Dawn',
-  text: 'When your hero attacks with it: your hero heals 2.',
+  text: 'When your hero attacks with it: your allies heal 1.',
   flavor: 'It chops through the last shadows of night.',
   faction: 'neutral',
   restriction: { sides: ['dawn'] },
@@ -17,7 +17,7 @@ export default defineCard({
   attack: 2,
   durability: 2,
   onAttack(ctx) {
-    healHero(ctx, 2)
+    healAllAllies(ctx, ctx.owner, 1)
   },
   ai: { value: 1 },
   art: {

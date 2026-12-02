@@ -1,11 +1,11 @@
 import { defineCard } from '@/app/(protected)/(cards)/utils/defineCard'
-import { alliesOf, healHero, spendCharge } from '@/app/(protected)/(engine)/effects'
+import { alliesOf, damageEnemyHero, spendCharge } from '@/app/(protected)/(engine)/effects'
 
 export default defineCard({
   id: 'lonely-howl',
   type: 'artifact',
   name: 'Lonely Howl',
-  text: 'At the start of each phase, if you have no allies: your hero heals 4. (6 uses)',
+  text: 'At the start of each phase, if you have no allies: deal 3 damage to the enemy hero. (6 uses)',
   flavor: 'Alone, but never quiet.',
   faction: 'primal',
   restriction: { sides: ['eclipse'] },
@@ -15,11 +15,11 @@ export default defineCard({
   charges: 6,
   onPhaseStart(ctx) {
     if (alliesOf(ctx, ctx.owner).length === 0) {
-      healHero(ctx, 4)
+      damageEnemyHero(ctx, 3)
       spendCharge(ctx)
     }
   },
-  ai: { value: 2, tags: ['heal'] },
+  ai: { value: 2, tags: ['aggro'] },
   art: {
     subject:
       'Lonely Howl: a carved bone wolf totem on a lonely hilltop under the moon, faint mist, close-up filling the frame, silver accents, prehistoric jungle era style'

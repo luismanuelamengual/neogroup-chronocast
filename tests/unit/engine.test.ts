@@ -437,7 +437,6 @@ describe('keywords', () => {
   it('a hero without a weapon does not strike back', () => {
     const state = richMatch()
     const soldier = place(state, 'a', 'test-soldier', 0)
-
     const { state: next } = run(state, timeline({ kind: 'allyAttack', allyUid: soldier.uid, target: HERO_B }))
 
     expect(next.players.a.allies[0]?.health).toBe(20)
@@ -543,15 +542,17 @@ describe('keywords', () => {
     expect(next.players.b.allies[0]).toBeNull()
   })
 
-  it('lifesteal heals the hero by the damage dealt', () => {
+  it('lifesteal heals the ally itself by a third of the damage dealt, not its hero', () => {
     const state = richMatch()
     const vampire = place(state, 'a', 'test-vampire', 0)
 
+    vampire.health = 4
     state.players.a.hero.health = 30
 
     const { state: next } = run(state, timeline({ kind: 'allyAttack', allyUid: vampire.uid, target: HERO_B }))
 
-    expect(next.players.a.hero.health).toBe(36)
+    expect(next.players.a.allies[0]?.health).toBe(6)
+    expect(next.players.a.hero.health).toBe(30)
   })
 
   it('frenzy attacks twice per phase', () => {

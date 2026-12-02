@@ -1,11 +1,11 @@
 import { defineCard } from '@/app/(protected)/(cards)/utils/defineCard'
-import { gainEnergy, healHero } from '@/app/(protected)/(engine)/effects'
+import { gainEnergy, healAllAllies } from '@/app/(protected)/(engine)/effects'
 
 export default defineCard({
   id: 'weary-merchant',
   type: 'ally',
   name: 'Weary Merchant',
-  text: 'When it dies: your hero gains 2 energy and heals 2.',
+  text: 'When it dies: your hero gains 2 energy and your allies heal 2.',
   flavor: 'She has sold everything except her rest.',
   faction: 'neutral',
   restriction: {},
@@ -16,7 +16,7 @@ export default defineCard({
   health: 8,
   onDeath(ctx) {
     gainEnergy(ctx, ctx.owner, 2)
-    healHero(ctx, 2)
+    healAllAllies(ctx, ctx.owner, 2)
   },
   ai: { value: 4, tags: ['energy'] },
   art: {

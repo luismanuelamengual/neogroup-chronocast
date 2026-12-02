@@ -1,11 +1,11 @@
 import { defineCard } from '@/app/(protected)/(cards)/utils/defineCard'
-import { healHero, tribeAllies } from '@/app/(protected)/(engine)/effects'
+import { healAllAllies, tribeAllies } from '@/app/(protected)/(engine)/effects'
 
 export default defineCard({
   id: 'temple-keeper-of-the-laurel',
   type: 'ally',
   name: 'Temple Keeper of the Laurel',
-  text: 'When it enters: if you have another Oracle, your hero heals 4.',
+  text: 'When it enters: if you have another Oracle, your allies heal 4.',
   faction: 'bronze',
   restriction: { factions: ['bronze'] },
   rarity: 'uncommon',
@@ -17,7 +17,7 @@ export default defineCard({
   health: 8,
   onEnter(ctx) {
     if (tribeAllies(ctx, ctx.owner, 'oracle', true).length > 0) {
-      healHero(ctx, 4)
+      healAllAllies(ctx, ctx.owner, 4)
     }
   },
   ai: { value: 5, tags: ['tribe'] },

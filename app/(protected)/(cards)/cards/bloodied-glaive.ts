@@ -1,12 +1,12 @@
 import { defineCard } from '@/app/(protected)/(cards)/utils/defineCard'
-import { discardSize, healHero } from '@/app/(protected)/(engine)/effects'
+import { damageEnemyHero, discardSize } from '@/app/(protected)/(engine)/effects'
 
 export default defineCard({
   id: 'bloodied-glaive',
   type: 'weapon',
   subtype: 'scythe',
   name: 'Bloodied Glaive',
-  text: 'When your hero attacks with it: if your discard pile has 10 or more cards, your hero heals 3.',
+  text: 'When your hero attacks with it: if your discard pile has 10 or more cards, deal 2 shadow damage to the enemy hero.',
   flavor: 'Cleaned once. Never again.',
   faction: 'void',
   restriction: { sides: ['dawn'] },
@@ -17,7 +17,7 @@ export default defineCard({
   durability: 2,
   onAttack(ctx) {
     if (discardSize(ctx, ctx.owner) >= 10) {
-      healHero(ctx, 3)
+      damageEnemyHero(ctx, 2, 'shadow')
     }
   },
   ai: { value: 2 },

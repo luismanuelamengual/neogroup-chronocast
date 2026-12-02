@@ -1,12 +1,12 @@
 import { defineCard } from '@/app/(protected)/(cards)/utils/defineCard'
-import { healHero, isPrey, unitAt } from '@/app/(protected)/(engine)/effects'
+import { damageEnemyHero, isPrey, unitAt } from '@/app/(protected)/(engine)/effects'
 
 export default defineCard({
   id: 'nysas-bow',
   type: 'weapon',
   subtype: 'bow',
   name: "Nysa's Bow",
-  text: 'When your hero attacks a Prey with it: your hero heals 3.',
+  text: 'When your hero attacks a Prey with it: deal 2 damage to the enemy hero.',
   faction: 'primal',
   restriction: { factions: ['primal'] },
   rarity: 'rare',
@@ -19,7 +19,7 @@ export default defineCard({
     const unit = unitAt(ctx, target)
 
     if (unit && isPrey(ctx, unit)) {
-      healHero(ctx, 3)
+      damageEnemyHero(ctx, 2)
     }
   },
   ai: { value: 5 },

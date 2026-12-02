@@ -603,9 +603,27 @@ export class MatchEngine {
     return amount
   }
 
+  /**
+   * Lifesteal: whoever dealt the damage heals a third of it (rounded). An ally heals itself; a hero (with its weapon)
+   * heals itself.
+   */
   private applyLifesteal(source: DamageSource | undefined, amount: number): void {
-    if (source?.lifesteal && amount > 0) {
-      this.heal({ player: source.player, slot: 'hero' }, amount)
+    const healed = Math.round(amount / 3)
+
+    if (!source?.lifesteal || healed <= 0) {
+      return
+    }
+
+    if (source.attackerUid == null) {
+      this.heal({ player: source.player, slot: 'hero' }, healed)
+
+      return
+    }
+
+    const found = this.findUnit(source.attackerUid)
+
+    if (found && found.unit.health > 0) {
+      this.heal({ player: found.player, slot: found.slot }, healed)
     }
   }
 

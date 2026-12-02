@@ -1,12 +1,12 @@
 import { defineCard } from '@/app/(protected)/(cards)/utils/defineCard'
-import { healHero } from '@/app/(protected)/(engine)/effects'
+import { healAllAllies } from '@/app/(protected)/(engine)/effects'
 
 export default defineCard({
   id: 'healing-amulet',
   type: 'armor',
   subtype: 'circlet',
   name: 'Healing Amulet',
-  text: 'Spell power +1. At the start of each phase: your hero heals 2.',
+  text: 'Spell power +1. At the start of each phase: your allies heal 1.',
   flavor: 'Warm to the touch, even in winter.',
   faction: 'arcane',
   restriction: { factions: ['arcane'], sides: ['dawn'] },
@@ -16,7 +16,7 @@ export default defineCard({
   armor: 4,
   durability: 4,
   onPhaseStart(ctx) {
-    healHero(ctx, 2)
+    healAllAllies(ctx, ctx.owner, 1)
   },
   spellPower: 1,
   ai: { value: 5 },

@@ -1,5 +1,5 @@
 import { defineCard } from '@/app/(protected)/(cards)/utils/defineCard'
-import { draw, handSize, healHero } from '@/app/(protected)/(engine)/effects'
+import { draw, gainEnergy, handSize } from '@/app/(protected)/(engine)/effects'
 
 /** The most cards it draws. */
 const MAX_DRAW = 3
@@ -9,7 +9,7 @@ export default defineCard({
   type: 'ability',
   subtype: 'program',
   name: "Dawn's Hope",
-  text: 'Draw cards until you have as many as the enemy (up to 3). If you draw none, your hero heals 6.',
+  text: 'Draw cards until you have as many as the enemy (up to 3). If you draw none, your hero gains 2 energy.',
   flavor: 'The darkest hour is the one right before the light.',
   faction: 'neutral',
   restriction: { sides: ['dawn'] },
@@ -22,7 +22,7 @@ export default defineCard({
     if (missing > 0) {
       draw(ctx, ctx.owner, missing)
     } else {
-      healHero(ctx, 6)
+      gainEnergy(ctx, ctx.owner, 2)
     }
   },
   ai: { value: 3, tags: ['draw'] },

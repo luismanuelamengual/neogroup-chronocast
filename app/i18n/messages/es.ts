@@ -1623,7 +1623,7 @@ export const es = {
         'No se lo puede atacar ni elegir como objetivo hasta que ataca: al atacar lo pierde. El daño Sónico también se lo quita.',
       frenzy: 'Puede atacar dos veces por fase.',
       poison: 'El daño que le hace a un aliado lo destruye, tenga la vida que tenga (un Escudo lo bloquea igual).',
-      lifesteal: 'Cura a su héroe tanto como el daño que hace.',
+      lifesteal: 'Se cura un tercio del daño que hace.',
       shield:
         'Ignora el primer golpe que recibe y después se pierde. No frena el veneno, las quemaduras ni el daño de Sombra.',
       thorns: 'Espinas X: quien lo ataca recibe X de daño, aunque el ataque sea A distancia.',

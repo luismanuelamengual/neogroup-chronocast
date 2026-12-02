@@ -1,11 +1,11 @@
 import { defineCard } from '@/app/(protected)/(cards)/utils/defineCard'
-import { damage, healHero } from '@/app/(protected)/(engine)/effects'
+import { damage, healAllAllies } from '@/app/(protected)/(engine)/effects'
 
 export default defineCard({
   id: 'relic-of-the-ancestors',
   type: 'artifact',
   name: 'Relic of the Ancestors',
-  text: 'At the start of each phase: your hero heals 1 and deal 1 light damage to the enemy hero.',
+  text: 'At the start of each phase: your allies heal 1 and deal 1 light damage to the enemy hero.',
   faction: 'neutral',
   restriction: {},
   rarity: 'uncommon',
@@ -13,7 +13,7 @@ export default defineCard({
   price: 120,
   cost: 2,
   onPhaseStart(ctx) {
-    healHero(ctx, 1)
+    healAllAllies(ctx, ctx.owner, 1)
     damage(ctx, { player: ctx.opponent, slot: 'hero' }, 1, 'light')
   },
   ai: { value: 3, tags: ['removal'] },
