@@ -8,8 +8,8 @@ export default defineCard({
   text: 'Your allies gain Retaliate.',
   faction: 'neutral',
   restriction: { sides: ['dawn'] },
-  rarity: 'common',
-  price: 60,
+  rarity: 'epic',
+  price: 1100,
   cost: 2,
   onPlay(ctx) {
     for (const unit of alliesOf(ctx, ctx.owner)) {
