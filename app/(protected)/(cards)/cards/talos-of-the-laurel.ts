@@ -12,7 +12,7 @@ export default defineCard({
   resist: ['earth'],
   weak: ['acid'],
   price: 40,
-  cost: 3,
+  cost: 4,
   tribe: 'colossus',
   keywords: ['shield'],
   attack: 3,

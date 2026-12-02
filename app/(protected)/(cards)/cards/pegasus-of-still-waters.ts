@@ -13,10 +13,11 @@ export default defineCard({
   resist: ['arcane'],
   weak: ['shadow'],
   price: 490,
-  cost: 4,
+  cost: 5,
   tribe: 'fae',
+  keywords: ['flying'],
   attack: 6,
-  health: 9,
+  health: 6,
   onEnter(ctx) {
     const unit = alliesOf(ctx, ctx.opponent).find((candidate) => cardOf(candidate).cost <= 2)
 

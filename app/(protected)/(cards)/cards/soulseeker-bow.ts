@@ -12,7 +12,7 @@ export default defineCard({
   restriction: { factions: ['primal', 'void'] },
   rarity: 'epic',
   price: 1100,
-  cost: 5,
+  cost: 4,
   attack: 3,
   durability: 5,
   onAttack(ctx, target) {

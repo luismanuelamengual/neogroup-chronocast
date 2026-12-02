@@ -10,7 +10,7 @@ export default defineCard({
   restriction: { factions: ['arcane'], sides: ['dawn'] },
   rarity: 'epic',
   price: 1100,
-  cost: 3,
+  cost: 4,
   keywords: ['unique'],
   onPhaseStart(ctx) {
     for (const unit of tribeAllies(ctx, ctx.owner, 'magus')) {

@@ -11,11 +11,11 @@ export default defineCard({
   rarity: 'legendary',
   element: 'sonic',
   price: 2320,
-  cost: 5,
+  cost: 7,
   tribe: 'enforcer',
-  keywords: ['stealth'],
-  attack: 5,
-  health: 10,
+  keywords: ['stealth', 'quick'],
+  attack: 10,
+  health: 16,
   onAttack(ctx, target) {
     for (const attachment of [...(unitAt(ctx, target)?.attachments ?? [])]) {
       destroyAttachedAt(ctx, { ...target, attached: attachment.uid })

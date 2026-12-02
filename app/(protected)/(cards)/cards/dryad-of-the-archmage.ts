@@ -12,11 +12,11 @@ export default defineCard({
   resist: ['arcane'],
   weak: ['shadow'],
   price: 200,
-  cost: 4,
+  cost: 5,
   tribe: 'fae',
-  keywords: ['shield'],
+  keywords: ['flying', 'shield'],
   attack: 5,
-  health: 13,
+  health: 12,
   onAllyEnter(ctx, ally) {
     if (isTribe(ally, 'fae')) {
       grantKeyword(ctx, ally, 'shield')

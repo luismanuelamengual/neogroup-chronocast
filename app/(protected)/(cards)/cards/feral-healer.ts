@@ -11,7 +11,7 @@ export default defineCard({
   rarity: 'common',
   resist: ['ice'],
   price: 60,
-  cost: 3,
+  cost: 4,
   tribe: 'caveborn',
   keywords: ['charge'],
   attack: 3,

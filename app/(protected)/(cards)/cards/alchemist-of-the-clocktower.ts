@@ -10,7 +10,7 @@ export default defineCard({
   restriction: { factions: ['clockwork'], sides: ['dawn'] },
   rarity: 'common',
   price: 60,
-  cost: 3,
+  cost: 4,
   tribe: 'inventor',
   attack: 4,
   health: 9,

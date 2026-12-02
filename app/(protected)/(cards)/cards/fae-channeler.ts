@@ -10,10 +10,11 @@ export default defineCard({
   restriction: { sides: ['eclipse'] },
   rarity: 'common',
   price: 50,
-  cost: 3,
+  cost: 4,
   tribe: 'fae',
+  keywords: ['flying'],
   attack: 2,
-  health: 4,
+  health: 2,
   onOwnerPlay(ctx, card) {
     if (isSpell(card)) {
       buffSelf(ctx, 1, 1)

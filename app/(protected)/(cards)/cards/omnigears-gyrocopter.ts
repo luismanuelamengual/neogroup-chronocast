@@ -11,9 +11,9 @@ export default defineCard({
   rarity: 'rare',
   weak: ['wind'],
   price: 540,
-  cost: 5,
+  cost: 6,
   tribe: 'skyship',
-  keywords: ['shield', 'unique'],
+  keywords: ['flying', 'shield', 'unique'],
   attack: 7,
   health: 8,
   onEnter(ctx) {

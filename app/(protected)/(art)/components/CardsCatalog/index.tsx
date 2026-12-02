@@ -8,10 +8,14 @@ import { HEROES } from '@/app/(protected)/(cards)/utils/catalog'
 import { efficiency, suggestedCost } from '@/app/(protected)/(cards)/utils/score/cardScore'
 import { scoreOf } from '@/app/(protected)/(cards)/utils/score/scores'
 import CardFilters from '@/app/(protected)/(collection)/components/CardFilters'
-import { CardFilter, EMPTY_FILTER, matchesFilter } from '@/app/(protected)/(collection)/utils/filters'
+import {
+  CardFilter,
+  EMPTY_FILTER,
+  matchesFilter,
+  matchesSearch,
+  normalizeSearch
+} from '@/app/(protected)/(collection)/utils/filters'
 import { CardDefinition } from '@/app/(protected)/(engine)/models/CardDefinition'
-import { cardName } from '@/app/i18n/cards'
-import { useI18n } from '@/app/i18n/I18nProvider'
 
 /** The groups of the catalog, in the order the page shows them (by who can use them). */
 const GROUPS: { kind: CardGroupKind; title: string }[] = [
@@ -124,21 +128,19 @@ function CardFigure({ file, card }: { file: string; card: CardDefinition }) {
  * carry their logic (functions), which can't cross from the server.
  */
 export default function CardsCatalog() {
-  const { locale } = useI18n()
   const [filter, setFilter] = useState<CardFilter>(EMPTY_FILTER)
   const [kind, setKind] = useState<Kind>('')
   const [sort, setSort] = useState<Sort>('group')
   const files = useMemo(() => {
-    const search = filter.search.trim().toLowerCase()
+    const search = normalizeSearch(filter.search)
 
     return CARD_FILES.filter(
       ({ file, card }) =>
         matchesFilter(card, { ...filter, search: '' }, 1) &&
         matchesKind(card, kind) &&
-        (!search ||
-          [file, card.name, card.text, cardName(card, locale)].some((value) => value.toLowerCase().includes(search)))
+        (matchesSearch(card, search) || normalizeSearch(file).includes(search))
     )
-  }, [filter, kind, locale])
+  }, [filter, kind])
   const sorted = useMemo(() => {
     if (sort === 'group') {
       return files

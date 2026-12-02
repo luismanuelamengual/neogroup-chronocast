@@ -12,7 +12,7 @@ export default defineCard({
   restriction: { factions: ['bronze'] },
   rarity: 'uncommon',
   price: 120,
-  cost: 3,
+  cost: 4,
   speed: 'instant',
   onPlay(ctx) {
     const [weakest] = alliesOf(ctx, ctx.owner).sort(

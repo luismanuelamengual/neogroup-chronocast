@@ -12,8 +12,9 @@ export default defineCard({
   price: 60,
   cost: 2,
   tribe: 'skyship',
+  keywords: ['flying'],
   attack: 2,
-  health: 6,
+  health: 5,
   onEnter(ctx) {
     seek(ctx, ctx.owner, (card) => card.type === 'artifact' && card.cost <= 2, 'top')
   },

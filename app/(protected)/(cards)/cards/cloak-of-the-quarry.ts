@@ -12,7 +12,7 @@ export default defineCard({
   restriction: { factions: ['primal'], sides: ['dawn'] },
   rarity: 'uncommon',
   price: 140,
-  cost: 3,
+  cost: 2,
   armor: 2,
   durability: 3,
   modifyDamage(ctx, target, amount) {

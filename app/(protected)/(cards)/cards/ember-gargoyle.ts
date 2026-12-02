@@ -13,6 +13,7 @@ export default defineCard({
   price: 60,
   cost: 4,
   tribe: 'horror',
+  keywords: ['flying'],
   attack: 3,
   health: 8,
   modifyDamage(ctx, target, amount) {

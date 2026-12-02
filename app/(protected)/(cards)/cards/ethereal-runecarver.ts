@@ -12,7 +12,7 @@ export default defineCard({
   element: 'arcane',
   resist: ['arcane'],
   price: 50,
-  cost: 2,
+  cost: 3,
   tribe: 'magus',
   keywords: ['ranged'],
   attack: 2,

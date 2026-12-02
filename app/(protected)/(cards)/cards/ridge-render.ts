@@ -11,7 +11,7 @@ export default defineCard({
   restriction: { sides: ['dawn'] },
   rarity: 'legendary',
   price: 2160,
-  cost: 4,
+  cost: 5,
   tribe: 'caveborn',
   attack: 5,
   health: 12,

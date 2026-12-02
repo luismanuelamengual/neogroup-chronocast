@@ -15,9 +15,8 @@ export default defineCard({
   price: 410,
   cost: 5,
   tribe: 'elemental',
-  keywords: ['flying'],
   attack: 3,
-  health: 6,
+  health: 9,
   onPhaseStart(ctx) {
     if (ctx.engine.player(ctx.owner).hand.length === 0) {
       draw(ctx, ctx.owner, 1)

@@ -12,7 +12,7 @@ export default defineCard({
   restriction: { factions: ['arcane'], sides: ['eclipse'] },
   rarity: 'epic',
   price: 1300,
-  cost: 5,
+  cost: 4,
   attack: 6,
   durability: 4,
   onPlay(ctx) {

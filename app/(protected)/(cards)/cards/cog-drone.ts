@@ -14,8 +14,9 @@ export default defineCard({
   weak: ['lightning'],
   cost: 1,
   tribe: 'automaton',
-  attack: 2,
-  health: 4,
+  keywords: ['flying'],
+  attack: 1,
+  health: 3,
   ai: { value: 1 },
   art: {
     subject: 'a small hovering brass drone with spinning cogs, steampunk steam era style'

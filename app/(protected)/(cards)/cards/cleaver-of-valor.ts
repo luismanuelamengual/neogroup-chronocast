@@ -12,7 +12,7 @@ export default defineCard({
   restriction: { factions: ['bronze'] },
   rarity: 'common',
   price: 50,
-  cost: 2,
+  cost: 1,
   attack: 3,
   durability: 2,
   onPlay(ctx) {

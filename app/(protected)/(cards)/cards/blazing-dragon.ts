@@ -13,7 +13,7 @@ export default defineCard({
   resist: ['fire'],
   weak: ['ice'],
   price: 160,
-  cost: 4,
+  cost: 5,
   tribe: 'drake',
   keywords: ['flying', 'unique'],
   attack: 5,

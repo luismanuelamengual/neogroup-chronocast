@@ -13,7 +13,7 @@ export default defineCard({
   price: 600,
   cost: 5,
   tribe: 'skyship',
-  keywords: ['thorns', 'unique'],
+  keywords: ['flying', 'thorns', 'unique'],
   thorns: 5,
   attack: 6,
   health: 15,

@@ -12,7 +12,7 @@ export default defineCard({
   restriction: { factions: ['primal'] },
   rarity: 'common',
   price: 60,
-  cost: 2,
+  cost: 3,
   targets: ['friendlyAlly'],
   onPlay(ctx) {
     const beasts = tribeAllies(ctx, ctx.owner, 'beast').length

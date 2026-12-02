@@ -12,7 +12,7 @@ export default defineCard({
   restriction: { factions: ['clockwork'] },
   rarity: 'rare',
   price: 360,
-  cost: 3,
+  cost: 2,
   armor: 2,
   durability: 5,
   onArtifactLeave(ctx) {

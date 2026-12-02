@@ -12,13 +12,13 @@ describe('Vacío: the faction of the discard pile', () => {
     let empty = match()
 
     empty = playCard(empty, 'pale-voidcaller')
-    expect(empty.players.a.allies.find(Boolean)!.attack).toBe(8)
+    expect(empty.players.a.allies.find(Boolean)!.attack).toBe(10)
 
     let full = match()
 
     fillDiscard(full, 'a', 'forsaken-zombie', 4)
     full = playCard(full, 'pale-voidcaller')
-    expect(full.players.a.allies.find(Boolean)!.attack).toBe(12)
+    expect(full.players.a.allies.find(Boolean)!.attack).toBe(15)
     expect(full.players.a.discard.length).toBeLessThanOrEqual(2)
   })
 
@@ -41,7 +41,7 @@ describe('Vacío: the faction of the discard pile', () => {
     state = playCard(state, 'grave-pact', [{ player: 'a', slot: 0 }])
 
     expect(state.players.a.allies[0]).toBeFalsy()
-    expect(state.players.b.allies[0]!.health).toBe(14 - 8)
+    expect(state.players.b.allies[0]!.health).toBe(14 - 10)
   })
 
   it('Deathless Sentinel comes back when it dies, if it can consume 3 cards', () => {

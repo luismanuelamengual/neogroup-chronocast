@@ -10,7 +10,7 @@ export default defineCard({
   restriction: {},
   rarity: 'uncommon',
   price: 160,
-  cost: 4,
+  cost: 5,
   tribe: 'legionnaire',
   keywords: ['unique'],
   attack: 4,

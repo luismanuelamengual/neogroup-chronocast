@@ -11,7 +11,7 @@ export default defineCard({
   faction: 'primal',
   restriction: { heroes: ['kora-wildfang'] },
   rarity: 'exotic',
-  cost: 5,
+  cost: 6,
   tribe: 'beast',
   keywords: ['unique', 'charge', 'quick'],
   attack: 7,

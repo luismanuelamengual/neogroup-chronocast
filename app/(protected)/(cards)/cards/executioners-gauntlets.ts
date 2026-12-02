@@ -12,7 +12,7 @@ export default defineCard({
   restriction: { factions: ['bronze'] },
   rarity: 'legendary',
   price: 2160,
-  cost: 4,
+  cost: 3,
   armor: 3,
   durability: 5,
   ability: {

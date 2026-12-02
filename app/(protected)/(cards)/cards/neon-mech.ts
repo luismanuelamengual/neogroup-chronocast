@@ -12,7 +12,7 @@ export default defineCard({
   element: 'lightning',
   weak: ['lightning'],
   price: 180,
-  cost: 4,
+  cost: 5,
   tribe: 'cyborg',
   keywords: ['quick'],
   attack: 6,

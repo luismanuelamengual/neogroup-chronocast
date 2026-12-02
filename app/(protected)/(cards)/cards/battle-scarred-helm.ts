@@ -11,7 +11,7 @@ export default defineCard({
   restriction: {},
   rarity: 'rare',
   price: 410,
-  cost: 3,
+  cost: 2,
   armor: 2,
   durability: 5,
   modifyDamage(ctx, target, amount) {

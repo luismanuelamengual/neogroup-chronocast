@@ -13,7 +13,7 @@ export default defineCard({
   rarity: 'epic',
   price: 1300,
   element: 'time',
-  cost: 4,
+  cost: 3,
   keywords: ['unique'],
   armor: 3,
   durability: 4,

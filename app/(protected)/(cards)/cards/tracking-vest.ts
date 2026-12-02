@@ -12,7 +12,7 @@ export default defineCard({
   restriction: { factions: ['primal'] },
   rarity: 'uncommon',
   price: 160,
-  cost: 3,
+  cost: 2,
   armor: 2,
   durability: 5,
   onPlay(ctx) {

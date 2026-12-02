@@ -12,9 +12,9 @@ export default defineCard({
   element: 'sonic',
   weak: ['lightning'],
   price: 200,
-  cost: 4,
+  cost: 5,
   tribe: 'cyborg',
-  keywords: ['agile'],
+  keywords: ['flying', 'agile'],
   attack: 6,
   health: 10,
   onAttack(ctx) {

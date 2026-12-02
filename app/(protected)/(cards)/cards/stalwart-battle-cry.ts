@@ -12,7 +12,7 @@ export default defineCard({
   restriction: { factions: ['bronze'] },
   rarity: 'common',
   price: 60,
-  cost: 2,
+  cost: 3,
   speed: 'instant',
   onPlay(ctx) {
     for (const unit of tribeAllies(ctx, ctx.owner, 'colossus')) {

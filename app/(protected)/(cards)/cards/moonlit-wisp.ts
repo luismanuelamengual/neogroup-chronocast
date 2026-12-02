@@ -14,7 +14,7 @@ export default defineCard({
   price: 140,
   cost: 4,
   tribe: 'fae',
-  keywords: ['ranged'],
+  keywords: ['flying', 'ranged'],
   attack: 1,
   health: 6,
   onEnter(ctx) {

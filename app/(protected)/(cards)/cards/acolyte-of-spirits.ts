@@ -12,7 +12,7 @@ export default defineCard({
   rarity: 'epic',
   resist: ['light'],
   price: 1400,
-  cost: 5,
+  cost: 6,
   tribe: 'oracle',
   keywords: ['lifesteal'],
   attack: 7,

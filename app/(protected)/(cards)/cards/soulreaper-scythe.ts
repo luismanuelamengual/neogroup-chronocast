@@ -11,7 +11,7 @@ export default defineCard({
   restriction: { factions: ['void'] },
   rarity: 'uncommon',
   price: 160,
-  cost: 4,
+  cost: 3,
   attack: 4,
   durability: 3,
   attackBonus(ctx, attacker) {

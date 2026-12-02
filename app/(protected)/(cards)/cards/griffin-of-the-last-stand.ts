@@ -14,7 +14,7 @@ export default defineCard({
   price: 180,
   cost: 4,
   tribe: 'colossus',
-  keywords: ['retaliate'],
+  keywords: ['flying', 'retaliate'],
   attack: 5,
   health: 10,
   onEnter(ctx) {

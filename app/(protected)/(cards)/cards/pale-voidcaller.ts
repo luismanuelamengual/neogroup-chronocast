@@ -5,20 +5,20 @@ export default defineCard({
   id: 'pale-voidcaller',
   type: 'ally',
   name: 'Pale Voidcaller',
-  text: 'When it enters: Consume 3; if you do, it gains +4 attack and +4 health.',
+  text: 'When it enters: Consume 3; if you do, it gains +5 attack and +5 health.',
   flavor: 'When he speaks, the dark answers.',
   faction: 'void',
   restriction: { factions: ['void'] },
   rarity: 'legendary',
   price: 2400,
-  cost: 6,
+  cost: 7,
   tribe: 'cultist',
   keywords: ['echo'],
-  attack: 8,
+  attack: 10,
   health: 13,
   onEnter(ctx) {
     if (consume(ctx, 3)) {
-      buffSelf(ctx, 4, 4)
+      buffSelf(ctx, 5, 5)
     }
   },
   ai: { value: 6 },

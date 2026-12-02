@@ -12,7 +12,6 @@ export default defineCard({
   rarity: 'uncommon',
   price: 180,
   cost: 4,
-  keywords: ['flying'],
   attack: 6,
   health: 7,
   onPhaseStart(ctx) {

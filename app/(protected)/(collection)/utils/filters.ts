@@ -6,6 +6,7 @@ import { Side } from '@/app/(protected)/(engine)/models/Side'
 import { Subtype } from '@/app/(protected)/(engine)/models/Subtype'
 import { canUseCard, cardSide } from '@/app/(protected)/(engine)/utils/deckRules'
 import { getCard } from '@/app/(protected)/(engine)/utils/registry'
+import { CARD_TRANSLATIONS } from '@/app/i18n/cards'
 import { Translator } from '@/app/i18n/translate'
 
 /** The filters of the collection and of the deck editor ('' = any). */
@@ -49,11 +50,51 @@ export function compareCards(a: CardDefinition, b: CardDefinition): number {
   )
 }
 
-export function matchesFilter(card: CardDefinition, filter: CardFilter, owned: number): boolean {
-  const search = filter.search.trim().toLowerCase()
+/** Lower case and without accents, so "legado", "LEGADO" and "légado" find the same cards. */
+export function normalizeSearch(value: string): string {
+  return value
+    .normalize('NFD')
+    .replace(/[\u0300-\u036f]/g, '')
+    .toLowerCase()
+    .trim()
+}
 
+const searchTexts = new Map<string, string>()
+
+/** A card's name, text and ability, in English and in every translation, ready to search. */
+function searchTextOf(card: CardDefinition): string {
+  let text = searchTexts.get(card.id)
+
+  if (text === undefined) {
+    const translations = Object.values(CARD_TRANSLATIONS).map((cards) => cards?.[card.id])
+
+    text = normalizeSearch(
+      [
+        card.name,
+        card.text,
+        card.ability?.name,
+        card.ability?.text,
+        ...translations.flatMap((t) => [t?.name, t?.text, t?.ability?.name, t?.ability?.text])
+      ]
+        .filter(Boolean)
+        .join('\n')
+    )
+    searchTexts.set(card.id, text)
+  }
+
+  return text
+}
+
+/** Whether a card's name or texts, in any language, contain the search. */
+export function matchesSearch(card: CardDefinition, search: string): boolean {
+  const query = normalizeSearch(search)
+
+  return !query || searchTextOf(card).includes(query)
+}
+
+export function matchesFilter(card: CardDefinition, filter: CardFilter, owned: number): boolean {
   return (
-    (!search || card.name.toLowerCase().includes(search) || card.text.toLowerCase().includes(search)) &&
+    matchesSearch(card, filter.search) &&
     (!filter.type || card.type === filter.type) &&
     (!filter.subtype || card.subtype === filter.subtype) &&
     (!filter.faction || card.faction === filter.faction) &&

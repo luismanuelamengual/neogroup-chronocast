@@ -5,19 +5,19 @@ export default defineCard({
   id: 'learned-cryomancer',
   type: 'ally',
   name: 'Learned Cryomancer',
-  text: 'When it enters: deal 3 ice damage to every enemy ally.',
+  text: 'When it enters: deal 4 ice damage to every enemy ally.',
   faction: 'neutral',
   restriction: {},
   rarity: 'legendary',
   element: 'ice',
   resist: ['arcane'],
   price: 2400,
-  cost: 5,
+  cost: 7,
   tribe: 'magus',
-  attack: 7,
-  health: 12,
+  attack: 8,
+  health: 16,
   onEnter(ctx) {
-    damageAllAllies(ctx, ctx.opponent, 3, 'ice')
+    damageAllAllies(ctx, ctx.opponent, 4, 'ice')
   },
   ai: { value: 6, tags: ['removal'] },
   art: {

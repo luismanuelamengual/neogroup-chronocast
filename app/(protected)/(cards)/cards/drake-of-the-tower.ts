@@ -13,9 +13,9 @@ export default defineCard({
   resist: ['fire'],
   weak: ['ice'],
   price: 2400,
-  cost: 5,
+  cost: 6,
   tribe: 'drake',
-  keywords: ['retaliate'],
+  keywords: ['flying', 'retaliate'],
   attack: 8,
   health: 14,
   onOwnAllyDeath(ctx, unit) {

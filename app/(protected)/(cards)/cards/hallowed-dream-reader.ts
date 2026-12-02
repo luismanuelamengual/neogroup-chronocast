@@ -12,7 +12,7 @@ export default defineCard({
   element: 'light',
   resist: ['light'],
   price: 540,
-  cost: 5,
+  cost: 6,
   tribe: 'oracle',
   keywords: ['lifesteal'],
   attack: 5,

@@ -14,6 +14,7 @@ export default defineCard({
   price: 60,
   cost: 4,
   tribe: 'fae',
+  keywords: ['flying'],
   attack: 3,
   health: 10,
   onDeath(ctx) {

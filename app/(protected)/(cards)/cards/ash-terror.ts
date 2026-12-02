@@ -11,12 +11,13 @@ export default defineCard({
   restriction: { factions: ['arcane'], sides: ['eclipse'] },
   rarity: 'uncommon',
   price: 160,
-  cost: 4,
+  cost: 5,
   tribe: 'drake',
   element: 'fire',
   resist: ['fire'],
+  keywords: ['flying'],
   attack: 7,
-  health: 6,
+  health: 4,
   onEnter(ctx) {
     for (const player of [ctx.owner, ctx.opponent]) {
       for (const unit of alliesOf(ctx, player)) {

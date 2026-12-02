@@ -12,10 +12,11 @@ export default defineCard({
   resist: ['arcane'],
   weak: ['shadow'],
   price: 50,
-  cost: 2,
+  cost: 3,
   tribe: 'fae',
+  keywords: ['flying'],
   attack: 3,
-  health: 5,
+  health: 3,
   onEnter(ctx) {
     seekTribe(ctx, ctx.owner, 'fae', 'top')
   },

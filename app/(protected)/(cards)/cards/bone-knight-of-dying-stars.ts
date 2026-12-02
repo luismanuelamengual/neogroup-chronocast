@@ -12,7 +12,7 @@ export default defineCard({
   element: 'arcane',
   resist: ['shadow', 'ice'],
   price: 480,
-  cost: 4,
+  cost: 5,
   tribe: 'undead',
   keywords: ['retaliate'],
   attack: 6,

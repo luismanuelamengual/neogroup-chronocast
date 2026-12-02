@@ -12,7 +12,7 @@ export default defineCard({
   restriction: {},
   rarity: 'common',
   price: 40,
-  cost: 2,
+  cost: 3,
   speed: 'instant',
   targets: ['friendlyAlly'],
   onPlay(ctx) {

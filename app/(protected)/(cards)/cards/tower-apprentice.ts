@@ -10,7 +10,7 @@ export default defineCard({
   restriction: { factions: ['arcane'] },
   rarity: 'common',
   price: 60,
-  cost: 1,
+  cost: 2,
   tribe: 'magus',
   attack: 2,
   health: 3,

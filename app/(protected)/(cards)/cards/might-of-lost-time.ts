@@ -12,7 +12,7 @@ export default defineCard({
   restriction: { factions: ['bronze', 'clockwork'] },
   rarity: 'uncommon',
   price: 200,
-  cost: 3,
+  cost: 4,
   speed: 'instant',
   onPlay(ctx) {
     for (const unit of alliesOf(ctx, ctx.owner)) {

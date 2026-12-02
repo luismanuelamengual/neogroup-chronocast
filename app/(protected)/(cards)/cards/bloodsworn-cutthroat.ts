@@ -10,7 +10,7 @@ export default defineCard({
   restriction: {},
   rarity: 'common',
   price: 50,
-  cost: 3,
+  cost: 4,
   tribe: 'enforcer',
   keywords: ['stealth'],
   attack: 4,

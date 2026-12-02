@@ -13,7 +13,7 @@ export default defineCard({
   price: 360,
   cost: 4,
   tribe: 'drifter',
-  keywords: ['flying', 'unique'],
+  keywords: ['unique'],
   attack: 2,
   health: 8,
   onEnter(ctx) {

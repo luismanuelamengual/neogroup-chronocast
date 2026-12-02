@@ -5,17 +5,17 @@ export default defineCard({
   id: 'balloon-scout-of-the-foundry',
   type: 'ally',
   name: 'Balloon Scout of the Foundry',
-  text: 'When it enters: deal 5 damage to a random enemy ally. Its ability is paid with energy (⚡).',
+  text: 'When it enters: deal 7 damage to a random enemy ally. Its ability is paid with energy (⚡).',
   faction: 'clockwork',
   restriction: { sides: ['eclipse'] },
   rarity: 'exotic',
   weak: ['wind'],
   price: 3400,
-  cost: 6,
+  cost: 7,
   tribe: 'skyship',
   keywords: ['guardian'],
   attack: 7,
-  health: 14,
+  health: 17,
   ability: {
     name: 'Strike',
     text: 'Deal 8 damage to an enemy slot.',
@@ -27,7 +27,7 @@ export default defineCard({
     }
   },
   onEnter(ctx) {
-    damageRandomAlly(ctx, ctx.opponent, 5)
+    damageRandomAlly(ctx, ctx.opponent, 7)
   },
   ai: { value: 7, tags: ['ability', 'removal', 'energy'] },
   art: {

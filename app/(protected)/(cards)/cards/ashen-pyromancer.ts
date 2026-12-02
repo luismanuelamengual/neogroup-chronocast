@@ -11,7 +11,7 @@ export default defineCard({
   rarity: 'exotic',
   element: 'fire',
   price: 3160,
-  cost: 5,
+  cost: 6,
   tribe: 'magus',
   attack: 4,
   health: 8,

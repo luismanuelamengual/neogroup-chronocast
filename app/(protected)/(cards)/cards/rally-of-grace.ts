@@ -12,7 +12,7 @@ export default defineCard({
   restriction: { factions: ['bronze'] },
   rarity: 'uncommon',
   price: 160,
-  cost: 2,
+  cost: 3,
   targets: ['friendlyAlly'],
   onPlay(ctx) {
     for (const ref of slotsNextTo(ctx, ctx.targets[0])) {

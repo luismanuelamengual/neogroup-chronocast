@@ -10,7 +10,7 @@ export default defineCard({
   restriction: { sides: ['eclipse'] },
   rarity: 'uncommon',
   price: 180,
-  cost: 2,
+  cost: 3,
   charges: 3,
   onPhaseStart(ctx) {
     for (const unit of alliesOf(ctx, ctx.owner)) {

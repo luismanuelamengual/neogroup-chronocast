@@ -10,7 +10,7 @@ export default defineCard({
   restriction: { factions: ['neon'] },
   rarity: 'common',
   price: 60,
-  cost: 3,
+  cost: 4,
   tribe: 'cyborg',
   attack: 4,
   health: 10,

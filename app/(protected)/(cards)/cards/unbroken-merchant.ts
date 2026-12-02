@@ -11,7 +11,7 @@ export default defineCard({
   restriction: {},
   rarity: 'common',
   price: 60,
-  cost: 3,
+  cost: 4,
   keywords: ['cleave'],
   attack: 4,
   health: 4,

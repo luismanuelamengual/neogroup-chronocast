@@ -12,8 +12,8 @@ export default defineCard({
   restriction: { sides: ['eclipse'] },
   rarity: 'mythic',
   price: 4320,
-  cost: 6,
-  attack: 6,
+  cost: 7,
+  attack: 8,
   durability: 5,
   onAttack(ctx) {
     const frozen = alliesOf(ctx, ctx.opponent).filter((unit) => (unit.frozenUntilPhase ?? 0) >= ctx.engine.state.phase)

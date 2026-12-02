@@ -13,7 +13,7 @@ export default defineCard({
   element: 'shadow',
   resist: ['shadow', 'ice'],
   price: 50,
-  cost: 3,
+  cost: 4,
   tribe: 'undead',
   keywords: ['retaliate'],
   attack: 2,

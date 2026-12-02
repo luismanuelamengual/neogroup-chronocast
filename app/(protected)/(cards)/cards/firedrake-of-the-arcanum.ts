@@ -13,9 +13,9 @@ export default defineCard({
   resist: ['fire'],
   weak: ['ice'],
   price: 180,
-  cost: 4,
+  cost: 5,
   tribe: 'drake',
-  keywords: ['ranged'],
+  keywords: ['flying', 'ranged'],
   attack: 4,
   health: 8,
   onEnter(ctx) {

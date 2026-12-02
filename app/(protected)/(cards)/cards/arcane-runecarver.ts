@@ -14,9 +14,8 @@ export default defineCard({
   price: 160,
   cost: 4,
   tribe: 'magus',
-  keywords: ['flying'],
   attack: 3,
-  health: 7,
+  health: 9,
   onPhaseStart(ctx) {
     damageRandomAlly(ctx, ctx.opponent, 1 + spellPowerOf(ctx, ctx.owner), 'arcane')
   },

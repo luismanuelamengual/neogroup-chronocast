@@ -16,7 +16,7 @@ export default defineCard({
   price: 1280,
   cost: 5,
   tribe: 'elemental',
-  keywords: ['ranged'],
+  keywords: ['flying', 'ranged'],
   attack: 7,
   health: 9,
   onPhaseEnd(ctx) {

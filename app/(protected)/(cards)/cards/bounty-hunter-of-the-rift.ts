@@ -12,9 +12,8 @@ export default defineCard({
   element: 'time',
   price: 1100,
   cost: 5,
-  keywords: ['flying'],
   attack: 4,
-  health: 5,
+  health: 6,
   ability: {
     name: 'Strike',
     text: 'Deal 5 time damage to an enemy slot.',

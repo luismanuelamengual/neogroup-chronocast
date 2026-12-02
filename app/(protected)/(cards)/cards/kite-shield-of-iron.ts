@@ -11,7 +11,7 @@ export default defineCard({
   restriction: {},
   rarity: 'common',
   price: 50,
-  cost: 2,
+  cost: 1,
   armor: 2,
   durability: 3,
   ai: { value: 2 },

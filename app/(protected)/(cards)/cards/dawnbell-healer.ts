@@ -12,7 +12,7 @@ export default defineCard({
   price: 60,
   cost: 3,
   tribe: 'fae',
-  keywords: ['lifesteal'],
+  keywords: ['flying', 'lifesteal'],
   attack: 2,
   health: 6,
   onAttack(ctx) {

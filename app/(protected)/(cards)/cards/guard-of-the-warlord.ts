@@ -12,7 +12,7 @@ export default defineCard({
   restriction: { factions: ['clockwork', 'bronze'] },
   rarity: 'uncommon',
   price: 160,
-  cost: 3,
+  cost: 2,
   onPlay(ctx) {
     boostWeapon(ctx, ctx.owner, 2, 2)
   },

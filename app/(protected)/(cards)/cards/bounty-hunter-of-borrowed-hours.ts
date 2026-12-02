@@ -13,9 +13,8 @@ export default defineCard({
   element: 'time',
   price: 50,
   cost: 3,
-  keywords: ['flying'],
   attack: 3,
-  health: 3,
+  health: 4,
   onEnter(ctx) {
     if (alliesOf(ctx, ctx.opponent).length > alliesOf(ctx, ctx.owner).length) {
       buffSelf(ctx, 2, 0)

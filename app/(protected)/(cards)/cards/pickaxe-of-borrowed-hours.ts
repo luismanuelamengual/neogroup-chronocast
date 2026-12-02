@@ -13,7 +13,7 @@ export default defineCard({
   rarity: 'epic',
   element: 'time',
   price: 1000,
-  cost: 4,
+  cost: 3,
   attack: 3,
   durability: 3,
   onAttack(ctx) {

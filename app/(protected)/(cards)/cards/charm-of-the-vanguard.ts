@@ -11,7 +11,7 @@ export default defineCard({
   restriction: { sides: ['dawn'] },
   rarity: 'uncommon',
   price: 160,
-  cost: 2,
+  cost: 3,
   keywords: ['guardian'],
   attack: 1,
   health: 4,

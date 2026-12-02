@@ -13,9 +13,8 @@ export default defineCard({
   price: 410,
   cost: 5,
   tribe: 'magus',
-  keywords: ['flying'],
   attack: 3,
-  health: 7,
+  health: 8,
   onDeath(ctx) {
     for (const unit of alliesOf(ctx, ctx.opponent)) {
       freezeAlly(ctx, unit)

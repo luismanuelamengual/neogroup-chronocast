@@ -5,7 +5,7 @@ export default defineCard({
   id: 'maw-the-elder-rex',
   type: 'ally',
   name: 'Maw, the Elder Rex',
-  text: 'When it enters: a random enemy ally becomes your Prey and takes 6 earth damage.',
+  text: 'When it enters: a random enemy ally becomes your Prey and takes 7 earth damage.',
   flavor: 'Older than the jungle, and hungrier.',
   faction: 'primal',
   restriction: { factions: ['primal'], sides: ['eclipse'] },
@@ -13,17 +13,17 @@ export default defineCard({
   price: 3320,
   element: 'earth',
   weak: ['ice'],
-  cost: 6,
+  cost: 7,
   tribe: 'saurian',
   keywords: ['charge', 'unique'],
-  attack: 8,
-  health: 14,
+  attack: 10,
+  health: 16,
   onEnter(ctx) {
     const prey = randomAlly(ctx, ctx.opponent)
 
     if (prey) {
       markPreyAlly(ctx, prey)
-      damageAlly(ctx, prey, 6, 'earth')
+      damageAlly(ctx, prey, 7, 'earth')
     }
   },
   ai: { value: 6, tags: ['removal'] },

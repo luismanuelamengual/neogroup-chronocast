@@ -12,7 +12,7 @@ export default defineCard({
   element: 'acid',
   weak: ['ice'],
   price: 3240,
-  cost: 5,
+  cost: 6,
   tribe: 'saurian',
   attack: 5,
   health: 10,

@@ -5,16 +5,16 @@ export default defineCard({
   id: 'clever-chrononaut',
   type: 'ally',
   name: 'Clever Chrononaut',
-  text: 'At the start of each phase: your other Drifters heal 2. Its ability is paid with energy (⚡).',
+  text: 'At the start of each phase: your other Drifters heal 3. Its ability is paid with energy (⚡).',
   faction: 'neutral',
   restriction: { sides: ['dawn'] },
   rarity: 'legendary',
   price: 2400,
-  cost: 5,
+  cost: 7,
   tribe: 'drifter',
   keywords: ['charge'],
-  attack: 7,
-  health: 14,
+  attack: 9,
+  health: 18,
   ability: {
     name: 'Daze',
     text: 'Stun an enemy ally.',
@@ -30,7 +30,7 @@ export default defineCard({
       const ref = slotOf(ctx, unit)
 
       if (ref) {
-        heal(ctx, ref, 2)
+        heal(ctx, ref, 3)
       }
     }
   },

@@ -11,7 +11,7 @@ export default defineCard({
   restriction: { factions: ['bronze'], sides: ['dawn'] },
   rarity: 'legendary',
   price: 2250,
-  cost: 4,
+  cost: 5,
   tribe: 'legionnaire',
   attack: 6,
   health: 9,

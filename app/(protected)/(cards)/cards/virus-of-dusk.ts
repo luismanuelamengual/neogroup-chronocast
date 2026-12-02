@@ -11,7 +11,7 @@ export default defineCard({
   restriction: { factions: ['neon'], sides: ['eclipse'] },
   rarity: 'legendary',
   price: 2240,
-  cost: 3,
+  cost: 4,
   attack: -5,
   targets: ['enemyAlly'],
   ai: { value: 5, tags: ['removal'] },

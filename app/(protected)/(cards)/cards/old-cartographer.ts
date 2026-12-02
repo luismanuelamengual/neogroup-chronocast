@@ -12,7 +12,6 @@ export default defineCard({
   rarity: 'common',
   price: 60,
   cost: 3,
-  keywords: ['flying'],
   attack: 4,
   health: 6,
   onDeath(ctx) {

@@ -11,7 +11,7 @@ export default defineCard({
   rarity: 'uncommon',
   element: 'light',
   price: 160,
-  cost: 4,
+  cost: 5,
   keywords: ['lifesteal'],
   attack: 3,
   health: 7,
