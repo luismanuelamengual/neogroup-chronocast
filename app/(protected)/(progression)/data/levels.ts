@@ -12,7 +12,7 @@ export const XP_PER_LEVEL = 100
 /** Gold paid for each level gained. */
 export const LEVEL_UP_GOLD = 1000
 
-/** XP of each result of a public PvP match; private ones pay half (with the same daily cap as their gold). */
+/** XP of each result of a public PvP match; private ones pay 70% (with the same daily cap as their gold). */
 export const PVP_XP = {
   win: 100,
   draw: 50,

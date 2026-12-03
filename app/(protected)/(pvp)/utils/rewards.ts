@@ -24,7 +24,7 @@ export function winBonus(rating: number, rivalRating: number): number {
  * What a finished match pays each player (docs/PLAN.md, section 10): public
  * matches move the rating (Elo, K = 30) and pay gold by result, with +100 for
  * the first win of the day; the one who surrenders or abandons gets nothing.
- * Private matches don't move the rating and pay half (without the daily bonus),
+ * Private matches don't move the rating and pay 70% (without the daily bonus),
  * and nothing after 3 against the same rival in a day. XP follows the same
  * rules (PVP_XP); the level it gives is applied when the match is saved.
  */

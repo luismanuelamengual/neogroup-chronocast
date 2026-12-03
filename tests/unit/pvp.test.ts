@@ -130,10 +130,10 @@ describe('the end of a match', () => {
 describe('rewards', () => {
   const base = { ratings: { a: 1200, b: 1200 }, firstWinToday: { a: true, b: true } }
 
-  it('a public win pays 60, the bonus against a higher rating and the first win of the day', () => {
+  it('a public win pays 80, the bonus against a higher rating and the first win of the day', () => {
     const rewards = matchRewards({ ...base, visibility: 'public', result: { winner: 'a', reason: 'hero' } })
 
-    expect(rewards.a).toEqual({ ratingDelta: 15, rating: 1215, gold: 160, firstWin: true, xp: 100, level: null })
+    expect(rewards.a).toEqual({ ratingDelta: 15, rating: 1215, gold: 180, firstWin: true, xp: 100, level: null })
     expect(rewards.b).toEqual({ ratingDelta: -15, rating: 1185, gold: 8, firstWin: false, xp: 30, level: null })
     expect(winBonus(1200, 1600)).toBe(30)
     expect(winBonus(1200, 1400)).toBe(15)
@@ -148,15 +148,15 @@ describe('rewards', () => {
     expect(quit.b).toMatchObject({ gold: 0, ratingDelta: -15, xp: 0 })
   })
 
-  it('private matches pay half, keep the rating and stop paying at the daily cap', () => {
+  it('private matches pay 70%, keep the rating and stop paying at the daily cap', () => {
     const result = { winner: 'a' as const, reason: 'hero' as const }
 
     expect(matchRewards({ ...base, visibility: 'private', result }).a).toEqual({
       ratingDelta: 0,
       rating: 1200,
-      gold: 30,
+      gold: 56,
       firstWin: false,
-      xp: 50,
+      xp: 70,
       level: null
     })
     expect(matchRewards({ ...base, visibility: 'private', result, privateCapReached: true }).a).toMatchObject({
