@@ -637,6 +637,11 @@ export const CARDS_ES: Record<string, CardTranslation> = {
     name: 'Quimera del Templo del Sol',
     text: 'Al morir: los otros aliados ganan +1 de ataque y +2 de vida.'
   },
+  'chronicler-of-first-light': {
+    name: 'Cronista de la Primera Luz',
+    text: 'Al morir: roba 2 cartas.',
+    flavor: 'Su última página siempre es la primera de otro.'
+  },
   'chrome-medic': { name: 'Médica de Cromo', text: 'Al entrar: los aliados Mejorados ganan Represalia.' },
   'chrome-skeleton': {
     name: 'Esqueleto de Cromo',
@@ -2483,6 +2488,12 @@ export const CARDS_ES: Record<string, CardTranslation> = {
     text: 'Cuando muere un aliado propio: el héroe gana 1 de energía. (4 usos)',
     ability: { name: 'Retorno', text: 'Mezcla el último aliado de la pila en el mazo.' }
   },
+  'oblivion-ledger': {
+    name: 'Libro del Olvido',
+    text: '',
+    flavor: 'Cada página que lee, el mundo la olvida.',
+    ability: { name: 'Borrar', text: 'Destierra la carta superior de tu mazo y después roba una carta.' }
+  },
   'offering-lamb': {
     name: 'Cordero del Sacrificio',
     text: 'Sacrifica un aliado propio: roba tantas cartas como su costo (hasta 3).',
@@ -3689,6 +3700,11 @@ export const CARDS_ES: Record<string, CardTranslation> = {
     name: 'Lanzapiedras Veloz',
     text: 'Crecer (⌛2): gana +2 de ataque y +2 de vida.',
     ability: { name: 'Crecer', text: 'Gana +2 de ataque y +2 de vida.' }
+  },
+  'synaptic-uplink': {
+    name: 'Enlace Sináptico',
+    text: 'Adjúntalo a tu héroe: cada vez que adjuntes una carta a un aliado, roba una carta.',
+    flavor: 'Cada chip nuevo avisa a casa. Y casa siempre responde.'
   },
   'talos-of-the-laurel': {
     name: 'Talos del Laurel',

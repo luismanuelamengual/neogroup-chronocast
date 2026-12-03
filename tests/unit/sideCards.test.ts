@@ -1,6 +1,6 @@
 import { describe, expect, it } from 'vitest'
-import { match, playCard } from '@/tests/support/cardPlay'
-import { place } from '@/tests/support/testCards'
+import { match, play, playCard } from '@/tests/support/cardPlay'
+import { give, place } from '@/tests/support/testCards'
 
 /**
  * The side cards have the personality of their side (docs/PLAN.md, section
@@ -42,5 +42,19 @@ describe('the cards of each side', () => {
     // 3 poison, taken at the start of the next phase.
     expect(state.players.a.allies[0]!.health).toBe(12 - 3)
     expect(state.players.b.allies[0]!.health).toBe(12 - 3)
+  })
+
+  it('Chronicler of First Light (Dawn) draws 2 cards for its owner when it dies', () => {
+    let state = match()
+
+    place(state, 'a', 'chronicler-of-first-light', 0)
+
+    const hand = state.players.a.hand.length
+
+    state = play(state, give(state, 'b', 'neural-hijack').uid, [{ player: 'a', slot: 0 }], 'b')
+
+    expect(state.players.a.allies[0]).toBeFalsy()
+    // Two cards, and one more with the start of the next phase.
+    expect(state.players.a.hand.length).toBe(hand + 2 + 1)
   })
 })

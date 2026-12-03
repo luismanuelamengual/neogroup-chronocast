@@ -203,6 +203,11 @@ export interface CardDefinition {
   onHostAttack?(ctx: EffectContext, host: Unit): void
   /** Any card in play: when its owner plays a card (after the card did its thing; not for itself). */
   onOwnerPlay?(ctx: EffectContext, card: CardDefinition): void
+  /**
+   * Any card in play: each time its owner attaches a card to an ally, its own or the rival's (after the card
+   * landed and did its thing; not for attachments on the hero).
+   */
+  onOwnerAttach?(ctx: EffectContext, host: Unit, attachment: CardDefinition): void
   /** Any card in play: when a trap of its owner goes off (after the trap did its thing). */
   onTrapTriggered?(ctx: EffectContext, trap: CardDefinition): void
   /** Any card in play: when an artifact of its owner leaves play (destroyed, or out of uses). */

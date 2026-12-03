@@ -85,4 +85,31 @@ describe('Neón: the faction of the attachments', () => {
     // Two cards, and one more with the start of the next phase.
     expect(state.players.a.hand.length).toBe(hand + 2 + 1)
   })
+
+  it('Synaptic Uplink goes on the hero and draws a card each time its owner attaches a card to an ally', () => {
+    let state = match()
+
+    place(state, 'a', 'cyber-hound-of-the-grid', 0)
+    place(state, 'b', 'neon-thug', 0)
+    state = playCard(state, 'synaptic-uplink')
+
+    expect(state.players.a.hero.attachments?.map((card) => card.cardId)).toEqual(['synaptic-uplink'])
+
+    // An implant on an ally of its own: one card, and one more with the start of the next phase.
+    let hand = state.players.a.hand.length
+
+    state = implant(state, 'subdermal-mesh', 0)
+    expect(state.players.a.hand.length).toBe(hand + 1 + 1)
+
+    // A curse on an enemy ally counts too.
+    hand = state.players.a.hand.length
+    state = playCard(state, 'parasite-code', [{ player: 'b', slot: 0 }])
+    expect(state.players.a.hand.length).toBe(hand + 1 + 1)
+
+    // The rival's attachments don't: only the start of the phase.
+    hand = state.players.a.hand.length
+    state = playCard(state, 'servo-legs', [{ player: 'b', slot: 0 }], 'b')
+    expect(state.players.b.allies[0]!.attachments).toHaveLength(2)
+    expect(state.players.a.hand.length).toBe(hand + 1)
+  })
 })

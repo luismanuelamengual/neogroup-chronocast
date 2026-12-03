@@ -612,6 +612,19 @@ export function banishFromDiscard(ctx: EffectContext, player: PlayerId, count: n
 }
 
 /**
+ * Banishes cards from the top of a deck (the next ones to be drawn): they leave the match without going to
+ * the discard pile. Returns how many it banished (fewer when the deck runs out).
+ */
+export function banishFromDeck(ctx: EffectContext, player: PlayerId, count: number): number {
+  const side = ctx.engine.player(player)
+  const banished = Math.min(count, side.deck.length)
+
+  side.deck.splice(side.deck.length - banished, banished)
+
+  return banished
+}
+
+/**
  * A random card of a hand goes to the discard pile, right away. In the middle
  * of a phase it can take a card the player programmed for a later step: that
  * action fails when its turn comes (`noCard`).

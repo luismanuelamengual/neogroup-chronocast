@@ -1,6 +1,6 @@
 import { describe, expect, it } from 'vitest'
-import { fillDiscard, match, playCard } from '@/tests/support/cardPlay'
-import { place } from '@/tests/support/testCards'
+import { fillDiscard, match, playCard, run } from '@/tests/support/cardPlay'
+import { place, timeline } from '@/tests/support/testCards'
 
 /**
  * Vacío lives off its discard pile (docs/FACTIONS.md): it consumes it to pay
@@ -52,5 +52,24 @@ describe('Vacío: the faction of the discard pile', () => {
     state = playCard(state, 'neural-hijack', [{ player: 'a', slot: 0 }], 'b')
 
     expect(state.players.a.allies.some((unit) => unit?.cardId === 'deathless-sentinel')).toBe(true)
+  })
+
+  it('Oblivion Ledger banishes the top card of your deck and then draws the next one, once per phase', () => {
+    let state = match()
+    const ledger = { uid: state.nextUid++, cardId: 'oblivion-ledger' }
+
+    state.players.a.artifacts.push(ledger)
+
+    const deck = state.players.a.deck
+    const banished = deck[deck.length - 1]
+    const drawn = deck[deck.length - 2]
+    const all = (side: typeof state.players.a) => [...side.deck, ...side.hand, ...side.discard].map((card) => card.uid)
+
+    state = run(state, timeline({ kind: 'artifactAbility', artifactUid: ledger.uid, targets: [] })).state
+
+    // The banished card leaves the match: not in the deck, the hand or the discard pile.
+    expect(all(state.players.a)).not.toContain(banished.uid)
+    expect(state.players.a.hand.map((card) => card.uid)).toContain(drawn.uid)
+    expect(state.players.a.artifacts.some((card) => card.uid === ledger.uid)).toBe(true)
   })
 })

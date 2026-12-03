@@ -486,6 +486,7 @@ function playCard(
       host.thorns += definition.thorns ?? 0
       engine.emit({ type: 'attach', player, cardId: definition.id, target })
       definition.onPlay?.(engine.context(player, card, targets))
+      engine.ownerAttached(player, card, host)
 
       return null
     }

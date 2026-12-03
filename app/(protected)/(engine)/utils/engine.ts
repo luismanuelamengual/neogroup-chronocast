@@ -1618,6 +1618,17 @@ export class MatchEngine {
     }
   }
 
+  /** `player` attached `card` to the ally `host`: the `onOwnerAttach` of every other card of its side in play. */
+  ownerAttached(player: PlayerId, card: { uid: number; cardId: string }, host: Unit): void {
+    const definition = getCard(card.cardId)
+
+    for (const other of this.inPlay(player)) {
+      if (other.uid !== card.uid) {
+        getCard(other.cardId).onOwnerAttach?.(this.context(player, other), host, definition)
+      }
+    }
+  }
+
   /** The extra damage the cards in play of the attacker's side give an attack (`attackBonus`). */
   attackBonus(attacker: SlotRef, target: SlotRef): number {
     let bonus = 0
