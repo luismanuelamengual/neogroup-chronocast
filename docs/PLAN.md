@@ -81,7 +81,7 @@ En pantallas anchas el héroe puede ir al costado de su fila de aliados en lugar
 ### 2.2 Inicio de la partida
 
 1. El héroe del mazo va directo a su slot (no se mezcla ni se roba).
-2. Cada jugador mezcla las otras cartas (con la semilla de la partida: todo el azar es reproducible) y roba **7 cartas**.
+2. Cada jugador mezcla las otras cartas (con la semilla de la partida: todo el azar es reproducible) y roba **6 cartas**.
 3. **Mulligan**: una vez, puede devolver cualquier cantidad de cartas y robar otras tantas.
 4. Arranca con 0 de capacidad de Cronos y empieza la fase 1.
 
@@ -154,7 +154,7 @@ Cada acción tiene una **velocidad** (`instant`, `fast`, `normal`, `slow`). Dent
 - Gana quien derrota al héroe rival; empate si los dos caen en el mismo paso.
 - **Abandono**: en PvP, tocar "Rendirse", o 3 fases seguidas sin programar nada (el reloj las vence), cuenta como derrota.
 
-Todas las constantes de esta sección viven en `(engine)/data/rules.ts` (`STARTING_HAND = 7`, `MAX_HAND = 7`, `DRAW_PER_PHASE = 1`, `ENERGY_PER_PHASE = 1`, `MAX_ENERGY = 10`, `PLANNING_SECONDS = 90`, `ALLY_SLOTS = 5`, `MAX_SACRIFICES_PER_PHASE = 1`, `PHASE_LIMIT = 30`...).
+Todas las constantes de esta sección viven en `(engine)/data/rules.ts` (`STARTING_HAND = 6`, `MAX_HAND = 7`, `DRAW_PER_PHASE = 1`, `ENERGY_PER_PHASE = 1`, `MAX_ENERGY = 10`, `PLANNING_SECONDS = 90`, `ALLY_SLOTS = 5`, `MAX_SACRIFICES_PER_PHASE = 1`, `PHASE_LIMIT = 30`...).
 
 ---
 
@@ -861,7 +861,7 @@ Las cartas, héroes y campañas viven en el código. La tabla `cards` solo le da
 
 ## 16. Testing y balance
 
-- **`tests/unit`**: el motor (fases, velocidades, simultaneidad, empate, fallas, movimientos, protector, cada palabra clave, adjuntar armas y armaduras, mano de 7, fatiga, límite de fases), las reglas de mazo y `canUseCard`, los starters, el rating, los sobres (probabilidades y garantía con semilla), los precios dentro de su rango, la validación del catálogo (7.5), la IA (siempre devuelve una línea válida) e i18n.
+- **`tests/unit`**: el motor (fases, velocidades, simultaneidad, empate, fallas, movimientos, protector, cada palabra clave, adjuntar armas y armaduras, mano inicial de 6 y máxima de 7, fatiga, límite de fases), las reglas de mazo y `canUseCard`, los starters, el rating, los sobres (probabilidades y garantía con semilla), los precios dentro de su rango, la validación del catálogo (7.5), la IA (siempre devuelve una línea válida) e i18n.
 - **`tests/flows`** (SQLite en memoria con las migraciones reales): registro y starter, compra de sobres y cartas, rarezas bloqueadas por nivel, XP y subida de nivel, venta y venta rápida, una partida PvP completa (salas, planes, plazo vencido, resolución, rating, oro, abandono) y la verificación de una partida de campaña.
 - **Simulación** (scripts como `yarn battles` en Crisol):
   - `yarn duel [heroA] [heroB]`: miles de partidas CPU contra CPU; porcentaje de victorias por héroe, por carta (cuando está en el mazo) y largo medio de las partidas (objetivo: 6 a 12 fases).

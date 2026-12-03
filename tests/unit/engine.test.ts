@@ -39,8 +39,8 @@ describe('createMatch', () => {
       expect(side.hero.health).toBe(50)
       expect(side.hero.weapon).toBeNull()
       expect(side.hero.armor).toBeNull()
-      expect(side.hand).toHaveLength(7)
-      expect(side.deck).toHaveLength(32)
+      expect(side.hand).toHaveLength(6)
+      expect(side.deck).toHaveLength(33)
       expect(side.allies.every((ally) => ally === null)).toBe(true)
       expect(side.chronosCapacity).toBe(0)
     }
@@ -92,8 +92,8 @@ describe('createMatch', () => {
     const uids = state.players.a.hand.slice(0, 3).map((card) => card.uid)
     const next = mulligan(state, 'a', uids)
 
-    expect(next.players.a.hand).toHaveLength(7)
-    expect(next.players.a.deck).toHaveLength(32)
+    expect(next.players.a.hand).toHaveLength(6)
+    expect(next.players.a.deck).toHaveLength(33)
     expect(next.players.a.mulliganDone).toBe(true)
     expect(mulligan(next, 'a', [next.players.a.hand[0].uid])).toBe(next)
   })
@@ -791,8 +791,20 @@ describe('traps', () => {
 })
 
 describe('cards and fatigue', () => {
-  it('draws 1 per phase and burns what does not fit in a full hand', () => {
+  it('starts with 6 cards and draws 1 per phase', () => {
     const { state, events } = run(testMatch())
+
+    expect(state.players.a.hand).toHaveLength(7)
+    expect(state.players.a.deck).toHaveLength(32)
+    expect(events.filter((event) => event.type === 'burn' && event.player === 'a')).toHaveLength(0)
+  })
+
+  it('burns what does not fit in a full hand', () => {
+    const match = testMatch()
+
+    match.players.a.hand.push(match.players.a.deck.shift()!)
+
+    const { state, events } = run(match)
 
     expect(state.players.a.hand).toHaveLength(7)
     expect(state.players.a.deck).toHaveLength(31)

@@ -16,7 +16,7 @@ export default defineCampaign({
     { rival: 'ada-copperwick', cpuSetup: { allies: ['machinist-of-brass'] } },
     { rival: 'chancellor-brassmaw', cpuSetup: { allies: ['brass-steam-knight'] } },
     { rival: 'malachar-the-unmade', cpuSetup: { extraHealth: 5 } },
-    { rival: 'queen-static', cpuSetup: { weapon: 'longbow-of-the-silent-trail' }, playerSetup: { handSize: 6 } },
+    { rival: 'queen-static', cpuSetup: { weapon: 'longbow-of-the-silent-trail' } },
     { rival: 'caelus-the-usurper', cpuSetup: {} }
   ]
 })

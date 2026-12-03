@@ -16,7 +16,7 @@ export default defineCampaign({
     { rival: 'ooma-bonewhisper', cpuSetup: { allies: ['dire-wolf-of-the-fang'] } },
     { rival: 'ada-copperwick', cpuSetup: { allies: ['timeless-fortune-teller'] } },
     { rival: 'malachar-the-unmade', cpuSetup: { extraHealth: 5 } },
-    { rival: 'morgrath-lich-abbot', cpuSetup: { weapon: 'focus-of-lightning' }, playerSetup: { handSize: 6 } },
+    { rival: 'morgrath-lich-abbot', cpuSetup: { weapon: 'focus-of-lightning' } },
     { rival: 'caelus-the-usurper' }
   ]
 })

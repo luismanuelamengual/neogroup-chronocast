@@ -16,7 +16,7 @@ export default defineCampaign({
     { rival: 'ooma-bonewhisper', cpuSetup: { allies: ['dire-wolf-of-the-fang'] } },
     { rival: 'queen-static', cpuSetup: { allies: ['midnight-mech'] } },
     { rival: 'caelus-the-usurper', cpuSetup: { extraHealth: 5 } },
-    { rival: 'malachar-the-unmade', cpuSetup: { weapon: 'longbow-of-the-silent-trail' }, playerSetup: { handSize: 6 } },
+    { rival: 'malachar-the-unmade', cpuSetup: { weapon: 'longbow-of-the-silent-trail' } },
     { rival: 'morgrath-lich-abbot', cpuSetup: { weapon: 'focus-of-lightning', extraHealth: 5 } }
   ]
 })

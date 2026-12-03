@@ -16,7 +16,7 @@ export default defineCampaign({
     { rival: 'malachar-the-unmade', cpuSetup: { allies: ['pegasus-of-the-tower'] } },
     { rival: 'queen-static', cpuSetup: { allies: ['midnight-mech'] } },
     { rival: 'caelus-the-usurper', cpuSetup: { extraHealth: 5 } },
-    { rival: 'chancellor-brassmaw', cpuSetup: { weapon: 'pickaxe-of-borrowed-hours' }, playerSetup: { handSize: 6 } },
+    { rival: 'chancellor-brassmaw', cpuSetup: { weapon: 'pickaxe-of-borrowed-hours' } },
     { rival: 'kora-wildfang', cpuSetup: { weapon: 'keen-eyed-crossbow', extraHealth: 5 } }
   ]
 })

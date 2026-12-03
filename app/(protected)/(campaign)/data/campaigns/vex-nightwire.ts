@@ -16,7 +16,7 @@ export default defineCampaign({
     { rival: 'ada-copperwick', cpuSetup: { allies: ['machinist-of-brass'] } },
     { rival: 'caelus-the-usurper', cpuSetup: { allies: ['loyal-gorgon'] } },
     { rival: 'chancellor-brassmaw', cpuSetup: { extraHealth: 5 } },
-    { rival: 'morgrath-lich-abbot', cpuSetup: { weapon: 'focus-of-lightning' }, playerSetup: { handSize: 6 } },
+    { rival: 'morgrath-lich-abbot', cpuSetup: { weapon: 'focus-of-lightning' } },
     { rival: 'queen-static', cpuSetup: { weapon: 'longbow-of-the-silent-trail', extraHealth: 5 } }
   ]
 })

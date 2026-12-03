@@ -16,7 +16,7 @@ export default defineCampaign({
     { rival: 'queen-static', cpuSetup: { allies: ['faithful-wanderer'] } },
     { rival: 'caelus-the-usurper', cpuSetup: { allies: ['loyal-gorgon'] } },
     { rival: 'malachar-the-unmade', cpuSetup: { extraHealth: 5 } },
-    { rival: 'morgrath-lich-abbot', cpuSetup: { weapon: 'focus-of-lightning' }, playerSetup: { handSize: 6 } },
+    { rival: 'morgrath-lich-abbot', cpuSetup: { weapon: 'focus-of-lightning' } },
     { rival: 'ooma-bonewhisper', cpuSetup: { weapon: 'focus-of-lightning' } }
   ]
 })

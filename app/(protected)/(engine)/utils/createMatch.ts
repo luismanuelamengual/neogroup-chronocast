@@ -18,7 +18,7 @@ export interface SideSetup {
   location?: string
   weapon?: string
   armor?: string
-  /** Cards in the opening hand (instead of 7). */
+  /** Cards in the opening hand (instead of STARTING_HAND). */
   handSize?: number
 }
 

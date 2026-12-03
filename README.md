@@ -113,7 +113,7 @@ Siempre `POST` con body JSON, nombre `verbNoun`, respuesta `{ success, data }` /
 
 `app/(protected)/(engine)/` es TypeScript puro y determinístico (el azar sale de una semilla guardada en el estado), así que el mismo código corre en el navegador, en el servidor y en los tests.
 
-- `createMatch({ seed, decks, setup? })` arma la partida (héroes, mazos mezclados, 7 cartas, fase 1 lista). `setup` permite arrancar con aliados, Cronos o vida extra (las situaciones adversas de las campañas).
+- `createMatch({ seed, decks, setup? })` arma la partida (héroes, mazos mezclados, 6 cartas, fase 1 lista). `setup` permite arrancar con aliados, Cronos o vida extra (las situaciones adversas de las campañas).
 - `resolvePhase(state, { a, b })` recibe las dos líneas de tiempo de 6 acciones y devuelve el nuevo estado y la lista de eventos (lo que la pantalla de batalla va a animar). Dentro de cada paso las acciones van de la más rápida a la más lenta (`instant`, `fast`, `normal`, `slow`); las de la misma velocidad son simultáneas: el daño cae junto al final del tramo.
 - `projectTimeline(state, player, timeline)` simula la línea de un jugador con el rival quieto: sirve para la proyección en pantalla y para la IA.
 - `validateDeck(deck)` aplica las reglas de mazo (1 héroe, 40 a 200 cartas contando al héroe, máximo 4 copias, restricciones).

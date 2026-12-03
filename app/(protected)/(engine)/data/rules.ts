@@ -12,8 +12,10 @@ export const PLANNING_SECONDS = 90
 /** Ally slots of each player, in a row in front of the hero. */
 export const ALLY_SLOTS = 5
 
-/** Cards in the opening hand, and the most a hand can hold (extra draws are burned to the discard pile). */
-export const STARTING_HAND = 7
+/** Cards in the opening hand. */
+export const STARTING_HAND = 6
+
+/** The most a hand can hold (extra draws are burned to the discard pile). */
 export const MAX_HAND = 7
 
 /** Cards drawn at the start of every phase (except the first). Drawing more is up to the cards. */
