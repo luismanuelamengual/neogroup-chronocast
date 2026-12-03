@@ -23,8 +23,14 @@ function effectOf(card: CardDefinition): string {
 }
 
 const isPlain = (card: CardDefinition) => !card.text?.trim() && !card.ability
-/** Pairs allowed to share an effect on purpose (a design call): the mythic Hammer is the Pickaxe made bigger. */
-const ALLOWED_TWINS = [['hour-hand-hammer', 'pickaxe-of-borrowed-hours']]
+/**
+ * Pairs allowed to share an effect on purpose (a design call): the mythic Hammer is the Pickaxe made bigger, and
+ * Shadow Well (Eclipse only) is the bigger Borrowed Hour (clockwork/void).
+ */
+const ALLOWED_TWINS = [
+  ['hour-hand-hammer', 'pickaxe-of-borrowed-hours'],
+  ['borrowed-hour-of-lost-time', 'shadow-well']
+]
 const isAllowedTwin = (ids: string[]) =>
   ALLOWED_TWINS.some((twin) => twin.length === ids.length && twin.every((id) => ids.includes(id)))
 

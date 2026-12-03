@@ -1,6 +1,6 @@
 import { DB } from '@neogroup/neorm'
 import { leagueOf } from '@/app/(protected)/(pvp)/data/leagues'
-import { publicName } from '@/app/(protected)/(pvp)/services/matches'
+import { realPublicName } from '@/app/(protected)/(pvp)/services/matches'
 import { Ranking, RankingEntry } from '@/app/(protected)/(ranking)/models/RankingEntry'
 import { column } from '@/app/utils/rows'
 
@@ -13,7 +13,8 @@ function entry(row: Record<string, unknown>, position: number): RankingEntry {
   return {
     position,
     userId: Number(row.id),
-    name: publicName(row),
+    // The real name, never the nickname: a nickname could carry insults.
+    name: realPublicName(row),
     rating,
     league: leagueOf(rating),
     matches: Number(column(row, 'pvpMatches') ?? 0)

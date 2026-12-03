@@ -45,10 +45,15 @@ export function getPublicName(user: {
 }): string {
   const nickname = user.nickname?.trim()
 
-  if (nickname) {
-    return nickname
-  }
+  return nickname || getRealPublicName(user)
+}
 
+/**
+ * The real name other players see where a nickname is not allowed (the ranking,
+ * so it cannot show insults): the name with the initial of the last name.
+ * Never anything from the email.
+ */
+export function getRealPublicName(user: { id: number; name?: string | null; lastName?: string | null }): string {
   const name = user.name?.trim()
   const initial = user.lastName?.trim().charAt(0)
 

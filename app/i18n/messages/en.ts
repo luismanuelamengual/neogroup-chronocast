@@ -151,7 +151,7 @@ export const en: Messages = {
     playerNameTitle: 'Player name',
     lastNameTitle: 'Last name',
     nicknameTitle: 'Nickname',
-    nicknameHint: 'If set, it is shown instead of your name and last name',
+    nicknameHint: 'If set, it is shown instead of your name and last name (except in the ranking)',
     save: 'Save',
     saved: 'Profile updated!',
     languageLabel: 'App language',

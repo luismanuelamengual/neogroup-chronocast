@@ -23,7 +23,7 @@ import { dayStart, matchRewards } from '@/app/(protected)/(pvp)/utils/rewards'
 import { sanitizeTimeline } from '@/app/(protected)/(pvp)/utils/sanitizeTimeline'
 import { ApiException } from '@/app/models/ApiException'
 import { column } from '@/app/utils/rows'
-import { getPublicName } from '@/app/utils/users'
+import { getPublicName, getRealPublicName } from '@/app/utils/users'
 
 type UserRow = Record<string, unknown>
 
@@ -193,6 +193,15 @@ export function publicName(user: UserRow): string {
     name: (user.name as string | null) ?? null,
     lastName: (column(user, 'lastName') as string | null) ?? null,
     nickname: (user.nickname as string | null) ?? null
+  })
+}
+
+/** The real name (never the nickname) other players see of a raw user row: used by the ranking. */
+export function realPublicName(user: UserRow): string {
+  return getRealPublicName({
+    id: Number(user.id),
+    name: (user.name as string | null) ?? null,
+    lastName: (column(user, 'lastName') as string | null) ?? null
   })
 }
 

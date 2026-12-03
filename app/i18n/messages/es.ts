@@ -155,7 +155,7 @@ export const es = {
     playerNameTitle: 'Nombre de jugador',
     lastNameTitle: 'Apellido',
     nicknameTitle: 'Apodo',
-    nicknameHint: 'Si tenés apodo, se muestra en lugar de tu nombre y apellido',
+    nicknameHint: 'Si tenés apodo, se muestra en lugar de tu nombre y apellido (salvo en el ranking)',
     save: 'Guardar',
     saved: '¡Perfil actualizado!',
     languageLabel: 'Idioma de la aplicación',

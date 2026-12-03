@@ -3242,7 +3242,7 @@ export const CARDS_ES: Record<string, CardTranslation> = {
   },
   'shadow-well': {
     name: 'Pozo de Sombra',
-    text: 'El héroe propio recibe 4 de daño de sombra y gana 4 de energía. Instantánea.',
+    text: 'El héroe propio gana 4 de energía. Instantánea.',
     flavor: 'Tomá hondo. Pagá después.'
   },
   'sharp-blessing': {
