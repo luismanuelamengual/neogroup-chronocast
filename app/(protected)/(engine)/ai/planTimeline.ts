@@ -476,6 +476,9 @@ function chooseTargets(
     const friends = allyRefs(state, player).filter(({ unit }) => allyFilter(unit))
 
     switch (kind) {
+      // Any ally (a bounce...): the CPU uses it as removal, on the strongest enemy ally.
+      case 'anyAlly':
+
       case 'enemyAlly':
         if (enemies.length === 0) {
           return null

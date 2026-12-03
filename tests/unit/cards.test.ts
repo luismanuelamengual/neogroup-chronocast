@@ -223,6 +223,7 @@ function targetsFor(state: MatchState, kinds: TargetKind[] = []): SlotRef[] {
         // Distinct slots when a card aims at more than one.
         return enemySlots++ === 0 ? { player: 'b', slot: 'hero' } : { player: 'b', slot: enemySlots - 2 }
       case 'enemyAlly':
+      case 'anyAlly':
         return { player: 'b', slot: 0 }
       case 'friendlyAlly':
         return { player: 'a', slot: 0 }

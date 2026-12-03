@@ -6,7 +6,7 @@ export default defineCard({
   type: 'ability',
   subtype: 'tactic',
   name: 'Retreat!',
-  text: "Return an enemy ally to its owner's hand. Fast.",
+  text: "Return any ally, yours or the rival's, to its owner's hand. Fast.",
   flavor: 'Live to fight another hour.',
   faction: 'neutral',
   restriction: {},
@@ -14,7 +14,7 @@ export default defineCard({
   price: 170,
   cost: 2,
   speed: 'fast',
-  targets: ['enemyAlly'],
+  targets: ['anyAlly'],
   onPlay(ctx) {
     returnAt(ctx, ctx.targets[0])
   },

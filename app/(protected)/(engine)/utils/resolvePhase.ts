@@ -249,6 +249,8 @@ function validTargets(engine: MatchEngine, player: PlayerId, kinds: TargetKind[]
         return enemy && !!unit && !hidden
       case 'friendlyAlly':
         return !enemy && !!unit
+      case 'anyAlly':
+        return !!unit && !(enemy && hidden)
       case 'friendlySlot':
         return !enemy
       case 'enemyGear':

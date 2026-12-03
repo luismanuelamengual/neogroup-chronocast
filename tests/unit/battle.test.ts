@@ -118,6 +118,7 @@ describe('targets', () => {
     expect(attackRefs(state, 'a').map((ref) => ref.slot)).toEqual(['hero', 0, 1, 3, 4]) // the stealthy one is hidden
     expect(refsFor(state, 'a', 'enemyAlly').map((ref) => ref.slot)).toEqual([3])
     expect(refsFor(state, 'a', 'friendlyAlly').map((ref) => ref.slot)).toEqual([0, 1, 4])
+    expect(refsFor(state, 'a', 'anyAlly').map((ref) => `${ref.player}${ref.slot}`)).toEqual(['b3', 'a0', 'a1', 'a4'])
     expect(moveRefs(state, 'a', runner.uid).map((ref) => ref.slot)).toEqual([1, 2, 3])
     expect(moveRefs(state, 'a', agile.uid).map((ref) => ref.slot)).toEqual([0, 1, 2, 3])
   })

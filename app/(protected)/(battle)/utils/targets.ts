@@ -50,6 +50,8 @@ export function refsFor(state: MatchState, player: PlayerId, kind: TargetKind): 
       }))
     case 'friendlyAlly':
       return SLOTS.filter((slot) => ownAllies[slot]).map((slot) => ({ player, slot }))
+    case 'anyAlly':
+      return [...refsFor(state, player, 'enemyAlly'), ...refsFor(state, player, 'friendlyAlly')]
     case 'friendlySlot':
       return SLOTS.map((slot) => ({ player, slot }))
     case 'enemyGear':

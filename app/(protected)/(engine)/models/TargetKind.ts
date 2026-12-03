@@ -4,6 +4,7 @@
  *   - enemySlot:       any slot of the rival, hero included (an empty one misses)
  *   - enemyAlly:       a slot of the rival with an ally (fails if it is empty when it resolves)
  *   - friendlyAlly:    one of your allies
+ *   - anyAlly:         any ally on the board, yours or the rival's (a hidden enemy one can't be chosen)
  *   - friendlySlot:    any of your slots, hero included
  *   - enemyGear:       the weapon or the armor of the rival's hero (the target's `attached`)
  *   - enemyAttachment: a card attached on the rival's side: its hero's weapon or armor, or a
@@ -16,6 +17,7 @@ export type TargetKind =
   | 'enemySlot'
   | 'enemyAlly'
   | 'friendlyAlly'
+  | 'anyAlly'
   | 'friendlySlot'
   | 'enemyGear'
   | 'enemyAttachment'

@@ -2985,7 +2985,7 @@ export const CARDS_ES: Record<string, CardTranslation> = {
   },
   'retreat-order': {
     name: '¡Retirada!',
-    text: 'Devuelve un aliado enemigo a la mano de su dueño. Rápida.',
+    text: 'Devuelve cualquier aliado, propio o del rival, a la mano de su dueño. Rápida.',
     flavor: 'Vivir para pelear otra hora.'
   },
   'ridge-render': {
