@@ -10,7 +10,7 @@ export default defineCard({
   restriction: { sides: ['eclipse'] },
   rarity: 'rare',
   weak: ['ice'],
-  price: 600,
+  price: 500,
   cost: 6,
   tribe: 'saurian',
   keywords: ['stealth'],

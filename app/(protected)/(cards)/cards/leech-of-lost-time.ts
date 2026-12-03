@@ -10,7 +10,7 @@ export default defineCard({
   faction: 'neutral',
   restriction: {},
   rarity: 'rare',
-  price: 300,
+  price: 250,
   cost: 3,
   attack: -1,
   targets: ['enemyAlly'],

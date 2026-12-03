@@ -13,7 +13,7 @@ export default defineCard({
   faction: 'neutral',
   restriction: { sides: ['dawn'] },
   rarity: 'legendary',
-  price: 2350,
+  price: 1550,
   cost: 5,
   onPhaseStart(ctx) {
     healAllAllies(ctx, ctx.owner, 4)

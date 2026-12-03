@@ -10,7 +10,7 @@ export default defineCard({
   faction: 'clockwork',
   restriction: { factions: ['clockwork'], sides: ['eclipse'] },
   rarity: 'rare',
-  price: 540,
+  price: 450,
   resist: ['acid'],
   weak: ['lightning'],
   cost: 4,

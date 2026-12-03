@@ -11,7 +11,7 @@ export default defineCard({
   rarity: 'rare',
   resist: ['earth'],
   weak: ['acid'],
-  price: 540,
+  price: 450,
   cost: 4,
   tribe: 'colossus',
   attack: 5,

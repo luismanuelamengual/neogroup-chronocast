@@ -10,7 +10,7 @@ export default defineCard({
   restriction: { sides: ['dawn'] },
   rarity: 'legendary',
   element: 'shadow',
-  price: 2200,
+  price: 1400,
   cost: 5,
   tribe: 'magus',
   attack: 5,

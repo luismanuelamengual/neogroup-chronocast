@@ -11,7 +11,7 @@ export default defineCard({
   faction: 'void',
   restriction: { factions: ['void'] },
   rarity: 'rare',
-  price: 410,
+  price: 340,
   cost: 4,
   speed: 'slow',
   onPlay(ctx) {

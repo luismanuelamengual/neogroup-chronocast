@@ -10,7 +10,7 @@ export default defineCard({
   faction: 'neutral',
   restriction: {},
   rarity: 'mythic',
-  price: 4400,
+  price: 3000,
   cost: 7,
   tribe: 'elemental',
   attack: 14,

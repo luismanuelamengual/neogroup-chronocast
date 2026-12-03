@@ -9,7 +9,7 @@ export default defineCard({
   faction: 'arcane',
   restriction: { factions: ['arcane'], sides: ['dawn'] },
   rarity: 'epic',
-  price: 1100,
+  price: 820,
   cost: 4,
   keywords: ['unique'],
   onPhaseStart(ctx) {

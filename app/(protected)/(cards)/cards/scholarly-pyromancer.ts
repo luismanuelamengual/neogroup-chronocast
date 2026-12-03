@@ -11,7 +11,7 @@ export default defineCard({
   rarity: 'rare',
   element: 'fire',
   resist: ['arcane'],
-  price: 490,
+  price: 410,
   cost: 4,
   tribe: 'magus',
   keywords: ['shield'],

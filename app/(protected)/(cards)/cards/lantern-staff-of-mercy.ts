@@ -11,7 +11,7 @@ export default defineCard({
   faction: 'arcane',
   restriction: { factions: ['arcane', 'bronze'] },
   rarity: 'rare',
-  price: 420,
+  price: 350,
   cost: 3,
   attack: 5,
   durability: 4,

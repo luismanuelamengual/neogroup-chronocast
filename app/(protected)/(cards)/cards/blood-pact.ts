@@ -10,7 +10,7 @@ export default defineCard({
   faction: 'neutral',
   restriction: {},
   rarity: 'rare',
-  price: 360,
+  price: 300,
   cost: 3,
   speed: 'instant',
   onPlay(ctx) {

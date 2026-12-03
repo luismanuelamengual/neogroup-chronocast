@@ -9,7 +9,7 @@ export default defineCard({
   faction: 'neutral',
   restriction: {},
   rarity: 'rare',
-  price: 480,
+  price: 400,
   cost: 4,
   tribe: 'drifter',
   keywords: ['ranged'],

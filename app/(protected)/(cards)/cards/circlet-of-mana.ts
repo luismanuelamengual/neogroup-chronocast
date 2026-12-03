@@ -11,7 +11,7 @@ export default defineCard({
   faction: 'arcane',
   restriction: { sides: ['dawn'] },
   rarity: 'epic',
-  price: 1280,
+  price: 930,
   cost: 4,
   armor: 4,
   durability: 5,

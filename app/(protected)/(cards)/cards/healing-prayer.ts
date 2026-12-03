@@ -11,7 +11,7 @@ export default defineCard({
   faction: 'neutral',
   restriction: {},
   rarity: 'rare',
-  price: 360,
+  price: 300,
   cost: 4,
   onPlay(ctx) {
     healHero(ctx, 10)

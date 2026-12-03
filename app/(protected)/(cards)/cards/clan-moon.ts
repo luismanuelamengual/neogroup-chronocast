@@ -11,7 +11,7 @@ export default defineCard({
   faction: 'primal',
   restriction: { sides: ['eclipse'] },
   rarity: 'epic',
-  price: 1100,
+  price: 820,
   cost: 4,
   onPlay(ctx) {
     addBoon(ctx, ctx.owner, 'empower', 3)

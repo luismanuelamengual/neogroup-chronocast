@@ -11,7 +11,7 @@ export default defineCard({
   restriction: { heroes: ['vex-nightwire'] },
   rarity: 'epic',
   element: 'shadow',
-  price: 1100,
+  price: 820,
   cost: 4,
   keywords: ['unique'],
   attack: 6,

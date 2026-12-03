@@ -11,7 +11,7 @@ export default defineCard({
   restriction: { factions: ['clockwork'] },
   rarity: 'rare',
   element: 'lightning',
-  price: 380,
+  price: 320,
   cost: 3,
   targets: ['enemySlot'],
   onPlay(ctx) {

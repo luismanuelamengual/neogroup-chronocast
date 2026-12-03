@@ -10,7 +10,7 @@ export default defineCard({
   faction: 'primal',
   restriction: { factions: ['primal'] },
   rarity: 'legendary',
-  price: 2100,
+  price: 1300,
   cost: 3,
   speed: 'instant',
   trigger: 'enemySummon',

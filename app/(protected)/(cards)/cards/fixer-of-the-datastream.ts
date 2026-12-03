@@ -10,7 +10,7 @@ export default defineCard({
   restriction: { factions: ['neon'], sides: ['dawn'] },
   rarity: 'legendary',
   element: 'sonic',
-  price: 2320,
+  price: 1520,
   cost: 7,
   tribe: 'enforcer',
   keywords: ['stealth', 'quick'],

@@ -11,7 +11,7 @@ export default defineCard({
   faction: 'void',
   restriction: { factions: ['void', 'primal'] },
   rarity: 'exotic',
-  price: 3160,
+  price: 1960,
   cost: 6,
   attack: 5,
   durability: 4,

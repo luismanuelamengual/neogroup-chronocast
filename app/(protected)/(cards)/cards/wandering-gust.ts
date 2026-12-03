@@ -12,7 +12,7 @@ export default defineCard({
   element: 'wind',
   resist: ['wind'],
   weak: ['ice'],
-  price: 420,
+  price: 350,
   cost: 4,
   tribe: 'elemental',
   keywords: ['ranged', 'unique'],

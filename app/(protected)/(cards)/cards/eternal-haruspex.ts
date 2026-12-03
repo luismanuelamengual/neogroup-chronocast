@@ -11,7 +11,7 @@ export default defineCard({
   rarity: 'rare',
   element: 'time',
   resist: ['light'],
-  price: 420,
+  price: 350,
   cost: 4,
   tribe: 'oracle',
   attack: 3,

@@ -11,7 +11,7 @@ export default defineCard({
   restriction: { factions: ['void'], sides: ['eclipse'] },
   rarity: 'rare',
   element: 'shadow',
-  price: 380,
+  price: 320,
   cost: 3,
   targets: ['enemySlot'],
   onPlay(ctx) {

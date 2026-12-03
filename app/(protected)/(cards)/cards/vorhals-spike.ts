@@ -11,7 +11,7 @@ export default defineCard({
   restriction: { factions: ['void'] },
   rarity: 'mythic',
   element: 'time',
-  price: 4240,
+  price: 2800,
   cost: 5,
   keywords: ['unique'],
   targets: ['enemySlot'],

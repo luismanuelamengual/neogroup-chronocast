@@ -12,7 +12,7 @@ export default defineCard({
   restriction: {},
   rarity: 'epic',
   element: 'lightning',
-  price: 1210,
+  price: 890,
   cost: 5,
   targets: ['enemyAlly'],
   onPlay(ctx) {

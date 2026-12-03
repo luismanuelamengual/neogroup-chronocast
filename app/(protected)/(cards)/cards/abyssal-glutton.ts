@@ -10,7 +10,7 @@ export default defineCard({
   faction: 'void',
   restriction: { factions: ['void'], sides: ['eclipse'] },
   rarity: 'legendary',
-  price: 2200,
+  price: 1400,
   cost: 5,
   tribe: 'horror',
   keywords: ['unique'],

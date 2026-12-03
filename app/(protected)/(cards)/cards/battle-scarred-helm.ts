@@ -10,7 +10,7 @@ export default defineCard({
   faction: 'neutral',
   restriction: {},
   rarity: 'rare',
-  price: 410,
+  price: 340,
   cost: 2,
   armor: 2,
   durability: 5,

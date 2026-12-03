@@ -15,7 +15,7 @@ export default defineCard({
   cost: 3,
   keywords: ['ranged'],
   attack: 3,
-  health: 6,
+  health: 5,
   onDeath(ctx) {
     discardRandom(ctx, ctx.opponent)
   },

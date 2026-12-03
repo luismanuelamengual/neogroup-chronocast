@@ -11,7 +11,7 @@ export default defineCard({
   restriction: { factions: ['primal'] },
   rarity: 'legendary',
   element: 'earth',
-  price: 2300,
+  price: 1500,
   cost: 5,
   targets: ['enemySlot'],
   onPlay(ctx) {

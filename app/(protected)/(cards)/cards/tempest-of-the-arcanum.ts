@@ -12,7 +12,7 @@ export default defineCard({
   restriction: { factions: ['arcane'] },
   rarity: 'exotic',
   element: 'wind',
-  price: 3320,
+  price: 2120,
   cost: 5,
   speed: 'slow',
   onPlay(ctx) {

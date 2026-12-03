@@ -11,7 +11,7 @@ export default defineCard({
   faction: 'neon',
   restriction: { factions: ['neon'], sides: ['eclipse'] },
   rarity: 'rare',
-  price: 420,
+  price: 350,
   cost: 3,
   onPlay(ctx) {
     stealRandomFromHand(ctx)

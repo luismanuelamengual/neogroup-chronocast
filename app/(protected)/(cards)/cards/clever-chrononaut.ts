@@ -9,7 +9,7 @@ export default defineCard({
   faction: 'neutral',
   restriction: { sides: ['dawn'] },
   rarity: 'legendary',
-  price: 2400,
+  price: 1600,
   cost: 7,
   tribe: 'drifter',
   keywords: ['charge'],

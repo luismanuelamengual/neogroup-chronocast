@@ -11,7 +11,7 @@ export default defineCard({
   faction: 'bronze',
   restriction: { factions: ['bronze'], sides: ['eclipse'] },
   rarity: 'rare',
-  price: 480,
+  price: 400,
   cost: 3,
   armor: 4,
   durability: 4,

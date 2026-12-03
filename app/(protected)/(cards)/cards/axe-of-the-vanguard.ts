@@ -11,7 +11,7 @@ export default defineCard({
   faction: 'bronze',
   restriction: { sides: ['dawn'] },
   rarity: 'epic',
-  price: 1210,
+  price: 890,
   cost: 4,
   attack: 6,
   durability: 3,

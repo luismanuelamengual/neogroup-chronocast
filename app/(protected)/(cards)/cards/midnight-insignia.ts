@@ -10,7 +10,7 @@ export default defineCard({
   faction: 'neon',
   restriction: { factions: ['neon'] },
   rarity: 'epic',
-  price: 1020,
+  price: 770,
   cost: 3,
   keywords: ['quick'],
   attack: 1,

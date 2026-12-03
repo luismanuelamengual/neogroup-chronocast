@@ -12,7 +12,7 @@ export default defineCard({
   restriction: { factions: ['bronze'] },
   rarity: 'rare',
   element: 'light',
-  price: 410,
+  price: 340,
   cost: 3,
   targets: ['enemySlot'],
   onPlay(ctx) {

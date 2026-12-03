@@ -9,7 +9,7 @@ export default defineCard({
   faction: 'void',
   restriction: { heroes: ['nyx-hollowsong'] },
   rarity: 'legendary',
-  price: 2200,
+  price: 1400,
   cost: 6,
   keywords: ['unique'],
   onPhaseStart(ctx) {

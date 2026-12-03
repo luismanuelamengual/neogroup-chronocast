@@ -10,7 +10,7 @@ export default defineCard({
   faction: 'neutral',
   restriction: { sides: ['dawn'] },
   rarity: 'rare',
-  price: 540,
+  price: 450,
   cost: 4,
   tribe: 'netrunner',
   attack: 4,

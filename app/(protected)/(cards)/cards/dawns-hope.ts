@@ -14,7 +14,7 @@ export default defineCard({
   faction: 'neutral',
   restriction: { sides: ['dawn'] },
   rarity: 'rare',
-  price: 420,
+  price: 350,
   cost: 3,
   onPlay(ctx) {
     const missing = Math.min(MAX_DRAW, handSize(ctx, ctx.opponent) - handSize(ctx, ctx.owner))

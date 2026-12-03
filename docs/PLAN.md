@@ -611,13 +611,13 @@ Módulo `(shop)`, con dos pestañas: **Sobres** y **Cartas** (en Cartas se compr
 
 | Sobre (id)   | Precio | Contenido                                                                            |
 | ------------ | ------ | ------------------------------------------------------------------------------------ |
-| `traveler`   | 500    | 6 comunes, 2 poco comunes; 10 % de que una sea rara                                  |
-| `chronicler` | 900    | 4 comunes, 3 poco comunes, 1 rara o mejor (rara 80 %, épica 16 %, legendaria 4 %)    |
-| `guardian`   | 3.200  | 3 poco comunes, 3 raras, 2 épicas o mejor (épica 80 %, legendaria 17 %, exótica 3 %) |
-| `eternal`    | 8.000  | 2 raras, 3 épicas, 2 legendarias, 1 exótica o mejor (exótica 85 %, mítica 15 %)      |
-| `faction-*`  | 1.000  | Como `chronicler`, pero solo cartas de una facción y neutrales                       |
+| `traveler`   | 450    | 6 comunes, 2 poco comunes; 10 % de que una sea rara                                  |
+| `chronicler` | 800    | 4 comunes, 3 poco comunes, 1 rara o mejor (rara 80 %, épica 16 %, legendaria 4 %)    |
+| `guardian`   | 2.500  | 3 poco comunes, 3 raras, 2 épicas o mejor (épica 80 %, legendaria 17 %, exótica 3 %) |
+| `eternal`    | 5.500  | 2 raras, 3 épicas, 2 legendarias, 1 exótica o mejor (exótica 85 %, mítica 15 %)      |
+| `faction-*`  | 900    | Como `chronicler`, pero solo cartas de una facción y neutrales                       |
 
-- **Precio**: el valor esperado de sus 8 cartas, tomando el medio del rango de cada rareza (11.2), con un 30 % de descuento porque son al azar, y después redondeado. Los de facción cuestan un poco más que `chronicler` porque permiten apuntar.
+- **Precio**: el valor esperado de sus 8 cartas, tomando el medio del rango de cada rareza (11.2), con un 30 % de descuento porque son al azar, y después redondeado hacia abajo. Los de facción cuestan un poco más que `chronicler` porque permiten apuntar.
 - **Probabilidades visibles** en la tienda (Google Play exige mostrar las probabilidades de los artículos al azar).
 - **Garantía**: cada 10 sobres `guardian` o `eternal` sin legendaria, el siguiente trae una (contador `users.packsWithoutLegendary`).
 - Los sobres pueden traer cartas que tu héroe actual no puede usar: sirven para otros héroes o para vender. Los sobres de facción ayudan a apuntar.
@@ -625,17 +625,17 @@ Módulo `(shop)`, con dos pestañas: **Sobres** y **Cartas** (en Cartas se compr
 
 ### 11.2 Cartas sueltas
 
-**Cada carta tiene su propio precio** (`price` en su archivo), dentro del rango de su rareza. Por ejemplo, una común muy jugada puede costar 75 y otra de nicho 45. Las rarezas se desbloquean con el **nivel** del jugador (10.4, `RARITY_LEVELS`):
+**Cada carta tiene su propio precio** (`price` en su archivo), dentro del rango de su rareza. Por ejemplo, una común muy jugada puede costar 70 y otra de nicho 40. Las rarezas se desbloquean con el **nivel** del jugador (10.4, `RARITY_LEVELS`):
 
 | Rareza     | Rango de precio por carta | Héroe (`HERO_PRICES`) | Se desbloquea en |
 | ---------- | ------------------------- | --------------------- | ---------------- |
-| Común      | 40 – 80                   | 900                   | Nivel 1          |
-| Poco común | 120 – 220                 | 1.000                 | Nivel 5          |
-| Rara       | 300 – 600                 | 1.200                 | Nivel 10         |
-| Épica      | 900 – 1.400               | 1.500                 | Nivel 20         |
-| Legendaria | 2.000 – 2.400             | 2.800                 | Nivel 40         |
-| Exótica    | 3.000 – 3.400             | 3.800                 | Nivel 70         |
-| Mítica     | 4.000 – 4.400             | 4.800                 | Nivel 100        |
+| Común      | 40 – 70                   | 200                   | Nivel 1          |
+| Poco común | 120 – 220                 | 300                   | Nivel 5          |
+| Rara       | 250 – 500                 | 600                   | Nivel 10         |
+| Épica      | 700 – 1.000               | 1.200                 | Nivel 20         |
+| Legendaria | 1.200 – 1.600             | 1.800                 | Nivel 40         |
+| Exótica    | 1.800 – 2.200             | 2.400                 | Nivel 70         |
+| Mítica     | 2.500 – 3.000             | 3.200                 | Nivel 100        |
 
 - No se paga nada por desbloquear: alcanza con llegar al nivel. Los sobres pueden traer cualquier rareza a cualquier nivel.
 - También se venden los héroes jugables (no los jefes), uno por jugador, al precio de su rareza (columna "Héroe"; hoy solo hay héroes comunes, poco comunes, épicos y legendarios: 3 por rareza); su rareza también tiene que estar desbloqueada. No salen en sobres ni se venden.

@@ -20,7 +20,7 @@ export default defineCard({
   faction: 'neutral',
   restriction: { sides: ['eclipse'] },
   rarity: 'rare',
-  price: 560,
+  price: 470,
   cost: 3,
   element: 'shadow',
   onPhaseStart(ctx) {

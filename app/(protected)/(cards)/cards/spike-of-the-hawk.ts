@@ -12,7 +12,7 @@ export default defineCard({
   restriction: { factions: ['arcane', 'primal'] },
   rarity: 'epic',
   element: 'wind',
-  price: 1100,
+  price: 820,
   cost: 4,
   targets: ['enemyAlly'],
   onPlay(ctx) {

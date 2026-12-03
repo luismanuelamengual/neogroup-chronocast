@@ -10,7 +10,7 @@ export default defineCard({
   restriction: { factions: ['primal'] },
   rarity: 'epic',
   element: 'light',
-  price: 1090,
+  price: 810,
   cost: 3,
   speed: 'instant',
   trigger: 'enemyAbility',

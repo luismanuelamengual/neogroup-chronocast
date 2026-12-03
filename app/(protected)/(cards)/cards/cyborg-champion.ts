@@ -9,7 +9,7 @@ export default defineCard({
   faction: 'neon',
   restriction: { factions: ['neon'] },
   rarity: 'rare',
-  price: 420,
+  price: 350,
   cost: 5,
   tribe: 'cyborg',
   keywords: ['retaliate'],

@@ -11,7 +11,7 @@ export default defineCard({
   restriction: { sides: ['dawn'] },
   rarity: 'legendary',
   element: 'ice',
-  price: 2400,
+  price: 1600,
   cost: 7,
   tribe: 'elemental',
   keywords: ['flying'],

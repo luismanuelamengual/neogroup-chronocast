@@ -17,7 +17,7 @@ export default defineCard({
   cost: 3,
   tribe: 'horror',
   attack: 3,
-  health: 8,
+  health: 7,
   onEnemyAllyDeath(ctx) {
     damageEnemyHero(ctx, 1, 'shadow')
   },

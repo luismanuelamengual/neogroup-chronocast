@@ -10,7 +10,7 @@ export default defineCard({
   restriction: { sides: ['dawn'] },
   rarity: 'legendary',
   element: 'time',
-  price: 2240,
+  price: 1440,
   cost: 5,
   tribe: 'drifter',
   keywords: ['guardian', 'retaliate'],

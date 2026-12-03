@@ -9,7 +9,7 @@ export default defineCard({
   faction: 'bronze',
   restriction: { factions: ['bronze'] },
   rarity: 'rare',
-  price: 360,
+  price: 300,
   cost: 3,
   charges: 3,
   onPhaseStart(ctx) {

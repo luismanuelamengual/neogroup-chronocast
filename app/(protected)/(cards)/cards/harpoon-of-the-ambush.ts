@@ -11,7 +11,7 @@ export default defineCard({
   faction: 'neutral',
   restriction: {},
   rarity: 'epic',
-  price: 1210,
+  price: 890,
   cost: 4,
   keywords: ['ranged'],
   attack: 5,

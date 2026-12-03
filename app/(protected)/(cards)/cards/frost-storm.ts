@@ -11,7 +11,7 @@ export default defineCard({
   restriction: { factions: ['arcane'] },
   rarity: 'legendary',
   element: 'ice',
-  price: 2160,
+  price: 1360,
   cost: 5,
   onPlay(ctx) {
     const refs = allyRefs(ctx, ctx.opponent)

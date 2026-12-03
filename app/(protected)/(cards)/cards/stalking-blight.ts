@@ -11,7 +11,7 @@ export default defineCard({
   faction: 'void',
   restriction: { factions: ['void'] },
   rarity: 'rare',
-  price: 300,
+  price: 250,
   cost: 3,
   onPlay(ctx) {
     for (const unit of alliesOf(ctx, ctx.opponent)) {

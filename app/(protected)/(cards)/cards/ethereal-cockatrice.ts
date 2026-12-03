@@ -13,7 +13,7 @@ export default defineCard({
   element: 'arcane',
   resist: ['fire'],
   weak: ['ice'],
-  price: 1280,
+  price: 930,
   cost: 5,
   tribe: 'drake',
   attack: 7,

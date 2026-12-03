@@ -11,7 +11,7 @@ export default defineCard({
   faction: 'primal',
   restriction: { factions: ['primal'], sides: ['eclipse'] },
   rarity: 'rare',
-  price: 420,
+  price: 350,
   cost: 2,
   targets: [],
   onHero: true,

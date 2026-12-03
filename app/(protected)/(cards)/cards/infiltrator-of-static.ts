@@ -10,7 +10,7 @@ export default defineCard({
   restriction: { factions: ['neon'], sides: ['dawn'] },
   rarity: 'rare',
   element: 'lightning',
-  price: 540,
+  price: 450,
   cost: 5,
   tribe: 'netrunner',
   keywords: ['stealth'],

@@ -12,7 +12,7 @@ export default defineCard({
   restriction: { sides: ['eclipse'] },
   rarity: 'epic',
   element: 'fire',
-  price: 1100,
+  price: 820,
   cost: 4,
   targets: ['enemySlot'],
   onPlay(ctx) {

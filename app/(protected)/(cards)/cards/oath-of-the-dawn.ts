@@ -9,7 +9,7 @@ export default defineCard({
   faction: 'neutral',
   restriction: { sides: ['dawn'] },
   rarity: 'epic',
-  price: 1100,
+  price: 820,
   cost: 2,
   onPlay(ctx) {
     for (const unit of alliesOf(ctx, ctx.owner)) {

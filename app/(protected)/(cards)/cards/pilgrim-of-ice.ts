@@ -10,7 +10,7 @@ export default defineCard({
   restriction: {},
   rarity: 'rare',
   element: 'ice',
-  price: 420,
+  price: 350,
   cost: 4,
   attack: 3,
   health: 6,

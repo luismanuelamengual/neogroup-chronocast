@@ -11,7 +11,7 @@ export default defineCard({
   rarity: 'rare',
   element: 'light',
   resist: ['light'],
-  price: 540,
+  price: 450,
   cost: 6,
   tribe: 'oracle',
   keywords: ['lifesteal'],

@@ -11,7 +11,7 @@ export default defineCard({
   faction: 'primal',
   restriction: { factions: ['primal'] },
   rarity: 'rare',
-  price: 360,
+  price: 300,
   cost: 4,
   speed: 'instant',
   targets: ['friendlyAlly'],

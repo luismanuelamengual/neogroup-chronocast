@@ -11,7 +11,7 @@ export default defineCard({
   faction: 'neon',
   restriction: { factions: ['neon'] },
   rarity: 'epic',
-  price: 1100,
+  price: 820,
   cost: 4,
   targets: ['enemyAlly'],
   onPlay(ctx) {

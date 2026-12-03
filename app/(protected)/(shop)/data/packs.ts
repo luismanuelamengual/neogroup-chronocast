@@ -10,7 +10,7 @@ export interface PackSlot {
 /**
  * A pack of the shop (docs/PLAN.md, section 11.1). Every pack has 8 cards.
  * Its price is the expected value of its 8 cards at the middle of each
- * rarity's price range, 30 % off (they come at random), then rounded.
+ * rarity's price range, 30 % off (they come at random), then rounded down.
  */
 export interface PackDefinition {
   id: string
@@ -40,17 +40,17 @@ const CHRONICLER_SLOTS: PackSlot[] = [
 export const PACKS: PackDefinition[] = [
   {
     id: 'traveler',
-    price: 500,
+    price: 450,
     slots: [
       { count: 6, odds: { common: 1 } },
       { count: 1, odds: { uncommon: 1 } },
       { count: 1, odds: { uncommon: 0.9, rare: 0.1 } }
     ]
   },
-  { id: 'chronicler', price: 900, slots: CHRONICLER_SLOTS },
+  { id: 'chronicler', price: 800, slots: CHRONICLER_SLOTS },
   {
     id: 'guardian',
-    price: 3200,
+    price: 2500,
     pity: true,
     slots: [
       { count: 3, odds: { uncommon: 1 } },
@@ -60,7 +60,7 @@ export const PACKS: PackDefinition[] = [
   },
   {
     id: 'eternal',
-    price: 8000,
+    price: 5500,
     pity: true,
     slots: [
       { count: 2, odds: { rare: 1 } },
@@ -69,7 +69,7 @@ export const PACKS: PackDefinition[] = [
       { count: 1, odds: { exotic: 0.85, mythic: 0.15 } }
     ]
   },
-  ...PACK_FACTIONS.map((faction) => ({ id: `faction-${faction}`, price: 1000, faction, slots: CHRONICLER_SLOTS }))
+  ...PACK_FACTIONS.map((faction) => ({ id: `faction-${faction}`, price: 900, faction, slots: CHRONICLER_SLOTS }))
 ]
 
 export function findPack(id: string): PackDefinition | undefined {

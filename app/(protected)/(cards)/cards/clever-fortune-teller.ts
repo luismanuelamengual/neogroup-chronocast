@@ -14,7 +14,7 @@ export default defineCard({
   tribe: 'drifter',
   keywords: ['quick'],
   attack: 5,
-  health: 9,
+  health: 4,
   ai: { value: 6 },
   art: {
     subject:

@@ -9,7 +9,7 @@ export default defineCard({
   faction: 'clockwork',
   restriction: { heroes: ['ada-copperwick'] },
   rarity: 'rare',
-  price: 450,
+  price: 380,
   cost: 3,
   keywords: ['unique'],
   onPhaseStart(ctx) {

@@ -11,7 +11,7 @@ export default defineCard({
   restriction: { heroes: ['malachar-the-unmade'] },
   rarity: 'legendary',
   element: 'shadow',
-  price: 2240,
+  price: 1440,
   cost: 5,
   keywords: ['unique'],
   targets: ['enemySlot'],

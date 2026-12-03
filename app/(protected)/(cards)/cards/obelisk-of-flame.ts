@@ -10,7 +10,7 @@ export default defineCard({
   restriction: { sides: ['eclipse'] },
   rarity: 'legendary',
   element: 'fire',
-  price: 2250,
+  price: 1450,
   cost: 4,
   charges: 3,
   onPhaseStart(ctx) {

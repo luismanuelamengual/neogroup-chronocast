@@ -11,7 +11,7 @@ export default defineCard({
   rarity: 'rare',
   resist: ['acid'],
   weak: ['lightning'],
-  price: 490,
+  price: 410,
   cost: 6,
   tribe: 'automaton',
   keywords: ['shield'],

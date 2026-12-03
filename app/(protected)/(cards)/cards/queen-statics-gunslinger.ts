@@ -10,7 +10,7 @@ export default defineCard({
   restriction: { heroes: ['queen-static'] },
   rarity: 'rare',
   element: 'lightning',
-  price: 540,
+  price: 450,
   cost: 6,
   tribe: 'enforcer',
   keywords: ['unique'],

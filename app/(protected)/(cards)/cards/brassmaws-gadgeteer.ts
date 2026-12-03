@@ -9,7 +9,7 @@ export default defineCard({
   faction: 'clockwork',
   restriction: { heroes: ['chancellor-brassmaw'] },
   rarity: 'rare',
-  price: 540,
+  price: 450,
   cost: 5,
   tribe: 'inventor',
   keywords: ['shield', 'unique'],

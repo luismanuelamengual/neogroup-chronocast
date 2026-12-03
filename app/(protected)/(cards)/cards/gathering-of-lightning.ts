@@ -11,7 +11,7 @@ export default defineCard({
   faction: 'arcane',
   restriction: { factions: ['arcane'] },
   rarity: 'rare',
-  price: 420,
+  price: 350,
   cost: 3,
   onPlay(ctx) {
     summonCard(ctx, ctx.owner, 'arcane-familiar')

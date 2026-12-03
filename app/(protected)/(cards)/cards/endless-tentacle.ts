@@ -12,7 +12,7 @@ export default defineCard({
   element: 'shadow',
   resist: ['shadow'],
   weak: ['sonic'],
-  price: 600,
+  price: 500,
   cost: 6,
   tribe: 'horror',
   attack: 11,

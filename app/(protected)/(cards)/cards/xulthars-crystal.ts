@@ -9,7 +9,7 @@ export default defineCard({
   faction: 'void',
   restriction: { factions: ['void'] },
   rarity: 'legendary',
-  price: 2160,
+  price: 1360,
   cost: 5,
   keywords: ['unique'],
   onPhaseStart(ctx) {

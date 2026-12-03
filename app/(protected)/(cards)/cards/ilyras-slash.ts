@@ -11,7 +11,7 @@ export default defineCard({
   restriction: { heroes: ['ilyra-starweaver'] },
   rarity: 'epic',
   element: 'arcane',
-  price: 1200,
+  price: 880,
   cost: 4,
   keywords: ['unique'],
   targets: ['enemySlot'],

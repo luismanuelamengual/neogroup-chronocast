@@ -10,7 +10,7 @@ export default defineCard({
   restriction: { sides: ['dawn'] },
   rarity: 'rare',
   element: 'light',
-  price: 480,
+  price: 400,
   cost: 6,
   keywords: ['shield'],
   attack: 2,

@@ -12,7 +12,7 @@ export default defineCard({
   restriction: {},
   rarity: 'rare',
   element: 'arcane',
-  price: 380,
+  price: 320,
   cost: 3,
   speed: 'fast',
   targets: ['enemySlot'],

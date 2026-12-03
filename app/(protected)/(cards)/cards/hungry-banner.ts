@@ -10,7 +10,7 @@ export default defineCard({
   restriction: { sides: ['dawn'] },
   rarity: 'rare',
   element: 'ice',
-  price: 420,
+  price: 350,
   cost: 4,
   charges: 3,
   onPhaseStart(ctx) {

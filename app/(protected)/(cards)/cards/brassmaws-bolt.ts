@@ -11,7 +11,7 @@ export default defineCard({
   restriction: { heroes: ['chancellor-brassmaw'] },
   rarity: 'rare',
   element: 'sonic',
-  price: 480,
+  price: 400,
   cost: 4,
   keywords: ['unique'],
   targets: ['enemySlot'],

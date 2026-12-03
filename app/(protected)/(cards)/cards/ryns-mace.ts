@@ -11,7 +11,7 @@ export default defineCard({
   faction: 'neon',
   restriction: { factions: ['neon'], sides: ['dawn'] },
   rarity: 'rare',
-  price: 420,
+  price: 350,
   cost: 3,
   keywords: ['unique'],
   attack: 6,

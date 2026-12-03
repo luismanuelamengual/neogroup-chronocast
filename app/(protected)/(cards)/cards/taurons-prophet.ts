@@ -10,7 +10,7 @@ export default defineCard({
   restriction: { factions: ['bronze'] },
   rarity: 'rare',
   resist: ['light'],
-  price: 540,
+  price: 450,
   cost: 4,
   tribe: 'oracle',
   keywords: ['shield', 'unique'],

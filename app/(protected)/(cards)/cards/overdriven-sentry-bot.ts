@@ -11,7 +11,7 @@ export default defineCard({
   rarity: 'epic',
   element: 'sonic',
   weak: ['lightning'],
-  price: 1400,
+  price: 1000,
   cost: 5,
   tribe: 'cyborg',
   keywords: ['quick'],

@@ -10,7 +10,7 @@ export default defineCard({
   faction: 'void',
   restriction: { factions: ['void'] },
   rarity: 'legendary',
-  price: 2400,
+  price: 1600,
   cost: 7,
   tribe: 'cultist',
   keywords: ['echo'],

@@ -10,7 +10,7 @@ export default defineCard({
   faction: 'void',
   restriction: { sides: ['dawn'] },
   rarity: 'rare',
-  price: 420,
+  price: 350,
   cost: 3,
   targets: ['enemyAlly'],
   onPhaseStart(ctx) {

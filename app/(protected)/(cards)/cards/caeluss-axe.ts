@@ -11,7 +11,7 @@ export default defineCard({
   faction: 'bronze',
   restriction: { heroes: ['caelus-the-usurper'] },
   rarity: 'epic',
-  price: 1100,
+  price: 820,
   cost: 4,
   keywords: ['unique'],
   attack: 6,

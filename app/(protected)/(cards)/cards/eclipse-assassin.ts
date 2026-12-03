@@ -9,7 +9,7 @@ export default defineCard({
   faction: 'neutral',
   restriction: { sides: ['dawn'] },
   rarity: 'epic',
-  price: 1050,
+  price: 790,
   cost: 5,
   tribe: 'enforcer',
   keywords: ['stealth'],

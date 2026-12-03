@@ -73,12 +73,12 @@ describe('pack definitions', () => {
     expect(
       PACKS.filter((definition) => !definition.faction).map((definition) => [definition.id, definition.price])
     ).toEqual([
-      ['traveler', 500],
-      ['chronicler', 900],
-      ['guardian', 3200],
-      ['eternal', 8000]
+      ['traveler', 450],
+      ['chronicler', 800],
+      ['guardian', 2500],
+      ['eternal', 5500]
     ])
-    expect(PACKS.filter((definition) => definition.faction).every((definition) => definition.price === 1000)).toBe(true)
+    expect(PACKS.filter((definition) => definition.faction).every((definition) => definition.price === 900)).toBe(true)
     expect(PACKS.filter((definition) => definition.pity).map((definition) => definition.id)).toEqual([
       'guardian',
       'eternal'
@@ -204,7 +204,7 @@ describe('prices and selling', () => {
   })
 
   it('prices the heroes by rarity, dearer the rarer', () => {
-    expect(RARITIES.map((rarity) => HERO_PRICES[rarity])).toEqual([900, 1000, 1200, 1500, 2800, 3800, 4800])
+    expect(RARITIES.map((rarity) => HERO_PRICES[rarity])).toEqual([200, 300, 600, 1200, 1800, 2400, 3200])
   })
 
   it('sells every card with a price and the playable heroes (dear), never campaign rewards or bosses', () => {

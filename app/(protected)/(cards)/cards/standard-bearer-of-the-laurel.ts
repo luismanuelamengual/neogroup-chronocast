@@ -14,7 +14,7 @@ export default defineCard({
   tribe: 'legionnaire',
   keywords: ['shield'],
   attack: 2,
-  health: 7,
+  health: 5,
   onEnter(ctx) {
     for (const unit of tribeAllies(ctx, ctx.owner, 'legionnaire', true)) {
       grantKeyword(ctx, unit, 'shield')

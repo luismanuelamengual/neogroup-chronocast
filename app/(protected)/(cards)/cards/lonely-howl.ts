@@ -10,7 +10,7 @@ export default defineCard({
   faction: 'primal',
   restriction: { sides: ['eclipse'] },
   rarity: 'epic',
-  price: 1100,
+  price: 820,
   cost: 3,
   charges: 6,
   onPhaseStart(ctx) {

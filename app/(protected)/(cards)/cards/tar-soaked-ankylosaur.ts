@@ -14,7 +14,7 @@ export default defineCard({
   price: 180,
   cost: 3,
   tribe: 'saurian',
-  attack: 3,
+  attack: 2,
   health: 7,
   onEnter(ctx) {
     for (const unit of tribeAllies(ctx, ctx.owner, 'saurian', true)) {

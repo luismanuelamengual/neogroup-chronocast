@@ -10,10 +10,10 @@ export default defineCard({
   faction: 'neutral',
   restriction: {},
   rarity: 'rare',
-  price: 600,
+  price: 500,
   cost: 3,
   attack: 4,
-  health: 8,
+  health: 6,
   onEnter(ctx) {
     boostWeapon(ctx, ctx.owner, 2, 0)
   },

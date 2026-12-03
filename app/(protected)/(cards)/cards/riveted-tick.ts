@@ -11,7 +11,7 @@ export default defineCard({
   faction: 'clockwork',
   restriction: { factions: ['clockwork'] },
   rarity: 'legendary',
-  price: 2080,
+  price: 1280,
   cost: 4,
   speed: 'instant',
   onPlay(ctx) {

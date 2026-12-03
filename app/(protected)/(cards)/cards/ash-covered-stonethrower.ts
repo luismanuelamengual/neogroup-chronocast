@@ -12,7 +12,7 @@ export default defineCard({
   rarity: 'legendary',
   element: 'fire',
   resist: ['ice'],
-  price: 2250,
+  price: 1450,
   cost: 5,
   tribe: 'caveborn',
   attack: 4,

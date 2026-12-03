@@ -12,7 +12,7 @@ export default defineCard({
   element: 'lightning',
   resist: ['lightning'],
   weak: ['earth'],
-  price: 540,
+  price: 450,
   cost: 5,
   tribe: 'elemental',
   attack: 6,

@@ -14,7 +14,7 @@ export default defineCard({
   tribe: 'legionnaire',
   keywords: ['guardian', 'retaliate'],
   attack: 2,
-  health: 7,
+  health: 6,
   onEnter(ctx) {
     seekTribe(ctx, ctx.owner, 'legionnaire', 'top')
   },

@@ -10,7 +10,7 @@ export default defineCard({
   faction: 'clockwork',
   restriction: { factions: ['clockwork', 'bronze'] },
   rarity: 'epic',
-  price: 1090,
+  price: 810,
   cost: 4,
   charges: 2,
   onPhaseStart(ctx) {

@@ -11,7 +11,7 @@ export default defineCard({
   faction: 'primal',
   restriction: { factions: ['primal', 'bronze'] },
   rarity: 'rare',
-  price: 480,
+  price: 400,
   cost: 3,
   onPlay(ctx) {
     buffAllies(ctx, ctx.owner, 1, 2)

@@ -10,7 +10,7 @@ export default defineCard({
   restriction: { factions: ['void'], sides: ['dawn'] },
   rarity: 'rare',
   element: 'fire',
-  price: 420,
+  price: 350,
   cost: 5,
   tribe: 'cultist',
   keywords: ['unique'],

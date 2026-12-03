@@ -14,7 +14,7 @@ export default defineCard({
   cost: 3,
   keywords: ['agile'],
   attack: 4,
-  health: 8,
+  health: 3,
   ability: {
     name: 'Rest',
     text: 'Your hero heals 3.',

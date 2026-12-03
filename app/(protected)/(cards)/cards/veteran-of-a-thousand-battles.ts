@@ -10,7 +10,7 @@ export default defineCard({
   faction: 'bronze',
   restriction: { sides: ['eclipse'] },
   rarity: 'rare',
-  price: 450,
+  price: 380,
   cost: 6,
   tribe: 'colossus',
   attack: 5,

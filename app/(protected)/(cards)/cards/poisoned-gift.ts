@@ -11,7 +11,7 @@ export default defineCard({
   faction: 'neutral',
   restriction: {},
   rarity: 'epic',
-  price: 1100,
+  price: 820,
   cost: 2,
   onPlay(ctx) {
     draw(ctx, ctx.owner, 3)

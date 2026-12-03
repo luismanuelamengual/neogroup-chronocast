@@ -10,7 +10,7 @@ export default defineCard({
   restriction: { factions: ['arcane'] },
   rarity: 'rare',
   element: 'arcane',
-  price: 300,
+  price: 250,
   cost: 4,
   charges: 4,
   onPhaseStart(ctx) {

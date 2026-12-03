@@ -11,7 +11,7 @@ export default defineCard({
   faction: 'arcane',
   restriction: { factions: ['arcane', 'neon'] },
   rarity: 'exotic',
-  price: 3160,
+  price: 1960,
   cost: 5,
   element: 'lightning',
   targets: ['enemySlot', 'enemySlot'],

@@ -9,7 +9,7 @@ export default defineCard({
   faction: 'void',
   restriction: { factions: ['void'] },
   rarity: 'epic',
-  price: 1100,
+  price: 820,
   cost: 5,
   tribe: 'undead',
   keywords: ['retaliate'],

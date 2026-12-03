@@ -11,7 +11,7 @@ export default defineCard({
   restriction: { factions: ['void'] },
   rarity: 'epic',
   element: 'shadow',
-  price: 1050,
+  price: 790,
   cost: 3,
   targets: ['enemyAlly'],
   onPhaseStart(ctx) {

@@ -13,7 +13,7 @@ export default defineCard({
   price: 220,
   cost: 3,
   attack: 4,
-  health: 8,
+  health: 5,
   ability: {
     name: 'Remember',
     text: 'Shuffle the last ally of your discard pile into your deck.',

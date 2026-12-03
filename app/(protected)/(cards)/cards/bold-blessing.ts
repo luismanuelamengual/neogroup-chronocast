@@ -11,7 +11,7 @@ export default defineCard({
   faction: 'neutral',
   restriction: {},
   rarity: 'epic',
-  price: 1200,
+  price: 880,
   cost: 3,
   onPlay(ctx) {
     healAllAllies(ctx, ctx.owner, 5)

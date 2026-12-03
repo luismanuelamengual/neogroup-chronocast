@@ -10,7 +10,7 @@ export default defineCard({
   restriction: {},
   rarity: 'rare',
   element: 'time',
-  price: 360,
+  price: 300,
   cost: 4,
   tribe: 'drifter',
   keywords: ['guardian'],

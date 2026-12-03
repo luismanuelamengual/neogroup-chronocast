@@ -9,7 +9,7 @@ export default defineCard({
   faction: 'primal',
   restriction: { factions: ['primal'] },
   rarity: 'rare',
-  price: 390,
+  price: 320,
   cost: 2,
   trigger: 'enemyAttack',
   onTrigger(ctx, event) {

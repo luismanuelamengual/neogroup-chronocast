@@ -10,7 +10,7 @@ export default defineCard({
   restriction: { factions: ['primal'], sides: ['dawn'] },
   rarity: 'epic',
   resist: ['ice'],
-  price: 1400,
+  price: 1000,
   cost: 5,
   tribe: 'caveborn',
   attack: 7,

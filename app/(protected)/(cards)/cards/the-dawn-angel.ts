@@ -9,7 +9,7 @@ export default defineCard({
   faction: 'arcane',
   restriction: { factions: ['arcane', 'bronze'] },
   rarity: 'legendary',
-  price: 2320,
+  price: 1520,
   resist: ['arcane'],
   weak: ['shadow'],
   cost: 6,

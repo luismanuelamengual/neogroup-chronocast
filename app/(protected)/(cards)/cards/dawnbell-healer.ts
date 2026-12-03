@@ -14,7 +14,7 @@ export default defineCard({
   tribe: 'fae',
   keywords: ['flying', 'lifesteal'],
   attack: 2,
-  health: 6,
+  health: 4,
   onAttack(ctx) {
     healAllAllies(ctx, ctx.owner, 1)
   },

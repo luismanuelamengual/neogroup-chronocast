@@ -10,7 +10,7 @@ export default defineCard({
   faction: 'void',
   restriction: { factions: ['void'] },
   rarity: 'epic',
-  price: 1100,
+  price: 820,
   cost: 4,
   onPlay(ctx) {
     damageAllAllies(ctx, ctx.opponent, 2 + Math.floor(discardSize(ctx, ctx.owner) / 5), 'shadow')

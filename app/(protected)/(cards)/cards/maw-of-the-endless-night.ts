@@ -10,7 +10,7 @@ export default defineCard({
   faction: 'void',
   restriction: { factions: ['void'], sides: ['dawn'] },
   rarity: 'epic',
-  price: 1400,
+  price: 1000,
   cost: 7,
   tribe: 'horror',
   keywords: ['lifesteal'],

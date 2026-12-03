@@ -10,7 +10,7 @@ export default defineCard({
   faction: 'primal',
   restriction: { factions: ['primal', 'bronze'] },
   rarity: 'rare',
-  price: 420,
+  price: 350,
   cost: 3,
   keywords: ['guardian'],
   attack: 1,

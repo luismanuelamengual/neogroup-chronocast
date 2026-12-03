@@ -13,7 +13,7 @@ export default defineCard({
   element: 'water',
   resist: ['water'],
   weak: ['lightning'],
-  price: 1280,
+  price: 930,
   cost: 5,
   tribe: 'elemental',
   keywords: ['flying', 'ranged'],

@@ -11,7 +11,7 @@ export default defineCard({
   faction: 'void',
   restriction: { factions: ['void'], sides: ['dawn'] },
   rarity: 'epic',
-  price: 1020,
+  price: 770,
   cost: 3,
   attack: -3,
   targets: ['enemyAlly'],

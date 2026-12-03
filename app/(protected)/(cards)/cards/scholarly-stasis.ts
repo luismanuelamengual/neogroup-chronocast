@@ -11,7 +11,7 @@ export default defineCard({
   restriction: { factions: ['clockwork', 'arcane'] },
   rarity: 'rare',
   element: 'time',
-  price: 360,
+  price: 300,
   cost: 3,
   targets: ['enemyAlly'],
   onPlay(ctx) {

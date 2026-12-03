@@ -11,7 +11,7 @@ export default defineCard({
   faction: 'arcane',
   restriction: { sides: ['eclipse'] },
   rarity: 'mythic',
-  price: 4320,
+  price: 2900,
   cost: 7,
   attack: 10,
   durability: 5,

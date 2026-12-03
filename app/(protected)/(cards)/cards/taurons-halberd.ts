@@ -11,7 +11,7 @@ export default defineCard({
   faction: 'bronze',
   restriction: { factions: ['bronze'] },
   rarity: 'rare',
-  price: 420,
+  price: 350,
   cost: 3,
   keywords: ['unique'],
   attack: 6,

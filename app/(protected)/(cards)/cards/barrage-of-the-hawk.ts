@@ -12,7 +12,7 @@ export default defineCard({
   restriction: { sides: ['dawn'] },
   rarity: 'rare',
   element: 'wind',
-  price: 380,
+  price: 320,
   cost: 3,
   speed: 'fast',
   targets: ['enemyAlly'],

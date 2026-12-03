@@ -11,7 +11,7 @@ export default defineCard({
   restriction: { sides: ['eclipse'] },
   rarity: 'rare',
   element: 'acid',
-  price: 360,
+  price: 300,
   cost: 3,
   targets: ['enemyAlly'],
   onHostAttack(ctx, host) {

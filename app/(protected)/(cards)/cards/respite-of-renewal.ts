@@ -11,7 +11,7 @@ export default defineCard({
   faction: 'neutral',
   restriction: {},
   rarity: 'epic',
-  price: 1000,
+  price: 760,
   cost: 4,
   onPlay(ctx) {
     const hero = ctx.engine.player(ctx.owner).hero

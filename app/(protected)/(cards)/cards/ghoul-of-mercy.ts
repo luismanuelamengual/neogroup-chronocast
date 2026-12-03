@@ -11,7 +11,7 @@ export default defineCard({
   restriction: { sides: ['eclipse'] },
   rarity: 'rare',
   resist: ['shadow', 'ice'],
-  price: 600,
+  price: 500,
   cost: 6,
   tribe: 'undead',
   attack: 10,

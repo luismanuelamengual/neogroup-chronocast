@@ -11,7 +11,7 @@ export default defineCard({
   rarity: 'legendary',
   element: 'ice',
   resist: ['arcane'],
-  price: 2400,
+  price: 1600,
   cost: 7,
   tribe: 'magus',
   attack: 8,

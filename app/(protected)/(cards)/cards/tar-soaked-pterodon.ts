@@ -11,7 +11,7 @@ export default defineCard({
   rarity: 'exotic',
   element: 'acid',
   weak: ['ice'],
-  price: 3240,
+  price: 2040,
   cost: 6,
   tribe: 'saurian',
   attack: 5,

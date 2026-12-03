@@ -13,7 +13,7 @@ export default defineCard({
   cost: 3,
   tribe: 'drifter',
   attack: 3,
-  health: 6,
+  health: 4,
   onPhaseStart(ctx) {
     const unit = randomAlly(ctx, ctx.opponent)
     const ref = unit ? slotOf(ctx, unit) : null

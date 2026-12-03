@@ -12,7 +12,7 @@ export default defineCard({
   restriction: { factions: ['clockwork', 'neon'] },
   rarity: 'epic',
   element: 'time',
-  price: 1000,
+  price: 760,
   cost: 3,
   attack: 3,
   durability: 3,

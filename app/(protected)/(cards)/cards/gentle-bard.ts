@@ -10,7 +10,7 @@ export default defineCard({
   faction: 'neutral',
   restriction: { sides: ['dawn'] },
   rarity: 'rare',
-  price: 410,
+  price: 340,
   cost: 5,
   attack: 5,
   health: 6,

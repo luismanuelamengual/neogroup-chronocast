@@ -11,7 +11,7 @@ export default defineCard({
   faction: 'void',
   restriction: { factions: ['void'] },
   rarity: 'epic',
-  price: 1200,
+  price: 880,
   cost: 4,
   speed: 'slow',
   targets: ['enemyAlly'],

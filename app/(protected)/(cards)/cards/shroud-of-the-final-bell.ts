@@ -11,7 +11,7 @@ export default defineCard({
   faction: 'void',
   restriction: { factions: ['void', 'clockwork'] },
   rarity: 'epic',
-  price: 1300,
+  price: 940,
   element: 'time',
   cost: 3,
   keywords: ['unique'],

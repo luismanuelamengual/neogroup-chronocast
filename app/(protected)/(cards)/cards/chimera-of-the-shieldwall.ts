@@ -11,7 +11,7 @@ export default defineCard({
   rarity: 'epic',
   resist: ['earth'],
   weak: ['acid'],
-  price: 1400,
+  price: 1000,
   cost: 6,
   tribe: 'colossus',
   keywords: ['guardian', 'retaliate'],

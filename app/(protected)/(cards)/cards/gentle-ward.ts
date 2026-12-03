@@ -11,7 +11,7 @@ export default defineCard({
   restriction: { factions: ['primal', 'arcane'] },
   rarity: 'legendary',
   element: 'light',
-  price: 2080,
+  price: 1280,
   cost: 3,
   speed: 'instant',
   trigger: 'enemyAttack',

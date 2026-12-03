@@ -11,7 +11,7 @@ export default defineCard({
   faction: 'arcane',
   restriction: { factions: ['arcane'], sides: ['eclipse'] },
   rarity: 'rare',
-  price: 480,
+  price: 400,
   cost: 3,
   onPlay(ctx) {
     buffTribe(ctx, ctx.owner, 'fae', 2, 3)

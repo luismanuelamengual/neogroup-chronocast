@@ -9,7 +9,7 @@ export default defineCard({
   faction: 'neon',
   restriction: { sides: ['eclipse'] },
   rarity: 'epic',
-  price: 1100,
+  price: 820,
   cost: 2,
   tribe: 'cyborg',
   attack: 1,

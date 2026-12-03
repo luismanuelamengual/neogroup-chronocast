@@ -11,7 +11,7 @@ export default defineCard({
   faction: 'clockwork',
   restriction: { factions: ['clockwork'], sides: ['dawn'] },
   rarity: 'epic',
-  price: 1100,
+  price: 820,
   cost: 4,
   onPlay(ctx) {
     repairArmor(ctx, ctx.owner, 4)

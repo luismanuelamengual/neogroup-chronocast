@@ -14,7 +14,7 @@ export default defineCard({
   tribe: 'beast',
   keywords: ['charge'],
   attack: 1,
-  health: 1,
+  health: 2,
   onEnter(ctx) {
     const count = tribeAllies(ctx, ctx.owner, 'beast', true).length
 

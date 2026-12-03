@@ -12,7 +12,7 @@ export default defineCard({
   restriction: { factions: ['arcane', 'neon'] },
   rarity: 'rare',
   element: 'lightning',
-  price: 420,
+  price: 350,
   cost: 3,
   attack: 5,
   durability: 3,

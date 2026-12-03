@@ -11,7 +11,7 @@ export default defineCard({
   restriction: { sides: ['dawn'] },
   rarity: 'epic',
   element: 'shadow',
-  price: 1100,
+  price: 820,
   cost: 4,
   targets: ['enemySlot'],
   onPlay(ctx) {

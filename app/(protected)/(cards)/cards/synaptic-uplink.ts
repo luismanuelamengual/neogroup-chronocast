@@ -11,7 +11,7 @@ export default defineCard({
   faction: 'neon',
   restriction: { factions: ['neon'] },
   rarity: 'rare',
-  price: 380,
+  price: 320,
   cost: 2,
   targets: [],
   onHero: true,

@@ -16,7 +16,7 @@ export default defineCard({
   tribe: 'fae',
   keywords: ['guardian'],
   attack: 3,
-  health: 7,
+  health: 5,
   onDeath(ctx) {
     seekTribe(ctx, ctx.owner, 'fae', 'top')
   },

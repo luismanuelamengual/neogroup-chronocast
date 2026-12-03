@@ -9,7 +9,7 @@ export default defineCard({
   faction: 'clockwork',
   restriction: { sides: ['eclipse'] },
   rarity: 'rare',
-  price: 450,
+  price: 380,
   cost: 3,
   charges: 3,
   onPhaseStart(ctx) {

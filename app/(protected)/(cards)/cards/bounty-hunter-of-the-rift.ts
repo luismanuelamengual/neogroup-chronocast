@@ -10,7 +10,7 @@ export default defineCard({
   restriction: {},
   rarity: 'epic',
   element: 'time',
-  price: 1100,
+  price: 820,
   cost: 5,
   attack: 4,
   health: 6,

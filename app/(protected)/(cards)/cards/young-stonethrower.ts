@@ -10,7 +10,7 @@ export default defineCard({
   restriction: { factions: ['primal'], sides: ['dawn'] },
   rarity: 'rare',
   resist: ['ice'],
-  price: 420,
+  price: 350,
   cost: 5,
   tribe: 'caveborn',
   keywords: ['guardian', 'unique'],

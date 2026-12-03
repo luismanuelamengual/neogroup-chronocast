@@ -10,7 +10,7 @@ export default defineCard({
   restriction: {},
   rarity: 'exotic',
   element: 'fire',
-  price: 3100,
+  price: 1900,
   cost: 4,
   speed: 'fast',
   targets: ['enemyAlly'],

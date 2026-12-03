@@ -9,7 +9,7 @@ export default defineCard({
   faction: 'neon',
   restriction: { sides: ['eclipse'] },
   rarity: 'rare',
-  price: 420,
+  price: 350,
   cost: 3,
   keywords: ['guardian'],
   attack: 3,

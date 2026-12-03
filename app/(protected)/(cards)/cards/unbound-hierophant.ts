@@ -10,7 +10,7 @@ export default defineCard({
   restriction: { factions: ['void'], sides: ['dawn'] },
   rarity: 'rare',
   element: 'shadow',
-  price: 480,
+  price: 400,
   cost: 5,
   tribe: 'cultist',
   keywords: ['lifesteal', 'poison'],

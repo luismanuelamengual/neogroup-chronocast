@@ -11,7 +11,7 @@ export default defineCard({
   rarity: 'rare',
   element: 'arcane',
   resist: ['shadow', 'ice'],
-  price: 480,
+  price: 400,
   cost: 4,
   tribe: 'undead',
   keywords: ['retaliate'],

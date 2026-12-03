@@ -11,7 +11,7 @@ export default defineCard({
   faction: 'neon',
   restriction: { factions: ['neon'] },
   rarity: 'epic',
-  price: 1200,
+  price: 880,
   cost: 4,
   attack: 4,
   durability: 4,

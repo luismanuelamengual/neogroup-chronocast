@@ -11,7 +11,7 @@ export default defineCard({
   faction: 'primal',
   restriction: { sides: ['eclipse'] },
   rarity: 'epic',
-  price: 1090,
+  price: 810,
   cost: 4,
   onPlay(ctx) {
     healHero(ctx, 12)

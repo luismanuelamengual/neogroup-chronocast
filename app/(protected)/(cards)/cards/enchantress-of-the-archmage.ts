@@ -10,7 +10,7 @@ export default defineCard({
   restriction: { factions: ['arcane'], sides: ['dawn'] },
   rarity: 'rare',
   resist: ['arcane'],
-  price: 410,
+  price: 340,
   cost: 5,
   tribe: 'magus',
   attack: 3,

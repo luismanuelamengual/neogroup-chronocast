@@ -13,8 +13,8 @@ export default defineCard({
   cost: 3,
   tribe: 'enforcer',
   keywords: ['guardian'],
-  attack: 1,
-  health: 3,
+  attack: 2,
+  health: 4,
   onEnter(ctx) {
     buffTribe(ctx, ctx.owner, 'enforcer', 1, 1, true)
   },

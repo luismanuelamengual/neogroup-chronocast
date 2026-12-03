@@ -10,7 +10,7 @@ export default defineCard({
   faction: 'neutral',
   restriction: { sides: ['dawn'] },
   rarity: 'legendary',
-  price: 2400,
+  price: 1600,
   cost: 5,
   tribe: 'enforcer',
   attack: 9,

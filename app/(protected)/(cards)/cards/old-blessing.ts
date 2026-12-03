@@ -11,7 +11,7 @@ export default defineCard({
   faction: 'primal',
   restriction: { factions: ['primal'] },
   rarity: 'rare',
-  price: 420,
+  price: 350,
   cost: 3,
   onPlay(ctx) {
     healAllAllies(ctx, ctx.owner, 4)

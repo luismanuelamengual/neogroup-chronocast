@@ -10,7 +10,7 @@ export default defineCard({
   faction: 'bronze',
   restriction: { factions: ['bronze'] },
   rarity: 'epic',
-  price: 1150,
+  price: 850,
   cost: 3,
   onPhaseStart(ctx) {
     damage(ctx, { player: ctx.owner, slot: 'hero' }, 2, 'shadow')

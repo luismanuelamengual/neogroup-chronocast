@@ -12,7 +12,7 @@ export default defineCard({
   restriction: { factions: ['arcane'], sides: ['eclipse'] },
   rarity: 'exotic',
   element: 'fire',
-  price: 3160,
+  price: 1960,
   cost: 5,
   keywords: ['ranged'],
   attack: 3,

@@ -10,7 +10,7 @@ export default defineCard({
   faction: 'primal',
   restriction: { sides: ['eclipse'] },
   rarity: 'rare',
-  price: 400,
+  price: 330,
   cost: 4,
   attack: 4,
   durability: 4,

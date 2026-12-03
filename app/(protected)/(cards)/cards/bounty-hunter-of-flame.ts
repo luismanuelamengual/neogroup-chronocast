@@ -11,7 +11,7 @@ export default defineCard({
   restriction: { sides: ['dawn'] },
   rarity: 'legendary',
   element: 'fire',
-  price: 2300,
+  price: 1500,
   cost: 5,
   attack: 6,
   health: 12,

@@ -9,7 +9,7 @@ export default defineCard({
   faction: 'neon',
   restriction: { sides: ['dawn'] },
   rarity: 'rare',
-  price: 420,
+  price: 350,
   cost: 3,
   charges: 3,
   onPhaseStart(ctx) {

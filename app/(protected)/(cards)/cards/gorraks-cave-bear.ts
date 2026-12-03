@@ -9,7 +9,7 @@ export default defineCard({
   faction: 'primal',
   restriction: { factions: ['primal'] },
   rarity: 'legendary',
-  price: 2320,
+  price: 1520,
   cost: 6,
   tribe: 'beast',
   keywords: ['unique', 'retaliate'],

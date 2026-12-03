@@ -11,7 +11,7 @@ export default defineCard({
   faction: 'bronze',
   restriction: { factions: ['bronze'] },
   rarity: 'rare',
-  price: 540,
+  price: 450,
   cost: 3,
   speed: 'fast',
   targets: ['enemyAlly'],
