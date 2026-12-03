@@ -1018,6 +1018,10 @@ function move(engine: MatchEngine, player: PlayerId, uid: number, toSlot: number
     return 'stunned'
   }
 
+  if (engine.isPrey(found.unit)) {
+    return 'prey'
+  }
+
   if (engine.moveSlots(uid).length === 0) {
     return 'noMoveSlot'
   }

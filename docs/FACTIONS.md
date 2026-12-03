@@ -36,7 +36,7 @@ energy → el ataque del héroe es Rápido (quick). Se muestra en la carta en la
 
 ## Mecánicas nuevas
 - **Presa (primal)**: estado `prey` en Unit. Recibe +3 de daño de los ataques A distancia del
-  dueño de la Presa hasta el final de la fase siguiente. Lo ponen trampas y habilidades Instinto.
+  dueño de la Presa hasta el final de la fase siguiente, y no puede moverse mientras dure. Lo ponen trampas y habilidades Instinto.
   Evento `onTrapTriggered` para cartas que premian trampas.
 - **Panoplia (bronze)**: `hasPanoply(owner)` = el héroe tiene arma y armadura equipadas.
 - **Poder mágico X (arcane)**: campo `spellPower` en armas/armaduras/aliados/héroes; el daño de

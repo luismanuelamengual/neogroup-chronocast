@@ -190,6 +190,11 @@ export class MatchEngine {
     return !!unit.prey && unit.prey.by === player && unit.prey.untilPhase >= this.state.phase
   }
 
+  /** Whether an ally is someone's Prey now: it can't move while it lasts. */
+  isPrey(unit: Unit): boolean {
+    return !!unit.prey && unit.prey.untilPhase >= this.state.phase
+  }
+
   /** Marks an ally as the Prey of `by` until the end of the next phase. */
   markPrey(uid: number, by: PlayerId): boolean {
     const found = this.findUnit(uid)

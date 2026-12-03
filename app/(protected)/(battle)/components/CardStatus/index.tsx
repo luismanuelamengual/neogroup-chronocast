@@ -12,6 +12,40 @@ export function statusClasses(status: Status): string[] {
   ].filter(Boolean)
 }
 
+/**
+ * The thorns of a card with `thorns`: a bramble around its edge, with curved thorns pointing out (drawn in the
+ * card's own 100×140 box, so they keep their place at any size).
+ */
+const THORNS: { x: number; y: number; nx: number; ny: number }[] = [
+  ...[22, 50, 78].map((x) => ({ x, y: 0, nx: 0, ny: -1 })),
+  ...[22, 50, 78].map((x) => ({ x, y: 140, nx: 0, ny: 1 })),
+  ...[42, 70, 98].map((y) => ({ x: 0, y, nx: -1, ny: 0 })),
+  ...[30, 58, 86, 114].map((y) => ({ x: 100, y, nx: 1, ny: 0 }))
+]
+
+/** A curved thorn growing out of the bramble at (x, y) towards (nx, ny), its tip bent to one side. */
+function thornPath({ x, y, nx, ny }: (typeof THORNS)[number]): string {
+  // The tangent along the edge, so every thorn bends the same way around the card.
+  const tx = -ny
+  const ty = nx
+  const at = (along: number, out: number) => `${x + tx * along + nx * out} ${y + ty * along + ny * out}`
+
+  return `M${at(-4.5, 0)} Q${at(0, 5)} ${at(4, 11)} Q${at(2, 4)} ${at(4.5, 0)}Z`
+}
+
+function ThornFrame() {
+  return (
+    <svg className="card-status__thorns" viewBox="-10 -10 120 160" preserveAspectRatio="none">
+      <rect className="vine-outline" x="0" y="0" width="100" height="140" rx="7" />
+      <rect className="vine" x="0" y="0" width="100" height="140" rx="7" />
+      <rect className="vine-light" x="0" y="0" width="100" height="140" rx="7" />
+      {THORNS.map((thorn) => (
+        <path key={`${thorn.x}-${thorn.y}`} className="thorn" d={thornPath(thorn)} />
+      ))}
+    </svg>
+  )
+}
+
 /** A state's chip: its icon in its color, with what is left of it (also the legend of the help page). */
 export function StatusChip({ mark, count, extra }: Chip) {
   return (
@@ -88,12 +122,7 @@ export default function CardStatus({ status }: CardStatusProps) {
           </span>
         )}
         {status.frames.includes('shield') && <span className="card-status__bubble" />}
-        {status.frames.includes('thorns') && (
-          <>
-            <span className="card-status__spikes top" />
-            <span className="card-status__spikes bottom" />
-          </>
-        )}
+        {status.frames.includes('thorns') && <ThornFrame />}
         {status.frames.includes('guardian') && (
           <span className="card-status__guardian">
             <StatusIcon name="guardian" />

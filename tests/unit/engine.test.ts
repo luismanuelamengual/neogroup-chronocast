@@ -244,6 +244,35 @@ describe('allies', () => {
 
     expect(fails(events)).toEqual(['a:0:noMoveSlot'])
   })
+
+  it('a Prey cannot move while it lasts, not even with agile; once it ends it moves again', () => {
+    const state = richMatch()
+    const prey = place(state, 'a', 'test-filler', 0)
+    const agilePrey = place(state, 'a', 'test-agile', 4)
+    const free = place(state, 'a', 'test-filler', 2)
+
+    prey.prey = { by: 'b', untilPhase: state.phase }
+    agilePrey.prey = { by: 'b', untilPhase: state.phase + 1 }
+    free.prey = { by: 'b', untilPhase: state.phase - 1 } // already over
+
+    const { state: next, events } = run(
+      state,
+      timeline(
+        { kind: 'move', allyUid: prey.uid, toSlot: 1 },
+        { kind: 'move', allyUid: agilePrey.uid, toSlot: 3 },
+        { kind: 'move', allyUid: free.uid, toSlot: 3 }
+      )
+    )
+
+    expect(fails(events)).toEqual(['a:0:prey', 'a:1:prey'])
+    expect(next.players.a.allies.map((ally) => ally?.uid ?? null)).toEqual([
+      prey.uid,
+      null,
+      null,
+      free.uid,
+      agilePrey.uid
+    ])
+  })
 })
 
 describe('speed and simultaneity', () => {

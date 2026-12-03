@@ -599,7 +599,7 @@ export const es = {
     stunned: 'Aturdido',
     frozen: 'Congelado',
     statusNotes: {
-      prey: '🎯 Presa: los ataques a distancia del cazador le hacen +3 {until}',
+      prey: '🎯 Presa: no puede moverse y los ataques a distancia del cazador le hacen +3 {until}',
       disabled: '⛔ Desactivado por un hackeo',
       poison: '☠️ Envenenado: pierde {amount} al empezar la fase',
       burn: '🔥 Quemándose: pierde {amount} por fase ({phases} fases más)',
@@ -739,7 +739,8 @@ export const es = {
       disabled: 'Está desactivado por un hackeo',
       noSupport: 'No hay artefactos ni trampas para elegir',
       timelineFull: 'La línea de tiempo ya tiene 6 acciones',
-      noMoveSlot: 'No tiene ningún slot vacío al que moverse'
+      noMoveSlot: 'No tiene ningún slot vacío al que moverse',
+      prey: 'Está marcado como Presa: no puede moverse mientras dure'
     },
     events: {
       step: '· Paso {step}',
@@ -1681,7 +1682,7 @@ export const es = {
       },
       prey: {
         name: 'Presa',
-        text: 'Los ataques A distancia del jugador que la marcó le hacen +{damage}. Dura hasta el final de la fase siguiente.'
+        text: 'No puede moverse, y los ataques A distancia del jugador que la marcó le hacen +{damage}. Dura hasta el final de la fase siguiente.'
       },
       notReady: {
         name: 'Recién llegado',

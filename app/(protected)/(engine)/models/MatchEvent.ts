@@ -43,6 +43,8 @@ export type FailReason =
   | 'notEnoughHealth'
   /** The ally has no empty slot to move to (a neighbor, or any one with `agile`). */
   | 'noMoveSlot'
+  /** The ally is marked as Prey: it can't move while it lasts. */
+  | 'prey'
 
 /** A card of the hero or of the support slots that can be broken. */
 export type GearKind = 'weapon' | 'armor' | 'artifact' | 'trap' | 'attachment'

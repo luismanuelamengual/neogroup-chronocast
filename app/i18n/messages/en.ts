@@ -594,7 +594,7 @@ export const en: Messages = {
     stunned: 'Stunned',
     frozen: 'Frozen',
     statusNotes: {
-      prey: "🎯 Prey: the hunter's ranged attacks deal it +3 {until}",
+      prey: "🎯 Prey: can't move, and the hunter's ranged attacks deal it +3 {until}",
       disabled: '⛔ Switched off by a hack',
       poison: '☠️ Poisoned: loses {amount} when the phase starts',
       burn: '🔥 Burning: loses {amount} a phase ({phases} more phases)',
@@ -734,7 +734,8 @@ export const en: Messages = {
       disabled: 'It is switched off by a hack',
       noSupport: 'There are no artifacts or traps to choose',
       timelineFull: 'The timeline already has 6 actions',
-      noMoveSlot: 'It has no empty slot to move to'
+      noMoveSlot: 'It has no empty slot to move to',
+      prey: "It is marked as Prey: it can't move while it lasts"
     },
     events: {
       step: '· Step {step}',
@@ -1673,7 +1674,7 @@ export const en: Messages = {
       },
       prey: {
         name: 'Prey',
-        text: 'The ranged attacks of the player who marked it deal it +{damage}. Lasts until the end of the next phase.'
+        text: "It can't move, and the ranged attacks of the player who marked it deal it +{damage}. Lasts until the end of the next phase."
       },
       notReady: {
         name: 'Just arrived',

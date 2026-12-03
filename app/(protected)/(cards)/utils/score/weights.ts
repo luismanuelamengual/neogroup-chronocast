@@ -152,8 +152,8 @@ export const EFFECT = {
   discard: 15,
   /** Takes a random card of the rival's hand / the top card of its deck. */
   steal: 20,
-  /** Makes an enemy ally a Prey. */
-  prey: 5,
+  /** Makes an enemy ally a Prey: it takes more ranged damage and can't move while it lasts. */
+  prey: 8,
   /** Per point of damage taken away from every hit (continuous). */
   damageReduction: 10,
   /** Per point of extra damage of every attack (continuous). */
