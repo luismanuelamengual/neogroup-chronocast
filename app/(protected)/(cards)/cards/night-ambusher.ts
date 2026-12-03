@@ -5,7 +5,7 @@ export default defineCard({
   id: 'night-ambusher',
   type: 'ally',
   name: 'Night Ambusher',
-  text: 'Its attacks against a damaged ally deal 3 more damage. Its ability is paid with energy (⚡).',
+  text: 'Its attacks against a damaged ally deal 3 more damage.',
   faction: 'neutral',
   restriction: { sides: ['dawn'] },
   rarity: 'rare',

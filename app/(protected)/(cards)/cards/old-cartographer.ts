@@ -5,7 +5,7 @@ export default defineCard({
   id: 'old-cartographer',
   type: 'ally',
   name: 'Old Cartographer',
-  text: 'When it dies: put the first ally of your deck on top of it. Its ability is paid with energy (⚡).',
+  text: 'When it dies: put the first ally of your deck on top of it.',
   flavor: 'He drew the Rift before it opened.',
   faction: 'neutral',
   restriction: {},

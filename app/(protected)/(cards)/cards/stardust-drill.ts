@@ -5,7 +5,7 @@ export default defineCard({
   id: 'stardust-drill',
   type: 'ally',
   name: 'Stardust Drill',
-  text: 'Its ability is paid with energy (⚡).',
+  text: '',
   flavor: 'It drills the sky for sparkles.',
   faction: 'clockwork',
   restriction: { sides: ['eclipse'] },

@@ -5,7 +5,7 @@ export default defineCard({
   id: 'bone-rattler',
   type: 'ally',
   name: 'Bone Rattler',
-  text: 'When it dies: poison the enemy hero (3). Its ability is paid with energy (⚡).',
+  text: 'When it dies: poison the enemy hero (3).',
   faction: 'neutral',
   restriction: { sides: ['eclipse'] },
   rarity: 'common',

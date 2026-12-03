@@ -5,7 +5,7 @@ export default defineCard({
   id: 'ossuary-knight',
   type: 'ally',
   name: 'Ossuary Knight',
-  text: 'Its ability is paid with energy (⚡).',
+  text: '',
   flavor: 'He was buried with his sword, and kept it.',
   faction: 'void',
   restriction: { factions: ['void'] },

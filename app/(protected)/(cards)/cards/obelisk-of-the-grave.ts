@@ -5,7 +5,7 @@ export default defineCard({
   id: 'obelisk-of-the-grave',
   type: 'artifact',
   name: 'Obelisk of the Grave',
-  text: 'Its ability is paid with energy (⚡). When an ally of yours dies: your hero gains 1 energy. (4 uses)',
+  text: 'When an ally of yours dies: your hero gains 1 energy. (4 uses)',
   faction: 'void',
   restriction: { factions: ['void', 'bronze'] },
   rarity: 'common',

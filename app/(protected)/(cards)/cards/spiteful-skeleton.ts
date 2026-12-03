@@ -5,7 +5,7 @@ export default defineCard({
   id: 'spiteful-skeleton',
   type: 'ally',
   name: 'Spiteful Skeleton',
-  text: 'When it dies: deal 3 shadow damage to whoever killed it. Its ability is paid with energy (⚡).',
+  text: 'When it dies: deal 3 shadow damage to whoever killed it.',
   flavor: 'It holds a grudge longer than it held a life.',
   faction: 'void',
   restriction: { sides: ['eclipse'] },

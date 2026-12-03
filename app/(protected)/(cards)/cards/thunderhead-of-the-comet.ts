@@ -5,7 +5,7 @@ export default defineCard({
   id: 'thunderhead-of-the-comet',
   type: 'ally',
   name: 'Thunderhead of the Comet',
-  text: 'When it enters: your other Elementals gain +1 attack and +1 health. Its ability is paid with energy (⚡).',
+  text: 'When it enters: your other Elementals gain +1 attack and +1 health.',
   faction: 'neutral',
   restriction: { sides: ['eclipse'] },
   rarity: 'uncommon',

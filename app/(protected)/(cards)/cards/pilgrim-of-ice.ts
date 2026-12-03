@@ -5,7 +5,7 @@ export default defineCard({
   id: 'pilgrim-of-ice',
   type: 'ally',
   name: 'Pilgrim of Ice',
-  text: 'When it enters: freeze a random enemy ally. Its ability is paid with energy (⚡).',
+  text: 'When it enters: freeze a random enemy ally.',
   faction: 'neutral',
   restriction: {},
   rarity: 'rare',

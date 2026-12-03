@@ -5,7 +5,7 @@ export default defineCard({
   id: 'boilerguard-of-gears',
   type: 'ally',
   name: 'Boilerguard of Gears',
-  text: 'At the start of each phase: your other Automatons heal 2. Its ability is paid with energy (⚡).',
+  text: 'At the start of each phase: your other Automatons heal 2.',
   faction: 'clockwork',
   restriction: { factions: ['clockwork'], sides: ['eclipse'] },
   rarity: 'legendary',

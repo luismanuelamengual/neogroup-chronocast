@@ -5,7 +5,7 @@ export default defineCard({
   id: 'scavenger-of-the-rift',
   type: 'ally',
   name: 'Scavenger of the Rift',
-  text: 'When another Drifter of yours enters: it gains +1 attack and +1 health. Its ability is paid with energy (⚡).',
+  text: 'When another Drifter of yours enters: it gains +1 attack and +1 health.',
   faction: 'neutral',
   restriction: {},
   rarity: 'rare',

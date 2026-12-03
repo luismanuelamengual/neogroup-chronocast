@@ -5,7 +5,7 @@ export default defineCard({
   id: 'encrypted-mech',
   type: 'ally',
   name: 'Encrypted Mech',
-  text: 'When it enters: the enemy hero loses 1 energy. Its ability is paid with energy (⚡).',
+  text: 'When it enters: the enemy hero loses 1 energy.',
   faction: 'neon',
   restriction: { factions: ['neon'], sides: ['eclipse'] },
   rarity: 'common',

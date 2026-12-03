@@ -5,7 +5,7 @@ export default defineCard({
   id: 'balloon-scout-of-pistons',
   type: 'ally',
   name: 'Balloon Scout of Pistons',
-  text: 'When another Skyship of yours enters: it gains +1 attack and +1 health. Its ability is paid with energy (⚡).',
+  text: 'When another Skyship of yours enters: it gains +1 attack and +1 health.',
   faction: 'clockwork',
   restriction: { factions: ['clockwork'] },
   rarity: 'epic',

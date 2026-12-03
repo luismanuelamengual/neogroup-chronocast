@@ -5,7 +5,7 @@ export default defineCard({
   id: 'bog-warden',
   type: 'ally',
   name: 'Bog Warden',
-  text: 'Its ability is paid with energy (⚡).',
+  text: '',
   flavor: 'The marsh keeps what it takes.',
   faction: 'primal',
   restriction: { factions: ['primal'], sides: ['eclipse'] },

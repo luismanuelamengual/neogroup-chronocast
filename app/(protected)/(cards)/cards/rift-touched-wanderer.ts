@@ -5,7 +5,7 @@ export default defineCard({
   id: 'rift-touched-wanderer',
   type: 'ally',
   name: 'Rift-Touched Wanderer',
-  text: 'Its ability is paid with energy (⚡).',
+  text: '',
   faction: 'neutral',
   restriction: {},
   rarity: 'uncommon',

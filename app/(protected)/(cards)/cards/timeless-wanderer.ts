@@ -5,7 +5,7 @@ export default defineCard({
   id: 'timeless-wanderer',
   type: 'ally',
   name: 'Timeless Wanderer',
-  text: 'At the start of each phase: it heals 3. Its ability is paid with energy (⚡).',
+  text: 'At the start of each phase: it heals 3.',
   faction: 'neutral',
   restriction: { sides: ['dawn'] },
   rarity: 'legendary',

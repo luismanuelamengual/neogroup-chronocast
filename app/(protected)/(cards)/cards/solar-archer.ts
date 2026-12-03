@@ -5,7 +5,7 @@ export default defineCard({
   id: 'solar-archer',
   type: 'ally',
   name: 'Solar Archer',
-  text: 'When it enters: it gains +1 attack and +1 health for each other Legionnaire of yours. Its ability is paid with energy (⚡).',
+  text: 'When it enters: it gains +1 attack and +1 health for each other Legionnaire of yours.',
   faction: 'bronze',
   restriction: { factions: ['bronze'], sides: ['dawn'] },
   rarity: 'epic',

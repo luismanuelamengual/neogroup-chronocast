@@ -5,7 +5,7 @@ export default defineCard({
   id: 'war-fang-tiger',
   type: 'ally',
   name: 'War Fang Tiger',
-  text: 'Its ability is paid with energy (⚡).',
+  text: '',
   flavor: 'It spends its whole life on one leap.',
   faction: 'primal',
   restriction: { factions: ['primal'] },

@@ -5,7 +5,7 @@ export default defineCard({
   id: 'ethereal-beacon',
   type: 'artifact',
   name: 'Ethereal Beacon',
-  text: 'Its ability is paid with energy (⚡). At the start of each phase: deal 2 arcane damage, plus your spell power, to a random enemy ally. (4 uses)',
+  text: 'At the start of each phase: deal 2 arcane damage, plus your spell power, to a random enemy ally. (4 uses)',
   faction: 'arcane',
   restriction: { factions: ['arcane'] },
   rarity: 'rare',

@@ -81,6 +81,9 @@ export const SPEED = { instant: 6, fast: 3, normal: 0, slow: -3 }
 /** Spell power: per point (each spell of its owner deals that much more). */
 export const SPELL_POWER = 6
 
+/** Share of a draw's value kept when every player draws the same ("each player draws 3 cards"): only the timing is yours. */
+export const SHARED_DRAW = 0.2
+
 /** Consume X: per card it banishes from the discard pile (a cost). */
 export const CONSUME = -3
 

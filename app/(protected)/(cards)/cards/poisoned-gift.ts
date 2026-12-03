@@ -12,7 +12,7 @@ export default defineCard({
   restriction: {},
   rarity: 'epic',
   price: 1100,
-  cost: 4,
+  cost: 2,
   onPlay(ctx) {
     draw(ctx, ctx.owner, 3)
     draw(ctx, ctx.opponent, 3)

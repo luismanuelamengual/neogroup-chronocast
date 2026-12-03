@@ -5,7 +5,7 @@ export default defineCard({
   id: 'wind-up-tin-sentry',
   type: 'ally',
   name: 'Wind-Up Tin Sentry',
-  text: 'When it enters: put the first Automaton of your deck on top of it. Its ability is paid with energy (⚡).',
+  text: 'When it enters: put the first Automaton of your deck on top of it.',
   faction: 'clockwork',
   restriction: { factions: ['clockwork'], sides: ['eclipse'] },
   rarity: 'common',

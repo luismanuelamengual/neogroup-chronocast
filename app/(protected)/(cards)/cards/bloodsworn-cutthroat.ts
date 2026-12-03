@@ -5,7 +5,7 @@ export default defineCard({
   id: 'bloodsworn-cutthroat',
   type: 'ally',
   name: 'Bloodsworn Cutthroat',
-  text: 'When it kills an ally: it gains +2 attack. Its ability is paid with energy (⚡).',
+  text: 'When it kills an ally: it gains +2 attack.',
   faction: 'neutral',
   restriction: {},
   rarity: 'common',

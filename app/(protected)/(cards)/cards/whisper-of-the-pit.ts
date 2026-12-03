@@ -5,7 +5,7 @@ export default defineCard({
   id: 'whisper-of-the-pit',
   type: 'ally',
   name: 'Whisper of the Pit',
-  text: 'When it dies: poison every enemy ally (1). Its ability is paid with energy (⚡).',
+  text: 'When it dies: poison every enemy ally (1).',
   faction: 'void',
   restriction: { sides: ['eclipse'] },
   rarity: 'common',

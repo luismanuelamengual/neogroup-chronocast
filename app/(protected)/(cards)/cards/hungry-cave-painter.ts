@@ -5,7 +5,7 @@ export default defineCard({
   id: 'hungry-cave-painter',
   type: 'ally',
   name: 'Hungry Cave Painter',
-  text: 'When another Caveborn of yours enters: it gains +1 attack and +1 health. Its ability is paid with energy (⚡).',
+  text: 'When another Caveborn of yours enters: it gains +1 attack and +1 health.',
   faction: 'primal',
   restriction: { factions: ['primal'], sides: ['dawn'] },
   rarity: 'common',

@@ -5,7 +5,7 @@ export default defineCard({
   id: 'altar-of-lost-time',
   type: 'artifact',
   name: 'Altar of Lost Time',
-  text: 'Every damage your Skyships take is 2 lower. Its ability is paid with energy (⚡).',
+  text: 'Every damage your Skyships take is 2 lower.',
   flavor: 'Offerings to hours that never happened.',
   faction: 'clockwork',
   restriction: { factions: ['clockwork'] },

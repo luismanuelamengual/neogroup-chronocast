@@ -5,7 +5,7 @@ export default defineCard({
   id: 'dahlia-thornrose',
   type: 'ally',
   name: 'Dahlia Thornrose',
-  text: 'Its ability is paid with energy (⚡).',
+  text: '',
   flavor: 'Every vine in the valley answers to her.',
   faction: 'primal',
   restriction: { sides: ['dawn'] },

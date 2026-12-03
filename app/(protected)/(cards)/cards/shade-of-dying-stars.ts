@@ -5,7 +5,7 @@ export default defineCard({
   id: 'shade-of-dying-stars',
   type: 'ally',
   name: 'Shade of Dying Stars',
-  text: 'When an enemy ally dies: deal 1 shadow damage to the enemy hero. Its ability is paid with energy (⚡).',
+  text: 'When an enemy ally dies: deal 1 shadow damage to the enemy hero.',
   flavor: 'It wears the light of stars already gone.',
   faction: 'void',
   restriction: { factions: ['void'] },

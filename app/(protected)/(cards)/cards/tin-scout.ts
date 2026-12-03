@@ -5,7 +5,7 @@ export default defineCard({
   id: 'tin-scout',
   type: 'ally',
   name: 'Tin Scout',
-  text: 'Its ability is paid with energy (⚡).',
+  text: '',
   flavor: 'It finds its brothers by the ticking.',
   faction: 'clockwork',
   restriction: { sides: ['eclipse'] },

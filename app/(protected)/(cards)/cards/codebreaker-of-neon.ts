@@ -5,7 +5,7 @@ export default defineCard({
   id: 'codebreaker-of-neon',
   type: 'ally',
   name: 'Codebreaker of Neon',
-  text: 'When it dies: your Netrunners gain +1 attack and +1 health. Its ability is paid with energy (⚡).',
+  text: 'When it dies: your Netrunners gain +1 attack and +1 health.',
   faction: 'neon',
   restriction: { factions: ['neon'], sides: ['dawn'] },
   rarity: 'uncommon',

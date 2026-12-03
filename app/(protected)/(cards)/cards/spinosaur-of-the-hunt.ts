@@ -5,7 +5,7 @@ export default defineCard({
   id: 'spinosaur-of-the-hunt',
   type: 'ally',
   name: 'Spinosaur of the Hunt',
-  text: 'When it enters: deal 1 damage to the enemy hero for each Saurian of yours. Its ability is paid with energy (⚡).',
+  text: 'When it enters: deal 1 damage to the enemy hero for each Saurian of yours.',
   faction: 'neutral',
   restriction: { sides: ['eclipse'] },
   rarity: 'rare',

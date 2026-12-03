@@ -5,7 +5,7 @@ export default defineCard({
   id: 'slinger-of-the-sun-temple',
   type: 'ally',
   name: 'Slinger of the Sun Temple',
-  text: 'When it enters: summon a Hoplite Conscript. Its ability is paid with energy (⚡).',
+  text: 'When it enters: summon a Hoplite Conscript.',
   flavor: 'He never misses under the sun.',
   faction: 'bronze',
   restriction: { factions: ['bronze'], sides: ['dawn'] },

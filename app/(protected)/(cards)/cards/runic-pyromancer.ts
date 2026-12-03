@@ -5,7 +5,7 @@ export default defineCard({
   id: 'runic-pyromancer',
   type: 'ally',
   name: 'Runic Pyromancer',
-  text: 'When it enters: put the first Magus of your deck on top of it. Its ability is paid with energy (⚡).',
+  text: 'When it enters: put the first Magus of your deck on top of it.',
   faction: 'arcane',
   restriction: { factions: ['arcane'], sides: ['dawn'] },
   rarity: 'common',

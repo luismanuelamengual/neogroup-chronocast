@@ -5,7 +5,7 @@ export default defineCard({
   id: 'balloon-scout-of-the-foundry',
   type: 'ally',
   name: 'Balloon Scout of the Foundry',
-  text: 'When it enters: deal 7 damage to a random enemy ally. Its ability is paid with energy (⚡).',
+  text: 'When it enters: deal 7 damage to a random enemy ally.',
   faction: 'clockwork',
   restriction: { sides: ['eclipse'] },
   rarity: 'exotic',

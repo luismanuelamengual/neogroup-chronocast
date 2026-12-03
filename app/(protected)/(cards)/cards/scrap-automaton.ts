@@ -5,7 +5,7 @@ export default defineCard({
   id: 'scrap-automaton',
   type: 'ally',
   name: 'Scrap Automaton',
-  text: 'Scrap: when an artifact of yours leaves play, it gains +2 attack and +2 health. Its ability is paid with energy (⚡).',
+  text: 'Scrap: when an artifact of yours leaves play, it gains +2 attack and +2 health.',
   flavor: 'Built from what the others threw away.',
   faction: 'clockwork',
   restriction: { sides: ['eclipse'] },

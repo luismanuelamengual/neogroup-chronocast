@@ -5,7 +5,7 @@ export default defineCard({
   id: 'nightmare-of-the-void',
   type: 'ally',
   name: 'Nightmare of the Void',
-  text: 'When it dies: your Horrors gain +1 attack and +1 health. Its ability is paid with energy (⚡).',
+  text: 'When it dies: your Horrors gain +1 attack and +1 health.',
   faction: 'void',
   restriction: { factions: ['void'], sides: ['eclipse'] },
   rarity: 'uncommon',

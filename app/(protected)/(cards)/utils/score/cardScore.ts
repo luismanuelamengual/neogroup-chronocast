@@ -697,8 +697,9 @@ function effectsValue(body: string, context: EffectContext, attachStats: boolean
   }
 
   // Cards.
-  for (m of body.matchAll(/draws? (a|one|two|three|\d+) cards?/g)) {
-    hit(count(m[1]) * W.EFFECT.draw)
+  for (m of body.matchAll(/(each player |both players )?draws? (a|one|two|three|\d+) cards?/g)) {
+    // When both players draw, the rival gets the same cards: only the timing (you choose when) is yours.
+    hit(count(m[2]) * W.EFFECT.draw * (m[1] ? W.SHARED_DRAW : 1))
   }
 
   for (m of body.matchAll(/draw cards until [^(]*\(up to (\d+)\)/g)) {

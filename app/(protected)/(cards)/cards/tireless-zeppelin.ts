@@ -5,7 +5,7 @@ export default defineCard({
   id: 'tireless-zeppelin',
   type: 'ally',
   name: 'Tireless Zeppelin',
-  text: 'When it enters: put the first Skyship of your deck on top of it. Its ability is paid with energy (⚡).',
+  text: 'When it enters: put the first Skyship of your deck on top of it.',
   faction: 'clockwork',
   restriction: { factions: ['clockwork'] },
   rarity: 'common',

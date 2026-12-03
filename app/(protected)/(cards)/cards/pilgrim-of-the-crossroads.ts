@@ -5,7 +5,7 @@ export default defineCard({
   id: 'pilgrim-of-the-crossroads',
   type: 'ally',
   name: 'Pilgrim of the Crossroads',
-  text: 'When it enters: you gain 1 Chronos this phase. When it dies: summon a Rift Spark. Its ability is paid with energy (⚡).',
+  text: 'When it enters: you gain 1 Chronos this phase. When it dies: summon a Rift Spark.',
   faction: 'neutral',
   restriction: {},
   rarity: 'legendary',

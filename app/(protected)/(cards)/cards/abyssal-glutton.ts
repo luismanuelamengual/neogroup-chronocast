@@ -5,7 +5,7 @@ export default defineCard({
   id: 'abyssal-glutton',
   type: 'ally',
   name: 'Abyssal Glutton',
-  text: 'When any other ally dies: it gains +1 attack and +1 health. Its ability is paid with energy (⚡).',
+  text: 'When any other ally dies: it gains +1 attack and +1 health.',
   flavor: 'It is always hungry. Always.',
   faction: 'void',
   restriction: { factions: ['void'], sides: ['eclipse'] },

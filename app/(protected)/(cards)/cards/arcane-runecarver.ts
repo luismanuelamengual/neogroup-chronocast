@@ -5,7 +5,7 @@ export default defineCard({
   id: 'arcane-runecarver',
   type: 'ally',
   name: 'Arcane Runecarver',
-  text: 'At the start of each phase: deal 1 arcane damage, plus your spell power, to a random enemy ally. Its ability is paid with energy (⚡).',
+  text: 'At the start of each phase: deal 1 arcane damage, plus your spell power, to a random enemy ally.',
   faction: 'arcane',
   restriction: { factions: ['arcane'], sides: ['dawn'] },
   rarity: 'uncommon',

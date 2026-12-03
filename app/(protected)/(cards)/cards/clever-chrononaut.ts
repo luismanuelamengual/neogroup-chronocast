@@ -5,7 +5,7 @@ export default defineCard({
   id: 'clever-chrononaut',
   type: 'ally',
   name: 'Clever Chrononaut',
-  text: 'At the start of each phase: your other Drifters heal 3. Its ability is paid with energy (⚡).',
+  text: 'At the start of each phase: your other Drifters heal 3.',
   faction: 'neutral',
   restriction: { sides: ['dawn'] },
   rarity: 'legendary',

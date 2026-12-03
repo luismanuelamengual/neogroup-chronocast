@@ -5,7 +5,7 @@ export default defineCard({
   id: 'foreman-of-gears',
   type: 'ally',
   name: 'Foreman of Gears',
-  text: 'When it enters: the enemy weapon loses 1 durability. Its ability is paid with energy (⚡).',
+  text: 'When it enters: the enemy weapon loses 1 durability.',
   flavor: 'The machines work harder when she shouts.',
   faction: 'clockwork',
   restriction: { factions: ['clockwork'], sides: ['dawn'] },

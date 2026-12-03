@@ -5,7 +5,7 @@ export default defineCard({
   id: 'coldgaze-serpent',
   type: 'ally',
   name: 'Coldgaze Serpent',
-  text: 'Its ability is paid with energy (⚡).',
+  text: '',
   flavor: 'One look, and the bravest guard steps aside.',
   faction: 'void',
   restriction: { factions: ['void'] },

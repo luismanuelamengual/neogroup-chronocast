@@ -5,7 +5,7 @@ export default defineCard({
   id: 'encrypted-thug',
   type: 'ally',
   name: 'Encrypted Thug',
-  text: 'When another Enforcer of yours enters: deal 2 damage to a random enemy ally. Its ability is paid with energy (⚡).',
+  text: 'When another Enforcer of yours enters: deal 2 damage to a random enemy ally.',
   faction: 'neon',
   restriction: { factions: ['neon'], sides: ['dawn'] },
   rarity: 'common',

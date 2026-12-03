@@ -5,7 +5,7 @@ export default defineCard({
   id: 'clock-of-dusk',
   type: 'artifact',
   name: 'Clock of Dusk',
-  text: 'Its ability is paid with energy (⚡). At the start of each phase: the enemy hero loses 1 energy. (3 uses)',
+  text: 'At the start of each phase: the enemy hero loses 1 energy. (3 uses)',
   faction: 'clockwork',
   restriction: { factions: ['clockwork', 'void'] },
   rarity: 'common',

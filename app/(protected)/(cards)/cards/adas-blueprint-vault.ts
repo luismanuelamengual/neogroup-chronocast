@@ -5,7 +5,7 @@ export default defineCard({
   id: 'adas-blueprint-vault',
   type: 'artifact',
   name: "Ada's Blueprint Vault",
-  text: 'At the start of each phase: your artifacts with uses gain 1 use. Its ability is paid with energy (⚡).',
+  text: 'At the start of each phase: your artifacts with uses gain 1 use.',
   faction: 'clockwork',
   restriction: { heroes: ['ada-copperwick'] },
   rarity: 'rare',

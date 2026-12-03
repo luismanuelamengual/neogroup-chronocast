@@ -5,7 +5,7 @@ export default defineCard({
   id: 'cogwork-lectern',
   type: 'artifact',
   name: 'Cogwork Lectern',
-  text: 'Its ability is paid with energy (⚡).',
+  text: '',
   flavor: 'Every turn of the crank, a new page.',
   faction: 'clockwork',
   restriction: { factions: ['clockwork'] },

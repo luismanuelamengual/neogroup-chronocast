@@ -5,7 +5,7 @@ export default defineCard({
   id: 'machinist-of-brass',
   type: 'ally',
   name: 'Machinist of Brass',
-  text: 'Its ability is paid with energy (⚡).',
+  text: '',
   faction: 'clockwork',
   restriction: { factions: ['clockwork'], sides: ['dawn'] },
   rarity: 'common',

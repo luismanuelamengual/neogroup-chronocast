@@ -5,7 +5,7 @@ export default defineCard({
   id: 'mammoth-of-the-hunt',
   type: 'ally',
   name: 'Mammoth of the Hunt',
-  text: 'When another Beast of yours enters: it gains +1 attack and +1 health. Its ability is paid with energy (⚡).',
+  text: 'When another Beast of yours enters: it gains +1 attack and +1 health.',
   faction: 'neutral',
   restriction: { sides: ['eclipse'] },
   rarity: 'uncommon',

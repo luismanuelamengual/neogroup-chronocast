@@ -5,7 +5,7 @@ export default defineCard({
   id: 'hollow-void-spawn',
   type: 'ally',
   name: 'Hollow Void Spawn',
-  text: 'When it enters: if your discard pile has 6 or more cards, it gains +2 attack and +2 health. Its ability is paid with energy (⚡).',
+  text: 'When it enters: if your discard pile has 6 or more cards, it gains +2 attack and +2 health.',
   faction: 'void',
   restriction: { sides: ['eclipse'] },
   rarity: 'rare',

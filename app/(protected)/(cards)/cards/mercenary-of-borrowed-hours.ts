@@ -5,7 +5,7 @@ export default defineCard({
   id: 'mercenary-of-borrowed-hours',
   type: 'ally',
   name: 'Mercenary of Borrowed Hours',
-  text: 'When it enters: your hero gains 1 energy. Its ability is paid with energy (⚡).',
+  text: 'When it enters: your hero gains 1 energy.',
   faction: 'neutral',
   restriction: {},
   rarity: 'epic',

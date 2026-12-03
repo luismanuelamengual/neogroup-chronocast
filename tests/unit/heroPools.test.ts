@@ -18,8 +18,8 @@ function effectOf(card: CardDefinition): string {
       .replace(/\s+/g, ' ')
       .trim()
 
-  // The ability's resource counts too: its text no longer repeats on the card's own text.
-  return `${normalize(card.text)} | ${normalize(card.ability?.text)} | ${card.ability?.resource ?? ''}`
+  // The ability's resource and the card's type count too: an ally and an armor with the same ability are different cards.
+  return `${card.type} | ${normalize(card.text)} | ${normalize(card.ability?.text)} | ${card.ability?.resource ?? ''}`
 }
 
 const isPlain = (card: CardDefinition) => !card.text?.trim() && !card.ability

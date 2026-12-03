@@ -5,7 +5,7 @@ export default defineCard({
   id: 'plasma-colossus',
   type: 'ally',
   name: 'Plasma Colossus',
-  text: 'Its ability is paid with energy (⚡).',
+  text: '',
   flavor: 'Its cannon warms up like a sun.',
   faction: 'neon',
   restriction: { factions: ['neon'], sides: ['dawn'] },

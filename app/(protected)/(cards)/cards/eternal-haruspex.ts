@@ -5,7 +5,7 @@ export default defineCard({
   id: 'eternal-haruspex',
   type: 'ally',
   name: 'Eternal Haruspex',
-  text: 'When it enters: deal 1 time damage to the enemy hero for each Oracle of yours. Its ability is paid with energy (⚡).',
+  text: 'When it enters: deal 1 time damage to the enemy hero for each Oracle of yours.',
   faction: 'bronze',
   restriction: { factions: ['bronze'] },
   rarity: 'rare',

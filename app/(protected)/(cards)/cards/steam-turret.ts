@@ -5,7 +5,7 @@ export default defineCard({
   id: 'steam-turret',
   type: 'artifact',
   name: 'Steam Turret',
-  text: 'Its ability is paid with energy (⚡). At the start of each phase: deal 2 damage to the enemy ally with the most attack. (4 uses)',
+  text: 'At the start of each phase: deal 2 damage to the enemy ally with the most attack. (4 uses)',
   faction: 'clockwork',
   restriction: { factions: ['clockwork'] },
   rarity: 'rare',

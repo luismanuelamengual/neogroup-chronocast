@@ -5,7 +5,7 @@ export default defineCard({
   id: 'enchantress-of-the-archmage',
   type: 'ally',
   name: 'Enchantress of the Archmage',
-  text: 'When it dies: freeze every enemy ally. Its ability is paid with energy (⚡).',
+  text: 'When it dies: freeze every enemy ally.',
   faction: 'arcane',
   restriction: { factions: ['arcane'], sides: ['dawn'] },
   rarity: 'rare',

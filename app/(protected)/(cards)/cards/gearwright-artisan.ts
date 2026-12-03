@@ -5,7 +5,7 @@ export default defineCard({
   id: 'gearwright-artisan',
   type: 'ally',
   name: 'Gearwright Artisan',
-  text: 'Your artifacts that cost 4 or more cost 2 less. Its ability is paid with energy (⚡).',
+  text: 'Your artifacts that cost 4 or more cost 2 less.',
   flavor: 'Big machines, small bills.',
   faction: 'clockwork',
   restriction: { factions: ['clockwork'] },

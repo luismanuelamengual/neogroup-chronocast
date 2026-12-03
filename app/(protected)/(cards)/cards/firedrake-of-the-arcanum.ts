@@ -5,7 +5,7 @@ export default defineCard({
   id: 'firedrake-of-the-arcanum',
   type: 'ally',
   name: 'Firedrake of the Arcanum',
-  text: 'When it enters: freeze the enemy ally with the most attack. Its ability is paid with energy (⚡).',
+  text: 'When it enters: freeze the enemy ally with the most attack.',
   faction: 'neutral',
   restriction: {},
   rarity: 'uncommon',

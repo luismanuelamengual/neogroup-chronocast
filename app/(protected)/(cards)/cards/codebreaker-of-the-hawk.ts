@@ -5,7 +5,7 @@ export default defineCard({
   id: 'codebreaker-of-the-hawk',
   type: 'ally',
   name: 'Codebreaker of the Hawk',
-  text: 'When it enters: put the first Netrunner of your deck on top of it. Its ability is paid with energy (⚡).',
+  text: 'When it enters: put the first Netrunner of your deck on top of it.',
   faction: 'neutral',
   restriction: { sides: ['dawn'] },
   rarity: 'uncommon',
