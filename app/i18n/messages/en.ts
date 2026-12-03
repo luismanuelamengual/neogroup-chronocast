@@ -604,6 +604,9 @@ export const en: Messages = {
       untilPhase: 'until the end of phase {phase}',
       notReady: '💤 Just arrived: acts from the next phase',
       disarmed: "🚫 Can't attack: {card} is attached to it",
+      disarmedFor: "🚫 Can't attack {until}",
+      suppressed: '🚫 Lost {keywords} {until}',
+      doomed: '⌛ Doomed: it dies when the phase ends',
       silenced: "🔇 Can't use its ability: {card} is attached to it",
       abilityUsed: "✋ Already used its ability this phase: can't attack",
       attacked: '✋ Already attacked this phase',
@@ -1695,6 +1698,10 @@ export const en: Messages = {
       contract: {
         name: 'Under contract',
         text: 'The rival took control of this ally for a while. When it ends, it goes back to its owner.'
+      },
+      doomed: {
+        name: 'Doomed',
+        text: 'The ally dies when the phase ends, whatever happens.'
       },
       cleanse: {
         name: 'Cleanse',

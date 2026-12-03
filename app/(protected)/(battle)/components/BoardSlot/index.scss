@@ -156,6 +156,273 @@
       background: var(--color-gold);
       color: var(--color-outline);
     }
+
+    &.tone-poison {
+      background: #3fa535;
+      color: white;
+    }
+
+    &.tone-burn {
+      background: #ef6a1a;
+      color: white;
+    }
+  }
+
+  // The flash of an element's hit: a ring of its color that bursts out.
+  &__flash {
+    position: absolute;
+    inset: 6%;
+    z-index: 4;
+    border-radius: 12px;
+    background: radial-gradient(circle, transparent 35%, var(--flash) 80%);
+    opacity: 0;
+    pointer-events: none;
+    animation: board-slot-flash 0.55s ease-out 0.15s;
+  }
+
+  // A state that starts, hurts or ends: a short animation over the card (utils/effects.ts, Burst).
+  &__burst {
+    position: absolute;
+    inset: 4%;
+    z-index: 4;
+    border-radius: 12px;
+    opacity: 0;
+    pointer-events: none;
+
+    // Poison: green drops dripping from the top, then a green pulse.
+    &.burst-poison {
+      background:
+        radial-gradient(circle at 25% 10%, #6fe05a 0 6%, transparent 7%),
+        radial-gradient(circle at 55% 0, #6fe05a 0 7%, transparent 8%),
+        radial-gradient(circle at 78% 14%, #6fe05a 0 5%, transparent 6%),
+        radial-gradient(ellipse at 50% 100%, rgba(70, 200, 50, 0.7), transparent 70%);
+      animation: board-slot-drip 0.7s ease-in;
+    }
+
+    // Burn: a blaze that rises from the bottom.
+    &.burst-burn {
+      background: radial-gradient(ellipse 60% 70% at 50% 100%, #fff3a0 0, #ffb020 30%, rgba(255, 90, 16, 0.8) 55%, transparent 75%);
+      transform-origin: 50% 100%;
+      animation: board-slot-blaze 0.7s ease-out;
+    }
+
+    // Freeze: white frost that bursts from the corners.
+    &.burst-freeze {
+      background:
+        radial-gradient(circle at 0 0, white 0 18%, transparent 40%),
+        radial-gradient(circle at 100% 100%, white 0 18%, transparent 40%),
+        radial-gradient(circle at 100% 0, rgba(255, 255, 255, 0.9) 0 12%, transparent 30%),
+        radial-gradient(circle at 0 100%, rgba(255, 255, 255, 0.9) 0 12%, transparent 30%),
+        rgba(160, 220, 255, 0.5);
+      animation: board-slot-frost 0.6s ease-out;
+    }
+
+    // Prey: a red crosshair closing on the card.
+    &.burst-prey {
+      border: 3px dashed #d42f28;
+      border-radius: 50%;
+      animation: board-slot-close-in 0.6s cubic-bezier(0.3, 1.4, 0.5, 1);
+    }
+
+    // Stun: a shake of yellow stars.
+    &.burst-stun {
+      background:
+        radial-gradient(circle at 20% 25%, #ffd740 0 6%, transparent 7%),
+        radial-gradient(circle at 80% 20%, #ffd740 0 6%, transparent 7%),
+        radial-gradient(circle at 50% 10%, #ffd740 0 5%, transparent 6%);
+      animation: board-slot-pop 0.6s ease-out;
+    }
+
+    // Shield broken: a blue bubble that bursts in shards.
+    &.burst-shieldBreak {
+      border: 3px solid rgba(110, 200, 255, 0.95);
+      background:
+        conic-gradient(from 20deg, rgba(150, 215, 255, 0.7) 0 8%, transparent 8% 20%, rgba(150, 215, 255, 0.7) 20% 28%, transparent 28% 45%, rgba(150, 215, 255, 0.7) 45% 52%, transparent 52% 70%, rgba(150, 215, 255, 0.7) 70% 78%, transparent 78%);
+      animation: board-slot-shatter 0.55s ease-out;
+    }
+
+    // Cleanse: a white light that sweeps the card.
+    &.burst-cleanse {
+      background: linear-gradient(100deg, transparent 30%, rgba(255, 255, 255, 0.95) 50%, transparent 70%);
+      animation: board-slot-sweep 0.6s ease-out;
+    }
+
+    // Veil: grey smoke that swells and settles.
+    &.burst-veil {
+      background: radial-gradient(circle, rgba(200, 195, 225, 0.95) 0 35%, rgba(200, 195, 225, 0) 70%);
+      animation: board-slot-smoke 0.8s ease-out;
+    }
+
+    // Contract: a ring of the rival's color that spins in.
+    &.burst-contract {
+      border: 3px solid #b5487a;
+      animation: board-slot-spin-in 0.6s ease-out;
+    }
+
+    // Boon: a golden wave over the side.
+    &.burst-boon {
+      box-shadow: 0 0 0 3px var(--color-gold), 0 0 16px var(--color-gold);
+      animation: board-slot-glow 0.7s ease-out;
+    }
+  }
+}
+
+@keyframes board-slot-flash {
+  0% {
+    opacity: 0.95;
+    transform: scale(0.8);
+  }
+
+  100% {
+    opacity: 0;
+    transform: scale(1.25);
+  }
+}
+
+@keyframes board-slot-drip {
+  0% {
+    opacity: 1;
+    transform: translateY(-20%);
+  }
+
+  60% {
+    opacity: 1;
+    transform: translateY(10%);
+  }
+
+  100% {
+    opacity: 0;
+    transform: translateY(15%);
+  }
+}
+
+@keyframes board-slot-blaze {
+  0% {
+    opacity: 0.9;
+    transform: scaleY(0.3);
+  }
+
+  50% {
+    opacity: 1;
+    transform: scaleY(1.1);
+  }
+
+  100% {
+    opacity: 0;
+    transform: scaleY(1.3);
+  }
+}
+
+@keyframes board-slot-frost {
+  0% {
+    opacity: 1;
+    transform: scale(1.15);
+  }
+
+  100% {
+    opacity: 0;
+    transform: scale(1);
+  }
+}
+
+@keyframes board-slot-close-in {
+  0% {
+    opacity: 0;
+    transform: scale(1.8) rotate(-90deg);
+  }
+
+  60% {
+    opacity: 1;
+    transform: scale(0.9) rotate(0);
+  }
+
+  100% {
+    opacity: 0;
+    transform: scale(1);
+  }
+}
+
+@keyframes board-slot-pop {
+  0% {
+    opacity: 0;
+    transform: scale(0.6);
+  }
+
+  40% {
+    opacity: 1;
+    transform: scale(1.1) rotate(8deg);
+  }
+
+  100% {
+    opacity: 0;
+    transform: scale(1) rotate(-8deg);
+  }
+}
+
+@keyframes board-slot-shatter {
+  0% {
+    opacity: 1;
+    transform: scale(1) rotate(0);
+  }
+
+  100% {
+    opacity: 0;
+    transform: scale(1.4) rotate(25deg);
+  }
+}
+
+@keyframes board-slot-sweep {
+  0% {
+    opacity: 1;
+    transform: translateX(-60%);
+  }
+
+  100% {
+    opacity: 0;
+    transform: translateX(60%);
+  }
+}
+
+@keyframes board-slot-smoke {
+  0% {
+    opacity: 0;
+    transform: scale(0.4);
+  }
+
+  40% {
+    opacity: 1;
+    transform: scale(1.1);
+  }
+
+  100% {
+    opacity: 0;
+    transform: scale(1.3);
+  }
+}
+
+@keyframes board-slot-spin-in {
+  0% {
+    opacity: 1;
+    transform: rotate(-180deg) scale(1.3);
+  }
+
+  100% {
+    opacity: 0;
+    transform: rotate(0) scale(1);
+  }
+}
+
+@keyframes board-slot-glow {
+  0% {
+    opacity: 0;
+  }
+
+  40% {
+    opacity: 1;
+  }
+
+  100% {
+    opacity: 0;
   }
 }
 
@@ -259,7 +526,9 @@
 @media (prefers-reduced-motion: reduce) {
   .board-slot__body,
   .board-slot__body > *,
-  .board-slot__poof {
+  .board-slot__poof,
+  .board-slot__burst,
+  .board-slot__flash {
     animation-duration: 0.01ms !important;
   }
 }

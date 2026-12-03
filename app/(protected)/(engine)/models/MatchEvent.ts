@@ -82,7 +82,16 @@ export type MatchEvent =
   | { type: 'recharge'; player: PlayerId; cardId: string; amount: number }
   | { type: 'attack'; attacker: SlotRef; target: SlotRef }
   | { type: 'miss'; attacker: SlotRef; target: SlotRef }
-  | { type: 'damage'; target: SlotRef; amount: number; absorbed: number; status?: StatusKind; element?: Element }
+  | {
+      type: 'damage'
+      target: SlotRef
+      amount: number
+      absorbed: number
+      status?: StatusKind
+      element?: Element
+      /** The element hit harder (2, 4) or softer (0.5): a weakness, a resistance or the element's own rule. */
+      scale?: number
+    }
   | { type: 'status'; target: SlotRef; status: StatusKind; amount: number }
   | { type: 'cleanse'; target: SlotRef }
   | { type: 'energy'; player: PlayerId; amount: number }

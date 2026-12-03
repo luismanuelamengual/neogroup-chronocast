@@ -13,6 +13,7 @@ import BattleEnd from '@/app/(protected)/(battle)/components/BattleEnd'
 import BattleLog from '@/app/(protected)/(battle)/components/BattleLog'
 import BoardSlot, { SlotHighlight } from '@/app/(protected)/(battle)/components/BoardSlot'
 import CardStack, { STACK_DEPTH, type StackCard } from '@/app/(protected)/(battle)/components/CardStack'
+import CardStatus, { statusClasses } from '@/app/(protected)/(battle)/components/CardStatus'
 import DeckPickOverlay from '@/app/(protected)/(battle)/components/DeckPickOverlay'
 import MiniCard from '@/app/(protected)/(battle)/components/MiniCard'
 import MulliganOverlay from '@/app/(protected)/(battle)/components/MulliganOverlay'
@@ -23,8 +24,8 @@ import { useBattleStore } from '@/app/(protected)/(battle)/stores/battle'
 import { autoAttackActions } from '@/app/(protected)/(battle)/utils/autoAttack'
 import { playMoment } from '@/app/(protected)/(battle)/utils/battleSounds'
 import { attackLines, heavyHeroHit, refKey, slotEffects } from '@/app/(protected)/(battle)/utils/effects'
-import { KEYWORD_ICONS } from '@/app/(protected)/(battle)/utils/icons'
 import { projectPlan, usedCards } from '@/app/(protected)/(battle)/utils/projection'
+import { heroStatus, unitStatus } from '@/app/(protected)/(battle)/utils/status'
 import {
   abilityRefs,
   allyAbility,
@@ -183,7 +184,7 @@ export default function BattleScreen({
     () => (state && planning ? autoAttackActions(state, me, timeline) : []),
     [state, planning, timeline, me]
   )
-  const effects = useMemo(() => slotEffects(frame.events, t), [frame, t])
+  const effects = useMemo(() => slotEffects(frame.events, t, view), [frame, t, view])
   const winner = mode === 'finished' ? (state?.result?.winner ?? null) : undefined
 
   useMusic(winner === undefined ? music : winner === me ? 'victory' : 'defeat')
@@ -418,6 +419,8 @@ export default function BattleScreen({
     return null
   }
 
+  /** Reads the board's rules (keywords lent by auras or switched off, restraints...) for drawing it. */
+  const engine = new MatchEngine(board)
   const mySide = board.players[me]
   const handSource = programming || mode === 'mulligan' ? state.players[me].hand : mySide.hand
   const used = usedCards(timeline)
@@ -462,10 +465,9 @@ export default function BattleScreen({
    */
   const allyExhausted = (unit: Unit) =>
     (unit.abilityUsedThisPhase && !getCard(unit.cardId).ability?.keepsAttack) ||
-    unit.attacksThisPhase >= (new MatchEngine(board).hasKeyword(unit, 'frenzy') ? 2 : 1)
+    unit.attacksThisPhase >= (engine.hasKeyword(unit, 'frenzy') ? 2 : 1)
   /** An ally summoned this phase without `charge`: it can't attack until the next one. */
-  const allyNotReady = (unit: Unit) =>
-    unit.enteredPhase === board.phase && !new MatchEngine(board).hasKeyword(unit, 'charge')
+  const allyNotReady = (unit: Unit) => unit.enteredPhase === board.phase && !engine.hasKeyword(unit, 'charge')
 
   /** Everything going on with an ally: its stats, what it suffers, and why it can't act. */
   const unitNote = (unit: Unit, player: PlayerId) => {
@@ -491,6 +493,21 @@ export default function BattleScreen({
 
     if (disarmer) {
       notes.push(t('battle.statusNotes.disarmed', { card: cardName(disarmer.cardId) }))
+    } else if ((unit.disarmedUntilPhase ?? 0) >= board.phase) {
+      notes.push(t('battle.statusNotes.disarmedFor', { until: until(unit.disarmedUntilPhase!) }))
+    }
+
+    if (unit.suppressed && unit.suppressed.untilPhase >= board.phase && unit.suppressed.keywords.length > 0) {
+      notes.push(
+        t('battle.statusNotes.suppressed', {
+          keywords: unit.suppressed.keywords.map((keyword) => t(`game.keywords.${keyword}`)).join(', '),
+          until: until(unit.suppressed.untilPhase)
+        })
+      )
+    }
+
+    if (unit.doomed) {
+      notes.push(t('battle.statusNotes.doomed'))
     }
 
     if (silencer) {
@@ -1141,7 +1158,7 @@ export default function BattleScreen({
                 <UnitCard
                   unit={unit}
                   width={metrics.ally}
-                  phase={board.phase}
+                  engine={engine}
                   ability={abilityBadge(
                     getCard(unit.cardId).ability,
                     player,
@@ -1220,6 +1237,7 @@ export default function BattleScreen({
   const heroSlot = (player: PlayerId) => {
     const ref = { player, slot: 'hero' } as const
     const hero = board.players[player].hero
+    const status = heroStatus(hero, board.players[player], board.phase)
 
     return (
       <BoardSlot
@@ -1236,14 +1254,9 @@ export default function BattleScreen({
           <MiniCard
             cardId={hero.cardId}
             width={metrics.hero}
-            className={classNames({ fallen: hero.fallen, frozen: (hero.frozenUntilPhase ?? 0) >= board.phase })}
+            className={classNames({ fallen: hero.fallen }, statusClasses(status))}
           >
-            {hero.veil && hero.veil.untilPhase >= board.phase && (
-              // The same stealth mark as the allies'.
-              <span className="battle-screen__keywords">
-                <span>{KEYWORD_ICONS.stealth}</span>
-              </span>
-            )}
+            <CardStatus status={status} />
             {hero.weapon && (
               <>
                 <span className="battle-screen__badge attack big">{hero.weapon.attack}</span>
@@ -1257,7 +1270,6 @@ export default function BattleScreen({
                 <span className="battle-screen__badge durability armor-durability">{hero.armor.durability}</span>
               </>
             )}
-            <StatusBadges subject={hero} phase={board.phase} />
           </MiniCard>
         </CardStack>
       </BoardSlot>
@@ -1606,44 +1618,40 @@ export default function BattleScreen({
   )
 }
 
-/** An ally on the board: its whole card, with its live attack and health, keywords and state. */
+/** An ally on the board: its whole card, with its live attack and health, and its states and keywords drawn over it. */
 function UnitCard({
   unit,
   width,
-  phase,
+  engine,
   ability
 }: {
   unit: Unit
   width: number
-  phase: number
+  engine: MatchEngine
   ability?: AbilityBadgeInfo
 }) {
   const attack = unit.attack + unit.tempAttack + (unit.veil?.attack ?? 0)
-  // A shield that already blocked a hit is gone, though the keyword stays on the card.
-  const keywords = unit.keywords.filter((keyword) => KEYWORD_ICONS[keyword] && (keyword !== 'shield' || unit.shield))
-  const frozen = (unit.frozenUntilPhase ?? 0) >= phase
-  const stunned = unit.stunnedUntilPhase >= phase && !frozen
-  const fresh = unit.enteredPhase === phase && !unit.keywords.includes('charge')
+  const status = unitStatus(unit, engine)
 
   return (
-    <MiniCard cardId={unit.cardId} width={width} className={classNames('unit-card', { stunned, frozen, fresh })}>
-      {keywords.length > 0 && (
-        <span className="battle-screen__keywords">
-          {keywords.map((keyword) => (
-            <span key={keyword}>{KEYWORD_ICONS[keyword]}</span>
-          ))}
-        </span>
-      )}
-      <span className={classNames('battle-screen__badge attack', { boosted: unit.tempAttack > 0 || !!unit.veil })}>
+    <MiniCard
+      cardId={unit.cardId}
+      width={width}
+      className={classNames('unit-card', statusClasses(status), { contract: !!unit.contract })}
+    >
+      <CardStatus status={status} />
+      <span
+        className={classNames('battle-screen__badge attack', {
+          boosted: unit.tempAttack > 0 || !!unit.veil,
+          disarmed: status.disarmed
+        })}
+      >
         {attack}
       </span>
       <span className={classNames('battle-screen__badge health', { hurt: unit.health < unit.maxHealth })}>
         {unit.health}
       </span>
-      {(stunned || fresh) && !frozen && <span className="battle-screen__status">{stunned ? '💫' : '💤'}</span>}
-      <StatusBadges subject={unit} phase={phase} prey={!!unit.prey && unit.prey.untilPhase >= phase} />
-      {unit.contract && <span className="battle-screen__contract">📜</span>}
-      <AbilityBadge badge={ability} />
+      <AbilityBadge badge={ability} silenced={status.silenced} />
     </MiniCard>
   )
 }
@@ -1655,33 +1663,26 @@ interface AbilityBadgeInfo {
 }
 
 /** The ✨ badge of a card with an active ability, with its cost: lit when it can be used now, dim otherwise. */
-function AbilityBadge({ badge, className }: { badge?: AbilityBadgeInfo; className?: string }) {
+function AbilityBadge({
+  badge,
+  className,
+  silenced = false
+}: {
+  badge?: AbilityBadgeInfo
+  className?: string
+  /** An attachment keeps it from using the ability: the badge is crossed out. */
+  silenced?: boolean
+}) {
   if (!badge) {
     return null
   }
 
   return (
-    <span className={classNames('battle-screen__ability', className, { ready: badge.ready })} aria-hidden="true">
+    <span
+      className={classNames('battle-screen__ability', className, { ready: badge.ready, silenced })}
+      aria-hidden="true"
+    >
       ✨{badge.cost}
-    </span>
-  )
-}
-
-/** Poison, burn and freeze on a hero or an ally, as small badges over its card. */
-function StatusBadges({ subject, phase, prey = false }: { subject: Afflictions; phase: number; prey?: boolean }) {
-  const frozen = (subject.frozenUntilPhase ?? 0) >= phase
-  const burning = !!subject.burn && !!subject.burnPhases
-
-  if (!subject.poison && !burning && !frozen && !prey) {
-    return null
-  }
-
-  return (
-    <span className="battle-screen__afflictions">
-      {prey && <span className="prey">🎯</span>}
-      {!!subject.poison && <span className="poison">☠️{subject.poison}</span>}
-      {burning && <span className="burn">🔥{subject.burn}</span>}
-      {frozen && <span className="freeze">❄️</span>}
     </span>
   )
 }

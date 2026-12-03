@@ -106,8 +106,19 @@
   }
 
   &__icon {
-    width: 1.4em;
+    // The chips of the statuses are sized as on a card this wide (CardStatus).
+    --mini-w: 64px;
+
+    display: inline-flex;
+    justify-content: center;
+    min-width: 1.4em;
+    vertical-align: middle;
     text-align: center;
+
+    // A keyword with the board's own icon: the same dark ink as the strip over the cards.
+    &.mark {
+      color: var(--color-outline);
+    }
   }
 }
 

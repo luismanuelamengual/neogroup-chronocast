@@ -264,10 +264,6 @@
     opacity: 0.6;
   }
 
-  .unit-card.stunned {
-    filter: saturate(0.4);
-  }
-
   &__support {
     display: grid;
     position: relative;
@@ -395,20 +391,27 @@
     &.hurt {
       background-color: #a3122a;
     }
+
+    // Can't attack for now (an attachment or an effect): grey and crossed out.
+    &.disarmed {
+      background-color: #8a8a8a;
+      color: #e4e4e4;
+
+      &::after {
+        position: absolute;
+        inset: 45% 8%;
+        background: white;
+        content: '';
+        transform: rotate(-40deg);
+      }
+    }
   }
 
-  &__keywords {
-    position: absolute;
-    top: -3px;
-    left: -3px;
-    z-index: 2;
-    display: flex;
-    gap: 1px;
-    padding: 0 2px;
-    border-radius: 999px;
-    background-color: rgba(255, 255, 255, 0.9);
-    font-size: 9px;
-    line-height: 14px;
+  // An ally under contract (an enemy hero controls it for now): an edge of the rival's color.
+  .unit-card.contract {
+    box-shadow:
+      0 0 0 2px #b5487a,
+      0 0 0 4px rgba(245, 198, 220, 0.9);
   }
 
   // A card with an active ability (an ally's on its top right corner, an artifact's on its top left one, beside its
@@ -442,6 +445,15 @@
       left: -5px;
     }
 
+    // An attachment keeps it from using its ability: grey and crossed out.
+    &.silenced {
+      background-color: #d0ccd9;
+      box-shadow: none;
+      text-decoration: line-through 2px #c0392b;
+      opacity: 0.85;
+      animation: none;
+    }
+
     @media (prefers-reduced-motion: reduce) {
       &.ready {
         animation: none;
@@ -452,78 +464,6 @@
   &__counter-spent {
     margin-left: 2px;
     color: var(--color-magenta-dark);
-  }
-
-  // An ally under contract (an enemy hero controls it for now): bottom center, between the attack and health.
-  &__contract {
-    position: absolute;
-    bottom: -3px;
-    left: 50%;
-    z-index: 2;
-    padding: 0 2px;
-    border-radius: 999px;
-    background-color: rgba(255, 255, 255, 0.9);
-    font-size: 9px;
-    line-height: 14px;
-    transform: translateX(-50%);
-  }
-
-  // Poison, burn and freeze on a hero or an ally.
-  &__afflictions {
-    position: absolute;
-    top: 28%;
-    left: 50%;
-    z-index: 3;
-    display: flex;
-    gap: 1px;
-    transform: translateX(-50%);
-    pointer-events: none;
-
-    > span {
-      padding: 0 3px;
-      border: 1.5px solid var(--color-outline);
-      border-radius: 999px;
-      color: white;
-      font-family: var(--font-display);
-      font-size: 9px;
-      line-height: 13px;
-      white-space: nowrap;
-    }
-
-    .poison {
-      background-color: #4caf3a;
-    }
-
-    .burn {
-      background-color: #f06a1d;
-    }
-
-    .freeze {
-      background-color: #5ab8f0;
-    }
-
-    // Prey: marked by a hunter.
-    .prey {
-      background-color: #c0392b;
-    }
-  }
-
-  // Frozen: the card (not its badges) turns pale under a layer of ice.
-  .mini-card.frozen {
-    .mini-card__zoom {
-      filter: saturate(0.45) brightness(1.08);
-    }
-
-    &::after {
-      position: absolute;
-      inset: 0;
-      z-index: 1;
-      border-radius: 8px;
-      background: linear-gradient(160deg, rgba(170, 225, 255, 0.5), rgba(90, 170, 240, 0.25));
-      box-shadow: inset 0 0 0 2px rgba(120, 200, 255, 0.95);
-      content: '';
-      pointer-events: none;
-    }
   }
 
   &__status {

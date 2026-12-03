@@ -609,6 +609,9 @@ export const es = {
       untilPhase: 'hasta el final de la fase {phase}',
       notReady: '💤 Recién llegado: actúa desde la fase que viene',
       disarmed: '🚫 No puede atacar: tiene adjunta {card}',
+      disarmedFor: '🚫 No puede atacar {until}',
+      suppressed: '🚫 Perdió {keywords} {until}',
+      doomed: '⌛ Condenado: muere al terminar la fase',
       silenced: '🔇 No puede usar su habilidad: tiene adjunta {card}',
       abilityUsed: '✋ Ya usó su habilidad en esta fase: no puede atacar',
       attacked: '✋ Ya atacó en esta fase',
@@ -1703,6 +1706,10 @@ export const es = {
       contract: {
         name: 'Bajo contrato',
         text: 'El rival tomó el control de este aliado por un tiempo. Cuando termina, vuelve a su dueño.'
+      },
+      doomed: {
+        name: 'Condenado',
+        text: 'El aliado muere al terminar la fase, pase lo que pase.'
       },
       cleanse: {
         name: 'Limpiar',

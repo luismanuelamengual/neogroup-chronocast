@@ -1,3 +1,4 @@
+import type { IconName, StatusMark } from '@/app/(protected)/(battle)/components/StatusIcon'
 import {
   ACTIONS_PER_PHASE,
   ALLY_SLOTS,
@@ -35,6 +36,10 @@ import { Translator } from '@/app/i18n/translate'
 export interface HelpEntry {
   id: string
   icon: string
+  /** The board's own icon for it (a keyword on the strip of a card), instead of `icon`. */
+  mark?: IconName
+  /** The chip it shows on a card in battle, with the same icon and color. */
+  chip?: StatusMark
   name: string
   text: string
 }
@@ -123,6 +128,7 @@ export const HELP_STATUSES = [
   'disabled',
   'veiled',
   'contract',
+  'doomed',
   'cleanse'
 ] as const
 
@@ -138,7 +144,22 @@ const STATUS_ICONS: Record<(typeof HELP_STATUSES)[number], string> = {
   disabled: '⛔',
   veiled: '👁️',
   contract: '📜',
+  doomed: '⌛',
   cleanse: '🧴'
+}
+/** The chip each status shows over a card in battle (none: it has no chip). */
+const STATUS_CHIPS: Partial<Record<(typeof HELP_STATUSES)[number], StatusMark>> = {
+  poisoned: 'poison',
+  burning: 'burn',
+  frozen: 'freeze',
+  stunned: 'stun',
+  prey: 'prey',
+  notReady: 'fresh',
+  disarmed: 'disarm',
+  silenced: 'silence',
+  veiled: 'veil',
+  contract: 'contract',
+  doomed: 'doom'
 }
 
 export const HELP_COMBAT = [
@@ -294,6 +315,7 @@ export function helpSections(t: Translator): HelpSection[] {
         entries: KEYWORDS.map((keyword) => ({
           id: keyword,
           icon: KEYWORD_ICONS[keyword],
+          mark: keyword,
           name: t(`game.keywords.${keyword}`),
           text: t(`help.keywords.${keyword}`, keywordParams[keyword])
         }))
@@ -316,6 +338,7 @@ export function helpSections(t: Translator): HelpSection[] {
         entries: HELP_STATUSES.map((status) => ({
           id: status,
           icon: STATUS_ICONS[status],
+          chip: STATUS_CHIPS[status],
           name: t(`help.statuses.${status}.name`),
           text: t(`help.statuses.${status}.text`, statusParams[status])
         }))

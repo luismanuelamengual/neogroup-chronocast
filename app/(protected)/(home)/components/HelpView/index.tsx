@@ -4,6 +4,8 @@ import './index.scss'
 import classNames from 'classnames'
 import { useMemo, useState } from 'react'
 import { useMusic } from '@/app/(protected)/(art)/hooks/useMusic'
+import { StatusChip } from '@/app/(protected)/(battle)/components/CardStatus'
+import StatusIcon from '@/app/(protected)/(battle)/components/StatusIcon'
 import { HelpSectionId, helpSections } from '@/app/(protected)/(home)/data/help'
 import GameButton from '@/app/components/GameButton'
 import { useT } from '@/app/i18n/I18nProvider'
@@ -50,8 +52,14 @@ export default function HelpView() {
               {group.entries.map((entry) => (
                 <div key={entry.id} className="help-view__entry">
                   <dt>
-                    <span className="help-view__icon" aria-hidden="true">
-                      {entry.icon}
+                    <span className={classNames('help-view__icon', { mark: !!entry.mark })} aria-hidden="true">
+                      {entry.chip ? (
+                        <StatusChip mark={entry.chip} />
+                      ) : entry.mark ? (
+                        <StatusIcon name={entry.mark} />
+                      ) : (
+                        entry.icon
+                      )}
                     </span>
                     {entry.name}
                   </dt>

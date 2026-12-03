@@ -4,7 +4,7 @@ import './index.scss'
 import classNames from 'classnames'
 import { CSSProperties, ReactNode } from 'react'
 import { SlotEffects } from '@/app/(protected)/(battle)/utils/effects'
-import { KEYWORD_ICONS } from '@/app/(protected)/(battle)/utils/icons'
+import { ELEMENT_COLORS, KEYWORD_ICONS } from '@/app/(protected)/(battle)/utils/icons'
 
 export type SlotHighlight = 'attack' | 'move' | 'summon' | 'target' | null
 
@@ -74,6 +74,17 @@ export default function BoardSlot({
         </span>
       )}
       {effects?.dying && <span key={`poof-${frameKey}`} className="board-slot__poof" aria-hidden="true" />}
+      {effects?.flash && (
+        <span
+          key={`flash-${frameKey}`}
+          className="board-slot__flash"
+          style={{ '--flash': ELEMENT_COLORS[effects.flash] } as CSSProperties}
+          aria-hidden="true"
+        />
+      )}
+      {effects?.bursts.map((burst) => (
+        <span key={`${burst}-${frameKey}`} className={`board-slot__burst burst-${burst}`} aria-hidden="true" />
+      ))}
       {effects?.floats.map((float, index) => (
         <span
           key={`${frameKey}-${index}`}

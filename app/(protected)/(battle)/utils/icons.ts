@@ -40,6 +40,22 @@ export const ELEMENT_ICONS: Record<Element, string> = {
   wind: '🌪️'
 }
 
+/** The color of each element: the flash of its hits on the board. */
+export const ELEMENT_COLORS: Record<Element, string> = {
+  fire: '#ff6a1a',
+  ice: '#7fd0ff',
+  lightning: '#ffe14a',
+  shadow: '#7a3fc0',
+  light: '#ffd65a',
+  time: '#c9a46b',
+  acid: '#7ed33a',
+  arcane: '#e04fe8',
+  earth: '#a87442',
+  sonic: '#3fd6c9',
+  water: '#3f8fe8',
+  wind: '#bff2e4'
+}
+
 export const TYPE_ICONS: Record<CardType, string> = {
   hero: '👑',
   ally: '⚔️',

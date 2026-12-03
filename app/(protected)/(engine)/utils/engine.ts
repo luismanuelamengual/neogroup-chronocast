@@ -77,6 +77,8 @@ export class MatchEngine {
   private pending: PendingDamage[] = []
   /** What runs once the pending damage landed (`afterDamage`). */
   private deferred: (() => void)[] = []
+  /** How much the last `elementalDamage` multiplied its element's damage (1: not at all), for the damage event. */
+  private elementScale = 1
   /** The uid in each ally slot when the current speed bracket started (null outside a bracket). */
   private snapshot: Record<PlayerId, (number | null)[]> | null = null
 
@@ -380,7 +382,15 @@ export class MatchEngine {
             }
           }
 
-          this.emit({ type: 'damage', target: ref, amount, absorbed: 0, status: hit.source?.status, element })
+          this.emit({
+            type: 'damage',
+            target: ref,
+            amount,
+            absorbed: 0,
+            status: hit.source?.status,
+            element,
+            ...this.scaleOf(element)
+          })
           this.applyLifesteal(hit.source, hit.amount)
           this.afterElementalHit(ref, unit, amount, hit.source)
           damaged.push({ uid: unit.uid, amount })
@@ -420,6 +430,8 @@ export class MatchEngine {
   private elementalDamage(target: SlotRef, unit: Unit | null, amount: number, source?: DamageSource): number {
     const element = source?.element
 
+    this.elementScale = 1
+
     if (source?.status) {
       return this.modifiedDamage(target, amount, source)
     }
@@ -434,14 +446,18 @@ export class MatchEngine {
 
     if (element === 'ice' && this.isFrozen(subject)) {
       result *= 2
+      this.elementScale *= 2
     } else if (element === 'light' && (definition.tribe === 'undead' || definition.tribe === 'horror')) {
       result *= 2
+      this.elementScale *= 2
     } else if (element === 'wind' && unit && this.hasKeyword(unit, 'flying')) {
       result *= 2
+      this.elementScale *= 2
     }
 
     if (definition.weak?.includes(element)) {
       result *= 2
+      this.elementScale *= 2
     }
 
     if (element === 'arcane') {
@@ -450,6 +466,7 @@ export class MatchEngine {
 
     if (definition.resist?.includes(element)) {
       result = Math.ceil(result / 2)
+      this.elementScale /= 2
     }
 
     return this.boosted(target, this.modifiedDamage(target, result, source), source)
@@ -574,6 +591,11 @@ export class MatchEngine {
     return Math.max(0, Math.round(result))
   }
 
+  /** The `scale` of a damage event, only when its element hit harder or softer (read right after `elementalDamage`). */
+  private scaleOf(element?: Element): { scale?: number } {
+    return element && this.elementScale !== 1 ? { scale: this.elementScale } : {}
+  }
+
   private applyHeroDamage(player: PlayerId, amount: number, source?: DamageSource): number {
     const hero = this.player(player).hero
     const status = source?.status
@@ -584,7 +606,15 @@ export class MatchEngine {
     const rest = amount - absorbed
 
     hero.health -= rest
-    this.emit({ type: 'damage', target: { player, slot: 'hero' }, amount: rest, absorbed, status, element })
+    this.emit({
+      type: 'damage',
+      target: { player, slot: 'hero' },
+      amount: rest,
+      absorbed,
+      status,
+      element,
+      ...this.scaleOf(element)
+    })
 
     if (armor) {
       // Each hit takes 1 durability away; acid, 1 more.
