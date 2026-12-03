@@ -198,14 +198,14 @@ describe('allies', () => {
     const { state: next, events } = run(
       state,
       timeline({ kind: 'allyAttack', allyUid: soldier.uid, target: { player: 'b', slot: 2 } }),
-      timeline({ kind: 'move', allyUid: target.uid, toSlot: 4 })
+      timeline({ kind: 'move', allyUid: target.uid, toSlot: 3 })
     )
 
     expect(events.some((event) => event.type === 'miss')).toBe(true)
-    expect(next.players.b.allies[4]?.health).toBe(1)
+    expect(next.players.b.allies[3]?.health).toBe(1)
   })
 
-  it('normal moves go to any empty slot or swap with a neighbor; agile swaps with anyone', () => {
+  it('normal moves only go to an empty neighboring slot; agile goes to any empty slot; nobody swaps', () => {
     const state = richMatch()
     const left = place(state, 'a', 'test-filler', 0)
     const middle = place(state, 'a', 'test-filler', 1)
@@ -213,22 +213,36 @@ describe('allies', () => {
     const { state: next, events } = run(
       state,
       timeline(
-        { kind: 'move', allyUid: left.uid, toSlot: 3 }, // empty: fine
-        { kind: 'move', allyUid: middle.uid, toSlot: 3 }, // occupied and far: fails
-        { kind: 'move', allyUid: middle.uid, toSlot: 2 }, // empty: fine
-        { kind: 'move', allyUid: middle.uid, toSlot: 3 }, // neighbor swap: fine
-        { kind: 'move', allyUid: agile.uid, toSlot: 2 } // agile swap from far away: fine
+        { kind: 'move', allyUid: left.uid, toSlot: 3 }, // empty but far: fails (its only neighbor is taken)
+        { kind: 'move', allyUid: left.uid, toSlot: 1 }, // neighbor, but taken (no swaps): fails
+        { kind: 'move', allyUid: middle.uid, toSlot: 2 }, // empty neighbor: fine
+        { kind: 'move', allyUid: agile.uid, toSlot: 1 }, // agile, empty and far: fine
+        { kind: 'move', allyUid: agile.uid, toSlot: 2 } // agile, but taken (no swaps): fails
       )
     )
 
-    expect(fails(events)).toEqual(['a:1:invalidTarget'])
+    expect(fails(events)).toEqual(['a:0:noMoveSlot', 'a:1:noMoveSlot', 'a:4:invalidTarget']) // slot 0 is boxed in by slot 1
     expect(next.players.a.allies.map((ally) => ally?.uid ?? null)).toEqual([
-      null,
-      null,
+      left.uid,
       agile.uid,
       middle.uid,
-      left.uid
+      null,
+      null
     ])
+  })
+
+  it('an ally boxed in by its neighbors cannot move', () => {
+    const state = richMatch()
+
+    place(state, 'a', 'test-filler', 0)
+
+    const boxed = place(state, 'a', 'test-filler', 1)
+
+    place(state, 'a', 'test-filler', 2)
+
+    const { events } = run(state, timeline({ kind: 'move', allyUid: boxed.uid, toSlot: 3 }))
+
+    expect(fails(events)).toEqual(['a:0:noMoveSlot'])
   })
 })
 

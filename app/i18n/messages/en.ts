@@ -541,7 +541,7 @@ export const en: Messages = {
         'Now both timelines turn over. In each step actions go from the fastest to the slowest; actions of the same speed happen at the same time.',
       attack:
         'Tap one of your allies and then an enemy slot to attack it. Attacks aim at slots: if the rival moves its ally first, the hit misses.',
-      move: "To dodge, tap your ally and then an empty slot of yours (or a neighbor's to swap them). Moving is instant: it happens before the attacks of the same step.",
+      move: 'To dodge, tap your ally and then an empty slot next to it (any empty slot if it is Agile). Moving is instant: it happens before the attacks of the same step.',
       win: 'You win when the rival hero reaches 0 health. Good luck!'
     }
   },
@@ -730,7 +730,8 @@ export const en: Messages = {
       notEnoughDiscard: 'Not enough cards in your discard pile to Consume',
       disabled: 'It is switched off by a hack',
       noSupport: 'There are no artifacts or traps to choose',
-      timelineFull: 'The timeline already has 6 actions'
+      timelineFull: 'The timeline already has 6 actions',
+      noMoveSlot: 'It has no empty slot to move to'
     },
     events: {
       step: '· Step {step}',
@@ -1612,7 +1613,7 @@ export const en: Messages = {
       quick: 'Its attacks have Fast speed: they resolve before the Normal ones of the same step.',
       charge: 'Can attack from the step after it enters, without waiting for the next phase.',
       ranged: 'Its attacks fly over Guardians, reach Flying allies and take no Retaliate. Thorns still hurt it.',
-      agile: 'When it moves it can swap places with any of your allies, not only a neighbor.',
+      agile: 'It can move to any empty slot, not only a neighboring one.',
       flying:
         'Only attacks of Flying or Ranged allies (and ranged weapons) can reach it. It takes no Earth damage, and Wind deals it double.',
       stealth: "Can't be attacked or targeted until it attacks: attacking reveals it. Sonic damage also removes it.",
@@ -1820,7 +1821,7 @@ export const en: Messages = {
       },
       move: {
         name: 'Move',
-        text: 'An ally goes to an empty slot or swaps places with a neighbor. It is the way to dodge attacks.'
+        text: 'An ally goes to an empty neighboring slot (any empty slot if it is Agile). It never swaps places with another ally. It is the way to dodge attacks.'
       },
       hand: {
         name: 'Hand',

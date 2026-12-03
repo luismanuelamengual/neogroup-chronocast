@@ -1512,29 +1512,36 @@ export class MatchEngine {
     return unit
   }
 
-  /** Moves an ally to an empty slot, or swaps it with the ally there (a neighbor, or any one with `agile`). */
+  /**
+   * The slots an ally can move to: an empty neighboring slot (any empty slot with `agile`).
+   * It never swaps places with another ally.
+   */
+  moveSlots(uid: number): number[] {
+    const found = this.findUnit(uid)
+
+    if (!found) {
+      return []
+    }
+
+    const agile = this.hasKeyword(found.unit, 'agile')
+
+    return this.freeSlots(found.player).filter((slot) => agile || Math.abs(slot - found.slot) === 1)
+  }
+
+  /** Moves an ally to an empty slot: a neighbor, or any one with `agile` (see `moveSlots`). */
   moveAlly(uid: number, toSlot: number): boolean {
     const found = this.findUnit(uid)
 
-    if (!found || toSlot < 0 || toSlot >= ALLY_SLOTS || toSlot === found.slot) {
+    if (!found || !this.moveSlots(uid).includes(toSlot)) {
       return false
     }
 
     const allies = this.player(found.player).allies
-    const other = allies[toSlot]
-
-    if (other && Math.abs(toSlot - found.slot) > 1 && !this.hasKeyword(found.unit, 'agile')) {
-      return false
-    }
 
     allies[toSlot] = found.unit
-    allies[found.slot] = other
+    allies[found.slot] = null
 
     this.emit({ type: 'move', player: found.player, uid, from: found.slot, to: toSlot })
-
-    if (other) {
-      this.emit({ type: 'move', player: found.player, uid: other.uid, from: toSlot, to: found.slot })
-    }
 
     return true
   }

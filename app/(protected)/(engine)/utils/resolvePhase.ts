@@ -1017,5 +1017,9 @@ function move(engine: MatchEngine, player: PlayerId, uid: number, toSlot: number
     return 'stunned'
   }
 
+  if (engine.moveSlots(uid).length === 0) {
+    return 'noMoveSlot'
+  }
+
   return engine.moveAlly(uid, toSlot) ? null : 'invalidTarget'
 }

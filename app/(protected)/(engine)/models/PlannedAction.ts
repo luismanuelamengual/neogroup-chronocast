@@ -15,7 +15,7 @@ export type PlannedAction =
   | { kind: 'allyAbility'; allyUid: number; targets?: SlotRef[] }
   /** Use the ability of an artifact in play (once per phase). */
   | { kind: 'artifactAbility'; artifactUid: number; targets?: SlotRef[] }
-  /** Move an ally to an empty slot, or swap it with the ally there (a neighbor; any with `agile`). */
+  /** Move an ally to an empty neighboring slot (any empty slot with `agile`). It never swaps places. */
   | { kind: 'move'; allyUid: number; toSlot: number }
 
 export type Timeline = PlannedAction[]

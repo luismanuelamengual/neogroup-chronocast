@@ -546,7 +546,7 @@ export const es = {
         'Ahora se dan vuelta las dos líneas de tiempo. En cada paso, las acciones van de la más rápida a la más lenta; las de igual velocidad pasan al mismo tiempo.',
       attack:
         'Tocá uno de tus aliados y después un slot rival para atacarlo. Los ataques apuntan a slots: si el rival mueve su aliado antes, el golpe falla.',
-      move: 'Para esquivar, tocá tu aliado y después un slot propio vacío (o el de un vecino para intercambiarlos). Moverse es instantáneo: pasa antes que los ataques del mismo paso.',
+      move: 'Para esquivar, tocá tu aliado y después un slot vacío al lado (si es Ágil, cualquier slot vacío). Moverse es instantáneo: pasa antes que los ataques del mismo paso.',
       win: 'Ganás cuando la vida del héroe rival llega a 0. ¡Suerte!'
     }
   },
@@ -735,7 +735,8 @@ export const es = {
       notEnoughDiscard: 'No hay suficientes cartas en tu pila para Consumir',
       disabled: 'Está desactivado por un hackeo',
       noSupport: 'No hay artefactos ni trampas para elegir',
-      timelineFull: 'La línea de tiempo ya tiene 6 acciones'
+      timelineFull: 'La línea de tiempo ya tiene 6 acciones',
+      noMoveSlot: 'No tiene ningún slot vacío al que moverse'
     },
     events: {
       step: '· Paso {step}',
@@ -1618,7 +1619,7 @@ export const es = {
       charge: 'Puede atacar desde el paso siguiente al que entra, sin esperar a la fase que viene.',
       ranged:
         'Sus ataques pasan por encima de los Protectores, alcanzan a los Voladores y no reciben Represalia. Las Espinas sí lo lastiman.',
-      agile: 'Al moverse puede cambiar de lugar con cualquier aliado propio, no solo con un vecino.',
+      agile: 'Puede moverse a cualquier slot vacío, no solo a uno vecino.',
       flying:
         'Solo lo alcanzan los ataques de aliados Voladores o A distancia (y las armas a distancia). No recibe daño de Tierra y el Viento le hace el doble.',
       stealth:
@@ -1828,7 +1829,7 @@ export const es = {
       },
       move: {
         name: 'Mover',
-        text: 'Un aliado va a un slot vacío o cambia de lugar con un vecino. Es la forma de esquivar ataques.'
+        text: 'Un aliado va a un slot vacío vecino (si es Ágil, a cualquier slot vacío). Nunca cambia de lugar con otro aliado. Es la forma de esquivar ataques.'
       },
       hand: {
         name: 'Mano',

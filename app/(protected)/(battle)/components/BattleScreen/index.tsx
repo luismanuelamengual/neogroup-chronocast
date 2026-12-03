@@ -896,7 +896,7 @@ export default function BattleScreen({
         {
           label: t('battle.buttons.move'),
           color: 'secondary',
-          disabledReason: reason(firstWorking(move, moveRefs(board, me, unit.uid), 'move', 'invalidTarget')),
+          disabledReason: reason(firstWorking(move, moveRefs(board, me, unit.uid), 'move', 'noMoveSlot')),
           onClick: () => choose(move)
         }
       ]

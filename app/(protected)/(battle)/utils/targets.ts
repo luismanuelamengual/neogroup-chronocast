@@ -133,20 +133,13 @@ export function attackRefs(state: MatchState, player: PlayerId): SlotRef[] {
   return refsFor(state, player, 'enemySlot')
 }
 
-/** Where an ally can move: an empty slot, or the slot of a neighbor (of anyone with `agile`) to swap places. */
+/** Where an ally can move: an empty neighboring slot (any empty slot with `agile`). Never a taken one. */
 export function moveRefs(state: MatchState, player: PlayerId, uid: number): SlotRef[] {
-  const allies = state.players[player].allies
-  const from = allies.findIndex((unit) => unit?.uid === uid)
-
-  if (from < 0) {
+  if (!state.players[player].allies.some((unit) => unit?.uid === uid)) {
     return []
   }
 
-  const agile = allies[from]!.keywords.includes('agile')
-
-  return SLOTS.filter((slot) => slot !== from && (!allies[slot] || agile || Math.abs(slot - from) === 1)).map(
-    (slot) => ({ player, slot })
-  )
+  return new MatchEngine(state).moveSlots(uid).map((slot) => ({ player, slot }))
 }
 
 /** The free slots where an ally card can be summoned. */

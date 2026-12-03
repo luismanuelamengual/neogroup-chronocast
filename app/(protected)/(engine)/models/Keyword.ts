@@ -8,7 +8,7 @@ export const KEYWORDS = [
   'charge',
   /** Its attacks fly over guardians and take no counterattack from allies with `retaliate`. */
   'ranged',
-  /** Can swap places with any ally, not only a neighbor. */
+  /** Can move to any empty slot, not only a neighboring one. */
   'agile',
   /** Only allies with flying or ranged can attack it. */
   'flying',

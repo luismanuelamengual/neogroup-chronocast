@@ -41,6 +41,8 @@ export type FailReason =
   | 'disabled'
   /** The damage its cost asks of the hero (`heroCost`) would kill it. */
   | 'notEnoughHealth'
+  /** The ally has no empty slot to move to (a neighbor, or any one with `agile`). */
+  | 'noMoveSlot'
 
 /** A card of the hero or of the support slots that can be broken. */
 export type GearKind = 'weapon' | 'armor' | 'artifact' | 'trap' | 'attachment'

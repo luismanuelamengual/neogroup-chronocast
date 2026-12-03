@@ -107,7 +107,7 @@ Cada una de las 6 acciones de la línea de tiempo es una de estas:
 | **Atacar con el héroe**    | Solo con un arma adjunta. Una vez por fase.                                                                                                                     | 1 de durabilidad del arma                  |
 | **Habilidad del héroe**    | La activa del héroe. Una vez por fase, pero cuesta **3 de energía o más** (`HERO_ABILITY_MIN_COST`): no se usa en cada fase y es fuerte.                        | Su costo en **energía**                    |
 | **Habilidad de un aliado** | Los aliados que tienen una activa.                                                                                                                              | Cronos, o energía si la carta lo dice (⚡) |
-| **Mover un aliado**        | **Para todas las facciones.** A un slot vacío, o intercambio con un aliado vecino. Es la forma de esquivar ataques.                                             | —                                          |
+| **Mover un aliado**        | **Para todas las facciones.** A un slot vacío vecino (Ágil: a cualquier slot vacío); nunca intercambia con otro aliado. Es la forma de esquivar ataques.                                             | —                                          |
 | **Esperar**                | Nada. Algunas cartas premian esperar.                                                                                                                           | —                                          |
 
 **Activas de aliados y artefactos** (`ActiveAbility`): una vez por fase cada una. Un aliado que la usa no ataca esa fase (y uno que atacó no la puede usar), salvo que la habilidad tenga `keepsAttack`. Los artefactos (y el arma o la armadura con activa) la usan sin perder nada. Además de Cronos o energía, el costo puede pedir `heroCost` (el héroe recibe ese daño de sombra; no se puede usar si lo mataría), `spendsUse` (el artefacto gasta 1 uso y se descarta al llegar a 0) o `consume`. `canActivate` y `allyFilter` valen igual que en la habilidad del héroe.
@@ -183,7 +183,7 @@ Todas las constantes de esta sección viven en `(engine)/data/rules.ts` (`STARTI
 | `quick`     | Rápido             | Sus ataques tienen velocidad Rápida                                              |
 | `charge`    | Embestida          | Puede atacar desde el paso siguiente al que entra, sin esperar a la próxima fase |
 | `ranged`    | A distancia        | Sus ataques ignoran a los Protectores y no reciben el contraataque de Represalia |
-| `agile`     | Ágil               | Al moverse puede cambiar de lugar con cualquier aliado, no solo con un vecino    |
+| `agile`     | Ágil               | Puede moverse a cualquier slot vacío, no solo a uno vecino                        |
 | `flying`    | Volador            | Solo lo pueden atacar aliados con Volador o A distancia                          |
 | `stealth`   | Sigilo             | No se lo puede elegir como objetivo hasta que ataque                             |
 | `frenzy`    | Furia              | Puede atacar dos veces por fase                                                  |

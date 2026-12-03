@@ -119,8 +119,9 @@ describe('targets', () => {
     expect(refsFor(state, 'a', 'enemyAlly').map((ref) => ref.slot)).toEqual([3])
     expect(refsFor(state, 'a', 'friendlyAlly').map((ref) => ref.slot)).toEqual([0, 1, 4])
     expect(refsFor(state, 'a', 'anyAlly').map((ref) => `${ref.player}${ref.slot}`)).toEqual(['b3', 'a0', 'a1', 'a4'])
-    expect(moveRefs(state, 'a', runner.uid).map((ref) => ref.slot)).toEqual([1, 2, 3])
-    expect(moveRefs(state, 'a', agile.uid).map((ref) => ref.slot)).toEqual([0, 1, 2, 3])
+    expect(moveRefs(state, 'a', runner.uid)).toEqual([]) // its only neighbor is taken: no swaps
+    expect(moveRefs(state, 'a', state.players.a.allies[1]!.uid).map((ref) => ref.slot)).toEqual([2])
+    expect(moveRefs(state, 'a', agile.uid).map((ref) => ref.slot)).toEqual([2, 3]) // agile: any empty slot
   })
 })
 
