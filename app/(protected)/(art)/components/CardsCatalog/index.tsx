@@ -16,6 +16,8 @@ import {
   normalizeSearch
 } from '@/app/(protected)/(collection)/utils/filters'
 import { CardDefinition } from '@/app/(protected)/(engine)/models/CardDefinition'
+import GoldAmount from '@/app/(protected)/(shop)/components/GoldAmount'
+import { isBuyable, isSellable, sellPrice, shopPrice } from '@/app/(protected)/(shop)/utils/prices'
 
 /** The groups of the catalog, in the order the page shows them (by who can use them). */
 const GROUPS: { kind: CardGroupKind; title: string }[] = [
@@ -35,9 +37,10 @@ const KINDS = {
 
 type Kind = keyof typeof KINDS
 
-/** How the catalog is ordered: by group (who can use them), or in one list by score or by score per Chronos. */
+/** How the catalog is ordered: by group (who can use them), or in one list by gold price, by score or by score per Chronos. */
 const SORTS = {
   group: 'By group',
+  price: 'By gold price',
   score: 'By score',
   efficiency: 'By power for its cost'
 } as const
@@ -111,11 +114,27 @@ function CardScoreView({ card }: { card: CardDefinition }) {
   )
 }
 
+/** What a copy of the card costs in the shop, in gold (and, on hover, what it sells for), or that it isn't sold. */
+function GoldPrice({ card }: { card: CardDefinition }) {
+  if (!isBuyable(card)) {
+    return <b className="dev-cards__price dev-cards__price--none">Not sold</b>
+  }
+
+  return (
+    <b className="dev-cards__price" title={isSellable(card) ? `Sells for ${sellPrice(card)}` : undefined}>
+      <GoldAmount amount={shopPrice(card)} />
+    </b>
+  )
+}
+
 function CardFigure({ file, card }: { file: string; card: CardDefinition }) {
   return (
     <figure data-card-id={card.id}>
       <CardView card={card} />
-      <figcaption>{file}</figcaption>
+      <figcaption>
+        <GoldPrice card={card} />
+        {file}
+      </figcaption>
       <CardScoreView card={card} />
     </figure>
   )
@@ -123,7 +142,7 @@ function CardFigure({ file, card }: { file: string; card: CardDefinition }) {
 
 /**
  * The whole catalog drawn with CardView, grouped by who can use them (their restriction), with the filters of
- * the collection (plus the file name in the search and the kind of card). Under each card, its internal score
+ * the collection (plus the file name in the search and the kind of card). Under each card, its price in gold, its file and its internal score
  * (utils/score) and the cost it should have for it at its rarity. A client component: the card definitions
  * carry their logic (functions), which can't cross from the server.
  */
@@ -144,6 +163,13 @@ export default function CardsCatalog() {
   const sorted = useMemo(() => {
     if (sort === 'group') {
       return files
+    }
+
+    if (sort === 'price') {
+      // Cheapest first (the cards the shop doesn't sell at the end), then by name.
+      const price = (card: CardDefinition) => (isBuyable(card) ? shopPrice(card) : Infinity)
+
+      return [...files].sort((a, b) => price(a.card) - price(b.card) || a.card.name.localeCompare(b.card.name))
     }
 
     const key = (card: CardDefinition) => (sort === 'score' ? scoreOf(card).total : (efficiencyOf(card) ?? -1))

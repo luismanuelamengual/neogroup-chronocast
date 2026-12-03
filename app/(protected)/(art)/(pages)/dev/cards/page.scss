@@ -74,6 +74,24 @@
     }
   }
 
+  // The price in gold in the shop, before the file name: the first thing to read under each card.
+  &__price {
+    display: inline-block;
+    margin-right: 6px;
+    padding: 1px 7px;
+    border: 2px solid var(--color-panel-border);
+    border-radius: 999px;
+    background-color: white;
+    color: var(--color-text);
+    font-size: 0.78rem;
+    white-space: nowrap;
+
+    &--none {
+      color: var(--color-text-secondary);
+      font-weight: 400;
+    }
+  }
+
   // The internal score of a card (utils/score), colored by how fair it is for its cost; tap it for the detail.
   &__score {
     margin-top: 4px;
