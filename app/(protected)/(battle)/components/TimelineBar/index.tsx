@@ -13,6 +13,7 @@ import { PlannedAction } from '@/app/(protected)/(engine)/models/PlannedAction'
 import { PlayerId } from '@/app/(protected)/(engine)/models/PlayerId'
 import { SlotRef } from '@/app/(protected)/(engine)/models/SlotRef'
 import { MatchEngine } from '@/app/(protected)/(engine)/utils/engine'
+import { getCard } from '@/app/(protected)/(engine)/utils/registry'
 import { actionSpeed } from '@/app/(protected)/(engine)/utils/resolvePhase'
 import { useCardName } from '@/app/i18n/cards/useCardName'
 import { useT } from '@/app/i18n/I18nProvider'
@@ -93,6 +94,13 @@ function ActionBox({ action, state, player, hidden, projection, failure, active,
               : undefined
           )
   const label = cardId ? cardName(cardId) : t(`battle.actions.${action.kind}`)
+  const ability =
+    action.kind === 'heroAbility'
+      ? getCard(state.players[player].hero.cardId).ability
+      : (action.kind === 'allyAbility' || action.kind === 'artifactAbility') && cardId
+        ? getCard(cardId).ability
+        : undefined
+  const energySpent = !!ability && (action.kind === 'heroAbility' || ability.resource === 'energy')
   const warning = failure ?? projection?.failure
 
   return (
@@ -108,6 +116,8 @@ function ActionBox({ action, state, player, hidden, projection, failure, active,
         {target && <strong> → {target}</strong>}
       </span>
       {projection && <span className="action-box__chronos">⌛{projection.chronos}</span>}
+      {/* An ability paid with energy: the energy left after it. */}
+      {projection && energySpent && <span className="action-box__energy">⚡{projection.energy}</span>}
       {warning && <span className="action-box__fail">✖</span>}
     </button>
   )

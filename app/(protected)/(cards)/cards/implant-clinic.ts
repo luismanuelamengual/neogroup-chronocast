@@ -27,6 +27,16 @@ export default defineCard({
       spendCharge(ctx)
     }
   },
+  ability: {
+    name: 'Surgery',
+    text: 'An ally of yours heals 4.',
+    cost: 4,
+    targets: ['friendlyAlly'],
+    activate(ctx) {
+      heal(ctx, ctx.targets[0], 4)
+    },
+    ai: { tags: [] }
+  },
   ai: { value: 4, tags: ['buff', 'heal'] },
   art: {
     subject:

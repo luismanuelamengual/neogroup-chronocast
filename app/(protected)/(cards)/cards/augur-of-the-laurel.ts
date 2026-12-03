@@ -1,5 +1,5 @@
 import { defineCard } from '@/app/(protected)/(cards)/utils/defineCard'
-import { heal, neighbors, slotOf } from '@/app/(protected)/(engine)/effects'
+import { heal, healHero, neighbors, slotOf } from '@/app/(protected)/(engine)/effects'
 
 export default defineCard({
   id: 'augur-of-the-laurel',
@@ -11,7 +11,7 @@ export default defineCard({
   rarity: 'common',
   resist: ['light'],
   price: 50,
-  cost: 3,
+  cost: 4,
   tribe: 'oracle',
   keywords: ['guardian'],
   attack: 1,
@@ -24,6 +24,15 @@ export default defineCard({
         heal(ctx, ref, 2)
       }
     }
+  },
+  ability: {
+    name: 'Omen',
+    text: 'Your hero heals 4.',
+    cost: 2,
+    activate(ctx) {
+      healHero(ctx, 4)
+    },
+    ai: { tags: ['heal'] }
   },
   ai: { value: 2, tags: ['defense'] },
   art: {

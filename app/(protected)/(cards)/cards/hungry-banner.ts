@@ -1,5 +1,5 @@
 import { defineCard } from '@/app/(protected)/(cards)/utils/defineCard'
-import { damageRandomAlly, spendCharge } from '@/app/(protected)/(engine)/effects'
+import { buffAt, damageRandomAlly, spendCharge } from '@/app/(protected)/(engine)/effects'
 
 export default defineCard({
   id: 'hungry-banner',
@@ -11,11 +11,21 @@ export default defineCard({
   rarity: 'rare',
   element: 'ice',
   price: 420,
-  cost: 3,
+  cost: 4,
   charges: 3,
   onPhaseStart(ctx) {
     damageRandomAlly(ctx, ctx.opponent, 3)
     spendCharge(ctx)
+  },
+  ability: {
+    name: 'Feast',
+    text: 'An ally of yours gains +1 attack and +2 health.',
+    cost: 3,
+    targets: ['friendlyAlly'],
+    activate(ctx) {
+      buffAt(ctx, ctx.targets[0], 1, 2)
+    },
+    ai: { tags: ['buff'] }
   },
   ai: { value: 3, tags: ['removal'] },
   art: {

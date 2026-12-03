@@ -257,7 +257,7 @@ export default function CardView({ card: original, art, thumb = false }: CardVie
         {card.ability && (
           <p className="card-view__ability">
             <strong>
-              {card.ability.name} ({card.type === 'hero' || card.ability.resource === 'energy' ? '⚡' : ''}
+              {card.ability.name} ({card.type === 'hero' || card.ability.resource === 'energy' ? '⚡' : '⌛'}
               {card.ability.cost}):
             </strong>{' '}
             {card.ability.text}

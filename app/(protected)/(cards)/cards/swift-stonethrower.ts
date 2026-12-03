@@ -5,7 +5,7 @@ export default defineCard({
   id: 'swift-stonethrower',
   type: 'ally',
   name: 'Swift Stonethrower',
-  text: 'Grow (2): it gains +2 attack and +2 health.',
+  text: 'Grow (⌛2): it gains +2 attack and +2 health.',
   faction: 'primal',
   restriction: { factions: ['primal'], sides: ['dawn'] },
   rarity: 'epic',

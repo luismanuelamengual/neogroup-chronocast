@@ -15,7 +15,7 @@ export default defineCard({
   ability: {
     name: 'Awaken',
     text: 'It becomes an Awakened Sentinel ally (6/10). When that ally dies, it comes back as this artifact.',
-    cost: 1,
+    cost: 2,
     resource: 'energy',
     ai: { tags: ['summon'] },
     canActivate(ctx) {

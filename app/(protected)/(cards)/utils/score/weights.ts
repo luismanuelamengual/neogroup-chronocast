@@ -211,10 +211,29 @@ export const THIS_PHASE = 0.6
 /** Several phases (stun for two phases, burn for N phases). */
 export const LONGER = 1.6
 
-/** Active abilities: how much a use is worth over the game (it repeats), less what each use costs. */
-export const ABILITY_USES = { ally: 1.5, hero: 3 }
+/**
+ * Active abilities: how much a use is worth over the game (it repeats), less what each use costs. An artifact's is
+ * worth more than an ally's: it takes no attack and it is harder to get rid of.
+ */
+export const ABILITY_USES = { ally: 1.5, artifact: 2, hero: 3 }
 /** Per Chronos / energy each use costs (a share of the effect it takes away). */
 export const ABILITY_COST = { chronos: 0.2, energy: 0.15 }
+/**
+ * Energy is scarce (1 per phase, shared with the hero's ability): an ally's or an artifact's ability that costs more
+ * energy than this can't be used every phase, so its uses go down in proportion (3⚡: 2/3).
+ */
+export const ENERGY_PER_USE = 2
+/**
+ * An ally that uses its ability doesn't attack: each use loses this share of what its attack would deal (an attack
+ * of its attack's damage to an enemy slot). Unless it has `keepsAttack`.
+ */
+export const ABILITY_LOST_ATTACK = 0.15
+/** Whatever the attack it loses, an ally's ability keeps at least this share of its value (it is an option). */
+export const ABILITY_MIN_SHARE = 0.5
+/** Per point of damage an ability asks of its own hero (`heroCost`), per use. */
+export const ABILITY_HERO_COST = 2
+/** An artifact's ability that spends a use (`spendsUse`): its uses are worth this share per use it has (at most 1). */
+export const ABILITY_SPENT_USE = 0.25
 
 /**
  * Card points each Chronos of cost pays for, by rarity: the rarer the card, the more power it fits in each

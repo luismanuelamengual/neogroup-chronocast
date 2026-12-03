@@ -5,7 +5,7 @@ export default defineCard({
   id: 'foreman-of-gears',
   type: 'ally',
   name: 'Foreman of Gears',
-  text: 'When it enters: the enemy weapon loses 1 durability.',
+  text: 'When it enters: the enemy weapon loses 1 durability. Its ability is paid with energy (⚡).',
   flavor: 'The machines work harder when she shouts.',
   faction: 'clockwork',
   restriction: { factions: ['clockwork'], sides: ['dawn'] },
@@ -17,6 +17,16 @@ export default defineCard({
   health: 9,
   onEnter(ctx) {
     wearWeapon(ctx, ctx.opponent, 1)
+  },
+  ability: {
+    name: 'Sabotage',
+    text: 'The enemy weapon loses 1 durability.',
+    cost: 1,
+    resource: 'energy',
+    activate(ctx) {
+      wearWeapon(ctx, ctx.opponent, 1)
+    },
+    ai: { tags: ['antiGear'] }
   },
   ai: { value: 5, tags: ['antiGear'] },
   art: {

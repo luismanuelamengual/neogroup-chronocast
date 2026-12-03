@@ -1,5 +1,5 @@
 import { defineCard } from '@/app/(protected)/(cards)/utils/defineCard'
-import { recharge } from '@/app/(protected)/(engine)/effects'
+import { recharge, rechargeRandom } from '@/app/(protected)/(engine)/effects'
 
 export default defineCard({
   id: 'chief-mechanic',
@@ -16,6 +16,15 @@ export default defineCard({
   health: 2,
   onEnter(ctx) {
     recharge(ctx, 'all', 1)
+  },
+  ability: {
+    name: 'Tune Up',
+    text: 'A random artifact of yours with uses gains 1 use.',
+    cost: 2,
+    activate(ctx) {
+      rechargeRandom(ctx, 1)
+    },
+    ai: { tags: ['recharge'] }
   },
   ai: { value: 3, tags: ['recharge'] },
   art: {

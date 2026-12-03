@@ -656,7 +656,7 @@ function allyAttack(engine: MatchEngine, player: PlayerId, uid: number, target: 
     return 'cantAttack'
   }
 
-  if (unit.abilityUsedThisPhase) {
+  if (unit.abilityUsedThisPhase && !getCard(unit.cardId).ability?.keepsAttack) {
     return 'exhausted'
   }
 
@@ -844,7 +844,7 @@ function allyAbility(engine: MatchEngine, player: PlayerId, uid: number, targets
     return 'abilityUsed'
   }
 
-  if (unit.attacksThisPhase > 0) {
+  if (unit.attacksThisPhase > 0 && !ability.keepsAttack) {
     return 'exhausted'
   }
 
@@ -854,30 +854,29 @@ function allyAbility(engine: MatchEngine, player: PlayerId, uid: number, targets
     return energy ? 'notEnoughEnergy' : 'notEnoughChronos'
   }
 
-  if (!validTargets(engine, player, ability.targets ?? [], targets)) {
+  if (!validTargets(engine, player, ability.targets ?? [], targets) || !filterAllows(engine, ability, targets)) {
     return 'invalidTarget'
   }
 
-  const short = consumeShort(engine, player, ability)
+  const ctx = engine.context(player, unit, targets)
+  const blocked =
+    consumeShort(engine, player, ability) ??
+    heroCostShort(engine, player, ability) ??
+    ability.canActivate?.(ctx) ??
+    null
 
-  if (short) {
-    return short
+  if (blocked) {
+    return blocked
   }
 
-  if (energy) {
-    engine.gainEnergy(player, -ability.cost, false)
-  } else {
-    side.chronos -= ability.cost
-  }
-
-  engine.consume(player, ability.consume ?? 0)
+  payAbility(engine, player, ability)
   unit.abilityUsedThisPhase = true
 
   if (engine.triggerTrap(opponentOf(player), 'enemyAbility')) {
     return 'cancelled'
   }
 
-  ability.activate(engine.context(player, unit, targets))
+  ability.activate(ctx)
 
   return null
 }
@@ -925,33 +924,79 @@ function artifactAbility(engine: MatchEngine, player: PlayerId, uid: number, tar
     return energy ? 'notEnoughEnergy' : 'notEnoughChronos'
   }
 
-  if (!validTargets(engine, player, ability.targets ?? [], targets)) {
+  if (!validTargets(engine, player, ability.targets ?? [], targets) || !filterAllows(engine, ability, targets)) {
     return 'invalidTarget'
   }
 
   const ctx = engine.context(player, artifact, targets)
-  const blocked = consumeShort(engine, player, ability) ?? ability.canActivate?.(ctx) ?? null
+  const blocked =
+    consumeShort(engine, player, ability) ??
+    heroCostShort(engine, player, ability) ??
+    ability.canActivate?.(ctx) ??
+    null
 
   if (blocked) {
     return blocked
   }
 
-  if (energy) {
-    engine.gainEnergy(player, -ability.cost, false)
-  } else {
-    side.chronos -= ability.cost
-  }
-
-  engine.consume(player, ability.consume ?? 0)
+  payAbility(engine, player, ability)
   artifact.abilityUsedThisPhase = true
 
+  // Spend Use: the use goes even when an enemy trap cancels it (it is part of the cost).
+  const spendUse = () => {
+    if (ability.spendsUse) {
+      engine.spendCharge(player, artifact.uid)
+    }
+  }
+
   if (engine.triggerTrap(opponentOf(player), 'enemyAbility')) {
+    spendUse()
+
     return 'cancelled'
   }
 
   ability.activate(ctx)
+  spendUse()
 
   return null
+}
+
+/**
+ * Pays the cost of an ally's or an artifact's ability (already checked): its Chronos or energy, the cards it
+ * banishes (Consume X) and the damage to its owner's hero (`heroCost`).
+ */
+function payAbility(engine: MatchEngine, player: PlayerId, ability: ActiveAbility): void {
+  if (ability.resource === 'energy') {
+    engine.gainEnergy(player, -ability.cost, false)
+  } else {
+    engine.player(player).chronos -= ability.cost
+  }
+
+  engine.consume(player, ability.consume ?? 0)
+
+  if (ability.heroCost) {
+    engine.damageHero(player, ability.heroCost, { player, element: 'shadow' })
+  }
+}
+
+/** 'notEnoughHealth' when the damage an ability asks of its owner's hero (`heroCost`) would kill it. */
+function heroCostShort(engine: MatchEngine, player: PlayerId, ability: ActiveAbility): FailReason | null {
+  return (ability.heroCost ?? 0) > 0 && engine.player(player).hero.health <= (ability.heroCost ?? 0)
+    ? 'notEnoughHealth'
+    : null
+}
+
+/** The allies an ability aims at pass its `allyFilter` (targets that are not allies don't care). */
+function filterAllows(engine: MatchEngine, ability: ActiveAbility, targets: SlotRef[]): boolean {
+  if (!ability.allyFilter) {
+    return true
+  }
+
+  return targets.every((target) => {
+    const unit = target.slot === 'hero' ? null : engine.targetUnit(target)
+
+    return !unit || ability.allyFilter!(unit)
+  })
 }
 
 /** 'notEnoughDiscard' when an ability with Consume X finds fewer than X cards in the discard pile. */

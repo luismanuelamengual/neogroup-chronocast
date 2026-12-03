@@ -1,11 +1,11 @@
 import { defineCard } from '@/app/(protected)/(cards)/utils/defineCard'
-import { recharge } from '@/app/(protected)/(engine)/effects'
+import { recharge, seek } from '@/app/(protected)/(engine)/effects'
 
 export default defineCard({
   id: 'adas-blueprint-vault',
   type: 'artifact',
   name: "Ada's Blueprint Vault",
-  text: 'At the start of each phase: your artifacts with uses gain 1 use.',
+  text: 'At the start of each phase: your artifacts with uses gain 1 use. Its ability is paid with energy (⚡).',
   faction: 'clockwork',
   restriction: { heroes: ['ada-copperwick'] },
   rarity: 'rare',
@@ -14,6 +14,16 @@ export default defineCard({
   keywords: ['unique'],
   onPhaseStart(ctx) {
     recharge(ctx, 'all', 1)
+  },
+  ability: {
+    name: 'Blueprints',
+    text: 'Draw the first artifact of your deck.',
+    cost: 3,
+    resource: 'energy',
+    activate(ctx) {
+      seek(ctx, ctx.owner, (card) => card.type === 'artifact')
+    },
+    ai: { tags: ['draw'] }
   },
   ai: { value: 6 },
   art: {

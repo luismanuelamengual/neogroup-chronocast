@@ -1,5 +1,5 @@
 import { defineCard } from '@/app/(protected)/(cards)/utils/defineCard'
-import { grantKeyword, isTribe } from '@/app/(protected)/(engine)/effects'
+import { drainEnergy, grantKeyword, isTribe } from '@/app/(protected)/(engine)/effects'
 
 export default defineCard({
   id: 'infiltrator-of-midnight',
@@ -19,6 +19,15 @@ export default defineCard({
     if (isTribe(ally, 'netrunner')) {
       grantKeyword(ctx, ally, 'quick')
     }
+  },
+  ability: {
+    name: 'Hack',
+    text: 'The enemy hero loses 1 energy.',
+    cost: 3,
+    activate(ctx) {
+      drainEnergy(ctx, ctx.opponent, 1)
+    },
+    ai: { tags: [] }
   },
   ai: { value: 3, tags: ['buff', 'tribe'] },
   art: {

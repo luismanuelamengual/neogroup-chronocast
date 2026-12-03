@@ -1,16 +1,16 @@
 import { defineCard } from '@/app/(protected)/(cards)/utils/defineCard'
-import { alliesOf, damageAlly, spendCharge } from '@/app/(protected)/(engine)/effects'
+import { alliesOf, damage, damageAlly, spendCharge } from '@/app/(protected)/(engine)/effects'
 
 export default defineCard({
   id: 'steam-turret',
   type: 'artifact',
   name: 'Steam Turret',
-  text: 'At the start of each phase: deal 2 damage to the enemy ally with the most attack. (4 uses)',
+  text: 'Its ability is paid with energy (⚡). At the start of each phase: deal 2 damage to the enemy ally with the most attack. (4 uses)',
   faction: 'clockwork',
   restriction: { factions: ['clockwork'] },
   rarity: 'rare',
   price: 420,
-  cost: 3,
+  cost: 4,
   charges: 4,
   onPhaseStart(ctx) {
     const [strongest] = alliesOf(ctx, ctx.opponent).sort(
@@ -21,6 +21,18 @@ export default defineCard({
       damageAlly(ctx, strongest, 2)
       spendCharge(ctx)
     }
+  },
+  ability: {
+    name: 'Shot',
+    text: 'Deal 4 damage to an enemy slot. It spends 1 use.',
+    cost: 3,
+    resource: 'energy',
+    targets: ['enemySlot'],
+    spendsUse: true,
+    activate(ctx) {
+      damage(ctx, ctx.targets[0], 4)
+    },
+    ai: { tags: [] }
   },
   ai: { value: 3, tags: ['removal'] },
   art: {

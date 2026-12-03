@@ -17,6 +17,15 @@ export default defineCard({
     damageEnemyHero(ctx, 2 * Math.max(0, artifactCount(ctx) - 1), 'fire')
     spendCharge(ctx)
   },
+  ability: {
+    name: 'Flare',
+    text: 'Deal 3 fire damage to the enemy hero.',
+    cost: 3,
+    activate(ctx) {
+      damageEnemyHero(ctx, 3, 'fire')
+    },
+    ai: { tags: [] }
+  },
   ai: { value: 3, tags: ['removal'] },
   art: {
     subject:

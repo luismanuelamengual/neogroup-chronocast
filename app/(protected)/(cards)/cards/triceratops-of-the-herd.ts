@@ -1,5 +1,5 @@
 import { defineCard } from '@/app/(protected)/(cards)/utils/defineCard'
-import { buffSelf, tribeAllies } from '@/app/(protected)/(engine)/effects'
+import { buffAt, buffSelf, tribeAllies } from '@/app/(protected)/(engine)/effects'
 
 export default defineCard({
   id: 'triceratops-of-the-herd',
@@ -15,11 +15,21 @@ export default defineCard({
   tribe: 'saurian',
   keywords: ['charge'],
   attack: 1,
-  health: 3,
+  health: 2,
   onEnter(ctx) {
     const count = tribeAllies(ctx, ctx.owner, 'saurian', true).length
 
     buffSelf(ctx, 1 * count, 1 * count)
+  },
+  ability: {
+    name: 'Herd',
+    text: 'An ally of yours gains +1 attack and +2 health.',
+    cost: 4,
+    targets: ['friendlyAlly'],
+    activate(ctx) {
+      buffAt(ctx, ctx.targets[0], 1, 2)
+    },
+    ai: { tags: ['buff'] }
   },
   ai: { value: 3, tags: ['buff', 'tribe'] },
   art: {

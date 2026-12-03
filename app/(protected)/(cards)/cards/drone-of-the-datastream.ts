@@ -1,5 +1,5 @@
 import { defineCard } from '@/app/(protected)/(cards)/utils/defineCard'
-import { buffTribe, damageEnemyHero } from '@/app/(protected)/(engine)/effects'
+import { buffTribe, damageEnemyHero, drainEnergy } from '@/app/(protected)/(engine)/effects'
 
 export default defineCard({
   id: 'drone-of-the-datastream',
@@ -22,6 +22,15 @@ export default defineCard({
   },
   onAttack(ctx) {
     damageEnemyHero(ctx, 1)
+  },
+  ability: {
+    name: 'Jamming',
+    text: 'The enemy hero loses 1 energy.',
+    cost: 3,
+    activate(ctx) {
+      drainEnergy(ctx, ctx.opponent, 1)
+    },
+    ai: { tags: [] }
   },
   ai: { value: 3, tags: ['aggro', 'buff', 'tribe'] },
   art: {

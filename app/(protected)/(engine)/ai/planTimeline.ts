@@ -1,5 +1,10 @@
-import { ACTIONS_PER_PHASE, MAX_SACRIFICES_PER_PHASE, SUPPORT_SLOTS } from '@/app/(protected)/(engine)/data/rules'
-import { CardDefinition } from '@/app/(protected)/(engine)/models/CardDefinition'
+import {
+  ACTIONS_PER_PHASE,
+  ENERGY_PER_PHASE,
+  MAX_SACRIFICES_PER_PHASE,
+  SUPPORT_SLOTS
+} from '@/app/(protected)/(engine)/data/rules'
+import { ActiveAbility, CardDefinition } from '@/app/(protected)/(engine)/models/CardDefinition'
 import { CardInstance, MatchState, Unit } from '@/app/(protected)/(engine)/models/MatchState'
 import { PlannedAction, Timeline, WAIT } from '@/app/(protected)/(engine)/models/PlannedAction'
 import { opponentOf, PlayerId } from '@/app/(protected)/(engine)/models/PlayerId'
@@ -16,6 +21,8 @@ import { getCard } from '@/app/(protected)/(engine)/utils/registry'
 const EARLY_ABILITY_TAGS = ['summonHand', 'deckArtifact', 'allyDiscount', 'disrupt']
 /** Above this capacity the computer stops turning cards into Chronos. */
 const SACRIFICE_UNTIL_CAPACITY = 8
+/** The health an ability paid with the hero's health (`heroCost`) must leave the hero. */
+const HERO_COST_MARGIN = 15
 
 /**
  * How a timeline is built. The greedy planner always uses the default; the
@@ -183,34 +190,60 @@ export function planTimeline(state: MatchState, player: PlayerId, style: PlanSty
     programHeroAbility()
   }
 
-  // 4. Ally abilities: an ally uses its ability instead of attacking when the ability is worth more than its hit.
+  // Energy kept for the hero's ability when it wasn't used this phase: enough to have it within two phases.
+  const heroReserve = () =>
+    style.ability && heroAbility && !side.hero.abilityUsedThisPhase && !timeline.some((a) => a.kind === 'heroAbility')
+      ? Math.max(0, heroAbility.cost - 2 * ENERGY_PER_PHASE)
+      : 0
+  const affordable = (ability: ActiveAbility) =>
+    ability.resource === 'energy' ? ability.cost <= energy - heroReserve() : ability.cost <= budget
+
+  const pay = (ability: ActiveAbility) => {
+    if (ability.resource === 'energy') {
+      energy -= ability.cost
+    } else {
+      budget -= ability.cost
+    }
+  }
+
+  // Its cost in damage to the hero must leave the hero well alive.
+  const heroCanPay = (ability: ActiveAbility) =>
+    !ability.heroCost || side.hero.health - ability.heroCost >= HERO_COST_MARGIN
+  // 4. Ally abilities: an ally uses its ability instead of attacking when the ability is worth more than its hit
+  // (the most valuable abilities first). One that keeps the attack (`keepsAttack`) is always worth it.
   const ready = side.allies.filter((unit): unit is Unit => !!unit && unit.enteredPhase < state.phase)
   const acted = new Set<number>()
 
   if (style.ability) {
-    for (const unit of ready) {
-      const ability = getCard(unit.cardId).ability
-      const paidWithEnergy = ability?.resource === 'energy'
+    const engine = new MatchEngine(state)
+    const candidates = ready
+      .map((unit) => ({ unit, ability: getCard(unit.cardId).ability }))
+      .filter((entry): entry is { unit: Unit; ability: ActiveAbility } => !!entry.ability)
+      .sort((a, b) => abilityWorth(b.ability) - abilityWorth(a.ability))
 
+    for (const { unit, ability } of candidates) {
       if (
-        !ability ||
         unit.abilityUsedThisPhase ||
-        ability.cost > (paidWithEnergy ? energy : budget) ||
-        unit.attack + unit.tempAttack > abilityWorth(ability.cost)
+        !affordable(ability) ||
+        !heroCanPay(ability) ||
+        !worthCasting(state, player, ability) ||
+        (!ability.keepsAttack && attackBeatsAbility(state, player, unit, ability))
       ) {
         continue
       }
 
-      const targets = chooseTargets(state, player, ability.targets ?? [])
+      const targets = chooseTargets(state, player, ability.targets ?? [], ability.allyFilter)
 
-      if (targets && tryAdd({ kind: 'allyAbility', allyUid: unit.uid, targets })) {
-        if (paidWithEnergy) {
-          energy -= ability.cost
-        } else {
-          budget -= ability.cost
+      if (!targets || ability.canActivate?.(engine.context(player, unit, targets))) {
+        continue
+      }
+
+      if (tryAdd({ kind: 'allyAbility', allyUid: unit.uid, targets })) {
+        pay(ability)
+
+        if (!ability.keepsAttack) {
+          acted.add(unit.uid)
         }
-
-        acted.add(unit.uid)
       }
     }
   }
@@ -220,32 +253,29 @@ export function planTimeline(state: MatchState, player: PlayerId, style: PlanSty
     const engine = new MatchEngine(state)
     // The hero's weapon and armor with an ability are used the same way.
     const gear = [side.hero.weapon?.card, side.hero.armor?.card].filter((card) => card != null)
+    const candidates = [...(side.artifacts ?? []), ...gear]
+      .map((artifact) => ({ artifact, ability: getCard(artifact.cardId).ability }))
+      .filter((entry): entry is { artifact: CardInstance; ability: ActiveAbility } => !!entry.ability)
+      .sort((a, b) => abilityWorth(b.ability) - abilityWorth(a.ability))
 
-    for (const artifact of [...(side.artifacts ?? []), ...gear]) {
-      const ability = getCard(artifact.cardId).ability
-      const paidWithEnergy = ability?.resource === 'energy'
-
+    for (const { artifact, ability } of candidates) {
       if (
-        !ability ||
         artifact.abilityUsedThisPhase ||
-        ability.cost > (paidWithEnergy ? energy : budget) ||
+        !affordable(ability) ||
+        !heroCanPay(ability) ||
         !worthCasting(state, player, ability)
       ) {
         continue
       }
 
-      const targets = chooseTargets(state, player, ability.targets ?? [])
+      const targets = chooseTargets(state, player, ability.targets ?? [], ability.allyFilter)
 
       if (!targets || ability.canActivate?.(engine.context(player, artifact, targets))) {
         continue
       }
 
       if (tryAdd({ kind: 'artifactAbility', artifactUid: artifact.uid, targets })) {
-        if (paidWithEnergy) {
-          energy -= ability.cost
-        } else {
-          budget -= ability.cost
-        }
+        pay(ability)
       }
     }
   }
@@ -292,9 +322,31 @@ export function planTimeline(state: MatchState, player: PlayerId, style: PlanSty
   return timeline
 }
 
-/** Roughly how much damage an ally ability of this cost is worth (to compare it with the ally's attack). */
-function abilityWorth(cost: number): number {
-  return 4 + cost * 4
+/**
+ * Roughly how much damage a use of an ability is worth (to compare it with the ally's attack): its `ai.value`, or
+ * a guess from its cost (an energy is scarcer than a Chronos, and the damage it asks of the hero pays for more).
+ */
+function abilityWorth(ability: ActiveAbility): number {
+  return (
+    ability.ai?.value ??
+    4 + ability.cost * (ability.resource === 'energy' ? 6 : 4) + (ability.heroCost ?? 0) + (ability.spendsUse ? 4 : 0)
+  )
+}
+
+/**
+ * The ally's attack is worth more than its ability now: it kills an enemy ally (and the ability is not a removal),
+ * or it hits harder than the ability is worth.
+ */
+function attackBeatsAbility(state: MatchState, player: PlayerId, unit: Unit, ability: ActiveAbility): boolean {
+  const attack = unit.attack + unit.tempAttack
+  const target = chooseAttackTarget(state, player, attack, unit.health, unit.keywords.includes('ranged'))
+  const kills = !!target && target.slot !== 'hero'
+
+  if (kills && !(ability.ai?.tags ?? []).includes('removal')) {
+    return true
+  }
+
+  return attack > abilityWorth(ability)
 }
 
 function value(card: CardDefinition): number {

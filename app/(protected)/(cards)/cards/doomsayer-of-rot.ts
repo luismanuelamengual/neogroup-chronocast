@@ -10,12 +10,22 @@ export default defineCard({
   restriction: { factions: ['void'], sides: ['dawn'] },
   rarity: 'common',
   price: 50,
-  cost: 2,
+  cost: 3,
   tribe: 'cultist',
   attack: 1,
   health: 2,
   onDeath(ctx) {
     discardRandom(ctx, ctx.opponent)
+  },
+  ability: {
+    name: 'Prophecy',
+    text: 'Your hero takes 3 shadow damage. The rival discards a random card.',
+    cost: 0,
+    heroCost: 3,
+    activate(ctx) {
+      discardRandom(ctx, ctx.opponent)
+    },
+    ai: { tags: ['disrupt'] }
   },
   ai: { value: 2, tags: ['aggro'] },
   art: {

@@ -18,7 +18,7 @@ export default defineCard({
   ability: {
     name: 'Last Leap',
     text: 'Destroy an enemy ally. At the end of this phase, this ally dies.',
-    cost: 3,
+    cost: 2,
     resource: 'energy',
     targets: ['enemyAlly'],
     ai: { tags: ['removal'] },

@@ -1,5 +1,5 @@
 import { defineCard } from '@/app/(protected)/(cards)/utils/defineCard'
-import { gainChronos } from '@/app/(protected)/(engine)/effects'
+import { buffSelf, gainChronos } from '@/app/(protected)/(engine)/effects'
 
 export default defineCard({
   id: 'brass-steam-knight',
@@ -12,13 +12,22 @@ export default defineCard({
   resist: ['acid'],
   weak: ['lightning'],
   price: 40,
-  cost: 3,
+  cost: 4,
   tribe: 'automaton',
   keywords: ['retaliate'],
   attack: 2,
-  health: 3,
+  health: 2,
   onEnter(ctx) {
     gainChronos(ctx, ctx.owner, 1)
+  },
+  ability: {
+    name: 'Steam',
+    text: 'It gains +1 attack and +1 health.',
+    cost: 1,
+    activate(ctx) {
+      buffSelf(ctx, 1, 1)
+    },
+    ai: { tags: ['buff'] }
   },
   ai: { value: 1, tags: ['aggro', 'ramp'] },
   art: {

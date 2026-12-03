@@ -39,6 +39,8 @@ export type FailReason =
   | 'notEnoughDiscard'
   /** An enemy hack switched off this artifact for now. */
   | 'disabled'
+  /** The damage its cost asks of the hero (`heroCost`) would kill it. */
+  | 'notEnoughHealth'
 
 /** A card of the hero or of the support slots that can be broken. */
 export type GearKind = 'weapon' | 'armor' | 'artifact' | 'trap' | 'attachment'

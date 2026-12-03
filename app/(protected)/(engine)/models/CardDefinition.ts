@@ -33,8 +33,11 @@ export interface ActiveAbility {
   choice?: AbilityChoice
   /** Why it can't be used now (checked before paying, so nothing is spent); null: it can. */
   canActivate?(ctx: EffectContext): FailReason | null
-  /** Hints for the AI, like the ones of a card (`heal`, `removal`, `revive`, `buffAll`...): when using it is worth it. */
-  ai?: { tags?: string[] }
+  /**
+   * Hints for the AI, like the ones of a card (`heal`, `removal`, `revive`, `buffAll`...): when using it is worth it.
+   * `value`: about how much damage a use is worth (to compare it with the ally's attack); none: a guess from its cost.
+   */
+  ai?: { tags?: string[]; value?: number }
   /**
    * The allies it can aim at, when it takes some (`canActivate` refuses the rest): the AI and the battle screen
    * only offer these.
@@ -44,6 +47,12 @@ export interface ActiveAbility {
   spell?: boolean
   /** Consume X: banishes X cards of the owner's discard pile when it is used (it can't be used without them). */
   consume?: number
+  /** Artifacts with uses (`charges`): each activation spends 1 use (the artifact is discarded at 0). */
+  spendsUse?: boolean
+  /** Part of its cost: its owner's hero takes this much shadow damage (it can't be used if that would kill it). */
+  heroCost?: number
+  /** Allies: using it doesn't spend the ally's attack of the phase (it can attack and use it in the same phase). */
+  keepsAttack?: boolean
   activate(ctx: EffectContext): void
 }
 

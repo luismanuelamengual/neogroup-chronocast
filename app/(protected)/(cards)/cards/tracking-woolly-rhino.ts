@@ -11,7 +11,7 @@ export default defineCard({
   restriction: { sides: ['eclipse'] },
   rarity: 'uncommon',
   price: 180,
-  cost: 3,
+  cost: 4,
   tribe: 'beast',
   keywords: ['retaliate'],
   attack: 2,
@@ -20,6 +20,15 @@ export default defineCard({
     if (isTribe(ally, 'beast')) {
       buffSelf(ctx, 1, 0)
     }
+  },
+  ability: {
+    name: 'Grow',
+    text: 'It gains +2 attack and +2 health.',
+    cost: 3,
+    activate(ctx) {
+      buffSelf(ctx, 2, 2)
+    },
+    ai: { tags: ['buff'] }
   },
   ai: { value: 4, tags: ['buff', 'tribe'] },
   art: {

@@ -8,6 +8,8 @@ import { projectTimeline } from '@/app/(protected)/(engine)/utils/projectTimelin
 export interface StepProjection {
   /** Chronos left after the step. */
   chronos: number
+  /** Energy left after the step. */
+  energy: number
   /** Why the action of the step would fail even if the rival did nothing (null: it works). */
   failure: FailReason | null
 }
@@ -29,7 +31,7 @@ export function padTimeline(actions: PlannedAction[]): Timeline {
 /**
  * The live projection of the battle screen (docs/PLAN.md, section 2.4): plays
  * the programmed actions with the rival doing nothing and tells the Chronos
- * left at each step, which actions would fail, and how the board would look.
+ * (and energy) left at each step, which actions would fail, and how the board would look.
  */
 export function projectPlan(state: MatchState, player: PlayerId, actions: PlannedAction[]): PlanProjection {
   const { failures, frames } = projectTimeline(state, player, padTimeline(actions), true)
@@ -39,6 +41,7 @@ export function projectPlan(state: MatchState, player: PlayerId, actions: Planne
   return {
     steps: Array.from({ length: ACTIONS_PER_PHASE }, (_, step) => ({
       chronos: after(step).players[player].chronos,
+      energy: after(step).players[player].energy ?? 0,
       failure: failures.find((failure) => failure.step === step)?.reason ?? null
     })),
     board: stepFrames.at(-1)?.state ?? state

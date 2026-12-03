@@ -162,796 +162,798 @@ import card157 from '@/app/(protected)/(cards)/cards/cobraskin-shroud'
 import card158 from '@/app/(protected)/(cards)/cards/codebreaker-of-neon'
 import card159 from '@/app/(protected)/(cards)/cards/codebreaker-of-the-hawk'
 import card160 from '@/app/(protected)/(cards)/cards/cog-drone'
-import card161 from '@/app/(protected)/(cards)/cards/coldgaze-serpent'
-import card162 from '@/app/(protected)/(cards)/cards/colossus-of-the-seven-hills'
-import card163 from '@/app/(protected)/(cards)/cards/concussion-maul'
-import card164 from '@/app/(protected)/(cards)/cards/copper-glider'
-import card165 from '@/app/(protected)/(cards)/cards/copper-gyrocopter'
-import card166 from '@/app/(protected)/(cards)/cards/counterstrike-mesh'
-import card167 from '@/app/(protected)/(cards)/cards/courage-of-iron'
-import card168 from '@/app/(protected)/(cards)/cards/courage-of-spirits'
-import card169 from '@/app/(protected)/(cards)/cards/courage-of-the-ancestors'
-import card170 from '@/app/(protected)/(cards)/cards/courage-of-the-last-stand'
-import card171 from '@/app/(protected)/(cards)/cards/courier-of-the-mainframe'
-import card172 from '@/app/(protected)/(cards)/cards/crawler-of-the-grave'
-import card173 from '@/app/(protected)/(cards)/cards/creeping-shadow'
-import card174 from '@/app/(protected)/(cards)/cards/crimson-moon'
-import card175 from '@/app/(protected)/(cards)/cards/crook-of-the-ancestors'
-import card176 from '@/app/(protected)/(cards)/cards/crooked-moon-wolf'
-import card177 from '@/app/(protected)/(cards)/cards/crystal-cockatrice'
-import card178 from '@/app/(protected)/(cards)/cards/crystal-wisp'
-import card179 from '@/app/(protected)/(cards)/cards/curse-of-binding'
-import card180 from '@/app/(protected)/(cards)/cards/curse-of-frailty'
-import card181 from '@/app/(protected)/(cards)/cards/curse-of-ruin'
-import card182 from '@/app/(protected)/(cards)/cards/cursebound-acolyte'
-import card183 from '@/app/(protected)/(cards)/cards/cursed-idol'
-import card184 from '@/app/(protected)/(cards)/cards/cursed-lich'
-import card185 from '@/app/(protected)/(cards)/cards/cursed-trap'
-import card186 from '@/app/(protected)/(cards)/cards/cutlass-of-the-long-road'
-import card187 from '@/app/(protected)/(cards)/cards/cyber-hound-of-the-grid'
-import card188 from '@/app/(protected)/(cards)/cards/cyber-surgeon'
-import card189 from '@/app/(protected)/(cards)/cards/cyborg-champion'
-import card190 from '@/app/(protected)/(cards)/cards/cyclops-of-rage'
-import card191 from '@/app/(protected)/(cards)/cards/dahlia-thornrose'
-import card192 from '@/app/(protected)/(cards)/cards/dark-whisperer'
-import card193 from '@/app/(protected)/(cards)/cards/data-siphon'
-import card194 from '@/app/(protected)/(cards)/cards/data-transfer'
-import card195 from '@/app/(protected)/(cards)/cards/dawn-almanac'
-import card196 from '@/app/(protected)/(cards)/cards/dawn-sigil'
-import card197 from '@/app/(protected)/(cards)/cards/dawnbell-healer'
-import card198 from '@/app/(protected)/(cards)/cards/dawnguard-paladin'
-import card199 from '@/app/(protected)/(cards)/cards/dawnlight-sentinel'
-import card200 from '@/app/(protected)/(cards)/cards/dawns-hope'
-import card201 from '@/app/(protected)/(cards)/cards/dawnwing-griffin'
-import card202 from '@/app/(protected)/(cards)/cards/deathless-sentinel'
-import card203 from '@/app/(protected)/(cards)/cards/decoy-of-the-undercity'
-import card204 from '@/app/(protected)/(cards)/cards/devout-bell'
-import card205 from '@/app/(protected)/(cards)/cards/devout-fury'
-import card206 from '@/app/(protected)/(cards)/cards/devout-haruspex'
-import card207 from '@/app/(protected)/(cards)/cards/devout-prayer-staff'
-import card208 from '@/app/(protected)/(cards)/cards/devout-pythia'
-import card209 from '@/app/(protected)/(cards)/cards/devout-saddle'
-import card210 from '@/app/(protected)/(cards)/cards/dilophosaur-of-the-silent-trail'
-import card211 from '@/app/(protected)/(cards)/cards/dire-wolf-of-amber'
-import card212 from '@/app/(protected)/(cards)/cards/dire-wolf-of-the-fang'
-import card213 from '@/app/(protected)/(cards)/cards/dire-wolf-of-the-first-fire'
-import card214 from '@/app/(protected)/(cards)/cards/disruptor-field'
-import card215 from '@/app/(protected)/(cards)/cards/doomsayer-of-rot'
-import card216 from '@/app/(protected)/(cards)/cards/dormant-sentinel-awakened'
-import card217 from '@/app/(protected)/(cards)/cards/dormant-sentinel'
-import card218 from '@/app/(protected)/(cards)/cards/drake-of-the-tower'
-import card219 from '@/app/(protected)/(cards)/cards/dreadnought-of-the-great-forge'
-import card220 from '@/app/(protected)/(cards)/cards/dreadnought-of-the-workshop'
-import card221 from '@/app/(protected)/(cards)/cards/dreaming-fury'
-import card222 from '@/app/(protected)/(cards)/cards/dreaming-pyre'
-import card223 from '@/app/(protected)/(cards)/cards/dreaming-pythia'
-import card224 from '@/app/(protected)/(cards)/cards/dreaming-seer'
-import card225 from '@/app/(protected)/(cards)/cards/drone-of-the-datastream'
-import card226 from '@/app/(protected)/(cards)/cards/dryad-of-the-archmage'
-import card227 from '@/app/(protected)/(cards)/cards/dusk-raider'
-import card228 from '@/app/(protected)/(cards)/cards/echo-the-spirit-crow'
-import card229 from '@/app/(protected)/(cards)/cards/echoes-of-the-pile'
-import card230 from '@/app/(protected)/(cards)/cards/eclipse-assassin'
-import card231 from '@/app/(protected)/(cards)/cards/eclipse-sigil'
-import card232 from '@/app/(protected)/(cards)/cards/eclipse-witch'
-import card233 from '@/app/(protected)/(cards)/cards/electric-glitch'
-import card234 from '@/app/(protected)/(cards)/cards/electric-mech'
-import card235 from '@/app/(protected)/(cards)/cards/elk-of-the-wilds'
-import card236 from '@/app/(protected)/(cards)/cards/ember-gargoyle'
-import card237 from '@/app/(protected)/(cards)/cards/ember-of-the-rift'
-import card238 from '@/app/(protected)/(cards)/cards/emergency-reboot'
-import card239 from '@/app/(protected)/(cards)/cards/empowerment-of-the-dawnbell'
-import card240 from '@/app/(protected)/(cards)/cards/empowerment-of-the-last-stand'
-import card241 from '@/app/(protected)/(cards)/cards/empowerment-of-the-warlord'
-import card242 from '@/app/(protected)/(cards)/cards/enchanted-cryomancer'
-import card243 from '@/app/(protected)/(cards)/cards/enchanted-shot'
-import card244 from '@/app/(protected)/(cards)/cards/enchanted-wyvern'
-import card245 from '@/app/(protected)/(cards)/cards/enchantress-of-runes'
-import card246 from '@/app/(protected)/(cards)/cards/enchantress-of-the-archmage'
-import card247 from '@/app/(protected)/(cards)/cards/enchantress-of-the-tower'
-import card248 from '@/app/(protected)/(cards)/cards/encrypted-mech'
-import card249 from '@/app/(protected)/(cards)/cards/encrypted-monolith'
-import card250 from '@/app/(protected)/(cards)/cards/encrypted-street-samurai'
-import card251 from '@/app/(protected)/(cards)/cards/encrypted-thug'
-import card252 from '@/app/(protected)/(cards)/cards/endless-plan'
-import card253 from '@/app/(protected)/(cards)/cards/endless-tentacle'
-import card254 from '@/app/(protected)/(cards)/cards/endless-voidcaller'
-import card255 from '@/app/(protected)/(cards)/cards/eternal-haruspex'
-import card256 from '@/app/(protected)/(cards)/cards/ethereal-apprentice'
-import card257 from '@/app/(protected)/(cards)/cards/ethereal-basilisk'
-import card258 from '@/app/(protected)/(cards)/cards/ethereal-beacon'
-import card259 from '@/app/(protected)/(cards)/cards/ethereal-cockatrice'
-import card260 from '@/app/(protected)/(cards)/cards/ethereal-runecarver'
-import card261 from '@/app/(protected)/(cards)/cards/ethereal-terminal'
-import card262 from '@/app/(protected)/(cards)/cards/executioners-gauntlets'
-import card263 from '@/app/(protected)/(cards)/cards/experimental-aeronaut'
-import card264 from '@/app/(protected)/(cards)/cards/fae-channeler'
-import card265 from '@/app/(protected)/(cards)/cards/faithful-amulet'
-import card266 from '@/app/(protected)/(cards)/cards/faithful-bomb'
-import card267 from '@/app/(protected)/(cards)/cards/faithful-cartographer'
-import card268 from '@/app/(protected)/(cards)/cards/faithful-moment'
-import card269 from '@/app/(protected)/(cards)/cards/faithful-wanderer'
-import card270 from '@/app/(protected)/(cards)/cards/fang-the-sabertooth'
-import card271 from '@/app/(protected)/(cards)/cards/feral-healer'
-import card272 from '@/app/(protected)/(cards)/cards/firedrake-of-the-arcanum'
-import card273 from '@/app/(protected)/(cards)/cards/firedrake-of-the-moon'
-import card274 from '@/app/(protected)/(cards)/cards/firedrake-of-the-tower'
-import card275 from '@/app/(protected)/(cards)/cards/firewall-implant'
-import card276 from '@/app/(protected)/(cards)/cards/firmware-update'
-import card277 from '@/app/(protected)/(cards)/cards/fixer-of-the-datastream'
-import card278 from '@/app/(protected)/(cards)/cards/fixer-of-the-mainframe'
-import card279 from '@/app/(protected)/(cards)/cards/fixer-of-the-undercity'
-import card280 from '@/app/(protected)/(cards)/cards/flail-of-the-vanguard'
-import card281 from '@/app/(protected)/(cards)/cards/flaming-oil'
-import card282 from '@/app/(protected)/(cards)/cards/flask-of-dawn'
-import card283 from '@/app/(protected)/(cards)/cards/flask-of-dusk'
-import card284 from '@/app/(protected)/(cards)/cards/flask-of-the-wanderer'
-import card285 from '@/app/(protected)/(cards)/cards/flickering-bolt'
-import card286 from '@/app/(protected)/(cards)/cards/flickering-daze'
-import card287 from '@/app/(protected)/(cards)/cards/flickering-frost-wyrm'
-import card288 from '@/app/(protected)/(cards)/cards/flickering-mantle'
-import card289 from '@/app/(protected)/(cards)/cards/flickering-mist'
-import card290 from '@/app/(protected)/(cards)/cards/flickering-muster'
-import card291 from '@/app/(protected)/(cards)/cards/flickering-rust'
-import card292 from '@/app/(protected)/(cards)/cards/flickering-stance'
-import card293 from '@/app/(protected)/(cards)/cards/flickering-ward'
-import card294 from '@/app/(protected)/(cards)/cards/focus-of-lightning'
-import card295 from '@/app/(protected)/(cards)/cards/forbidden-lands-map'
-import card296 from '@/app/(protected)/(cards)/cards/foreman-of-gears'
-import card297 from '@/app/(protected)/(cards)/cards/forest-wrath-mantle'
-import card298 from '@/app/(protected)/(cards)/cards/forgotten-king-crypt'
-import card299 from '@/app/(protected)/(cards)/cards/forked-lightning'
-import card300 from '@/app/(protected)/(cards)/cards/form-ranks'
-import card301 from '@/app/(protected)/(cards)/cards/forsaken-resurrection'
-import card302 from '@/app/(protected)/(cards)/cards/forsaken-zombie'
-import card303 from '@/app/(protected)/(cards)/cards/frost-circlet'
-import card304 from '@/app/(protected)/(cards)/cards/frost-of-grace'
-import card305 from '@/app/(protected)/(cards)/cards/frost-of-ruin'
-import card306 from '@/app/(protected)/(cards)/cards/frost-of-the-arcanum'
-import card307 from '@/app/(protected)/(cards)/cards/frost-of-the-hawk'
-import card308 from '@/app/(protected)/(cards)/cards/frost-of-the-oracle'
-import card309 from '@/app/(protected)/(cards)/cards/frost-of-the-pack'
-import card310 from '@/app/(protected)/(cards)/cards/frost-storm'
-import card311 from '@/app/(protected)/(cards)/cards/frozen-bolt'
-import card312 from '@/app/(protected)/(cards)/cards/frozen-wand'
-import card313 from '@/app/(protected)/(cards)/cards/frozen-ward'
-import card314 from '@/app/(protected)/(cards)/cards/furious-banner'
-import card315 from '@/app/(protected)/(cards)/cards/furious-chrononaut'
-import card316 from '@/app/(protected)/(cards)/cards/furious-sabotage'
-import card317 from '@/app/(protected)/(cards)/cards/gadgeteer-of-steam'
-import card318 from '@/app/(protected)/(cards)/cards/gathering-of-flame'
-import card319 from '@/app/(protected)/(cards)/cards/gathering-of-lightning'
-import card320 from '@/app/(protected)/(cards)/cards/gear-reliquary'
-import card321 from '@/app/(protected)/(cards)/cards/gearwright-artisan'
-import card322 from '@/app/(protected)/(cards)/cards/gentle-balm'
-import card323 from '@/app/(protected)/(cards)/cards/gentle-banner'
-import card324 from '@/app/(protected)/(cards)/cards/gentle-bard'
-import card325 from '@/app/(protected)/(cards)/cards/gentle-return'
-import card326 from '@/app/(protected)/(cards)/cards/gentle-ward'
-import card327 from '@/app/(protected)/(cards)/cards/ghost-of-the-mainframe'
-import card328 from '@/app/(protected)/(cards)/cards/ghoul-of-mercy'
-import card329 from '@/app/(protected)/(cards)/cards/gideons-hammer'
-import card330 from '@/app/(protected)/(cards)/cards/gleaming-wyvern'
-import card331 from '@/app/(protected)/(cards)/cards/glitched-glitch'
-import card332 from '@/app/(protected)/(cards)/cards/glitched-plan'
-import card333 from '@/app/(protected)/(cards)/cards/glyptodon-of-the-volcano'
-import card334 from '@/app/(protected)/(cards)/cards/gorraks-cave-bear'
-import card335 from '@/app/(protected)/(cards)/cards/gorraks-recurve-bow'
-import card336 from '@/app/(protected)/(cards)/cards/grave-hound-of-grace'
-import card337 from '@/app/(protected)/(cards)/cards/grave-pact'
-import card338 from '@/app/(protected)/(cards)/cards/grave-tyrant'
-import card339 from '@/app/(protected)/(cards)/cards/great-cog'
-import card340 from '@/app/(protected)/(cards)/cards/griffin-of-the-last-stand'
-import card341 from '@/app/(protected)/(cards)/cards/grim-collector'
-import card342 from '@/app/(protected)/(cards)/cards/grim-shot'
-import card343 from '@/app/(protected)/(cards)/cards/grim-skeleton'
-import card344 from '@/app/(protected)/(cards)/cards/grimoire-of-curses'
-import card345 from '@/app/(protected)/(cards)/cards/guard-of-the-ancestors'
-import card346 from '@/app/(protected)/(cards)/cards/guard-of-the-warlord'
-import card347 from '@/app/(protected)/(cards)/cards/guardian-spirit'
-import card348 from '@/app/(protected)/(cards)/cards/halberd-of-valor'
-import card349 from '@/app/(protected)/(cards)/cards/hallowed-battle-cry'
-import card350 from '@/app/(protected)/(cards)/cards/hallowed-deserter'
-import card351 from '@/app/(protected)/(cards)/cards/hallowed-dream-reader'
-import card352 from '@/app/(protected)/(cards)/cards/hallowed-revenant'
-import card353 from '@/app/(protected)/(cards)/cards/harpoon-of-the-ambush'
-import card354 from '@/app/(protected)/(cards)/cards/harpoon-of-the-quarry'
-import card355 from '@/app/(protected)/(cards)/cards/hatchet-of-dawn'
-import card356 from '@/app/(protected)/(cards)/cards/healing-amulet'
-import card357 from '@/app/(protected)/(cards)/cards/healing-muster'
-import card358 from '@/app/(protected)/(cards)/cards/healing-prayer'
-import card359 from '@/app/(protected)/(cards)/cards/heart-of-the-volcano'
-import card360 from '@/app/(protected)/(cards)/cards/herald-of-first-light'
-import card361 from '@/app/(protected)/(cards)/cards/heros-laurel'
-import card362 from '@/app/(protected)/(cards)/cards/hex-of-dawn'
-import card363 from '@/app/(protected)/(cards)/cards/hex-of-lightning'
-import card364 from '@/app/(protected)/(cards)/cards/hex-of-runes'
-import card365 from '@/app/(protected)/(cards)/cards/hex-of-steel'
-import card366 from '@/app/(protected)/(cards)/cards/hex-of-the-enchanted-wood'
-import card367 from '@/app/(protected)/(cards)/cards/hex-of-the-hunt'
-import card368 from '@/app/(protected)/(cards)/cards/hex-of-the-oracle'
-import card369 from '@/app/(protected)/(cards)/cards/hex-of-thorns'
-import card370 from '@/app/(protected)/(cards)/cards/hex-of-weakness'
-import card371 from '@/app/(protected)/(cards)/cards/hollow-vision'
-import card372 from '@/app/(protected)/(cards)/cards/hollow-void-spawn'
-import card373 from '@/app/(protected)/(cards)/cards/holo-decoy'
-import card374 from '@/app/(protected)/(cards)/cards/holo-mech'
-import card375 from '@/app/(protected)/(cards)/cards/holo-secret'
-import card376 from '@/app/(protected)/(cards)/cards/hoplite-conscript'
-import card377 from '@/app/(protected)/(cards)/cards/hostile-firmware'
-import card378 from '@/app/(protected)/(cards)/cards/hostile-takeover'
-import card379 from '@/app/(protected)/(cards)/cards/hourglass-of-ice'
-import card380 from '@/app/(protected)/(cards)/cards/hourglass-of-storms'
-import card381 from '@/app/(protected)/(cards)/cards/hourglass-shard-of-borrowed-hours'
-import card382 from '@/app/(protected)/(cards)/cards/hungry-banner'
-import card383 from '@/app/(protected)/(cards)/cards/hungry-blessing'
-import card384 from '@/app/(protected)/(cards)/cards/hungry-cave-painter'
-import card385 from '@/app/(protected)/(cards)/cards/hunters-snare'
-import card386 from '@/app/(protected)/(cards)/cards/huntmistress'
-import card387 from '@/app/(protected)/(cards)/cards/hydra-of-the-senate'
-import card388 from '@/app/(protected)/(cards)/cards/ilyra-starweaver'
-import card389 from '@/app/(protected)/(cards)/cards/ilyras-slash'
-import card390 from '@/app/(protected)/(cards)/cards/imperial-arsenal'
-import card391 from '@/app/(protected)/(cards)/cards/imperial-charioteer'
-import card392 from '@/app/(protected)/(cards)/cards/imperial-haruspex'
-import card393 from '@/app/(protected)/(cards)/cards/imperial-horn'
-import card394 from '@/app/(protected)/(cards)/cards/implant-clinic'
-import card395 from '@/app/(protected)/(cards)/cards/implant-of-spirits'
-import card396 from '@/app/(protected)/(cards)/cards/implant-of-the-quarry'
-import card397 from '@/app/(protected)/(cards)/cards/infiltrator-of-midnight'
-import card398 from '@/app/(protected)/(cards)/cards/infiltrator-of-static'
-import card399 from '@/app/(protected)/(cards)/cards/infiltrator-of-the-ambush'
-import card400 from '@/app/(protected)/(cards)/cards/infiltrator-of-the-silent-trail'
-import card401 from '@/app/(protected)/(cards)/cards/insight-of-still-waters'
-import card402 from '@/app/(protected)/(cards)/cards/insight-of-the-warlord'
-import card403 from '@/app/(protected)/(cards)/cards/iris-shadehunter'
-import card404 from '@/app/(protected)/(cards)/cards/iron-gorgon'
-import card405 from '@/app/(protected)/(cards)/cards/iron-mark'
-import card406 from '@/app/(protected)/(cards)/cards/iron-terminal'
-import card407 from '@/app/(protected)/(cards)/cards/ironsteam-exosuit'
-import card408 from '@/app/(protected)/(cards)/cards/javelin-of-the-wilds'
-import card409 from '@/app/(protected)/(cards)/cards/jetpack-courier'
-import card410 from '@/app/(protected)/(cards)/cards/kades-cleaver'
-import card411 from '@/app/(protected)/(cards)/cards/kades-courier'
-import card412 from '@/app/(protected)/(cards)/cards/kazhuls-brontosaur'
-import card413 from '@/app/(protected)/(cards)/cards/kazhuls-longbow'
-import card414 from '@/app/(protected)/(cards)/cards/keen-eyed-blight'
-import card415 from '@/app/(protected)/(cards)/cards/keen-eyed-crossbow'
-import card416 from '@/app/(protected)/(cards)/cards/keen-eyed-daze'
-import card417 from '@/app/(protected)/(cards)/cards/keen-eyed-hide'
-import card418 from '@/app/(protected)/(cards)/cards/keen-eyed-secret'
-import card419 from '@/app/(protected)/(cards)/cards/kill-switch'
-import card420 from '@/app/(protected)/(cards)/cards/kite-shield-of-iron'
-import card421 from '@/app/(protected)/(cards)/cards/kite-shield-of-rage'
-import card422 from '@/app/(protected)/(cards)/cards/kora-wildfang'
-import card423 from '@/app/(protected)/(cards)/cards/koras-blowgun'
-import card424 from '@/app/(protected)/(cards)/cards/koras-hunting-call'
-import card425 from '@/app/(protected)/(cards)/cards/labrys-of-the-labyrinth'
-import card426 from '@/app/(protected)/(cards)/cards/lamplighter-of-the-crossroads'
-import card427 from '@/app/(protected)/(cards)/cards/lamplighter-of-the-dawnbell'
-import card428 from '@/app/(protected)/(cards)/cards/lamplighter-of-the-wanderer'
-import card429 from '@/app/(protected)/(cards)/cards/lamplighter-of-thorns'
-import card430 from '@/app/(protected)/(cards)/cards/lance-of-mana'
-import card431 from '@/app/(protected)/(cards)/cards/lance-of-runes'
-import card432 from '@/app/(protected)/(cards)/cards/lance-of-the-wilds'
-import card433 from '@/app/(protected)/(cards)/cards/lantern-of-flame'
-import card434 from '@/app/(protected)/(cards)/cards/lantern-of-the-foundry'
-import card435 from '@/app/(protected)/(cards)/cards/lantern-of-the-wanderer'
-import card436 from '@/app/(protected)/(cards)/cards/lantern-staff-of-mercy'
-import card437 from '@/app/(protected)/(cards)/cards/lantern-staff-of-renewal'
-import card438 from '@/app/(protected)/(cards)/cards/lantern-staff-of-the-dawnbell'
-import card439 from '@/app/(protected)/(cards)/cards/laureled-dream-reader'
-import card440 from '@/app/(protected)/(cards)/cards/laureled-sentinel'
-import card441 from '@/app/(protected)/(cards)/cards/lava-jackal'
-import card442 from '@/app/(protected)/(cards)/cards/learned-cryomancer'
-import card443 from '@/app/(protected)/(cards)/cards/learned-mist'
-import card444 from '@/app/(protected)/(cards)/cards/learned-wyvern'
-import card445 from '@/app/(protected)/(cards)/cards/leech-of-lost-time'
-import card446 from '@/app/(protected)/(cards)/cards/leech-of-mercy'
-import card447 from '@/app/(protected)/(cards)/cards/leech-of-runes'
-import card448 from '@/app/(protected)/(cards)/cards/leech-of-the-quarry'
-import card449 from '@/app/(protected)/(cards)/cards/legate-varro'
-import card450 from '@/app/(protected)/(cards)/cards/legion-shield'
-import card451 from '@/app/(protected)/(cards)/cards/legion-smith'
-import card452 from '@/app/(protected)/(cards)/cards/legion-war-banner'
-import card453 from '@/app/(protected)/(cards)/cards/leviathan-of-frozen-time'
-import card454 from '@/app/(protected)/(cards)/cards/lich-apprentice'
-import card455 from '@/app/(protected)/(cards)/cards/lich-of-the-hollow-bell'
-import card456 from '@/app/(protected)/(cards)/cards/lightbringer-squire'
-import card457 from '@/app/(protected)/(cards)/cards/lone-wolf-pelt'
-import card458 from '@/app/(protected)/(cards)/cards/lonely-howl'
-import card459 from '@/app/(protected)/(cards)/cards/longbow-of-the-hawk'
-import card460 from '@/app/(protected)/(cards)/cards/longbow-of-the-silent-trail'
-import card461 from '@/app/(protected)/(cards)/cards/lost-chrononaut'
-import card462 from '@/app/(protected)/(cards)/cards/lost-stance'
-import card463 from '@/app/(protected)/(cards)/cards/lost-vision'
-import card464 from '@/app/(protected)/(cards)/cards/loyal-charioteer'
-import card465 from '@/app/(protected)/(cards)/cards/loyal-gorgon'
-import card466 from '@/app/(protected)/(cards)/cards/lucky-blessing'
-import card467 from '@/app/(protected)/(cards)/cards/lucky-shrine'
-import card468 from '@/app/(protected)/(cards)/cards/lucky-stasis'
-import card469 from '@/app/(protected)/(cards)/cards/luminous-resurrection'
-import card470 from '@/app/(protected)/(cards)/cards/luminous-squire'
-import card471 from '@/app/(protected)/(cards)/cards/machinist-of-brass'
-import card472 from '@/app/(protected)/(cards)/cards/machinist-of-the-foundry'
-import card473 from '@/app/(protected)/(cards)/cards/magma-brute-of-mana'
-import card474 from '@/app/(protected)/(cards)/cards/magma-brute-of-the-long-road'
-import card475 from '@/app/(protected)/(cards)/cards/malachar-the-unmade'
-import card476 from '@/app/(protected)/(cards)/cards/malachars-blast'
-import card477 from '@/app/(protected)/(cards)/cards/mammoth-of-the-hunt'
-import card478 from '@/app/(protected)/(cards)/cards/mana-bound-mine'
-import card479 from '@/app/(protected)/(cards)/cards/mana-bound-pyromancer'
-import card480 from '@/app/(protected)/(cards)/cards/manacle-of-the-hawk'
-import card481 from '@/app/(protected)/(cards)/cards/map-of-the-long-road'
-import card482 from '@/app/(protected)/(cards)/cards/map-of-the-wanderer'
-import card483 from '@/app/(protected)/(cards)/cards/marble-fury'
-import card484 from '@/app/(protected)/(cards)/cards/mark-of-the-doomed'
-import card485 from '@/app/(protected)/(cards)/cards/master-forger'
-import card486 from '@/app/(protected)/(cards)/cards/matriarch-of-the-last-herd'
-import card487 from '@/app/(protected)/(cards)/cards/maw-of-the-endless-night'
-import card488 from '@/app/(protected)/(cards)/cards/maw-the-elder-rex'
-import card489 from '@/app/(protected)/(cards)/cards/memory-core'
-import card490 from '@/app/(protected)/(cards)/cards/mending-of-light'
-import card491 from '@/app/(protected)/(cards)/cards/mending-of-mercy'
-import card492 from '@/app/(protected)/(cards)/cards/mercenary-of-borrowed-hours'
-import card493 from '@/app/(protected)/(cards)/cards/mercenary-of-the-crossroads'
-import card494 from '@/app/(protected)/(cards)/cards/mercenary-of-the-wanderer'
-import card495 from '@/app/(protected)/(cards)/cards/midnight-bargain'
-import card496 from '@/app/(protected)/(cards)/cards/midnight-chrome-brawler'
-import card497 from '@/app/(protected)/(cards)/cards/midnight-countermeasure'
-import card498 from '@/app/(protected)/(cards)/cards/midnight-daze'
-import card499 from '@/app/(protected)/(cards)/cards/midnight-insignia'
-import card500 from '@/app/(protected)/(cards)/cards/midnight-mech'
-import card501 from '@/app/(protected)/(cards)/cards/might-of-iron'
-import card502 from '@/app/(protected)/(cards)/cards/might-of-light'
-import card503 from '@/app/(protected)/(cards)/cards/might-of-lost-time'
-import card504 from '@/app/(protected)/(cards)/cards/might-of-the-long-road'
-import card505 from '@/app/(protected)/(cards)/cards/might-of-the-tar-pits'
-import card506 from '@/app/(protected)/(cards)/cards/might-of-the-vanguard'
-import card507 from '@/app/(protected)/(cards)/cards/might-of-the-warlord'
-import card508 from '@/app/(protected)/(cards)/cards/might-of-valor'
-import card509 from '@/app/(protected)/(cards)/cards/molten-slag-automaton'
-import card510 from '@/app/(protected)/(cards)/cards/moonlit-basilisk'
-import card511 from '@/app/(protected)/(cards)/cards/moonlit-battlemage'
-import card512 from '@/app/(protected)/(cards)/cards/moonlit-wisp'
-import card513 from '@/app/(protected)/(cards)/cards/morgrath-lich-abbot'
-import card514 from '@/app/(protected)/(cards)/cards/morgraths-blast'
-import card515 from '@/app/(protected)/(cards)/cards/morgraths-satyr'
-import card516 from '@/app/(protected)/(cards)/cards/morning-star-pilgrim'
-import card517 from '@/app/(protected)/(cards)/cards/nameless-saddle'
-import card518 from '@/app/(protected)/(cards)/cards/nanite-swarm'
-import card519 from '@/app/(protected)/(cards)/cards/neon-mech'
-import card520 from '@/app/(protected)/(cards)/cards/neon-thug'
-import card521 from '@/app/(protected)/(cards)/cards/net-of-ice'
-import card522 from '@/app/(protected)/(cards)/cards/net-of-the-pack'
-import card523 from '@/app/(protected)/(cards)/cards/net-of-the-quarry'
-import card524 from '@/app/(protected)/(cards)/cards/net-of-the-volcano'
-import card525 from '@/app/(protected)/(cards)/cards/netrunner-of-the-grid'
-import card526 from '@/app/(protected)/(cards)/cards/netrunner-of-the-pack'
-import card527 from '@/app/(protected)/(cards)/cards/neural-hijack'
-import card528 from '@/app/(protected)/(cards)/cards/neural-implant'
-import card529 from '@/app/(protected)/(cards)/cards/night-ambusher'
-import card530 from '@/app/(protected)/(cards)/cards/night-prowler-suit'
-import card531 from '@/app/(protected)/(cards)/cards/nightmare-of-the-abyss'
-import card532 from '@/app/(protected)/(cards)/cards/nightmare-of-the-void'
-import card533 from '@/app/(protected)/(cards)/cards/nightwire-net'
-import card534 from '@/app/(protected)/(cards)/cards/nocturnal-call'
-import card535 from '@/app/(protected)/(cards)/cards/nocturnal-idol'
-import card536 from '@/app/(protected)/(cards)/cards/nocturnal-shot'
-import card537 from '@/app/(protected)/(cards)/cards/nocturnal-vest'
-import card538 from '@/app/(protected)/(cards)/cards/null-edge'
-import card539 from '@/app/(protected)/(cards)/cards/nymph-of-grace'
-import card540 from '@/app/(protected)/(cards)/cards/nymph-of-the-ancestors'
-import card541 from '@/app/(protected)/(cards)/cards/nymph-of-the-tower'
-import card542 from '@/app/(protected)/(cards)/cards/nysas-bow'
-import card543 from '@/app/(protected)/(cards)/cards/nyx-hollowsong'
-import card544 from '@/app/(protected)/(cards)/cards/nyxs-idol'
-import card545 from '@/app/(protected)/(cards)/cards/nyxs-lantern-of-return'
-import card546 from '@/app/(protected)/(cards)/cards/oath-of-the-dawn'
-import card547 from '@/app/(protected)/(cards)/cards/obelisk-of-flame'
-import card548 from '@/app/(protected)/(cards)/cards/obelisk-of-the-grave'
-import card549 from '@/app/(protected)/(cards)/cards/offering-lamb'
-import card550 from '@/app/(protected)/(cards)/cards/oiled-clockmaker'
-import card551 from '@/app/(protected)/(cards)/cards/oiled-monolith'
-import card552 from '@/app/(protected)/(cards)/cards/old-blessing'
-import card553 from '@/app/(protected)/(cards)/cards/old-cartographer'
-import card554 from '@/app/(protected)/(cards)/cards/old-chrononaut'
-import card555 from '@/app/(protected)/(cards)/cards/old-potion'
-import card556 from '@/app/(protected)/(cards)/cards/old-tusk'
-import card557 from '@/app/(protected)/(cards)/cards/omnigears-gyrocopter'
-import card558 from '@/app/(protected)/(cards)/cards/omnigears-hammer'
-import card559 from '@/app/(protected)/(cards)/cards/ooma-bonewhisper'
-import card560 from '@/app/(protected)/(cards)/cards/oomas-banner'
-import card561 from '@/app/(protected)/(cards)/cards/oomas-spirit-snare'
-import card562 from '@/app/(protected)/(cards)/cards/open-grimoire'
-import card563 from '@/app/(protected)/(cards)/cards/optic-implant'
-import card564 from '@/app/(protected)/(cards)/cards/orb-of-flame'
-import card565 from '@/app/(protected)/(cards)/cards/orb-of-storms'
-import card566 from '@/app/(protected)/(cards)/cards/ossuary-altar'
-import card567 from '@/app/(protected)/(cards)/cards/ossuary-knight'
-import card568 from '@/app/(protected)/(cards)/cards/overclock-chip'
-import card569 from '@/app/(protected)/(cards)/cards/overclock-gadget'
-import card570 from '@/app/(protected)/(cards)/cards/overclock-hacker'
-import card571 from '@/app/(protected)/(cards)/cards/overclocked-piston-titan'
-import card572 from '@/app/(protected)/(cards)/cards/overdriven-sentry-bot'
-import card573 from '@/app/(protected)/(cards)/cards/pain-for-power'
-import card574 from '@/app/(protected)/(cards)/cards/pale-voidcaller'
-import card575 from '@/app/(protected)/(cards)/cards/pale-zealot'
-import card576 from '@/app/(protected)/(cards)/cards/panopticon-feed'
-import card577 from '@/app/(protected)/(cards)/cards/parasite-code'
-import card578 from '@/app/(protected)/(cards)/cards/patchwork-armor-of-lost-time'
-import card579 from '@/app/(protected)/(cards)/cards/patented-tick'
-import card580 from '@/app/(protected)/(cards)/cards/patented-tripwire'
-import card581 from '@/app/(protected)/(cards)/cards/patient-bard'
-import card582 from '@/app/(protected)/(cards)/cards/patient-sabertooth'
-import card583 from '@/app/(protected)/(cards)/cards/patient-sabotage'
-import card584 from '@/app/(protected)/(cards)/cards/patient-vest'
-import card585 from '@/app/(protected)/(cards)/cards/pegasus-of-still-waters'
-import card586 from '@/app/(protected)/(cards)/cards/pegasus-of-the-tower'
-import card587 from '@/app/(protected)/(cards)/cards/phalanx-oath'
-import card588 from '@/app/(protected)/(cards)/cards/phalanx-of-bronze'
-import card589 from '@/app/(protected)/(cards)/cards/phalanx-of-steel'
-import card590 from '@/app/(protected)/(cards)/cards/phalanx-of-the-legion'
-import card591 from '@/app/(protected)/(cards)/cards/phalanx-of-the-warlord'
-import card592 from '@/app/(protected)/(cards)/cards/pickaxe-of-borrowed-hours'
-import card593 from '@/app/(protected)/(cards)/cards/pickaxe-of-lost-time'
-import card594 from '@/app/(protected)/(cards)/cards/pilgrim-of-dawn'
-import card595 from '@/app/(protected)/(cards)/cards/pilgrim-of-dusk'
-import card596 from '@/app/(protected)/(cards)/cards/pilgrim-of-ice'
-import card597 from '@/app/(protected)/(cards)/cards/pilgrim-of-the-crossroads'
-import card598 from '@/app/(protected)/(cards)/cards/pit-of-iron'
-import card599 from '@/app/(protected)/(cards)/cards/pit-of-spirits'
-import card600 from '@/app/(protected)/(cards)/cards/pixie-of-spirits'
-import card601 from '@/app/(protected)/(cards)/cards/pixie-of-the-ancestors'
-import card602 from '@/app/(protected)/(cards)/cards/plague-bearer'
-import card603 from '@/app/(protected)/(cards)/cards/plasma-arm'
-import card604 from '@/app/(protected)/(cards)/cards/plasma-colossus'
-import card605 from '@/app/(protected)/(cards)/cards/plate-of-rage'
-import card606 from '@/app/(protected)/(cards)/cards/plate-of-steel'
-import card607 from '@/app/(protected)/(cards)/cards/plate-of-the-last-stand'
-import card608 from '@/app/(protected)/(cards)/cards/plating-of-mana'
-import card609 from '@/app/(protected)/(cards)/cards/poisoned-gift'
-import card610 from '@/app/(protected)/(cards)/cards/portable-workshop'
-import card611 from '@/app/(protected)/(cards)/cards/praetor-sabina'
-import card612 from '@/app/(protected)/(cards)/cards/prayer-of-renewal'
-import card613 from '@/app/(protected)/(cards)/cards/precise-clockmaker'
-import card614 from '@/app/(protected)/(cards)/cards/pressure-valve'
-import card615 from '@/app/(protected)/(cards)/cards/prismatic-battlemage'
-import card616 from '@/app/(protected)/(cards)/cards/prophet-of-the-labyrinth'
-import card617 from '@/app/(protected)/(cards)/cards/prototype-zero'
-import card618 from '@/app/(protected)/(cards)/cards/proud-gorgon'
-import card619 from '@/app/(protected)/(cards)/cards/pulse-blaster'
-import card620 from '@/app/(protected)/(cards)/cards/purge-protocol-bot'
-import card621 from '@/app/(protected)/(cards)/cards/queen-static'
-import card622 from '@/app/(protected)/(cards)/cards/queen-statics-blowgun'
-import card623 from '@/app/(protected)/(cards)/cards/queen-statics-gunslinger'
-import card624 from '@/app/(protected)/(cards)/cards/radiant-fury'
-import card625 from '@/app/(protected)/(cards)/cards/radiant-halo'
-import card626 from '@/app/(protected)/(cards)/cards/radiant-insignia'
-import card627 from '@/app/(protected)/(cards)/cards/radiant-stance'
-import card628 from '@/app/(protected)/(cards)/cards/radiant-zombie'
-import card629 from '@/app/(protected)/(cards)/cards/rally-of-grace'
-import card630 from '@/app/(protected)/(cards)/cards/rally-of-light'
-import card631 from '@/app/(protected)/(cards)/cards/rally-of-lost-time'
-import card632 from '@/app/(protected)/(cards)/cards/rally-of-steel'
-import card633 from '@/app/(protected)/(cards)/cards/rally-of-the-arcanum'
-import card634 from '@/app/(protected)/(cards)/cards/rally-of-the-hawk'
-import card635 from '@/app/(protected)/(cards)/cards/rally-of-the-hunt-moon'
-import card636 from '@/app/(protected)/(cards)/cards/rally-of-the-labyrinth'
-import card637 from '@/app/(protected)/(cards)/cards/rally-of-the-volcano'
-import card638 from '@/app/(protected)/(cards)/cards/rally-of-valor'
-import card639 from '@/app/(protected)/(cards)/cards/raptor-hatchling'
-import card640 from '@/app/(protected)/(cards)/cards/recirculation-core'
-import card641 from '@/app/(protected)/(cards)/cards/reckless-berserker'
-import card642 from '@/app/(protected)/(cards)/cards/recruit-of-the-warlord'
-import card643 from '@/app/(protected)/(cards)/cards/reflex-booster'
-import card644 from '@/app/(protected)/(cards)/cards/rejuvenation-pod'
-import card645 from '@/app/(protected)/(cards)/cards/rekindled-hope'
-import card646 from '@/app/(protected)/(cards)/cards/relentless-fury'
-import card647 from '@/app/(protected)/(cards)/cards/relentless-hitman'
-import card648 from '@/app/(protected)/(cards)/cards/relentless-rune'
-import card649 from '@/app/(protected)/(cards)/cards/relic-of-the-ancestors'
-import card650 from '@/app/(protected)/(cards)/cards/repair-bay'
-import card651 from '@/app/(protected)/(cards)/cards/respite-of-mercy'
-import card652 from '@/app/(protected)/(cards)/cards/respite-of-renewal'
-import card653 from '@/app/(protected)/(cards)/cards/respite-of-the-crossroads'
-import card654 from '@/app/(protected)/(cards)/cards/restless-banner'
-import card655 from '@/app/(protected)/(cards)/cards/restless-deserter'
-import card656 from '@/app/(protected)/(cards)/cards/restless-icicle'
-import card657 from '@/app/(protected)/(cards)/cards/restless-ration'
-import card658 from '@/app/(protected)/(cards)/cards/restless-wanderer'
-import card659 from '@/app/(protected)/(cards)/cards/retreat-order'
-import card660 from '@/app/(protected)/(cards)/cards/ridge-render'
-import card661 from '@/app/(protected)/(cards)/cards/rift-spark'
-import card662 from '@/app/(protected)/(cards)/cards/rift-titan'
-import card663 from '@/app/(protected)/(cards)/cards/rift-touched-idol'
-import card664 from '@/app/(protected)/(cards)/cards/rift-touched-squire'
-import card665 from '@/app/(protected)/(cards)/cards/rift-touched-wanderer'
-import card666 from '@/app/(protected)/(cards)/cards/risen-skeleton'
-import card667 from '@/app/(protected)/(cards)/cards/rite-of-ashes'
-import card668 from '@/app/(protected)/(cards)/cards/ritual-dagger'
-import card669 from '@/app/(protected)/(cards)/cards/ritualist-of-ash'
-import card670 from '@/app/(protected)/(cards)/cards/riveted-blessing'
-import card671 from '@/app/(protected)/(cards)/cards/riveted-tick'
-import card672 from '@/app/(protected)/(cards)/cards/rod-of-ruin'
-import card673 from '@/app/(protected)/(cards)/cards/rot-wave'
-import card674 from '@/app/(protected)/(cards)/cards/rotting-eye-of-nothing'
-import card675 from '@/app/(protected)/(cards)/cards/rotting-hierophant'
-import card676 from '@/app/(protected)/(cards)/cards/rotting-zombie'
-import card677 from '@/app/(protected)/(cards)/cards/runic-pyromancer'
-import card678 from '@/app/(protected)/(cards)/cards/rusty-sabotage'
-import card679 from '@/app/(protected)/(cards)/cards/ryns-mace'
-import card680 from '@/app/(protected)/(cards)/cards/sabertooth-cub'
-import card681 from '@/app/(protected)/(cards)/cards/salve-of-the-wanderer'
-import card682 from '@/app/(protected)/(cards)/cards/sanctuary-bell'
-import card683 from '@/app/(protected)/(cards)/cards/sandstorm-of-dawn'
-import card684 from '@/app/(protected)/(cards)/cards/satyr-of-embers'
-import card685 from '@/app/(protected)/(cards)/cards/satyr-of-renewal'
-import card686 from '@/app/(protected)/(cards)/cards/saurian-bone-bow'
-import card687 from '@/app/(protected)/(cards)/cards/scarred-cave-painter'
-import card688 from '@/app/(protected)/(cards)/cards/scarred-raptor'
-import card689 from '@/app/(protected)/(cards)/cards/scarred-spearman'
-import card690 from '@/app/(protected)/(cards)/cards/scavenger-of-borrowed-hours'
-import card691 from '@/app/(protected)/(cards)/cards/scavenger-of-storms'
-import card692 from '@/app/(protected)/(cards)/cards/scavenger-of-the-ambush'
-import card693 from '@/app/(protected)/(cards)/cards/scavenger-of-the-crossroads'
-import card694 from '@/app/(protected)/(cards)/cards/scavenger-of-the-rift'
-import card695 from '@/app/(protected)/(cards)/cards/scepter-of-flame'
-import card696 from '@/app/(protected)/(cards)/cards/scepter-of-storms'
-import card697 from '@/app/(protected)/(cards)/cards/scholarly-daze'
-import card698 from '@/app/(protected)/(cards)/cards/scholarly-pyromancer'
-import card699 from '@/app/(protected)/(cards)/cards/scholarly-rust'
-import card700 from '@/app/(protected)/(cards)/cards/scholarly-stasis'
-import card701 from '@/app/(protected)/(cards)/cards/scrap-automaton'
-import card702 from '@/app/(protected)/(cards)/cards/scrap-collector'
-import card703 from '@/app/(protected)/(cards)/cards/scrap-down'
-import card704 from '@/app/(protected)/(cards)/cards/scrap-plate-of-the-rift'
-import card705 from '@/app/(protected)/(cards)/cards/scythe-of-the-last-dusk'
-import card706 from '@/app/(protected)/(cards)/cards/senate-archive'
-import card707 from '@/app/(protected)/(cards)/cards/serene-prayer-staff'
-import card708 from '@/app/(protected)/(cards)/cards/serene-return'
-import card709 from '@/app/(protected)/(cards)/cards/serene-rune'
-import card710 from '@/app/(protected)/(cards)/cards/serene-saddle'
-import card711 from '@/app/(protected)/(cards)/cards/serene-stance'
-import card712 from '@/app/(protected)/(cards)/cards/servo-legs'
-import card713 from '@/app/(protected)/(cards)/cards/shackle-of-dawn'
-import card714 from '@/app/(protected)/(cards)/cards/shackle-of-the-pack'
-import card715 from '@/app/(protected)/(cards)/cards/shade-of-dying-stars'
-import card716 from '@/app/(protected)/(cards)/cards/shadow-stalker'
-import card717 from '@/app/(protected)/(cards)/cards/shadow-tithe'
-import card718 from '@/app/(protected)/(cards)/cards/shadow-well'
-import card719 from '@/app/(protected)/(cards)/cards/sharp-blessing'
-import card720 from '@/app/(protected)/(cards)/cards/sharp-boar'
-import card721 from '@/app/(protected)/(cards)/cards/sharp-crossbow'
-import card722 from '@/app/(protected)/(cards)/cards/sharp-jerkin'
-import card723 from '@/app/(protected)/(cards)/cards/sharp-raptor'
-import card724 from '@/app/(protected)/(cards)/cards/shatter-of-the-long-road'
-import card725 from '@/app/(protected)/(cards)/cards/shock-gauntlet'
-import card726 from '@/app/(protected)/(cards)/cards/shroud-of-the-final-bell'
-import card727 from '@/app/(protected)/(cards)/cards/shroud-of-the-thousand'
-import card728 from '@/app/(protected)/(cards)/cards/signal-wraith'
-import card729 from '@/app/(protected)/(cards)/cards/signifer-lucius'
-import card730 from '@/app/(protected)/(cards)/cards/silent-contract'
-import card731 from '@/app/(protected)/(cards)/cards/silent-monolith'
-import card732 from '@/app/(protected)/(cards)/cards/silent-winter-scepter'
-import card733 from '@/app/(protected)/(cards)/cards/silk-wrap-of-ruin'
-import card734 from '@/app/(protected)/(cards)/cards/silver-sprite'
-import card735 from '@/app/(protected)/(cards)/cards/silver-wisp'
-import card736 from '@/app/(protected)/(cards)/cards/sky-tinker'
-import card737 from '@/app/(protected)/(cards)/cards/skyrend-quetzal'
-import card738 from '@/app/(protected)/(cards)/cards/slash-of-rot'
-import card739 from '@/app/(protected)/(cards)/cards/slash-of-the-last-stand'
-import card740 from '@/app/(protected)/(cards)/cards/slash-of-the-long-road'
-import card741 from '@/app/(protected)/(cards)/cards/sling-of-thorns'
-import card742 from '@/app/(protected)/(cards)/cards/slinger-of-bronze'
-import card743 from '@/app/(protected)/(cards)/cards/slinger-of-the-sun-temple'
-import card744 from '@/app/(protected)/(cards)/cards/snare-of-dusk'
-import card745 from '@/app/(protected)/(cards)/cards/snare-of-embers'
-import card746 from '@/app/(protected)/(cards)/cards/snare-of-rage'
-import card747 from '@/app/(protected)/(cards)/cards/snare-of-the-ambush'
-import card748 from '@/app/(protected)/(cards)/cards/snare-of-the-rift'
-import card749 from '@/app/(protected)/(cards)/cards/snare-of-the-wilds'
-import card750 from '@/app/(protected)/(cards)/cards/solar-archer'
-import card751 from '@/app/(protected)/(cards)/cards/solar-idol'
-import card752 from '@/app/(protected)/(cards)/cards/solar-muster'
-import card753 from '@/app/(protected)/(cards)/cards/soul-harvester'
-import card754 from '@/app/(protected)/(cards)/cards/soul-leech'
-import card755 from '@/app/(protected)/(cards)/cards/soul-tithe'
-import card756 from '@/app/(protected)/(cards)/cards/soulreaper-scythe'
-import card757 from '@/app/(protected)/(cards)/cards/soulseeker-bow'
-import card758 from '@/app/(protected)/(cards)/cards/spark-of-dusk'
-import card759 from '@/app/(protected)/(cards)/cards/spark-of-the-crossroads'
-import card760 from '@/app/(protected)/(cards)/cards/spider-engine-of-the-foundry'
-import card761 from '@/app/(protected)/(cards)/cards/spike-of-storms'
-import card762 from '@/app/(protected)/(cards)/cards/spike-of-the-ambush'
-import card763 from '@/app/(protected)/(cards)/cards/spike-of-the-comet'
-import card764 from '@/app/(protected)/(cards)/cards/spike-of-the-hawk'
-import card765 from '@/app/(protected)/(cards)/cards/spike-of-the-hunt'
-import card766 from '@/app/(protected)/(cards)/cards/spike-of-the-oracle'
-import card767 from '@/app/(protected)/(cards)/cards/spike-of-the-wanderer'
-import card768 from '@/app/(protected)/(cards)/cards/spike-pit'
-import card769 from '@/app/(protected)/(cards)/cards/spinosaur-of-the-hunt'
-import card770 from '@/app/(protected)/(cards)/cards/spinosaur-of-the-tar-pits'
-import card771 from '@/app/(protected)/(cards)/cards/spirit-bound-bell'
-import card772 from '@/app/(protected)/(cards)/cards/spirit-bound-disarm'
-import card773 from '@/app/(protected)/(cards)/cards/spirit-bound-shroud'
-import card774 from '@/app/(protected)/(cards)/cards/spiteful-skeleton'
-import card775 from '@/app/(protected)/(cards)/cards/staff-of-the-long-winter'
-import card776 from '@/app/(protected)/(cards)/cards/stalkers-eye'
-import card777 from '@/app/(protected)/(cards)/cards/stalking-blight'
-import card778 from '@/app/(protected)/(cards)/cards/stalking-fortune-teller'
-import card779 from '@/app/(protected)/(cards)/cards/stalwart-battle-cry'
-import card780 from '@/app/(protected)/(cards)/cards/stalwart-saddle'
-import card781 from '@/app/(protected)/(cards)/cards/stalwart-street-samurai'
-import card782 from '@/app/(protected)/(cards)/cards/standard-bearer-of-the-last-stand'
-import card783 from '@/app/(protected)/(cards)/cards/standard-bearer-of-the-laurel'
-import card784 from '@/app/(protected)/(cards)/cards/stardust-drill'
-import card785 from '@/app/(protected)/(cards)/cards/starlit-dragon'
-import card786 from '@/app/(protected)/(cards)/cards/starving-spawn'
-import card787 from '@/app/(protected)/(cards)/cards/starweavers-astrolabe'
-import card788 from '@/app/(protected)/(cards)/cards/steam-exosuit'
-import card789 from '@/app/(protected)/(cards)/cards/steam-turret'
-import card790 from '@/app/(protected)/(cards)/cards/stegosaur-of-the-first-fire'
-import card791 from '@/app/(protected)/(cards)/cards/stegosaur-of-the-hunt'
-import card792 from '@/app/(protected)/(cards)/cards/sting-of-the-silent-trail'
-import card793 from '@/app/(protected)/(cards)/cards/stole-of-light'
-import card794 from '@/app/(protected)/(cards)/cards/stole-of-renewal'
-import card795 from '@/app/(protected)/(cards)/cards/stone-golem-of-dawn'
-import card796 from '@/app/(protected)/(cards)/cards/stone-golem-of-lightning'
-import card797 from '@/app/(protected)/(cards)/cards/stone-golem-of-mana'
-import card798 from '@/app/(protected)/(cards)/cards/stonehide-wolf'
-import card799 from '@/app/(protected)/(cards)/cards/storm-called-cartographer'
-import card800 from '@/app/(protected)/(cards)/cards/storm-called-strike'
-import card801 from '@/app/(protected)/(cards)/cards/storm-plate'
-import card802 from '@/app/(protected)/(cards)/cards/stray-cartographer'
-import card803 from '@/app/(protected)/(cards)/cards/stray-fury'
-import card804 from '@/app/(protected)/(cards)/cards/stray-leather-coat'
-import card805 from '@/app/(protected)/(cards)/cards/stray-strike'
-import card806 from '@/app/(protected)/(cards)/cards/street-surgeon'
-import card807 from '@/app/(protected)/(cards)/cards/study-of-dawn'
-import card808 from '@/app/(protected)/(cards)/cards/study-of-flame'
-import card809 from '@/app/(protected)/(cards)/cards/subdermal-mesh'
-import card810 from '@/app/(protected)/(cards)/cards/sudden-sprout'
-import card811 from '@/app/(protected)/(cards)/cards/summons-of-steam'
-import card812 from '@/app/(protected)/(cards)/cards/summons-of-the-wilds'
-import card813 from '@/app/(protected)/(cards)/cards/sundial-of-borrowed-hours'
-import card814 from '@/app/(protected)/(cards)/cards/sundial-of-the-last-hour'
-import card815 from '@/app/(protected)/(cards)/cards/sunlit-chaplain'
-import card816 from '@/app/(protected)/(cards)/cards/sure-bite'
-import card817 from '@/app/(protected)/(cards)/cards/swift-pterodon'
-import card818 from '@/app/(protected)/(cards)/cards/swift-stonethrower'
-import card819 from '@/app/(protected)/(cards)/cards/talos-of-the-laurel'
-import card820 from '@/app/(protected)/(cards)/cards/tar-pit-trapper'
-import card821 from '@/app/(protected)/(cards)/cards/tar-soaked-ankylosaur'
-import card822 from '@/app/(protected)/(cards)/cards/tar-soaked-pterodon'
-import card823 from '@/app/(protected)/(cards)/cards/tar-soaked-sabertooth'
-import card824 from '@/app/(protected)/(cards)/cards/targeting-chip'
-import card825 from '@/app/(protected)/(cards)/cards/taurons-halberd'
-import card826 from '@/app/(protected)/(cards)/cards/taurons-prophet'
-import card827 from '@/app/(protected)/(cards)/cards/temper-the-steel'
-import card828 from '@/app/(protected)/(cards)/cards/tempest-of-the-arcanum'
-import card829 from '@/app/(protected)/(cards)/cards/temple-keeper-of-the-laurel'
-import card830 from '@/app/(protected)/(cards)/cards/temple-keeper-of-the-sun-temple'
-import card831 from '@/app/(protected)/(cards)/cards/the-astronomers-dryad'
-import card832 from '@/app/(protected)/(cards)/cards/the-astronomers-lance'
-import card833 from '@/app/(protected)/(cards)/cards/the-copperwick-engine'
-import card834 from '@/app/(protected)/(cards)/cards/the-dawn-angel'
-import card835 from '@/app/(protected)/(cards)/cards/the-dying-star'
-import card836 from '@/app/(protected)/(cards)/cards/thief-of-dusk'
-import card837 from '@/app/(protected)/(cards)/cards/thunderhead-of-dawn'
-import card838 from '@/app/(protected)/(cards)/cards/thunderhead-of-dusk'
-import card839 from '@/app/(protected)/(cards)/cards/thunderhead-of-the-comet'
-import card840 from '@/app/(protected)/(cards)/cards/thundering-gatherer'
-import card841 from '@/app/(protected)/(cards)/cards/thundering-raptor'
-import card842 from '@/app/(protected)/(cards)/cards/thundering-sabertooth'
-import card843 from '@/app/(protected)/(cards)/cards/tide-of-souls'
-import card844 from '@/app/(protected)/(cards)/cards/time-plague'
-import card845 from '@/app/(protected)/(cards)/cards/timeless-fortune-teller'
-import card846 from '@/app/(protected)/(cards)/cards/timeless-gust'
-import card847 from '@/app/(protected)/(cards)/cards/timeless-icicle'
-import card848 from '@/app/(protected)/(cards)/cards/timeless-rune'
-import card849 from '@/app/(protected)/(cards)/cards/timeless-tick'
-import card850 from '@/app/(protected)/(cards)/cards/timeless-tide'
-import card851 from '@/app/(protected)/(cards)/cards/timeless-wanderer'
-import card852 from '@/app/(protected)/(cards)/cards/tin-scout'
-import card853 from '@/app/(protected)/(cards)/cards/tireless-zeppelin'
-import card854 from '@/app/(protected)/(cards)/cards/titan-of-valor'
-import card855 from '@/app/(protected)/(cards)/cards/tome-of-endings'
-import card856 from '@/app/(protected)/(cards)/cards/tonic-of-the-wanderer'
-import card857 from '@/app/(protected)/(cards)/cards/torque-wrench'
-import card858 from '@/app/(protected)/(cards)/cards/totem-of-coal'
-import card859 from '@/app/(protected)/(cards)/cards/totem-of-the-herd'
-import card860 from '@/app/(protected)/(cards)/cards/tower-apprentice'
-import card861 from '@/app/(protected)/(cards)/cards/towering-boss'
-import card862 from '@/app/(protected)/(cards)/cards/towering-disarm'
-import card863 from '@/app/(protected)/(cards)/cards/towering-mace'
-import card864 from '@/app/(protected)/(cards)/cards/toxic-cloud'
-import card865 from '@/app/(protected)/(cards)/cards/toxin-of-midnight'
-import card866 from '@/app/(protected)/(cards)/cards/toxin-of-pistons'
-import card867 from '@/app/(protected)/(cards)/cards/tracking-countermeasure'
-import card868 from '@/app/(protected)/(cards)/cards/tracking-dagger'
-import card869 from '@/app/(protected)/(cards)/cards/tracking-horn'
-import card870 from '@/app/(protected)/(cards)/cards/tracking-stasis'
-import card871 from '@/app/(protected)/(cards)/cards/tracking-vest'
-import card872 from '@/app/(protected)/(cards)/cards/tracking-woolly-rhino'
-import card873 from '@/app/(protected)/(cards)/cards/triceratops-of-the-herd'
-import card874 from '@/app/(protected)/(cards)/cards/trojan-virus'
-import card875 from '@/app/(protected)/(cards)/cards/twilight-cryomancer'
-import card876 from '@/app/(protected)/(cards)/cards/unbound-hierophant'
-import card877 from '@/app/(protected)/(cards)/cards/unbound-ruin'
-import card878 from '@/app/(protected)/(cards)/cards/unbroken-bond'
-import card879 from '@/app/(protected)/(cards)/cards/unbroken-hitman'
-import card880 from '@/app/(protected)/(cards)/cards/unbroken-merchant'
-import card881 from '@/app/(protected)/(cards)/cards/unbroken-plan'
-import card882 from '@/app/(protected)/(cards)/cards/unstable-shard'
-import card883 from '@/app/(protected)/(cards)/cards/unyielding-charioteer'
-import card884 from '@/app/(protected)/(cards)/cards/unyielding-trap'
-import card885 from '@/app/(protected)/(cards)/cards/upgrade-broker'
-import card886 from '@/app/(protected)/(cards)/cards/uprooting-dagger'
-import card887 from '@/app/(protected)/(cards)/cards/varros-glaive'
-import card888 from '@/app/(protected)/(cards)/cards/varros-legion-standard'
-import card889 from '@/app/(protected)/(cards)/cards/venom-dart-blowgun'
-import card890 from '@/app/(protected)/(cards)/cards/venom-of-the-hunt'
-import card891 from '@/app/(protected)/(cards)/cards/venom-peddler'
-import card892 from '@/app/(protected)/(cards)/cards/venomous-data-thief'
-import card893 from '@/app/(protected)/(cards)/cards/venomous-jerkin'
-import card894 from '@/app/(protected)/(cards)/cards/venomous-tripwire'
-import card895 from '@/app/(protected)/(cards)/cards/vestments-of-renewal'
-import card896 from '@/app/(protected)/(cards)/cards/veteran-of-a-thousand-battles'
-import card897 from '@/app/(protected)/(cards)/cards/veteran-of-the-shieldwall'
-import card898 from '@/app/(protected)/(cards)/cards/vex-nightwire'
-import card899 from '@/app/(protected)/(cards)/cards/vexs-neural-crown'
-import card900 from '@/app/(protected)/(cards)/cards/vexs-sling'
-import card901 from '@/app/(protected)/(cards)/cards/victorious-bronze-giant'
-import card902 from '@/app/(protected)/(cards)/cards/victorious-minotaur'
-import card903 from '@/app/(protected)/(cards)/cards/victors-rampage'
-import card904 from '@/app/(protected)/(cards)/cards/vigor-of-dusk'
-import card905 from '@/app/(protected)/(cards)/cards/vigor-of-the-ancestors'
-import card906 from '@/app/(protected)/(cards)/cards/vigor-of-the-archmage'
-import card907 from '@/app/(protected)/(cards)/cards/vigor-of-the-jungle'
-import card908 from '@/app/(protected)/(cards)/cards/vigor-of-the-shieldwall'
-import card909 from '@/app/(protected)/(cards)/cards/virus-of-dusk'
-import card910 from '@/app/(protected)/(cards)/cards/virus-of-neon'
-import card911 from '@/app/(protected)/(cards)/cards/virus-of-the-silent-trail'
-import card912 from '@/app/(protected)/(cards)/cards/void-high-priest'
-import card913 from '@/app/(protected)/(cards)/cards/volatile-fortune-teller'
-import card914 from '@/app/(protected)/(cards)/cards/volatile-mark'
-import card915 from '@/app/(protected)/(cards)/cards/volatile-runecarver'
-import card916 from '@/app/(protected)/(cards)/cards/vorhals-flagellant'
-import card917 from '@/app/(protected)/(cards)/cards/vorhals-spike'
-import card918 from '@/app/(protected)/(cards)/cards/vow-of-the-dawn'
-import card919 from '@/app/(protected)/(cards)/cards/wandering-ferryman'
-import card920 from '@/app/(protected)/(cards)/cards/wandering-gust'
-import card921 from '@/app/(protected)/(cards)/cards/wandering-mist'
-import card922 from '@/app/(protected)/(cards)/cards/wandering-monolith'
-import card923 from '@/app/(protected)/(cards)/cards/wandering-plan'
-import card924 from '@/app/(protected)/(cards)/cards/wandering-rune'
-import card925 from '@/app/(protected)/(cards)/cards/wandering-sage-staff'
-import card926 from '@/app/(protected)/(cards)/cards/wandering-stasis'
-import card927 from '@/app/(protected)/(cards)/cards/wandering-wanderer'
-import card928 from '@/app/(protected)/(cards)/cards/war-fang-tiger'
-import card929 from '@/app/(protected)/(cards)/cards/warpick-of-iron'
-import card930 from '@/app/(protected)/(cards)/cards/warpick-of-rage'
-import card931 from '@/app/(protected)/(cards)/cards/warpick-of-the-last-stand'
-import card932 from '@/app/(protected)/(cards)/cards/warpick-of-the-warlord'
-import card933 from '@/app/(protected)/(cards)/cards/weary-merchant'
-import card934 from '@/app/(protected)/(cards)/cards/weary-plan'
-import card935 from '@/app/(protected)/(cards)/cards/weary-stasis'
-import card936 from '@/app/(protected)/(cards)/cards/whisper-of-the-pit'
-import card937 from '@/app/(protected)/(cards)/cards/whispering-void-spawn'
-import card938 from '@/app/(protected)/(cards)/cards/wild-boar'
-import card939 from '@/app/(protected)/(cards)/cards/wild-crossbow'
-import card940 from '@/app/(protected)/(cards)/cards/wild-shot'
-import card941 from '@/app/(protected)/(cards)/cards/wild-tyrant'
-import card942 from '@/app/(protected)/(cards)/cards/wind-up-mechanic'
-import card943 from '@/app/(protected)/(cards)/cards/wind-up-soldier-of-pistons'
-import card944 from '@/app/(protected)/(cards)/cards/wind-up-tin-sentry'
-import card945 from '@/app/(protected)/(cards)/cards/wired-tripwire'
-import card946 from '@/app/(protected)/(cards)/cards/wise-stasis'
-import card947 from '@/app/(protected)/(cards)/cards/xulthars-crystal'
-import card948 from '@/app/(protected)/(cards)/cards/xulthars-void-spawn'
-import card949 from '@/app/(protected)/(cards)/cards/young-stonethrower'
-import card950 from '@/app/(protected)/(cards)/cards/young-tyrant'
+import card161 from '@/app/(protected)/(cards)/cards/cogwork-lectern'
+import card162 from '@/app/(protected)/(cards)/cards/coldgaze-serpent'
+import card163 from '@/app/(protected)/(cards)/cards/colossus-of-the-seven-hills'
+import card164 from '@/app/(protected)/(cards)/cards/concussion-maul'
+import card165 from '@/app/(protected)/(cards)/cards/copper-glider'
+import card166 from '@/app/(protected)/(cards)/cards/copper-gyrocopter'
+import card167 from '@/app/(protected)/(cards)/cards/counterstrike-mesh'
+import card168 from '@/app/(protected)/(cards)/cards/courage-of-iron'
+import card169 from '@/app/(protected)/(cards)/cards/courage-of-spirits'
+import card170 from '@/app/(protected)/(cards)/cards/courage-of-the-ancestors'
+import card171 from '@/app/(protected)/(cards)/cards/courage-of-the-last-stand'
+import card172 from '@/app/(protected)/(cards)/cards/courier-of-the-mainframe'
+import card173 from '@/app/(protected)/(cards)/cards/crawler-of-the-grave'
+import card174 from '@/app/(protected)/(cards)/cards/creeping-shadow'
+import card175 from '@/app/(protected)/(cards)/cards/crimson-moon'
+import card176 from '@/app/(protected)/(cards)/cards/crook-of-the-ancestors'
+import card177 from '@/app/(protected)/(cards)/cards/crooked-moon-wolf'
+import card178 from '@/app/(protected)/(cards)/cards/crystal-cockatrice'
+import card179 from '@/app/(protected)/(cards)/cards/crystal-wisp'
+import card180 from '@/app/(protected)/(cards)/cards/curse-of-binding'
+import card181 from '@/app/(protected)/(cards)/cards/curse-of-frailty'
+import card182 from '@/app/(protected)/(cards)/cards/curse-of-ruin'
+import card183 from '@/app/(protected)/(cards)/cards/cursebound-acolyte'
+import card184 from '@/app/(protected)/(cards)/cards/cursed-idol'
+import card185 from '@/app/(protected)/(cards)/cards/cursed-lich'
+import card186 from '@/app/(protected)/(cards)/cards/cursed-trap'
+import card187 from '@/app/(protected)/(cards)/cards/cutlass-of-the-long-road'
+import card188 from '@/app/(protected)/(cards)/cards/cyber-hound-of-the-grid'
+import card189 from '@/app/(protected)/(cards)/cards/cyber-surgeon'
+import card190 from '@/app/(protected)/(cards)/cards/cyborg-champion'
+import card191 from '@/app/(protected)/(cards)/cards/cyclops-of-rage'
+import card192 from '@/app/(protected)/(cards)/cards/dahlia-thornrose'
+import card193 from '@/app/(protected)/(cards)/cards/dark-whisperer'
+import card194 from '@/app/(protected)/(cards)/cards/data-siphon'
+import card195 from '@/app/(protected)/(cards)/cards/data-transfer'
+import card196 from '@/app/(protected)/(cards)/cards/dawn-almanac'
+import card197 from '@/app/(protected)/(cards)/cards/dawn-sigil'
+import card198 from '@/app/(protected)/(cards)/cards/dawnbell-healer'
+import card199 from '@/app/(protected)/(cards)/cards/dawnguard-paladin'
+import card200 from '@/app/(protected)/(cards)/cards/dawnlight-sentinel'
+import card201 from '@/app/(protected)/(cards)/cards/dawns-hope'
+import card202 from '@/app/(protected)/(cards)/cards/dawnwing-griffin'
+import card203 from '@/app/(protected)/(cards)/cards/deathless-sentinel'
+import card204 from '@/app/(protected)/(cards)/cards/decoy-of-the-undercity'
+import card205 from '@/app/(protected)/(cards)/cards/devout-bell'
+import card206 from '@/app/(protected)/(cards)/cards/devout-fury'
+import card207 from '@/app/(protected)/(cards)/cards/devout-haruspex'
+import card208 from '@/app/(protected)/(cards)/cards/devout-prayer-staff'
+import card209 from '@/app/(protected)/(cards)/cards/devout-pythia'
+import card210 from '@/app/(protected)/(cards)/cards/devout-saddle'
+import card211 from '@/app/(protected)/(cards)/cards/dilophosaur-of-the-silent-trail'
+import card212 from '@/app/(protected)/(cards)/cards/dire-wolf-of-amber'
+import card213 from '@/app/(protected)/(cards)/cards/dire-wolf-of-the-fang'
+import card214 from '@/app/(protected)/(cards)/cards/dire-wolf-of-the-first-fire'
+import card215 from '@/app/(protected)/(cards)/cards/disruptor-field'
+import card216 from '@/app/(protected)/(cards)/cards/doomsayer-of-rot'
+import card217 from '@/app/(protected)/(cards)/cards/dormant-sentinel-awakened'
+import card218 from '@/app/(protected)/(cards)/cards/dormant-sentinel'
+import card219 from '@/app/(protected)/(cards)/cards/drake-of-the-tower'
+import card220 from '@/app/(protected)/(cards)/cards/dreadnought-of-the-great-forge'
+import card221 from '@/app/(protected)/(cards)/cards/dreadnought-of-the-workshop'
+import card222 from '@/app/(protected)/(cards)/cards/dreaming-fury'
+import card223 from '@/app/(protected)/(cards)/cards/dreaming-pyre'
+import card224 from '@/app/(protected)/(cards)/cards/dreaming-pythia'
+import card225 from '@/app/(protected)/(cards)/cards/dreaming-seer'
+import card226 from '@/app/(protected)/(cards)/cards/drone-of-the-datastream'
+import card227 from '@/app/(protected)/(cards)/cards/dryad-of-the-archmage'
+import card228 from '@/app/(protected)/(cards)/cards/dusk-raider'
+import card229 from '@/app/(protected)/(cards)/cards/echo-the-spirit-crow'
+import card230 from '@/app/(protected)/(cards)/cards/echoes-of-the-pile'
+import card231 from '@/app/(protected)/(cards)/cards/eclipse-assassin'
+import card232 from '@/app/(protected)/(cards)/cards/eclipse-sigil'
+import card233 from '@/app/(protected)/(cards)/cards/eclipse-witch'
+import card234 from '@/app/(protected)/(cards)/cards/electric-glitch'
+import card235 from '@/app/(protected)/(cards)/cards/electric-mech'
+import card236 from '@/app/(protected)/(cards)/cards/elk-of-the-wilds'
+import card237 from '@/app/(protected)/(cards)/cards/ember-gargoyle'
+import card238 from '@/app/(protected)/(cards)/cards/ember-of-the-rift'
+import card239 from '@/app/(protected)/(cards)/cards/emergency-reboot'
+import card240 from '@/app/(protected)/(cards)/cards/empowerment-of-the-dawnbell'
+import card241 from '@/app/(protected)/(cards)/cards/empowerment-of-the-last-stand'
+import card242 from '@/app/(protected)/(cards)/cards/empowerment-of-the-warlord'
+import card243 from '@/app/(protected)/(cards)/cards/enchanted-cryomancer'
+import card244 from '@/app/(protected)/(cards)/cards/enchanted-shot'
+import card245 from '@/app/(protected)/(cards)/cards/enchanted-wyvern'
+import card246 from '@/app/(protected)/(cards)/cards/enchantress-of-runes'
+import card247 from '@/app/(protected)/(cards)/cards/enchantress-of-the-archmage'
+import card248 from '@/app/(protected)/(cards)/cards/enchantress-of-the-tower'
+import card249 from '@/app/(protected)/(cards)/cards/encrypted-mech'
+import card250 from '@/app/(protected)/(cards)/cards/encrypted-monolith'
+import card251 from '@/app/(protected)/(cards)/cards/encrypted-street-samurai'
+import card252 from '@/app/(protected)/(cards)/cards/encrypted-thug'
+import card253 from '@/app/(protected)/(cards)/cards/endless-plan'
+import card254 from '@/app/(protected)/(cards)/cards/endless-tentacle'
+import card255 from '@/app/(protected)/(cards)/cards/endless-voidcaller'
+import card256 from '@/app/(protected)/(cards)/cards/eternal-haruspex'
+import card257 from '@/app/(protected)/(cards)/cards/ethereal-apprentice'
+import card258 from '@/app/(protected)/(cards)/cards/ethereal-basilisk'
+import card259 from '@/app/(protected)/(cards)/cards/ethereal-beacon'
+import card260 from '@/app/(protected)/(cards)/cards/ethereal-cockatrice'
+import card261 from '@/app/(protected)/(cards)/cards/ethereal-runecarver'
+import card262 from '@/app/(protected)/(cards)/cards/ethereal-terminal'
+import card263 from '@/app/(protected)/(cards)/cards/executioners-gauntlets'
+import card264 from '@/app/(protected)/(cards)/cards/experimental-aeronaut'
+import card265 from '@/app/(protected)/(cards)/cards/fae-channeler'
+import card266 from '@/app/(protected)/(cards)/cards/faithful-amulet'
+import card267 from '@/app/(protected)/(cards)/cards/faithful-bomb'
+import card268 from '@/app/(protected)/(cards)/cards/faithful-cartographer'
+import card269 from '@/app/(protected)/(cards)/cards/faithful-moment'
+import card270 from '@/app/(protected)/(cards)/cards/faithful-wanderer'
+import card271 from '@/app/(protected)/(cards)/cards/fang-the-sabertooth'
+import card272 from '@/app/(protected)/(cards)/cards/feral-healer'
+import card273 from '@/app/(protected)/(cards)/cards/firedrake-of-the-arcanum'
+import card274 from '@/app/(protected)/(cards)/cards/firedrake-of-the-moon'
+import card275 from '@/app/(protected)/(cards)/cards/firedrake-of-the-tower'
+import card276 from '@/app/(protected)/(cards)/cards/firewall-implant'
+import card277 from '@/app/(protected)/(cards)/cards/firmware-update'
+import card278 from '@/app/(protected)/(cards)/cards/fixer-of-the-datastream'
+import card279 from '@/app/(protected)/(cards)/cards/fixer-of-the-mainframe'
+import card280 from '@/app/(protected)/(cards)/cards/fixer-of-the-undercity'
+import card281 from '@/app/(protected)/(cards)/cards/flail-of-the-vanguard'
+import card282 from '@/app/(protected)/(cards)/cards/flaming-oil'
+import card283 from '@/app/(protected)/(cards)/cards/flask-of-dawn'
+import card284 from '@/app/(protected)/(cards)/cards/flask-of-dusk'
+import card285 from '@/app/(protected)/(cards)/cards/flask-of-the-wanderer'
+import card286 from '@/app/(protected)/(cards)/cards/flickering-bolt'
+import card287 from '@/app/(protected)/(cards)/cards/flickering-daze'
+import card288 from '@/app/(protected)/(cards)/cards/flickering-frost-wyrm'
+import card289 from '@/app/(protected)/(cards)/cards/flickering-mantle'
+import card290 from '@/app/(protected)/(cards)/cards/flickering-mist'
+import card291 from '@/app/(protected)/(cards)/cards/flickering-muster'
+import card292 from '@/app/(protected)/(cards)/cards/flickering-rust'
+import card293 from '@/app/(protected)/(cards)/cards/flickering-stance'
+import card294 from '@/app/(protected)/(cards)/cards/flickering-ward'
+import card295 from '@/app/(protected)/(cards)/cards/focus-of-lightning'
+import card296 from '@/app/(protected)/(cards)/cards/forbidden-lands-map'
+import card297 from '@/app/(protected)/(cards)/cards/foreman-of-gears'
+import card298 from '@/app/(protected)/(cards)/cards/forest-wrath-mantle'
+import card299 from '@/app/(protected)/(cards)/cards/forgotten-king-crypt'
+import card300 from '@/app/(protected)/(cards)/cards/forked-lightning'
+import card301 from '@/app/(protected)/(cards)/cards/form-ranks'
+import card302 from '@/app/(protected)/(cards)/cards/forsaken-resurrection'
+import card303 from '@/app/(protected)/(cards)/cards/forsaken-zombie'
+import card304 from '@/app/(protected)/(cards)/cards/frost-circlet'
+import card305 from '@/app/(protected)/(cards)/cards/frost-of-grace'
+import card306 from '@/app/(protected)/(cards)/cards/frost-of-ruin'
+import card307 from '@/app/(protected)/(cards)/cards/frost-of-the-arcanum'
+import card308 from '@/app/(protected)/(cards)/cards/frost-of-the-hawk'
+import card309 from '@/app/(protected)/(cards)/cards/frost-of-the-oracle'
+import card310 from '@/app/(protected)/(cards)/cards/frost-of-the-pack'
+import card311 from '@/app/(protected)/(cards)/cards/frost-storm'
+import card312 from '@/app/(protected)/(cards)/cards/frozen-bolt'
+import card313 from '@/app/(protected)/(cards)/cards/frozen-wand'
+import card314 from '@/app/(protected)/(cards)/cards/frozen-ward'
+import card315 from '@/app/(protected)/(cards)/cards/furious-banner'
+import card316 from '@/app/(protected)/(cards)/cards/furious-chrononaut'
+import card317 from '@/app/(protected)/(cards)/cards/furious-sabotage'
+import card318 from '@/app/(protected)/(cards)/cards/gadgeteer-of-steam'
+import card319 from '@/app/(protected)/(cards)/cards/gathering-of-flame'
+import card320 from '@/app/(protected)/(cards)/cards/gathering-of-lightning'
+import card321 from '@/app/(protected)/(cards)/cards/gear-reliquary'
+import card322 from '@/app/(protected)/(cards)/cards/gearwright-artisan'
+import card323 from '@/app/(protected)/(cards)/cards/gentle-balm'
+import card324 from '@/app/(protected)/(cards)/cards/gentle-banner'
+import card325 from '@/app/(protected)/(cards)/cards/gentle-bard'
+import card326 from '@/app/(protected)/(cards)/cards/gentle-return'
+import card327 from '@/app/(protected)/(cards)/cards/gentle-ward'
+import card328 from '@/app/(protected)/(cards)/cards/ghost-of-the-mainframe'
+import card329 from '@/app/(protected)/(cards)/cards/ghoul-of-mercy'
+import card330 from '@/app/(protected)/(cards)/cards/gideons-hammer'
+import card331 from '@/app/(protected)/(cards)/cards/gleaming-wyvern'
+import card332 from '@/app/(protected)/(cards)/cards/glitched-glitch'
+import card333 from '@/app/(protected)/(cards)/cards/glitched-plan'
+import card334 from '@/app/(protected)/(cards)/cards/glyptodon-of-the-volcano'
+import card335 from '@/app/(protected)/(cards)/cards/gorraks-cave-bear'
+import card336 from '@/app/(protected)/(cards)/cards/gorraks-recurve-bow'
+import card337 from '@/app/(protected)/(cards)/cards/grave-hound-of-grace'
+import card338 from '@/app/(protected)/(cards)/cards/grave-pact'
+import card339 from '@/app/(protected)/(cards)/cards/grave-tyrant'
+import card340 from '@/app/(protected)/(cards)/cards/great-cog'
+import card341 from '@/app/(protected)/(cards)/cards/griffin-of-the-last-stand'
+import card342 from '@/app/(protected)/(cards)/cards/grim-collector'
+import card343 from '@/app/(protected)/(cards)/cards/grim-shot'
+import card344 from '@/app/(protected)/(cards)/cards/grim-skeleton'
+import card345 from '@/app/(protected)/(cards)/cards/grimoire-of-curses'
+import card346 from '@/app/(protected)/(cards)/cards/guard-of-the-ancestors'
+import card347 from '@/app/(protected)/(cards)/cards/guard-of-the-warlord'
+import card348 from '@/app/(protected)/(cards)/cards/guardian-spirit'
+import card349 from '@/app/(protected)/(cards)/cards/halberd-of-valor'
+import card350 from '@/app/(protected)/(cards)/cards/hallowed-battle-cry'
+import card351 from '@/app/(protected)/(cards)/cards/hallowed-deserter'
+import card352 from '@/app/(protected)/(cards)/cards/hallowed-dream-reader'
+import card353 from '@/app/(protected)/(cards)/cards/hallowed-revenant'
+import card354 from '@/app/(protected)/(cards)/cards/harpoon-of-the-ambush'
+import card355 from '@/app/(protected)/(cards)/cards/harpoon-of-the-quarry'
+import card356 from '@/app/(protected)/(cards)/cards/hatchet-of-dawn'
+import card357 from '@/app/(protected)/(cards)/cards/healing-amulet'
+import card358 from '@/app/(protected)/(cards)/cards/healing-muster'
+import card359 from '@/app/(protected)/(cards)/cards/healing-prayer'
+import card360 from '@/app/(protected)/(cards)/cards/heart-of-the-volcano'
+import card361 from '@/app/(protected)/(cards)/cards/herald-of-first-light'
+import card362 from '@/app/(protected)/(cards)/cards/heros-laurel'
+import card363 from '@/app/(protected)/(cards)/cards/hex-of-dawn'
+import card364 from '@/app/(protected)/(cards)/cards/hex-of-lightning'
+import card365 from '@/app/(protected)/(cards)/cards/hex-of-runes'
+import card366 from '@/app/(protected)/(cards)/cards/hex-of-steel'
+import card367 from '@/app/(protected)/(cards)/cards/hex-of-the-enchanted-wood'
+import card368 from '@/app/(protected)/(cards)/cards/hex-of-the-hunt'
+import card369 from '@/app/(protected)/(cards)/cards/hex-of-the-oracle'
+import card370 from '@/app/(protected)/(cards)/cards/hex-of-thorns'
+import card371 from '@/app/(protected)/(cards)/cards/hex-of-weakness'
+import card372 from '@/app/(protected)/(cards)/cards/hollow-vision'
+import card373 from '@/app/(protected)/(cards)/cards/hollow-void-spawn'
+import card374 from '@/app/(protected)/(cards)/cards/holo-decoy'
+import card375 from '@/app/(protected)/(cards)/cards/holo-mech'
+import card376 from '@/app/(protected)/(cards)/cards/holo-secret'
+import card377 from '@/app/(protected)/(cards)/cards/hoplite-conscript'
+import card378 from '@/app/(protected)/(cards)/cards/hostile-firmware'
+import card379 from '@/app/(protected)/(cards)/cards/hostile-takeover'
+import card380 from '@/app/(protected)/(cards)/cards/hour-hand-hammer'
+import card381 from '@/app/(protected)/(cards)/cards/hourglass-of-ice'
+import card382 from '@/app/(protected)/(cards)/cards/hourglass-of-storms'
+import card383 from '@/app/(protected)/(cards)/cards/hourglass-shard-of-borrowed-hours'
+import card384 from '@/app/(protected)/(cards)/cards/hungry-banner'
+import card385 from '@/app/(protected)/(cards)/cards/hungry-blessing'
+import card386 from '@/app/(protected)/(cards)/cards/hungry-cave-painter'
+import card387 from '@/app/(protected)/(cards)/cards/hunters-snare'
+import card388 from '@/app/(protected)/(cards)/cards/huntmistress'
+import card389 from '@/app/(protected)/(cards)/cards/hydra-of-the-senate'
+import card390 from '@/app/(protected)/(cards)/cards/ilyra-starweaver'
+import card391 from '@/app/(protected)/(cards)/cards/ilyras-slash'
+import card392 from '@/app/(protected)/(cards)/cards/imperial-arsenal'
+import card393 from '@/app/(protected)/(cards)/cards/imperial-charioteer'
+import card394 from '@/app/(protected)/(cards)/cards/imperial-haruspex'
+import card395 from '@/app/(protected)/(cards)/cards/imperial-horn'
+import card396 from '@/app/(protected)/(cards)/cards/implant-clinic'
+import card397 from '@/app/(protected)/(cards)/cards/implant-of-spirits'
+import card398 from '@/app/(protected)/(cards)/cards/implant-of-the-quarry'
+import card399 from '@/app/(protected)/(cards)/cards/infiltrator-of-midnight'
+import card400 from '@/app/(protected)/(cards)/cards/infiltrator-of-static'
+import card401 from '@/app/(protected)/(cards)/cards/infiltrator-of-the-ambush'
+import card402 from '@/app/(protected)/(cards)/cards/infiltrator-of-the-silent-trail'
+import card403 from '@/app/(protected)/(cards)/cards/insight-of-still-waters'
+import card404 from '@/app/(protected)/(cards)/cards/insight-of-the-warlord'
+import card405 from '@/app/(protected)/(cards)/cards/iris-shadehunter'
+import card406 from '@/app/(protected)/(cards)/cards/iron-gorgon'
+import card407 from '@/app/(protected)/(cards)/cards/iron-mark'
+import card408 from '@/app/(protected)/(cards)/cards/iron-terminal'
+import card409 from '@/app/(protected)/(cards)/cards/ironsteam-exosuit'
+import card410 from '@/app/(protected)/(cards)/cards/javelin-of-the-wilds'
+import card411 from '@/app/(protected)/(cards)/cards/jetpack-courier'
+import card412 from '@/app/(protected)/(cards)/cards/kades-cleaver'
+import card413 from '@/app/(protected)/(cards)/cards/kades-courier'
+import card414 from '@/app/(protected)/(cards)/cards/kazhuls-brontosaur'
+import card415 from '@/app/(protected)/(cards)/cards/kazhuls-longbow'
+import card416 from '@/app/(protected)/(cards)/cards/keen-eyed-blight'
+import card417 from '@/app/(protected)/(cards)/cards/keen-eyed-crossbow'
+import card418 from '@/app/(protected)/(cards)/cards/keen-eyed-daze'
+import card419 from '@/app/(protected)/(cards)/cards/keen-eyed-hide'
+import card420 from '@/app/(protected)/(cards)/cards/keen-eyed-secret'
+import card421 from '@/app/(protected)/(cards)/cards/kill-switch'
+import card422 from '@/app/(protected)/(cards)/cards/kite-shield-of-iron'
+import card423 from '@/app/(protected)/(cards)/cards/kite-shield-of-rage'
+import card424 from '@/app/(protected)/(cards)/cards/kora-wildfang'
+import card425 from '@/app/(protected)/(cards)/cards/koras-blowgun'
+import card426 from '@/app/(protected)/(cards)/cards/koras-hunting-call'
+import card427 from '@/app/(protected)/(cards)/cards/labrys-of-the-labyrinth'
+import card428 from '@/app/(protected)/(cards)/cards/lamplighter-of-the-crossroads'
+import card429 from '@/app/(protected)/(cards)/cards/lamplighter-of-the-dawnbell'
+import card430 from '@/app/(protected)/(cards)/cards/lamplighter-of-the-wanderer'
+import card431 from '@/app/(protected)/(cards)/cards/lamplighter-of-thorns'
+import card432 from '@/app/(protected)/(cards)/cards/lance-of-mana'
+import card433 from '@/app/(protected)/(cards)/cards/lance-of-runes'
+import card434 from '@/app/(protected)/(cards)/cards/lance-of-the-wilds'
+import card435 from '@/app/(protected)/(cards)/cards/lantern-of-flame'
+import card436 from '@/app/(protected)/(cards)/cards/lantern-of-the-foundry'
+import card437 from '@/app/(protected)/(cards)/cards/lantern-of-the-wanderer'
+import card438 from '@/app/(protected)/(cards)/cards/lantern-staff-of-mercy'
+import card439 from '@/app/(protected)/(cards)/cards/lantern-staff-of-renewal'
+import card440 from '@/app/(protected)/(cards)/cards/lantern-staff-of-the-dawnbell'
+import card441 from '@/app/(protected)/(cards)/cards/laureled-dream-reader'
+import card442 from '@/app/(protected)/(cards)/cards/laureled-sentinel'
+import card443 from '@/app/(protected)/(cards)/cards/lava-jackal'
+import card444 from '@/app/(protected)/(cards)/cards/learned-cryomancer'
+import card445 from '@/app/(protected)/(cards)/cards/learned-mist'
+import card446 from '@/app/(protected)/(cards)/cards/learned-wyvern'
+import card447 from '@/app/(protected)/(cards)/cards/leech-of-lost-time'
+import card448 from '@/app/(protected)/(cards)/cards/leech-of-mercy'
+import card449 from '@/app/(protected)/(cards)/cards/leech-of-runes'
+import card450 from '@/app/(protected)/(cards)/cards/leech-of-the-quarry'
+import card451 from '@/app/(protected)/(cards)/cards/legate-varro'
+import card452 from '@/app/(protected)/(cards)/cards/legion-shield'
+import card453 from '@/app/(protected)/(cards)/cards/legion-smith'
+import card454 from '@/app/(protected)/(cards)/cards/legion-war-banner'
+import card455 from '@/app/(protected)/(cards)/cards/leviathan-of-frozen-time'
+import card456 from '@/app/(protected)/(cards)/cards/lich-apprentice'
+import card457 from '@/app/(protected)/(cards)/cards/lich-of-the-hollow-bell'
+import card458 from '@/app/(protected)/(cards)/cards/lightbringer-squire'
+import card459 from '@/app/(protected)/(cards)/cards/lone-wolf-pelt'
+import card460 from '@/app/(protected)/(cards)/cards/lonely-howl'
+import card461 from '@/app/(protected)/(cards)/cards/longbow-of-the-hawk'
+import card462 from '@/app/(protected)/(cards)/cards/longbow-of-the-silent-trail'
+import card463 from '@/app/(protected)/(cards)/cards/lost-chrononaut'
+import card464 from '@/app/(protected)/(cards)/cards/lost-stance'
+import card465 from '@/app/(protected)/(cards)/cards/lost-vision'
+import card466 from '@/app/(protected)/(cards)/cards/loyal-charioteer'
+import card467 from '@/app/(protected)/(cards)/cards/loyal-gorgon'
+import card468 from '@/app/(protected)/(cards)/cards/lucky-blessing'
+import card469 from '@/app/(protected)/(cards)/cards/lucky-shrine'
+import card470 from '@/app/(protected)/(cards)/cards/lucky-stasis'
+import card471 from '@/app/(protected)/(cards)/cards/luminous-resurrection'
+import card472 from '@/app/(protected)/(cards)/cards/luminous-squire'
+import card473 from '@/app/(protected)/(cards)/cards/machinist-of-brass'
+import card474 from '@/app/(protected)/(cards)/cards/machinist-of-the-foundry'
+import card475 from '@/app/(protected)/(cards)/cards/magma-brute-of-mana'
+import card476 from '@/app/(protected)/(cards)/cards/magma-brute-of-the-long-road'
+import card477 from '@/app/(protected)/(cards)/cards/malachar-the-unmade'
+import card478 from '@/app/(protected)/(cards)/cards/malachars-blast'
+import card479 from '@/app/(protected)/(cards)/cards/mammoth-of-the-hunt'
+import card480 from '@/app/(protected)/(cards)/cards/mana-bound-mine'
+import card481 from '@/app/(protected)/(cards)/cards/mana-bound-pyromancer'
+import card482 from '@/app/(protected)/(cards)/cards/manacle-of-the-hawk'
+import card483 from '@/app/(protected)/(cards)/cards/map-of-the-long-road'
+import card484 from '@/app/(protected)/(cards)/cards/map-of-the-wanderer'
+import card485 from '@/app/(protected)/(cards)/cards/marble-fury'
+import card486 from '@/app/(protected)/(cards)/cards/mark-of-the-doomed'
+import card487 from '@/app/(protected)/(cards)/cards/master-forger'
+import card488 from '@/app/(protected)/(cards)/cards/matriarch-of-the-last-herd'
+import card489 from '@/app/(protected)/(cards)/cards/maw-of-the-endless-night'
+import card490 from '@/app/(protected)/(cards)/cards/maw-the-elder-rex'
+import card491 from '@/app/(protected)/(cards)/cards/memory-core'
+import card492 from '@/app/(protected)/(cards)/cards/mending-of-light'
+import card493 from '@/app/(protected)/(cards)/cards/mending-of-mercy'
+import card494 from '@/app/(protected)/(cards)/cards/mercenary-of-borrowed-hours'
+import card495 from '@/app/(protected)/(cards)/cards/mercenary-of-the-crossroads'
+import card496 from '@/app/(protected)/(cards)/cards/mercenary-of-the-wanderer'
+import card497 from '@/app/(protected)/(cards)/cards/midnight-bargain'
+import card498 from '@/app/(protected)/(cards)/cards/midnight-chrome-brawler'
+import card499 from '@/app/(protected)/(cards)/cards/midnight-countermeasure'
+import card500 from '@/app/(protected)/(cards)/cards/midnight-daze'
+import card501 from '@/app/(protected)/(cards)/cards/midnight-insignia'
+import card502 from '@/app/(protected)/(cards)/cards/midnight-mech'
+import card503 from '@/app/(protected)/(cards)/cards/might-of-iron'
+import card504 from '@/app/(protected)/(cards)/cards/might-of-light'
+import card505 from '@/app/(protected)/(cards)/cards/might-of-lost-time'
+import card506 from '@/app/(protected)/(cards)/cards/might-of-the-long-road'
+import card507 from '@/app/(protected)/(cards)/cards/might-of-the-tar-pits'
+import card508 from '@/app/(protected)/(cards)/cards/might-of-the-vanguard'
+import card509 from '@/app/(protected)/(cards)/cards/might-of-the-warlord'
+import card510 from '@/app/(protected)/(cards)/cards/might-of-valor'
+import card511 from '@/app/(protected)/(cards)/cards/molten-slag-automaton'
+import card512 from '@/app/(protected)/(cards)/cards/moonlit-basilisk'
+import card513 from '@/app/(protected)/(cards)/cards/moonlit-battlemage'
+import card514 from '@/app/(protected)/(cards)/cards/moonlit-wisp'
+import card515 from '@/app/(protected)/(cards)/cards/morgrath-lich-abbot'
+import card516 from '@/app/(protected)/(cards)/cards/morgraths-blast'
+import card517 from '@/app/(protected)/(cards)/cards/morgraths-satyr'
+import card518 from '@/app/(protected)/(cards)/cards/morning-star-pilgrim'
+import card519 from '@/app/(protected)/(cards)/cards/nameless-saddle'
+import card520 from '@/app/(protected)/(cards)/cards/nanite-swarm'
+import card521 from '@/app/(protected)/(cards)/cards/neon-mech'
+import card522 from '@/app/(protected)/(cards)/cards/neon-thug'
+import card523 from '@/app/(protected)/(cards)/cards/net-of-ice'
+import card524 from '@/app/(protected)/(cards)/cards/net-of-the-pack'
+import card525 from '@/app/(protected)/(cards)/cards/net-of-the-quarry'
+import card526 from '@/app/(protected)/(cards)/cards/net-of-the-volcano'
+import card527 from '@/app/(protected)/(cards)/cards/netrunner-of-the-grid'
+import card528 from '@/app/(protected)/(cards)/cards/netrunner-of-the-pack'
+import card529 from '@/app/(protected)/(cards)/cards/neural-hijack'
+import card530 from '@/app/(protected)/(cards)/cards/neural-implant'
+import card531 from '@/app/(protected)/(cards)/cards/night-ambusher'
+import card532 from '@/app/(protected)/(cards)/cards/night-prowler-suit'
+import card533 from '@/app/(protected)/(cards)/cards/nightmare-of-the-abyss'
+import card534 from '@/app/(protected)/(cards)/cards/nightmare-of-the-void'
+import card535 from '@/app/(protected)/(cards)/cards/nightwire-net'
+import card536 from '@/app/(protected)/(cards)/cards/nocturnal-call'
+import card537 from '@/app/(protected)/(cards)/cards/nocturnal-idol'
+import card538 from '@/app/(protected)/(cards)/cards/nocturnal-shot'
+import card539 from '@/app/(protected)/(cards)/cards/nocturnal-vest'
+import card540 from '@/app/(protected)/(cards)/cards/null-edge'
+import card541 from '@/app/(protected)/(cards)/cards/nymph-of-grace'
+import card542 from '@/app/(protected)/(cards)/cards/nymph-of-the-ancestors'
+import card543 from '@/app/(protected)/(cards)/cards/nymph-of-the-tower'
+import card544 from '@/app/(protected)/(cards)/cards/nysas-bow'
+import card545 from '@/app/(protected)/(cards)/cards/nyx-hollowsong'
+import card546 from '@/app/(protected)/(cards)/cards/nyxs-idol'
+import card547 from '@/app/(protected)/(cards)/cards/nyxs-lantern-of-return'
+import card548 from '@/app/(protected)/(cards)/cards/oath-of-the-dawn'
+import card549 from '@/app/(protected)/(cards)/cards/obelisk-of-flame'
+import card550 from '@/app/(protected)/(cards)/cards/obelisk-of-the-grave'
+import card551 from '@/app/(protected)/(cards)/cards/offering-lamb'
+import card552 from '@/app/(protected)/(cards)/cards/oiled-clockmaker'
+import card553 from '@/app/(protected)/(cards)/cards/oiled-monolith'
+import card554 from '@/app/(protected)/(cards)/cards/old-blessing'
+import card555 from '@/app/(protected)/(cards)/cards/old-cartographer'
+import card556 from '@/app/(protected)/(cards)/cards/old-chrononaut'
+import card557 from '@/app/(protected)/(cards)/cards/old-potion'
+import card558 from '@/app/(protected)/(cards)/cards/old-tusk'
+import card559 from '@/app/(protected)/(cards)/cards/omnigears-gyrocopter'
+import card560 from '@/app/(protected)/(cards)/cards/omnigears-hammer'
+import card561 from '@/app/(protected)/(cards)/cards/ooma-bonewhisper'
+import card562 from '@/app/(protected)/(cards)/cards/oomas-banner'
+import card563 from '@/app/(protected)/(cards)/cards/oomas-spirit-snare'
+import card564 from '@/app/(protected)/(cards)/cards/open-grimoire'
+import card565 from '@/app/(protected)/(cards)/cards/optic-implant'
+import card566 from '@/app/(protected)/(cards)/cards/orb-of-flame'
+import card567 from '@/app/(protected)/(cards)/cards/orb-of-storms'
+import card568 from '@/app/(protected)/(cards)/cards/ossuary-altar'
+import card569 from '@/app/(protected)/(cards)/cards/ossuary-knight'
+import card570 from '@/app/(protected)/(cards)/cards/overclock-chip'
+import card571 from '@/app/(protected)/(cards)/cards/overclock-gadget'
+import card572 from '@/app/(protected)/(cards)/cards/overclock-hacker'
+import card573 from '@/app/(protected)/(cards)/cards/overclocked-piston-titan'
+import card574 from '@/app/(protected)/(cards)/cards/overdriven-sentry-bot'
+import card575 from '@/app/(protected)/(cards)/cards/pain-for-power'
+import card576 from '@/app/(protected)/(cards)/cards/pale-voidcaller'
+import card577 from '@/app/(protected)/(cards)/cards/pale-zealot'
+import card578 from '@/app/(protected)/(cards)/cards/panopticon-feed'
+import card579 from '@/app/(protected)/(cards)/cards/parasite-code'
+import card580 from '@/app/(protected)/(cards)/cards/patchwork-armor-of-lost-time'
+import card581 from '@/app/(protected)/(cards)/cards/patented-tick'
+import card582 from '@/app/(protected)/(cards)/cards/patented-tripwire'
+import card583 from '@/app/(protected)/(cards)/cards/patient-bard'
+import card584 from '@/app/(protected)/(cards)/cards/patient-sabertooth'
+import card585 from '@/app/(protected)/(cards)/cards/patient-sabotage'
+import card586 from '@/app/(protected)/(cards)/cards/patient-vest'
+import card587 from '@/app/(protected)/(cards)/cards/pegasus-of-still-waters'
+import card588 from '@/app/(protected)/(cards)/cards/pegasus-of-the-tower'
+import card589 from '@/app/(protected)/(cards)/cards/phalanx-oath'
+import card590 from '@/app/(protected)/(cards)/cards/phalanx-of-bronze'
+import card591 from '@/app/(protected)/(cards)/cards/phalanx-of-steel'
+import card592 from '@/app/(protected)/(cards)/cards/phalanx-of-the-legion'
+import card593 from '@/app/(protected)/(cards)/cards/phalanx-of-the-warlord'
+import card594 from '@/app/(protected)/(cards)/cards/pickaxe-of-borrowed-hours'
+import card595 from '@/app/(protected)/(cards)/cards/pickaxe-of-lost-time'
+import card596 from '@/app/(protected)/(cards)/cards/pilgrim-of-dawn'
+import card597 from '@/app/(protected)/(cards)/cards/pilgrim-of-dusk'
+import card598 from '@/app/(protected)/(cards)/cards/pilgrim-of-ice'
+import card599 from '@/app/(protected)/(cards)/cards/pilgrim-of-the-crossroads'
+import card600 from '@/app/(protected)/(cards)/cards/pit-of-iron'
+import card601 from '@/app/(protected)/(cards)/cards/pit-of-spirits'
+import card602 from '@/app/(protected)/(cards)/cards/pixie-of-spirits'
+import card603 from '@/app/(protected)/(cards)/cards/pixie-of-the-ancestors'
+import card604 from '@/app/(protected)/(cards)/cards/plague-bearer'
+import card605 from '@/app/(protected)/(cards)/cards/plasma-arm'
+import card606 from '@/app/(protected)/(cards)/cards/plasma-colossus'
+import card607 from '@/app/(protected)/(cards)/cards/plate-of-rage'
+import card608 from '@/app/(protected)/(cards)/cards/plate-of-steel'
+import card609 from '@/app/(protected)/(cards)/cards/plate-of-the-last-stand'
+import card610 from '@/app/(protected)/(cards)/cards/plating-of-mana'
+import card611 from '@/app/(protected)/(cards)/cards/poisoned-gift'
+import card612 from '@/app/(protected)/(cards)/cards/portable-workshop'
+import card613 from '@/app/(protected)/(cards)/cards/praetor-sabina'
+import card614 from '@/app/(protected)/(cards)/cards/prayer-of-renewal'
+import card615 from '@/app/(protected)/(cards)/cards/precise-clockmaker'
+import card616 from '@/app/(protected)/(cards)/cards/pressure-valve'
+import card617 from '@/app/(protected)/(cards)/cards/prismatic-battlemage'
+import card618 from '@/app/(protected)/(cards)/cards/prophet-of-the-labyrinth'
+import card619 from '@/app/(protected)/(cards)/cards/prototype-zero'
+import card620 from '@/app/(protected)/(cards)/cards/proud-gorgon'
+import card621 from '@/app/(protected)/(cards)/cards/pulse-blaster'
+import card622 from '@/app/(protected)/(cards)/cards/purge-protocol-bot'
+import card623 from '@/app/(protected)/(cards)/cards/queen-static'
+import card624 from '@/app/(protected)/(cards)/cards/queen-statics-blowgun'
+import card625 from '@/app/(protected)/(cards)/cards/queen-statics-gunslinger'
+import card626 from '@/app/(protected)/(cards)/cards/radiant-fury'
+import card627 from '@/app/(protected)/(cards)/cards/radiant-halo'
+import card628 from '@/app/(protected)/(cards)/cards/radiant-insignia'
+import card629 from '@/app/(protected)/(cards)/cards/radiant-stance'
+import card630 from '@/app/(protected)/(cards)/cards/radiant-zombie'
+import card631 from '@/app/(protected)/(cards)/cards/rally-of-grace'
+import card632 from '@/app/(protected)/(cards)/cards/rally-of-light'
+import card633 from '@/app/(protected)/(cards)/cards/rally-of-lost-time'
+import card634 from '@/app/(protected)/(cards)/cards/rally-of-steel'
+import card635 from '@/app/(protected)/(cards)/cards/rally-of-the-arcanum'
+import card636 from '@/app/(protected)/(cards)/cards/rally-of-the-hawk'
+import card637 from '@/app/(protected)/(cards)/cards/rally-of-the-hunt-moon'
+import card638 from '@/app/(protected)/(cards)/cards/rally-of-the-labyrinth'
+import card639 from '@/app/(protected)/(cards)/cards/rally-of-the-volcano'
+import card640 from '@/app/(protected)/(cards)/cards/rally-of-valor'
+import card641 from '@/app/(protected)/(cards)/cards/raptor-hatchling'
+import card642 from '@/app/(protected)/(cards)/cards/recirculation-core'
+import card643 from '@/app/(protected)/(cards)/cards/reckless-berserker'
+import card644 from '@/app/(protected)/(cards)/cards/recruit-of-the-warlord'
+import card645 from '@/app/(protected)/(cards)/cards/reflex-booster'
+import card646 from '@/app/(protected)/(cards)/cards/rejuvenation-pod'
+import card647 from '@/app/(protected)/(cards)/cards/rekindled-hope'
+import card648 from '@/app/(protected)/(cards)/cards/relentless-fury'
+import card649 from '@/app/(protected)/(cards)/cards/relentless-hitman'
+import card650 from '@/app/(protected)/(cards)/cards/relentless-rune'
+import card651 from '@/app/(protected)/(cards)/cards/relic-of-the-ancestors'
+import card652 from '@/app/(protected)/(cards)/cards/repair-bay'
+import card653 from '@/app/(protected)/(cards)/cards/respite-of-mercy'
+import card654 from '@/app/(protected)/(cards)/cards/respite-of-renewal'
+import card655 from '@/app/(protected)/(cards)/cards/respite-of-the-crossroads'
+import card656 from '@/app/(protected)/(cards)/cards/restless-banner'
+import card657 from '@/app/(protected)/(cards)/cards/restless-deserter'
+import card658 from '@/app/(protected)/(cards)/cards/restless-icicle'
+import card659 from '@/app/(protected)/(cards)/cards/restless-ration'
+import card660 from '@/app/(protected)/(cards)/cards/restless-wanderer'
+import card661 from '@/app/(protected)/(cards)/cards/retreat-order'
+import card662 from '@/app/(protected)/(cards)/cards/ridge-render'
+import card663 from '@/app/(protected)/(cards)/cards/rift-spark'
+import card664 from '@/app/(protected)/(cards)/cards/rift-titan'
+import card665 from '@/app/(protected)/(cards)/cards/rift-touched-idol'
+import card666 from '@/app/(protected)/(cards)/cards/rift-touched-squire'
+import card667 from '@/app/(protected)/(cards)/cards/rift-touched-wanderer'
+import card668 from '@/app/(protected)/(cards)/cards/risen-skeleton'
+import card669 from '@/app/(protected)/(cards)/cards/rite-of-ashes'
+import card670 from '@/app/(protected)/(cards)/cards/ritual-dagger'
+import card671 from '@/app/(protected)/(cards)/cards/ritualist-of-ash'
+import card672 from '@/app/(protected)/(cards)/cards/riveted-blessing'
+import card673 from '@/app/(protected)/(cards)/cards/riveted-tick'
+import card674 from '@/app/(protected)/(cards)/cards/rod-of-ruin'
+import card675 from '@/app/(protected)/(cards)/cards/rot-wave'
+import card676 from '@/app/(protected)/(cards)/cards/rotting-eye-of-nothing'
+import card677 from '@/app/(protected)/(cards)/cards/rotting-hierophant'
+import card678 from '@/app/(protected)/(cards)/cards/rotting-zombie'
+import card679 from '@/app/(protected)/(cards)/cards/runic-pyromancer'
+import card680 from '@/app/(protected)/(cards)/cards/rusty-sabotage'
+import card681 from '@/app/(protected)/(cards)/cards/ryns-mace'
+import card682 from '@/app/(protected)/(cards)/cards/sabertooth-cub'
+import card683 from '@/app/(protected)/(cards)/cards/salve-of-the-wanderer'
+import card684 from '@/app/(protected)/(cards)/cards/sanctuary-bell'
+import card685 from '@/app/(protected)/(cards)/cards/sandstorm-of-dawn'
+import card686 from '@/app/(protected)/(cards)/cards/satyr-of-embers'
+import card687 from '@/app/(protected)/(cards)/cards/satyr-of-renewal'
+import card688 from '@/app/(protected)/(cards)/cards/saurian-bone-bow'
+import card689 from '@/app/(protected)/(cards)/cards/scarred-cave-painter'
+import card690 from '@/app/(protected)/(cards)/cards/scarred-raptor'
+import card691 from '@/app/(protected)/(cards)/cards/scarred-spearman'
+import card692 from '@/app/(protected)/(cards)/cards/scavenger-of-borrowed-hours'
+import card693 from '@/app/(protected)/(cards)/cards/scavenger-of-storms'
+import card694 from '@/app/(protected)/(cards)/cards/scavenger-of-the-ambush'
+import card695 from '@/app/(protected)/(cards)/cards/scavenger-of-the-crossroads'
+import card696 from '@/app/(protected)/(cards)/cards/scavenger-of-the-rift'
+import card697 from '@/app/(protected)/(cards)/cards/scepter-of-flame'
+import card698 from '@/app/(protected)/(cards)/cards/scepter-of-storms'
+import card699 from '@/app/(protected)/(cards)/cards/scholarly-daze'
+import card700 from '@/app/(protected)/(cards)/cards/scholarly-pyromancer'
+import card701 from '@/app/(protected)/(cards)/cards/scholarly-rust'
+import card702 from '@/app/(protected)/(cards)/cards/scholarly-stasis'
+import card703 from '@/app/(protected)/(cards)/cards/scrap-automaton'
+import card704 from '@/app/(protected)/(cards)/cards/scrap-collector'
+import card705 from '@/app/(protected)/(cards)/cards/scrap-down'
+import card706 from '@/app/(protected)/(cards)/cards/scrap-plate-of-the-rift'
+import card707 from '@/app/(protected)/(cards)/cards/scythe-of-the-last-dusk'
+import card708 from '@/app/(protected)/(cards)/cards/senate-archive'
+import card709 from '@/app/(protected)/(cards)/cards/serene-prayer-staff'
+import card710 from '@/app/(protected)/(cards)/cards/serene-return'
+import card711 from '@/app/(protected)/(cards)/cards/serene-rune'
+import card712 from '@/app/(protected)/(cards)/cards/serene-saddle'
+import card713 from '@/app/(protected)/(cards)/cards/serene-stance'
+import card714 from '@/app/(protected)/(cards)/cards/servo-legs'
+import card715 from '@/app/(protected)/(cards)/cards/shackle-of-dawn'
+import card716 from '@/app/(protected)/(cards)/cards/shackle-of-the-pack'
+import card717 from '@/app/(protected)/(cards)/cards/shade-of-dying-stars'
+import card718 from '@/app/(protected)/(cards)/cards/shadow-stalker'
+import card719 from '@/app/(protected)/(cards)/cards/shadow-tithe'
+import card720 from '@/app/(protected)/(cards)/cards/shadow-well'
+import card721 from '@/app/(protected)/(cards)/cards/sharp-blessing'
+import card722 from '@/app/(protected)/(cards)/cards/sharp-boar'
+import card723 from '@/app/(protected)/(cards)/cards/sharp-crossbow'
+import card724 from '@/app/(protected)/(cards)/cards/sharp-jerkin'
+import card725 from '@/app/(protected)/(cards)/cards/sharp-raptor'
+import card726 from '@/app/(protected)/(cards)/cards/shatter-of-the-long-road'
+import card727 from '@/app/(protected)/(cards)/cards/shock-gauntlet'
+import card728 from '@/app/(protected)/(cards)/cards/shroud-of-the-final-bell'
+import card729 from '@/app/(protected)/(cards)/cards/shroud-of-the-thousand'
+import card730 from '@/app/(protected)/(cards)/cards/signal-wraith'
+import card731 from '@/app/(protected)/(cards)/cards/signifer-lucius'
+import card732 from '@/app/(protected)/(cards)/cards/silent-contract'
+import card733 from '@/app/(protected)/(cards)/cards/silent-monolith'
+import card734 from '@/app/(protected)/(cards)/cards/silent-winter-scepter'
+import card735 from '@/app/(protected)/(cards)/cards/silk-wrap-of-ruin'
+import card736 from '@/app/(protected)/(cards)/cards/silver-sprite'
+import card737 from '@/app/(protected)/(cards)/cards/silver-wisp'
+import card738 from '@/app/(protected)/(cards)/cards/sky-tinker'
+import card739 from '@/app/(protected)/(cards)/cards/skyrend-quetzal'
+import card740 from '@/app/(protected)/(cards)/cards/slash-of-rot'
+import card741 from '@/app/(protected)/(cards)/cards/slash-of-the-last-stand'
+import card742 from '@/app/(protected)/(cards)/cards/slash-of-the-long-road'
+import card743 from '@/app/(protected)/(cards)/cards/sling-of-thorns'
+import card744 from '@/app/(protected)/(cards)/cards/slinger-of-bronze'
+import card745 from '@/app/(protected)/(cards)/cards/slinger-of-the-sun-temple'
+import card746 from '@/app/(protected)/(cards)/cards/snare-of-dusk'
+import card747 from '@/app/(protected)/(cards)/cards/snare-of-embers'
+import card748 from '@/app/(protected)/(cards)/cards/snare-of-rage'
+import card749 from '@/app/(protected)/(cards)/cards/snare-of-the-ambush'
+import card750 from '@/app/(protected)/(cards)/cards/snare-of-the-rift'
+import card751 from '@/app/(protected)/(cards)/cards/snare-of-the-wilds'
+import card752 from '@/app/(protected)/(cards)/cards/solar-archer'
+import card753 from '@/app/(protected)/(cards)/cards/solar-idol'
+import card754 from '@/app/(protected)/(cards)/cards/solar-muster'
+import card755 from '@/app/(protected)/(cards)/cards/soul-harvester'
+import card756 from '@/app/(protected)/(cards)/cards/soul-leech'
+import card757 from '@/app/(protected)/(cards)/cards/soul-tithe'
+import card758 from '@/app/(protected)/(cards)/cards/soulreaper-scythe'
+import card759 from '@/app/(protected)/(cards)/cards/soulseeker-bow'
+import card760 from '@/app/(protected)/(cards)/cards/spark-of-dusk'
+import card761 from '@/app/(protected)/(cards)/cards/spark-of-the-crossroads'
+import card762 from '@/app/(protected)/(cards)/cards/spider-engine-of-the-foundry'
+import card763 from '@/app/(protected)/(cards)/cards/spike-of-storms'
+import card764 from '@/app/(protected)/(cards)/cards/spike-of-the-ambush'
+import card765 from '@/app/(protected)/(cards)/cards/spike-of-the-comet'
+import card766 from '@/app/(protected)/(cards)/cards/spike-of-the-hawk'
+import card767 from '@/app/(protected)/(cards)/cards/spike-of-the-hunt'
+import card768 from '@/app/(protected)/(cards)/cards/spike-of-the-oracle'
+import card769 from '@/app/(protected)/(cards)/cards/spike-of-the-wanderer'
+import card770 from '@/app/(protected)/(cards)/cards/spike-pit'
+import card771 from '@/app/(protected)/(cards)/cards/spinosaur-of-the-hunt'
+import card772 from '@/app/(protected)/(cards)/cards/spinosaur-of-the-tar-pits'
+import card773 from '@/app/(protected)/(cards)/cards/spirit-bound-bell'
+import card774 from '@/app/(protected)/(cards)/cards/spirit-bound-disarm'
+import card775 from '@/app/(protected)/(cards)/cards/spirit-bound-shroud'
+import card776 from '@/app/(protected)/(cards)/cards/spiteful-skeleton'
+import card777 from '@/app/(protected)/(cards)/cards/staff-of-the-long-winter'
+import card778 from '@/app/(protected)/(cards)/cards/stalkers-eye'
+import card779 from '@/app/(protected)/(cards)/cards/stalking-blight'
+import card780 from '@/app/(protected)/(cards)/cards/stalking-fortune-teller'
+import card781 from '@/app/(protected)/(cards)/cards/stalwart-battle-cry'
+import card782 from '@/app/(protected)/(cards)/cards/stalwart-saddle'
+import card783 from '@/app/(protected)/(cards)/cards/stalwart-street-samurai'
+import card784 from '@/app/(protected)/(cards)/cards/standard-bearer-of-the-last-stand'
+import card785 from '@/app/(protected)/(cards)/cards/standard-bearer-of-the-laurel'
+import card786 from '@/app/(protected)/(cards)/cards/stardust-drill'
+import card787 from '@/app/(protected)/(cards)/cards/starlit-dragon'
+import card788 from '@/app/(protected)/(cards)/cards/starving-spawn'
+import card789 from '@/app/(protected)/(cards)/cards/starweavers-astrolabe'
+import card790 from '@/app/(protected)/(cards)/cards/steam-exosuit'
+import card791 from '@/app/(protected)/(cards)/cards/steam-turret'
+import card792 from '@/app/(protected)/(cards)/cards/stegosaur-of-the-first-fire'
+import card793 from '@/app/(protected)/(cards)/cards/stegosaur-of-the-hunt'
+import card794 from '@/app/(protected)/(cards)/cards/sting-of-the-silent-trail'
+import card795 from '@/app/(protected)/(cards)/cards/stole-of-light'
+import card796 from '@/app/(protected)/(cards)/cards/stole-of-renewal'
+import card797 from '@/app/(protected)/(cards)/cards/stone-golem-of-dawn'
+import card798 from '@/app/(protected)/(cards)/cards/stone-golem-of-lightning'
+import card799 from '@/app/(protected)/(cards)/cards/stone-golem-of-mana'
+import card800 from '@/app/(protected)/(cards)/cards/stonehide-wolf'
+import card801 from '@/app/(protected)/(cards)/cards/storm-called-cartographer'
+import card802 from '@/app/(protected)/(cards)/cards/storm-called-strike'
+import card803 from '@/app/(protected)/(cards)/cards/storm-plate'
+import card804 from '@/app/(protected)/(cards)/cards/stray-cartographer'
+import card805 from '@/app/(protected)/(cards)/cards/stray-fury'
+import card806 from '@/app/(protected)/(cards)/cards/stray-leather-coat'
+import card807 from '@/app/(protected)/(cards)/cards/stray-strike'
+import card808 from '@/app/(protected)/(cards)/cards/street-surgeon'
+import card809 from '@/app/(protected)/(cards)/cards/study-of-dawn'
+import card810 from '@/app/(protected)/(cards)/cards/study-of-flame'
+import card811 from '@/app/(protected)/(cards)/cards/subdermal-mesh'
+import card812 from '@/app/(protected)/(cards)/cards/sudden-sprout'
+import card813 from '@/app/(protected)/(cards)/cards/summons-of-steam'
+import card814 from '@/app/(protected)/(cards)/cards/summons-of-the-wilds'
+import card815 from '@/app/(protected)/(cards)/cards/sundial-of-borrowed-hours'
+import card816 from '@/app/(protected)/(cards)/cards/sundial-of-the-last-hour'
+import card817 from '@/app/(protected)/(cards)/cards/sunlit-chaplain'
+import card818 from '@/app/(protected)/(cards)/cards/sure-bite'
+import card819 from '@/app/(protected)/(cards)/cards/swift-pterodon'
+import card820 from '@/app/(protected)/(cards)/cards/swift-stonethrower'
+import card821 from '@/app/(protected)/(cards)/cards/talos-of-the-laurel'
+import card822 from '@/app/(protected)/(cards)/cards/tar-pit-trapper'
+import card823 from '@/app/(protected)/(cards)/cards/tar-soaked-ankylosaur'
+import card824 from '@/app/(protected)/(cards)/cards/tar-soaked-pterodon'
+import card825 from '@/app/(protected)/(cards)/cards/tar-soaked-sabertooth'
+import card826 from '@/app/(protected)/(cards)/cards/targeting-chip'
+import card827 from '@/app/(protected)/(cards)/cards/taurons-halberd'
+import card828 from '@/app/(protected)/(cards)/cards/taurons-prophet'
+import card829 from '@/app/(protected)/(cards)/cards/temper-the-steel'
+import card830 from '@/app/(protected)/(cards)/cards/tempest-of-the-arcanum'
+import card831 from '@/app/(protected)/(cards)/cards/temple-keeper-of-the-laurel'
+import card832 from '@/app/(protected)/(cards)/cards/temple-keeper-of-the-sun-temple'
+import card833 from '@/app/(protected)/(cards)/cards/the-astronomers-dryad'
+import card834 from '@/app/(protected)/(cards)/cards/the-astronomers-lance'
+import card835 from '@/app/(protected)/(cards)/cards/the-copperwick-engine'
+import card836 from '@/app/(protected)/(cards)/cards/the-dawn-angel'
+import card837 from '@/app/(protected)/(cards)/cards/the-dying-star'
+import card838 from '@/app/(protected)/(cards)/cards/thief-of-dusk'
+import card839 from '@/app/(protected)/(cards)/cards/thunderhead-of-dawn'
+import card840 from '@/app/(protected)/(cards)/cards/thunderhead-of-dusk'
+import card841 from '@/app/(protected)/(cards)/cards/thunderhead-of-the-comet'
+import card842 from '@/app/(protected)/(cards)/cards/thundering-gatherer'
+import card843 from '@/app/(protected)/(cards)/cards/thundering-raptor'
+import card844 from '@/app/(protected)/(cards)/cards/thundering-sabertooth'
+import card845 from '@/app/(protected)/(cards)/cards/tide-of-souls'
+import card846 from '@/app/(protected)/(cards)/cards/time-plague'
+import card847 from '@/app/(protected)/(cards)/cards/timeless-fortune-teller'
+import card848 from '@/app/(protected)/(cards)/cards/timeless-gust'
+import card849 from '@/app/(protected)/(cards)/cards/timeless-icicle'
+import card850 from '@/app/(protected)/(cards)/cards/timeless-rune'
+import card851 from '@/app/(protected)/(cards)/cards/timeless-tick'
+import card852 from '@/app/(protected)/(cards)/cards/timeless-tide'
+import card853 from '@/app/(protected)/(cards)/cards/timeless-wanderer'
+import card854 from '@/app/(protected)/(cards)/cards/tin-scout'
+import card855 from '@/app/(protected)/(cards)/cards/tireless-zeppelin'
+import card856 from '@/app/(protected)/(cards)/cards/titan-of-valor'
+import card857 from '@/app/(protected)/(cards)/cards/tome-of-endings'
+import card858 from '@/app/(protected)/(cards)/cards/tonic-of-the-wanderer'
+import card859 from '@/app/(protected)/(cards)/cards/torque-wrench'
+import card860 from '@/app/(protected)/(cards)/cards/totem-of-coal'
+import card861 from '@/app/(protected)/(cards)/cards/totem-of-the-herd'
+import card862 from '@/app/(protected)/(cards)/cards/tower-apprentice'
+import card863 from '@/app/(protected)/(cards)/cards/towering-boss'
+import card864 from '@/app/(protected)/(cards)/cards/towering-disarm'
+import card865 from '@/app/(protected)/(cards)/cards/towering-mace'
+import card866 from '@/app/(protected)/(cards)/cards/toxic-cloud'
+import card867 from '@/app/(protected)/(cards)/cards/toxin-of-midnight'
+import card868 from '@/app/(protected)/(cards)/cards/toxin-of-pistons'
+import card869 from '@/app/(protected)/(cards)/cards/tracking-countermeasure'
+import card870 from '@/app/(protected)/(cards)/cards/tracking-dagger'
+import card871 from '@/app/(protected)/(cards)/cards/tracking-horn'
+import card872 from '@/app/(protected)/(cards)/cards/tracking-stasis'
+import card873 from '@/app/(protected)/(cards)/cards/tracking-vest'
+import card874 from '@/app/(protected)/(cards)/cards/tracking-woolly-rhino'
+import card875 from '@/app/(protected)/(cards)/cards/triceratops-of-the-herd'
+import card876 from '@/app/(protected)/(cards)/cards/trojan-virus'
+import card877 from '@/app/(protected)/(cards)/cards/twilight-cryomancer'
+import card878 from '@/app/(protected)/(cards)/cards/unbound-hierophant'
+import card879 from '@/app/(protected)/(cards)/cards/unbound-ruin'
+import card880 from '@/app/(protected)/(cards)/cards/unbroken-bond'
+import card881 from '@/app/(protected)/(cards)/cards/unbroken-hitman'
+import card882 from '@/app/(protected)/(cards)/cards/unbroken-merchant'
+import card883 from '@/app/(protected)/(cards)/cards/unbroken-plan'
+import card884 from '@/app/(protected)/(cards)/cards/unstable-shard'
+import card885 from '@/app/(protected)/(cards)/cards/unyielding-charioteer'
+import card886 from '@/app/(protected)/(cards)/cards/unyielding-trap'
+import card887 from '@/app/(protected)/(cards)/cards/upgrade-broker'
+import card888 from '@/app/(protected)/(cards)/cards/uprooting-dagger'
+import card889 from '@/app/(protected)/(cards)/cards/varros-glaive'
+import card890 from '@/app/(protected)/(cards)/cards/varros-legion-standard'
+import card891 from '@/app/(protected)/(cards)/cards/venom-dart-blowgun'
+import card892 from '@/app/(protected)/(cards)/cards/venom-of-the-hunt'
+import card893 from '@/app/(protected)/(cards)/cards/venom-peddler'
+import card894 from '@/app/(protected)/(cards)/cards/venomous-data-thief'
+import card895 from '@/app/(protected)/(cards)/cards/venomous-jerkin'
+import card896 from '@/app/(protected)/(cards)/cards/venomous-tripwire'
+import card897 from '@/app/(protected)/(cards)/cards/vestments-of-renewal'
+import card898 from '@/app/(protected)/(cards)/cards/veteran-of-a-thousand-battles'
+import card899 from '@/app/(protected)/(cards)/cards/veteran-of-the-shieldwall'
+import card900 from '@/app/(protected)/(cards)/cards/vex-nightwire'
+import card901 from '@/app/(protected)/(cards)/cards/vexs-neural-crown'
+import card902 from '@/app/(protected)/(cards)/cards/vexs-sling'
+import card903 from '@/app/(protected)/(cards)/cards/victorious-bronze-giant'
+import card904 from '@/app/(protected)/(cards)/cards/victorious-minotaur'
+import card905 from '@/app/(protected)/(cards)/cards/victors-rampage'
+import card906 from '@/app/(protected)/(cards)/cards/vigor-of-dusk'
+import card907 from '@/app/(protected)/(cards)/cards/vigor-of-the-ancestors'
+import card908 from '@/app/(protected)/(cards)/cards/vigor-of-the-archmage'
+import card909 from '@/app/(protected)/(cards)/cards/vigor-of-the-jungle'
+import card910 from '@/app/(protected)/(cards)/cards/vigor-of-the-shieldwall'
+import card911 from '@/app/(protected)/(cards)/cards/virus-of-dusk'
+import card912 from '@/app/(protected)/(cards)/cards/virus-of-neon'
+import card913 from '@/app/(protected)/(cards)/cards/virus-of-the-silent-trail'
+import card914 from '@/app/(protected)/(cards)/cards/void-high-priest'
+import card915 from '@/app/(protected)/(cards)/cards/volatile-fortune-teller'
+import card916 from '@/app/(protected)/(cards)/cards/volatile-mark'
+import card917 from '@/app/(protected)/(cards)/cards/volatile-runecarver'
+import card918 from '@/app/(protected)/(cards)/cards/vorhals-flagellant'
+import card919 from '@/app/(protected)/(cards)/cards/vorhals-spike'
+import card920 from '@/app/(protected)/(cards)/cards/vow-of-the-dawn'
+import card921 from '@/app/(protected)/(cards)/cards/wandering-ferryman'
+import card922 from '@/app/(protected)/(cards)/cards/wandering-gust'
+import card923 from '@/app/(protected)/(cards)/cards/wandering-mist'
+import card924 from '@/app/(protected)/(cards)/cards/wandering-monolith'
+import card925 from '@/app/(protected)/(cards)/cards/wandering-plan'
+import card926 from '@/app/(protected)/(cards)/cards/wandering-rune'
+import card927 from '@/app/(protected)/(cards)/cards/wandering-sage-staff'
+import card928 from '@/app/(protected)/(cards)/cards/wandering-stasis'
+import card929 from '@/app/(protected)/(cards)/cards/wandering-wanderer'
+import card930 from '@/app/(protected)/(cards)/cards/war-fang-tiger'
+import card931 from '@/app/(protected)/(cards)/cards/warpick-of-iron'
+import card932 from '@/app/(protected)/(cards)/cards/warpick-of-rage'
+import card933 from '@/app/(protected)/(cards)/cards/warpick-of-the-last-stand'
+import card934 from '@/app/(protected)/(cards)/cards/warpick-of-the-warlord'
+import card935 from '@/app/(protected)/(cards)/cards/weary-merchant'
+import card936 from '@/app/(protected)/(cards)/cards/weary-plan'
+import card937 from '@/app/(protected)/(cards)/cards/weary-stasis'
+import card938 from '@/app/(protected)/(cards)/cards/whisper-of-the-pit'
+import card939 from '@/app/(protected)/(cards)/cards/whispering-void-spawn'
+import card940 from '@/app/(protected)/(cards)/cards/wild-boar'
+import card941 from '@/app/(protected)/(cards)/cards/wild-crossbow'
+import card942 from '@/app/(protected)/(cards)/cards/wild-shot'
+import card943 from '@/app/(protected)/(cards)/cards/wild-tyrant'
+import card944 from '@/app/(protected)/(cards)/cards/wind-up-mechanic'
+import card945 from '@/app/(protected)/(cards)/cards/wind-up-soldier-of-pistons'
+import card946 from '@/app/(protected)/(cards)/cards/wind-up-tin-sentry'
+import card947 from '@/app/(protected)/(cards)/cards/wired-tripwire'
+import card948 from '@/app/(protected)/(cards)/cards/wise-stasis'
+import card949 from '@/app/(protected)/(cards)/cards/xulthars-crystal'
+import card950 from '@/app/(protected)/(cards)/cards/xulthars-void-spawn'
+import card951 from '@/app/(protected)/(cards)/cards/young-stonethrower'
+import card952 from '@/app/(protected)/(cards)/cards/young-tyrant'
 
 /** Every card of the game, with the name of its file (without .ts). */
 export const CARD_FILES: { file: string; card: CardDefinition }[] = [
@@ -1116,794 +1118,796 @@ export const CARD_FILES: { file: string; card: CardDefinition }[] = [
   { file: 'codebreaker-of-neon', card: card158 },
   { file: 'codebreaker-of-the-hawk', card: card159 },
   { file: 'cog-drone', card: card160 },
-  { file: 'coldgaze-serpent', card: card161 },
-  { file: 'colossus-of-the-seven-hills', card: card162 },
-  { file: 'concussion-maul', card: card163 },
-  { file: 'copper-glider', card: card164 },
-  { file: 'copper-gyrocopter', card: card165 },
-  { file: 'counterstrike-mesh', card: card166 },
-  { file: 'courage-of-iron', card: card167 },
-  { file: 'courage-of-spirits', card: card168 },
-  { file: 'courage-of-the-ancestors', card: card169 },
-  { file: 'courage-of-the-last-stand', card: card170 },
-  { file: 'courier-of-the-mainframe', card: card171 },
-  { file: 'crawler-of-the-grave', card: card172 },
-  { file: 'creeping-shadow', card: card173 },
-  { file: 'crimson-moon', card: card174 },
-  { file: 'crook-of-the-ancestors', card: card175 },
-  { file: 'crooked-moon-wolf', card: card176 },
-  { file: 'crystal-cockatrice', card: card177 },
-  { file: 'crystal-wisp', card: card178 },
-  { file: 'curse-of-binding', card: card179 },
-  { file: 'curse-of-frailty', card: card180 },
-  { file: 'curse-of-ruin', card: card181 },
-  { file: 'cursebound-acolyte', card: card182 },
-  { file: 'cursed-idol', card: card183 },
-  { file: 'cursed-lich', card: card184 },
-  { file: 'cursed-trap', card: card185 },
-  { file: 'cutlass-of-the-long-road', card: card186 },
-  { file: 'cyber-hound-of-the-grid', card: card187 },
-  { file: 'cyber-surgeon', card: card188 },
-  { file: 'cyborg-champion', card: card189 },
-  { file: 'cyclops-of-rage', card: card190 },
-  { file: 'dahlia-thornrose', card: card191 },
-  { file: 'dark-whisperer', card: card192 },
-  { file: 'data-siphon', card: card193 },
-  { file: 'data-transfer', card: card194 },
-  { file: 'dawn-almanac', card: card195 },
-  { file: 'dawn-sigil', card: card196 },
-  { file: 'dawnbell-healer', card: card197 },
-  { file: 'dawnguard-paladin', card: card198 },
-  { file: 'dawnlight-sentinel', card: card199 },
-  { file: 'dawns-hope', card: card200 },
-  { file: 'dawnwing-griffin', card: card201 },
-  { file: 'deathless-sentinel', card: card202 },
-  { file: 'decoy-of-the-undercity', card: card203 },
-  { file: 'devout-bell', card: card204 },
-  { file: 'devout-fury', card: card205 },
-  { file: 'devout-haruspex', card: card206 },
-  { file: 'devout-prayer-staff', card: card207 },
-  { file: 'devout-pythia', card: card208 },
-  { file: 'devout-saddle', card: card209 },
-  { file: 'dilophosaur-of-the-silent-trail', card: card210 },
-  { file: 'dire-wolf-of-amber', card: card211 },
-  { file: 'dire-wolf-of-the-fang', card: card212 },
-  { file: 'dire-wolf-of-the-first-fire', card: card213 },
-  { file: 'disruptor-field', card: card214 },
-  { file: 'doomsayer-of-rot', card: card215 },
-  { file: 'dormant-sentinel-awakened', card: card216 },
-  { file: 'dormant-sentinel', card: card217 },
-  { file: 'drake-of-the-tower', card: card218 },
-  { file: 'dreadnought-of-the-great-forge', card: card219 },
-  { file: 'dreadnought-of-the-workshop', card: card220 },
-  { file: 'dreaming-fury', card: card221 },
-  { file: 'dreaming-pyre', card: card222 },
-  { file: 'dreaming-pythia', card: card223 },
-  { file: 'dreaming-seer', card: card224 },
-  { file: 'drone-of-the-datastream', card: card225 },
-  { file: 'dryad-of-the-archmage', card: card226 },
-  { file: 'dusk-raider', card: card227 },
-  { file: 'echo-the-spirit-crow', card: card228 },
-  { file: 'echoes-of-the-pile', card: card229 },
-  { file: 'eclipse-assassin', card: card230 },
-  { file: 'eclipse-sigil', card: card231 },
-  { file: 'eclipse-witch', card: card232 },
-  { file: 'electric-glitch', card: card233 },
-  { file: 'electric-mech', card: card234 },
-  { file: 'elk-of-the-wilds', card: card235 },
-  { file: 'ember-gargoyle', card: card236 },
-  { file: 'ember-of-the-rift', card: card237 },
-  { file: 'emergency-reboot', card: card238 },
-  { file: 'empowerment-of-the-dawnbell', card: card239 },
-  { file: 'empowerment-of-the-last-stand', card: card240 },
-  { file: 'empowerment-of-the-warlord', card: card241 },
-  { file: 'enchanted-cryomancer', card: card242 },
-  { file: 'enchanted-shot', card: card243 },
-  { file: 'enchanted-wyvern', card: card244 },
-  { file: 'enchantress-of-runes', card: card245 },
-  { file: 'enchantress-of-the-archmage', card: card246 },
-  { file: 'enchantress-of-the-tower', card: card247 },
-  { file: 'encrypted-mech', card: card248 },
-  { file: 'encrypted-monolith', card: card249 },
-  { file: 'encrypted-street-samurai', card: card250 },
-  { file: 'encrypted-thug', card: card251 },
-  { file: 'endless-plan', card: card252 },
-  { file: 'endless-tentacle', card: card253 },
-  { file: 'endless-voidcaller', card: card254 },
-  { file: 'eternal-haruspex', card: card255 },
-  { file: 'ethereal-apprentice', card: card256 },
-  { file: 'ethereal-basilisk', card: card257 },
-  { file: 'ethereal-beacon', card: card258 },
-  { file: 'ethereal-cockatrice', card: card259 },
-  { file: 'ethereal-runecarver', card: card260 },
-  { file: 'ethereal-terminal', card: card261 },
-  { file: 'executioners-gauntlets', card: card262 },
-  { file: 'experimental-aeronaut', card: card263 },
-  { file: 'fae-channeler', card: card264 },
-  { file: 'faithful-amulet', card: card265 },
-  { file: 'faithful-bomb', card: card266 },
-  { file: 'faithful-cartographer', card: card267 },
-  { file: 'faithful-moment', card: card268 },
-  { file: 'faithful-wanderer', card: card269 },
-  { file: 'fang-the-sabertooth', card: card270 },
-  { file: 'feral-healer', card: card271 },
-  { file: 'firedrake-of-the-arcanum', card: card272 },
-  { file: 'firedrake-of-the-moon', card: card273 },
-  { file: 'firedrake-of-the-tower', card: card274 },
-  { file: 'firewall-implant', card: card275 },
-  { file: 'firmware-update', card: card276 },
-  { file: 'fixer-of-the-datastream', card: card277 },
-  { file: 'fixer-of-the-mainframe', card: card278 },
-  { file: 'fixer-of-the-undercity', card: card279 },
-  { file: 'flail-of-the-vanguard', card: card280 },
-  { file: 'flaming-oil', card: card281 },
-  { file: 'flask-of-dawn', card: card282 },
-  { file: 'flask-of-dusk', card: card283 },
-  { file: 'flask-of-the-wanderer', card: card284 },
-  { file: 'flickering-bolt', card: card285 },
-  { file: 'flickering-daze', card: card286 },
-  { file: 'flickering-frost-wyrm', card: card287 },
-  { file: 'flickering-mantle', card: card288 },
-  { file: 'flickering-mist', card: card289 },
-  { file: 'flickering-muster', card: card290 },
-  { file: 'flickering-rust', card: card291 },
-  { file: 'flickering-stance', card: card292 },
-  { file: 'flickering-ward', card: card293 },
-  { file: 'focus-of-lightning', card: card294 },
-  { file: 'forbidden-lands-map', card: card295 },
-  { file: 'foreman-of-gears', card: card296 },
-  { file: 'forest-wrath-mantle', card: card297 },
-  { file: 'forgotten-king-crypt', card: card298 },
-  { file: 'forked-lightning', card: card299 },
-  { file: 'form-ranks', card: card300 },
-  { file: 'forsaken-resurrection', card: card301 },
-  { file: 'forsaken-zombie', card: card302 },
-  { file: 'frost-circlet', card: card303 },
-  { file: 'frost-of-grace', card: card304 },
-  { file: 'frost-of-ruin', card: card305 },
-  { file: 'frost-of-the-arcanum', card: card306 },
-  { file: 'frost-of-the-hawk', card: card307 },
-  { file: 'frost-of-the-oracle', card: card308 },
-  { file: 'frost-of-the-pack', card: card309 },
-  { file: 'frost-storm', card: card310 },
-  { file: 'frozen-bolt', card: card311 },
-  { file: 'frozen-wand', card: card312 },
-  { file: 'frozen-ward', card: card313 },
-  { file: 'furious-banner', card: card314 },
-  { file: 'furious-chrononaut', card: card315 },
-  { file: 'furious-sabotage', card: card316 },
-  { file: 'gadgeteer-of-steam', card: card317 },
-  { file: 'gathering-of-flame', card: card318 },
-  { file: 'gathering-of-lightning', card: card319 },
-  { file: 'gear-reliquary', card: card320 },
-  { file: 'gearwright-artisan', card: card321 },
-  { file: 'gentle-balm', card: card322 },
-  { file: 'gentle-banner', card: card323 },
-  { file: 'gentle-bard', card: card324 },
-  { file: 'gentle-return', card: card325 },
-  { file: 'gentle-ward', card: card326 },
-  { file: 'ghost-of-the-mainframe', card: card327 },
-  { file: 'ghoul-of-mercy', card: card328 },
-  { file: 'gideons-hammer', card: card329 },
-  { file: 'gleaming-wyvern', card: card330 },
-  { file: 'glitched-glitch', card: card331 },
-  { file: 'glitched-plan', card: card332 },
-  { file: 'glyptodon-of-the-volcano', card: card333 },
-  { file: 'gorraks-cave-bear', card: card334 },
-  { file: 'gorraks-recurve-bow', card: card335 },
-  { file: 'grave-hound-of-grace', card: card336 },
-  { file: 'grave-pact', card: card337 },
-  { file: 'grave-tyrant', card: card338 },
-  { file: 'great-cog', card: card339 },
-  { file: 'griffin-of-the-last-stand', card: card340 },
-  { file: 'grim-collector', card: card341 },
-  { file: 'grim-shot', card: card342 },
-  { file: 'grim-skeleton', card: card343 },
-  { file: 'grimoire-of-curses', card: card344 },
-  { file: 'guard-of-the-ancestors', card: card345 },
-  { file: 'guard-of-the-warlord', card: card346 },
-  { file: 'guardian-spirit', card: card347 },
-  { file: 'halberd-of-valor', card: card348 },
-  { file: 'hallowed-battle-cry', card: card349 },
-  { file: 'hallowed-deserter', card: card350 },
-  { file: 'hallowed-dream-reader', card: card351 },
-  { file: 'hallowed-revenant', card: card352 },
-  { file: 'harpoon-of-the-ambush', card: card353 },
-  { file: 'harpoon-of-the-quarry', card: card354 },
-  { file: 'hatchet-of-dawn', card: card355 },
-  { file: 'healing-amulet', card: card356 },
-  { file: 'healing-muster', card: card357 },
-  { file: 'healing-prayer', card: card358 },
-  { file: 'heart-of-the-volcano', card: card359 },
-  { file: 'herald-of-first-light', card: card360 },
-  { file: 'heros-laurel', card: card361 },
-  { file: 'hex-of-dawn', card: card362 },
-  { file: 'hex-of-lightning', card: card363 },
-  { file: 'hex-of-runes', card: card364 },
-  { file: 'hex-of-steel', card: card365 },
-  { file: 'hex-of-the-enchanted-wood', card: card366 },
-  { file: 'hex-of-the-hunt', card: card367 },
-  { file: 'hex-of-the-oracle', card: card368 },
-  { file: 'hex-of-thorns', card: card369 },
-  { file: 'hex-of-weakness', card: card370 },
-  { file: 'hollow-vision', card: card371 },
-  { file: 'hollow-void-spawn', card: card372 },
-  { file: 'holo-decoy', card: card373 },
-  { file: 'holo-mech', card: card374 },
-  { file: 'holo-secret', card: card375 },
-  { file: 'hoplite-conscript', card: card376 },
-  { file: 'hostile-firmware', card: card377 },
-  { file: 'hostile-takeover', card: card378 },
-  { file: 'hourglass-of-ice', card: card379 },
-  { file: 'hourglass-of-storms', card: card380 },
-  { file: 'hourglass-shard-of-borrowed-hours', card: card381 },
-  { file: 'hungry-banner', card: card382 },
-  { file: 'hungry-blessing', card: card383 },
-  { file: 'hungry-cave-painter', card: card384 },
-  { file: 'hunters-snare', card: card385 },
-  { file: 'huntmistress', card: card386 },
-  { file: 'hydra-of-the-senate', card: card387 },
-  { file: 'ilyra-starweaver', card: card388 },
-  { file: 'ilyras-slash', card: card389 },
-  { file: 'imperial-arsenal', card: card390 },
-  { file: 'imperial-charioteer', card: card391 },
-  { file: 'imperial-haruspex', card: card392 },
-  { file: 'imperial-horn', card: card393 },
-  { file: 'implant-clinic', card: card394 },
-  { file: 'implant-of-spirits', card: card395 },
-  { file: 'implant-of-the-quarry', card: card396 },
-  { file: 'infiltrator-of-midnight', card: card397 },
-  { file: 'infiltrator-of-static', card: card398 },
-  { file: 'infiltrator-of-the-ambush', card: card399 },
-  { file: 'infiltrator-of-the-silent-trail', card: card400 },
-  { file: 'insight-of-still-waters', card: card401 },
-  { file: 'insight-of-the-warlord', card: card402 },
-  { file: 'iris-shadehunter', card: card403 },
-  { file: 'iron-gorgon', card: card404 },
-  { file: 'iron-mark', card: card405 },
-  { file: 'iron-terminal', card: card406 },
-  { file: 'ironsteam-exosuit', card: card407 },
-  { file: 'javelin-of-the-wilds', card: card408 },
-  { file: 'jetpack-courier', card: card409 },
-  { file: 'kades-cleaver', card: card410 },
-  { file: 'kades-courier', card: card411 },
-  { file: 'kazhuls-brontosaur', card: card412 },
-  { file: 'kazhuls-longbow', card: card413 },
-  { file: 'keen-eyed-blight', card: card414 },
-  { file: 'keen-eyed-crossbow', card: card415 },
-  { file: 'keen-eyed-daze', card: card416 },
-  { file: 'keen-eyed-hide', card: card417 },
-  { file: 'keen-eyed-secret', card: card418 },
-  { file: 'kill-switch', card: card419 },
-  { file: 'kite-shield-of-iron', card: card420 },
-  { file: 'kite-shield-of-rage', card: card421 },
-  { file: 'kora-wildfang', card: card422 },
-  { file: 'koras-blowgun', card: card423 },
-  { file: 'koras-hunting-call', card: card424 },
-  { file: 'labrys-of-the-labyrinth', card: card425 },
-  { file: 'lamplighter-of-the-crossroads', card: card426 },
-  { file: 'lamplighter-of-the-dawnbell', card: card427 },
-  { file: 'lamplighter-of-the-wanderer', card: card428 },
-  { file: 'lamplighter-of-thorns', card: card429 },
-  { file: 'lance-of-mana', card: card430 },
-  { file: 'lance-of-runes', card: card431 },
-  { file: 'lance-of-the-wilds', card: card432 },
-  { file: 'lantern-of-flame', card: card433 },
-  { file: 'lantern-of-the-foundry', card: card434 },
-  { file: 'lantern-of-the-wanderer', card: card435 },
-  { file: 'lantern-staff-of-mercy', card: card436 },
-  { file: 'lantern-staff-of-renewal', card: card437 },
-  { file: 'lantern-staff-of-the-dawnbell', card: card438 },
-  { file: 'laureled-dream-reader', card: card439 },
-  { file: 'laureled-sentinel', card: card440 },
-  { file: 'lava-jackal', card: card441 },
-  { file: 'learned-cryomancer', card: card442 },
-  { file: 'learned-mist', card: card443 },
-  { file: 'learned-wyvern', card: card444 },
-  { file: 'leech-of-lost-time', card: card445 },
-  { file: 'leech-of-mercy', card: card446 },
-  { file: 'leech-of-runes', card: card447 },
-  { file: 'leech-of-the-quarry', card: card448 },
-  { file: 'legate-varro', card: card449 },
-  { file: 'legion-shield', card: card450 },
-  { file: 'legion-smith', card: card451 },
-  { file: 'legion-war-banner', card: card452 },
-  { file: 'leviathan-of-frozen-time', card: card453 },
-  { file: 'lich-apprentice', card: card454 },
-  { file: 'lich-of-the-hollow-bell', card: card455 },
-  { file: 'lightbringer-squire', card: card456 },
-  { file: 'lone-wolf-pelt', card: card457 },
-  { file: 'lonely-howl', card: card458 },
-  { file: 'longbow-of-the-hawk', card: card459 },
-  { file: 'longbow-of-the-silent-trail', card: card460 },
-  { file: 'lost-chrononaut', card: card461 },
-  { file: 'lost-stance', card: card462 },
-  { file: 'lost-vision', card: card463 },
-  { file: 'loyal-charioteer', card: card464 },
-  { file: 'loyal-gorgon', card: card465 },
-  { file: 'lucky-blessing', card: card466 },
-  { file: 'lucky-shrine', card: card467 },
-  { file: 'lucky-stasis', card: card468 },
-  { file: 'luminous-resurrection', card: card469 },
-  { file: 'luminous-squire', card: card470 },
-  { file: 'machinist-of-brass', card: card471 },
-  { file: 'machinist-of-the-foundry', card: card472 },
-  { file: 'magma-brute-of-mana', card: card473 },
-  { file: 'magma-brute-of-the-long-road', card: card474 },
-  { file: 'malachar-the-unmade', card: card475 },
-  { file: 'malachars-blast', card: card476 },
-  { file: 'mammoth-of-the-hunt', card: card477 },
-  { file: 'mana-bound-mine', card: card478 },
-  { file: 'mana-bound-pyromancer', card: card479 },
-  { file: 'manacle-of-the-hawk', card: card480 },
-  { file: 'map-of-the-long-road', card: card481 },
-  { file: 'map-of-the-wanderer', card: card482 },
-  { file: 'marble-fury', card: card483 },
-  { file: 'mark-of-the-doomed', card: card484 },
-  { file: 'master-forger', card: card485 },
-  { file: 'matriarch-of-the-last-herd', card: card486 },
-  { file: 'maw-of-the-endless-night', card: card487 },
-  { file: 'maw-the-elder-rex', card: card488 },
-  { file: 'memory-core', card: card489 },
-  { file: 'mending-of-light', card: card490 },
-  { file: 'mending-of-mercy', card: card491 },
-  { file: 'mercenary-of-borrowed-hours', card: card492 },
-  { file: 'mercenary-of-the-crossroads', card: card493 },
-  { file: 'mercenary-of-the-wanderer', card: card494 },
-  { file: 'midnight-bargain', card: card495 },
-  { file: 'midnight-chrome-brawler', card: card496 },
-  { file: 'midnight-countermeasure', card: card497 },
-  { file: 'midnight-daze', card: card498 },
-  { file: 'midnight-insignia', card: card499 },
-  { file: 'midnight-mech', card: card500 },
-  { file: 'might-of-iron', card: card501 },
-  { file: 'might-of-light', card: card502 },
-  { file: 'might-of-lost-time', card: card503 },
-  { file: 'might-of-the-long-road', card: card504 },
-  { file: 'might-of-the-tar-pits', card: card505 },
-  { file: 'might-of-the-vanguard', card: card506 },
-  { file: 'might-of-the-warlord', card: card507 },
-  { file: 'might-of-valor', card: card508 },
-  { file: 'molten-slag-automaton', card: card509 },
-  { file: 'moonlit-basilisk', card: card510 },
-  { file: 'moonlit-battlemage', card: card511 },
-  { file: 'moonlit-wisp', card: card512 },
-  { file: 'morgrath-lich-abbot', card: card513 },
-  { file: 'morgraths-blast', card: card514 },
-  { file: 'morgraths-satyr', card: card515 },
-  { file: 'morning-star-pilgrim', card: card516 },
-  { file: 'nameless-saddle', card: card517 },
-  { file: 'nanite-swarm', card: card518 },
-  { file: 'neon-mech', card: card519 },
-  { file: 'neon-thug', card: card520 },
-  { file: 'net-of-ice', card: card521 },
-  { file: 'net-of-the-pack', card: card522 },
-  { file: 'net-of-the-quarry', card: card523 },
-  { file: 'net-of-the-volcano', card: card524 },
-  { file: 'netrunner-of-the-grid', card: card525 },
-  { file: 'netrunner-of-the-pack', card: card526 },
-  { file: 'neural-hijack', card: card527 },
-  { file: 'neural-implant', card: card528 },
-  { file: 'night-ambusher', card: card529 },
-  { file: 'night-prowler-suit', card: card530 },
-  { file: 'nightmare-of-the-abyss', card: card531 },
-  { file: 'nightmare-of-the-void', card: card532 },
-  { file: 'nightwire-net', card: card533 },
-  { file: 'nocturnal-call', card: card534 },
-  { file: 'nocturnal-idol', card: card535 },
-  { file: 'nocturnal-shot', card: card536 },
-  { file: 'nocturnal-vest', card: card537 },
-  { file: 'null-edge', card: card538 },
-  { file: 'nymph-of-grace', card: card539 },
-  { file: 'nymph-of-the-ancestors', card: card540 },
-  { file: 'nymph-of-the-tower', card: card541 },
-  { file: 'nysas-bow', card: card542 },
-  { file: 'nyx-hollowsong', card: card543 },
-  { file: 'nyxs-idol', card: card544 },
-  { file: 'nyxs-lantern-of-return', card: card545 },
-  { file: 'oath-of-the-dawn', card: card546 },
-  { file: 'obelisk-of-flame', card: card547 },
-  { file: 'obelisk-of-the-grave', card: card548 },
-  { file: 'offering-lamb', card: card549 },
-  { file: 'oiled-clockmaker', card: card550 },
-  { file: 'oiled-monolith', card: card551 },
-  { file: 'old-blessing', card: card552 },
-  { file: 'old-cartographer', card: card553 },
-  { file: 'old-chrononaut', card: card554 },
-  { file: 'old-potion', card: card555 },
-  { file: 'old-tusk', card: card556 },
-  { file: 'omnigears-gyrocopter', card: card557 },
-  { file: 'omnigears-hammer', card: card558 },
-  { file: 'ooma-bonewhisper', card: card559 },
-  { file: 'oomas-banner', card: card560 },
-  { file: 'oomas-spirit-snare', card: card561 },
-  { file: 'open-grimoire', card: card562 },
-  { file: 'optic-implant', card: card563 },
-  { file: 'orb-of-flame', card: card564 },
-  { file: 'orb-of-storms', card: card565 },
-  { file: 'ossuary-altar', card: card566 },
-  { file: 'ossuary-knight', card: card567 },
-  { file: 'overclock-chip', card: card568 },
-  { file: 'overclock-gadget', card: card569 },
-  { file: 'overclock-hacker', card: card570 },
-  { file: 'overclocked-piston-titan', card: card571 },
-  { file: 'overdriven-sentry-bot', card: card572 },
-  { file: 'pain-for-power', card: card573 },
-  { file: 'pale-voidcaller', card: card574 },
-  { file: 'pale-zealot', card: card575 },
-  { file: 'panopticon-feed', card: card576 },
-  { file: 'parasite-code', card: card577 },
-  { file: 'patchwork-armor-of-lost-time', card: card578 },
-  { file: 'patented-tick', card: card579 },
-  { file: 'patented-tripwire', card: card580 },
-  { file: 'patient-bard', card: card581 },
-  { file: 'patient-sabertooth', card: card582 },
-  { file: 'patient-sabotage', card: card583 },
-  { file: 'patient-vest', card: card584 },
-  { file: 'pegasus-of-still-waters', card: card585 },
-  { file: 'pegasus-of-the-tower', card: card586 },
-  { file: 'phalanx-oath', card: card587 },
-  { file: 'phalanx-of-bronze', card: card588 },
-  { file: 'phalanx-of-steel', card: card589 },
-  { file: 'phalanx-of-the-legion', card: card590 },
-  { file: 'phalanx-of-the-warlord', card: card591 },
-  { file: 'pickaxe-of-borrowed-hours', card: card592 },
-  { file: 'pickaxe-of-lost-time', card: card593 },
-  { file: 'pilgrim-of-dawn', card: card594 },
-  { file: 'pilgrim-of-dusk', card: card595 },
-  { file: 'pilgrim-of-ice', card: card596 },
-  { file: 'pilgrim-of-the-crossroads', card: card597 },
-  { file: 'pit-of-iron', card: card598 },
-  { file: 'pit-of-spirits', card: card599 },
-  { file: 'pixie-of-spirits', card: card600 },
-  { file: 'pixie-of-the-ancestors', card: card601 },
-  { file: 'plague-bearer', card: card602 },
-  { file: 'plasma-arm', card: card603 },
-  { file: 'plasma-colossus', card: card604 },
-  { file: 'plate-of-rage', card: card605 },
-  { file: 'plate-of-steel', card: card606 },
-  { file: 'plate-of-the-last-stand', card: card607 },
-  { file: 'plating-of-mana', card: card608 },
-  { file: 'poisoned-gift', card: card609 },
-  { file: 'portable-workshop', card: card610 },
-  { file: 'praetor-sabina', card: card611 },
-  { file: 'prayer-of-renewal', card: card612 },
-  { file: 'precise-clockmaker', card: card613 },
-  { file: 'pressure-valve', card: card614 },
-  { file: 'prismatic-battlemage', card: card615 },
-  { file: 'prophet-of-the-labyrinth', card: card616 },
-  { file: 'prototype-zero', card: card617 },
-  { file: 'proud-gorgon', card: card618 },
-  { file: 'pulse-blaster', card: card619 },
-  { file: 'purge-protocol-bot', card: card620 },
-  { file: 'queen-static', card: card621 },
-  { file: 'queen-statics-blowgun', card: card622 },
-  { file: 'queen-statics-gunslinger', card: card623 },
-  { file: 'radiant-fury', card: card624 },
-  { file: 'radiant-halo', card: card625 },
-  { file: 'radiant-insignia', card: card626 },
-  { file: 'radiant-stance', card: card627 },
-  { file: 'radiant-zombie', card: card628 },
-  { file: 'rally-of-grace', card: card629 },
-  { file: 'rally-of-light', card: card630 },
-  { file: 'rally-of-lost-time', card: card631 },
-  { file: 'rally-of-steel', card: card632 },
-  { file: 'rally-of-the-arcanum', card: card633 },
-  { file: 'rally-of-the-hawk', card: card634 },
-  { file: 'rally-of-the-hunt-moon', card: card635 },
-  { file: 'rally-of-the-labyrinth', card: card636 },
-  { file: 'rally-of-the-volcano', card: card637 },
-  { file: 'rally-of-valor', card: card638 },
-  { file: 'raptor-hatchling', card: card639 },
-  { file: 'recirculation-core', card: card640 },
-  { file: 'reckless-berserker', card: card641 },
-  { file: 'recruit-of-the-warlord', card: card642 },
-  { file: 'reflex-booster', card: card643 },
-  { file: 'rejuvenation-pod', card: card644 },
-  { file: 'rekindled-hope', card: card645 },
-  { file: 'relentless-fury', card: card646 },
-  { file: 'relentless-hitman', card: card647 },
-  { file: 'relentless-rune', card: card648 },
-  { file: 'relic-of-the-ancestors', card: card649 },
-  { file: 'repair-bay', card: card650 },
-  { file: 'respite-of-mercy', card: card651 },
-  { file: 'respite-of-renewal', card: card652 },
-  { file: 'respite-of-the-crossroads', card: card653 },
-  { file: 'restless-banner', card: card654 },
-  { file: 'restless-deserter', card: card655 },
-  { file: 'restless-icicle', card: card656 },
-  { file: 'restless-ration', card: card657 },
-  { file: 'restless-wanderer', card: card658 },
-  { file: 'retreat-order', card: card659 },
-  { file: 'ridge-render', card: card660 },
-  { file: 'rift-spark', card: card661 },
-  { file: 'rift-titan', card: card662 },
-  { file: 'rift-touched-idol', card: card663 },
-  { file: 'rift-touched-squire', card: card664 },
-  { file: 'rift-touched-wanderer', card: card665 },
-  { file: 'risen-skeleton', card: card666 },
-  { file: 'rite-of-ashes', card: card667 },
-  { file: 'ritual-dagger', card: card668 },
-  { file: 'ritualist-of-ash', card: card669 },
-  { file: 'riveted-blessing', card: card670 },
-  { file: 'riveted-tick', card: card671 },
-  { file: 'rod-of-ruin', card: card672 },
-  { file: 'rot-wave', card: card673 },
-  { file: 'rotting-eye-of-nothing', card: card674 },
-  { file: 'rotting-hierophant', card: card675 },
-  { file: 'rotting-zombie', card: card676 },
-  { file: 'runic-pyromancer', card: card677 },
-  { file: 'rusty-sabotage', card: card678 },
-  { file: 'ryns-mace', card: card679 },
-  { file: 'sabertooth-cub', card: card680 },
-  { file: 'salve-of-the-wanderer', card: card681 },
-  { file: 'sanctuary-bell', card: card682 },
-  { file: 'sandstorm-of-dawn', card: card683 },
-  { file: 'satyr-of-embers', card: card684 },
-  { file: 'satyr-of-renewal', card: card685 },
-  { file: 'saurian-bone-bow', card: card686 },
-  { file: 'scarred-cave-painter', card: card687 },
-  { file: 'scarred-raptor', card: card688 },
-  { file: 'scarred-spearman', card: card689 },
-  { file: 'scavenger-of-borrowed-hours', card: card690 },
-  { file: 'scavenger-of-storms', card: card691 },
-  { file: 'scavenger-of-the-ambush', card: card692 },
-  { file: 'scavenger-of-the-crossroads', card: card693 },
-  { file: 'scavenger-of-the-rift', card: card694 },
-  { file: 'scepter-of-flame', card: card695 },
-  { file: 'scepter-of-storms', card: card696 },
-  { file: 'scholarly-daze', card: card697 },
-  { file: 'scholarly-pyromancer', card: card698 },
-  { file: 'scholarly-rust', card: card699 },
-  { file: 'scholarly-stasis', card: card700 },
-  { file: 'scrap-automaton', card: card701 },
-  { file: 'scrap-collector', card: card702 },
-  { file: 'scrap-down', card: card703 },
-  { file: 'scrap-plate-of-the-rift', card: card704 },
-  { file: 'scythe-of-the-last-dusk', card: card705 },
-  { file: 'senate-archive', card: card706 },
-  { file: 'serene-prayer-staff', card: card707 },
-  { file: 'serene-return', card: card708 },
-  { file: 'serene-rune', card: card709 },
-  { file: 'serene-saddle', card: card710 },
-  { file: 'serene-stance', card: card711 },
-  { file: 'servo-legs', card: card712 },
-  { file: 'shackle-of-dawn', card: card713 },
-  { file: 'shackle-of-the-pack', card: card714 },
-  { file: 'shade-of-dying-stars', card: card715 },
-  { file: 'shadow-stalker', card: card716 },
-  { file: 'shadow-tithe', card: card717 },
-  { file: 'shadow-well', card: card718 },
-  { file: 'sharp-blessing', card: card719 },
-  { file: 'sharp-boar', card: card720 },
-  { file: 'sharp-crossbow', card: card721 },
-  { file: 'sharp-jerkin', card: card722 },
-  { file: 'sharp-raptor', card: card723 },
-  { file: 'shatter-of-the-long-road', card: card724 },
-  { file: 'shock-gauntlet', card: card725 },
-  { file: 'shroud-of-the-final-bell', card: card726 },
-  { file: 'shroud-of-the-thousand', card: card727 },
-  { file: 'signal-wraith', card: card728 },
-  { file: 'signifer-lucius', card: card729 },
-  { file: 'silent-contract', card: card730 },
-  { file: 'silent-monolith', card: card731 },
-  { file: 'silent-winter-scepter', card: card732 },
-  { file: 'silk-wrap-of-ruin', card: card733 },
-  { file: 'silver-sprite', card: card734 },
-  { file: 'silver-wisp', card: card735 },
-  { file: 'sky-tinker', card: card736 },
-  { file: 'skyrend-quetzal', card: card737 },
-  { file: 'slash-of-rot', card: card738 },
-  { file: 'slash-of-the-last-stand', card: card739 },
-  { file: 'slash-of-the-long-road', card: card740 },
-  { file: 'sling-of-thorns', card: card741 },
-  { file: 'slinger-of-bronze', card: card742 },
-  { file: 'slinger-of-the-sun-temple', card: card743 },
-  { file: 'snare-of-dusk', card: card744 },
-  { file: 'snare-of-embers', card: card745 },
-  { file: 'snare-of-rage', card: card746 },
-  { file: 'snare-of-the-ambush', card: card747 },
-  { file: 'snare-of-the-rift', card: card748 },
-  { file: 'snare-of-the-wilds', card: card749 },
-  { file: 'solar-archer', card: card750 },
-  { file: 'solar-idol', card: card751 },
-  { file: 'solar-muster', card: card752 },
-  { file: 'soul-harvester', card: card753 },
-  { file: 'soul-leech', card: card754 },
-  { file: 'soul-tithe', card: card755 },
-  { file: 'soulreaper-scythe', card: card756 },
-  { file: 'soulseeker-bow', card: card757 },
-  { file: 'spark-of-dusk', card: card758 },
-  { file: 'spark-of-the-crossroads', card: card759 },
-  { file: 'spider-engine-of-the-foundry', card: card760 },
-  { file: 'spike-of-storms', card: card761 },
-  { file: 'spike-of-the-ambush', card: card762 },
-  { file: 'spike-of-the-comet', card: card763 },
-  { file: 'spike-of-the-hawk', card: card764 },
-  { file: 'spike-of-the-hunt', card: card765 },
-  { file: 'spike-of-the-oracle', card: card766 },
-  { file: 'spike-of-the-wanderer', card: card767 },
-  { file: 'spike-pit', card: card768 },
-  { file: 'spinosaur-of-the-hunt', card: card769 },
-  { file: 'spinosaur-of-the-tar-pits', card: card770 },
-  { file: 'spirit-bound-bell', card: card771 },
-  { file: 'spirit-bound-disarm', card: card772 },
-  { file: 'spirit-bound-shroud', card: card773 },
-  { file: 'spiteful-skeleton', card: card774 },
-  { file: 'staff-of-the-long-winter', card: card775 },
-  { file: 'stalkers-eye', card: card776 },
-  { file: 'stalking-blight', card: card777 },
-  { file: 'stalking-fortune-teller', card: card778 },
-  { file: 'stalwart-battle-cry', card: card779 },
-  { file: 'stalwart-saddle', card: card780 },
-  { file: 'stalwart-street-samurai', card: card781 },
-  { file: 'standard-bearer-of-the-last-stand', card: card782 },
-  { file: 'standard-bearer-of-the-laurel', card: card783 },
-  { file: 'stardust-drill', card: card784 },
-  { file: 'starlit-dragon', card: card785 },
-  { file: 'starving-spawn', card: card786 },
-  { file: 'starweavers-astrolabe', card: card787 },
-  { file: 'steam-exosuit', card: card788 },
-  { file: 'steam-turret', card: card789 },
-  { file: 'stegosaur-of-the-first-fire', card: card790 },
-  { file: 'stegosaur-of-the-hunt', card: card791 },
-  { file: 'sting-of-the-silent-trail', card: card792 },
-  { file: 'stole-of-light', card: card793 },
-  { file: 'stole-of-renewal', card: card794 },
-  { file: 'stone-golem-of-dawn', card: card795 },
-  { file: 'stone-golem-of-lightning', card: card796 },
-  { file: 'stone-golem-of-mana', card: card797 },
-  { file: 'stonehide-wolf', card: card798 },
-  { file: 'storm-called-cartographer', card: card799 },
-  { file: 'storm-called-strike', card: card800 },
-  { file: 'storm-plate', card: card801 },
-  { file: 'stray-cartographer', card: card802 },
-  { file: 'stray-fury', card: card803 },
-  { file: 'stray-leather-coat', card: card804 },
-  { file: 'stray-strike', card: card805 },
-  { file: 'street-surgeon', card: card806 },
-  { file: 'study-of-dawn', card: card807 },
-  { file: 'study-of-flame', card: card808 },
-  { file: 'subdermal-mesh', card: card809 },
-  { file: 'sudden-sprout', card: card810 },
-  { file: 'summons-of-steam', card: card811 },
-  { file: 'summons-of-the-wilds', card: card812 },
-  { file: 'sundial-of-borrowed-hours', card: card813 },
-  { file: 'sundial-of-the-last-hour', card: card814 },
-  { file: 'sunlit-chaplain', card: card815 },
-  { file: 'sure-bite', card: card816 },
-  { file: 'swift-pterodon', card: card817 },
-  { file: 'swift-stonethrower', card: card818 },
-  { file: 'talos-of-the-laurel', card: card819 },
-  { file: 'tar-pit-trapper', card: card820 },
-  { file: 'tar-soaked-ankylosaur', card: card821 },
-  { file: 'tar-soaked-pterodon', card: card822 },
-  { file: 'tar-soaked-sabertooth', card: card823 },
-  { file: 'targeting-chip', card: card824 },
-  { file: 'taurons-halberd', card: card825 },
-  { file: 'taurons-prophet', card: card826 },
-  { file: 'temper-the-steel', card: card827 },
-  { file: 'tempest-of-the-arcanum', card: card828 },
-  { file: 'temple-keeper-of-the-laurel', card: card829 },
-  { file: 'temple-keeper-of-the-sun-temple', card: card830 },
-  { file: 'the-astronomers-dryad', card: card831 },
-  { file: 'the-astronomers-lance', card: card832 },
-  { file: 'the-copperwick-engine', card: card833 },
-  { file: 'the-dawn-angel', card: card834 },
-  { file: 'the-dying-star', card: card835 },
-  { file: 'thief-of-dusk', card: card836 },
-  { file: 'thunderhead-of-dawn', card: card837 },
-  { file: 'thunderhead-of-dusk', card: card838 },
-  { file: 'thunderhead-of-the-comet', card: card839 },
-  { file: 'thundering-gatherer', card: card840 },
-  { file: 'thundering-raptor', card: card841 },
-  { file: 'thundering-sabertooth', card: card842 },
-  { file: 'tide-of-souls', card: card843 },
-  { file: 'time-plague', card: card844 },
-  { file: 'timeless-fortune-teller', card: card845 },
-  { file: 'timeless-gust', card: card846 },
-  { file: 'timeless-icicle', card: card847 },
-  { file: 'timeless-rune', card: card848 },
-  { file: 'timeless-tick', card: card849 },
-  { file: 'timeless-tide', card: card850 },
-  { file: 'timeless-wanderer', card: card851 },
-  { file: 'tin-scout', card: card852 },
-  { file: 'tireless-zeppelin', card: card853 },
-  { file: 'titan-of-valor', card: card854 },
-  { file: 'tome-of-endings', card: card855 },
-  { file: 'tonic-of-the-wanderer', card: card856 },
-  { file: 'torque-wrench', card: card857 },
-  { file: 'totem-of-coal', card: card858 },
-  { file: 'totem-of-the-herd', card: card859 },
-  { file: 'tower-apprentice', card: card860 },
-  { file: 'towering-boss', card: card861 },
-  { file: 'towering-disarm', card: card862 },
-  { file: 'towering-mace', card: card863 },
-  { file: 'toxic-cloud', card: card864 },
-  { file: 'toxin-of-midnight', card: card865 },
-  { file: 'toxin-of-pistons', card: card866 },
-  { file: 'tracking-countermeasure', card: card867 },
-  { file: 'tracking-dagger', card: card868 },
-  { file: 'tracking-horn', card: card869 },
-  { file: 'tracking-stasis', card: card870 },
-  { file: 'tracking-vest', card: card871 },
-  { file: 'tracking-woolly-rhino', card: card872 },
-  { file: 'triceratops-of-the-herd', card: card873 },
-  { file: 'trojan-virus', card: card874 },
-  { file: 'twilight-cryomancer', card: card875 },
-  { file: 'unbound-hierophant', card: card876 },
-  { file: 'unbound-ruin', card: card877 },
-  { file: 'unbroken-bond', card: card878 },
-  { file: 'unbroken-hitman', card: card879 },
-  { file: 'unbroken-merchant', card: card880 },
-  { file: 'unbroken-plan', card: card881 },
-  { file: 'unstable-shard', card: card882 },
-  { file: 'unyielding-charioteer', card: card883 },
-  { file: 'unyielding-trap', card: card884 },
-  { file: 'upgrade-broker', card: card885 },
-  { file: 'uprooting-dagger', card: card886 },
-  { file: 'varros-glaive', card: card887 },
-  { file: 'varros-legion-standard', card: card888 },
-  { file: 'venom-dart-blowgun', card: card889 },
-  { file: 'venom-of-the-hunt', card: card890 },
-  { file: 'venom-peddler', card: card891 },
-  { file: 'venomous-data-thief', card: card892 },
-  { file: 'venomous-jerkin', card: card893 },
-  { file: 'venomous-tripwire', card: card894 },
-  { file: 'vestments-of-renewal', card: card895 },
-  { file: 'veteran-of-a-thousand-battles', card: card896 },
-  { file: 'veteran-of-the-shieldwall', card: card897 },
-  { file: 'vex-nightwire', card: card898 },
-  { file: 'vexs-neural-crown', card: card899 },
-  { file: 'vexs-sling', card: card900 },
-  { file: 'victorious-bronze-giant', card: card901 },
-  { file: 'victorious-minotaur', card: card902 },
-  { file: 'victors-rampage', card: card903 },
-  { file: 'vigor-of-dusk', card: card904 },
-  { file: 'vigor-of-the-ancestors', card: card905 },
-  { file: 'vigor-of-the-archmage', card: card906 },
-  { file: 'vigor-of-the-jungle', card: card907 },
-  { file: 'vigor-of-the-shieldwall', card: card908 },
-  { file: 'virus-of-dusk', card: card909 },
-  { file: 'virus-of-neon', card: card910 },
-  { file: 'virus-of-the-silent-trail', card: card911 },
-  { file: 'void-high-priest', card: card912 },
-  { file: 'volatile-fortune-teller', card: card913 },
-  { file: 'volatile-mark', card: card914 },
-  { file: 'volatile-runecarver', card: card915 },
-  { file: 'vorhals-flagellant', card: card916 },
-  { file: 'vorhals-spike', card: card917 },
-  { file: 'vow-of-the-dawn', card: card918 },
-  { file: 'wandering-ferryman', card: card919 },
-  { file: 'wandering-gust', card: card920 },
-  { file: 'wandering-mist', card: card921 },
-  { file: 'wandering-monolith', card: card922 },
-  { file: 'wandering-plan', card: card923 },
-  { file: 'wandering-rune', card: card924 },
-  { file: 'wandering-sage-staff', card: card925 },
-  { file: 'wandering-stasis', card: card926 },
-  { file: 'wandering-wanderer', card: card927 },
-  { file: 'war-fang-tiger', card: card928 },
-  { file: 'warpick-of-iron', card: card929 },
-  { file: 'warpick-of-rage', card: card930 },
-  { file: 'warpick-of-the-last-stand', card: card931 },
-  { file: 'warpick-of-the-warlord', card: card932 },
-  { file: 'weary-merchant', card: card933 },
-  { file: 'weary-plan', card: card934 },
-  { file: 'weary-stasis', card: card935 },
-  { file: 'whisper-of-the-pit', card: card936 },
-  { file: 'whispering-void-spawn', card: card937 },
-  { file: 'wild-boar', card: card938 },
-  { file: 'wild-crossbow', card: card939 },
-  { file: 'wild-shot', card: card940 },
-  { file: 'wild-tyrant', card: card941 },
-  { file: 'wind-up-mechanic', card: card942 },
-  { file: 'wind-up-soldier-of-pistons', card: card943 },
-  { file: 'wind-up-tin-sentry', card: card944 },
-  { file: 'wired-tripwire', card: card945 },
-  { file: 'wise-stasis', card: card946 },
-  { file: 'xulthars-crystal', card: card947 },
-  { file: 'xulthars-void-spawn', card: card948 },
-  { file: 'young-stonethrower', card: card949 },
-  { file: 'young-tyrant', card: card950 }
+  { file: 'cogwork-lectern', card: card161 },
+  { file: 'coldgaze-serpent', card: card162 },
+  { file: 'colossus-of-the-seven-hills', card: card163 },
+  { file: 'concussion-maul', card: card164 },
+  { file: 'copper-glider', card: card165 },
+  { file: 'copper-gyrocopter', card: card166 },
+  { file: 'counterstrike-mesh', card: card167 },
+  { file: 'courage-of-iron', card: card168 },
+  { file: 'courage-of-spirits', card: card169 },
+  { file: 'courage-of-the-ancestors', card: card170 },
+  { file: 'courage-of-the-last-stand', card: card171 },
+  { file: 'courier-of-the-mainframe', card: card172 },
+  { file: 'crawler-of-the-grave', card: card173 },
+  { file: 'creeping-shadow', card: card174 },
+  { file: 'crimson-moon', card: card175 },
+  { file: 'crook-of-the-ancestors', card: card176 },
+  { file: 'crooked-moon-wolf', card: card177 },
+  { file: 'crystal-cockatrice', card: card178 },
+  { file: 'crystal-wisp', card: card179 },
+  { file: 'curse-of-binding', card: card180 },
+  { file: 'curse-of-frailty', card: card181 },
+  { file: 'curse-of-ruin', card: card182 },
+  { file: 'cursebound-acolyte', card: card183 },
+  { file: 'cursed-idol', card: card184 },
+  { file: 'cursed-lich', card: card185 },
+  { file: 'cursed-trap', card: card186 },
+  { file: 'cutlass-of-the-long-road', card: card187 },
+  { file: 'cyber-hound-of-the-grid', card: card188 },
+  { file: 'cyber-surgeon', card: card189 },
+  { file: 'cyborg-champion', card: card190 },
+  { file: 'cyclops-of-rage', card: card191 },
+  { file: 'dahlia-thornrose', card: card192 },
+  { file: 'dark-whisperer', card: card193 },
+  { file: 'data-siphon', card: card194 },
+  { file: 'data-transfer', card: card195 },
+  { file: 'dawn-almanac', card: card196 },
+  { file: 'dawn-sigil', card: card197 },
+  { file: 'dawnbell-healer', card: card198 },
+  { file: 'dawnguard-paladin', card: card199 },
+  { file: 'dawnlight-sentinel', card: card200 },
+  { file: 'dawns-hope', card: card201 },
+  { file: 'dawnwing-griffin', card: card202 },
+  { file: 'deathless-sentinel', card: card203 },
+  { file: 'decoy-of-the-undercity', card: card204 },
+  { file: 'devout-bell', card: card205 },
+  { file: 'devout-fury', card: card206 },
+  { file: 'devout-haruspex', card: card207 },
+  { file: 'devout-prayer-staff', card: card208 },
+  { file: 'devout-pythia', card: card209 },
+  { file: 'devout-saddle', card: card210 },
+  { file: 'dilophosaur-of-the-silent-trail', card: card211 },
+  { file: 'dire-wolf-of-amber', card: card212 },
+  { file: 'dire-wolf-of-the-fang', card: card213 },
+  { file: 'dire-wolf-of-the-first-fire', card: card214 },
+  { file: 'disruptor-field', card: card215 },
+  { file: 'doomsayer-of-rot', card: card216 },
+  { file: 'dormant-sentinel-awakened', card: card217 },
+  { file: 'dormant-sentinel', card: card218 },
+  { file: 'drake-of-the-tower', card: card219 },
+  { file: 'dreadnought-of-the-great-forge', card: card220 },
+  { file: 'dreadnought-of-the-workshop', card: card221 },
+  { file: 'dreaming-fury', card: card222 },
+  { file: 'dreaming-pyre', card: card223 },
+  { file: 'dreaming-pythia', card: card224 },
+  { file: 'dreaming-seer', card: card225 },
+  { file: 'drone-of-the-datastream', card: card226 },
+  { file: 'dryad-of-the-archmage', card: card227 },
+  { file: 'dusk-raider', card: card228 },
+  { file: 'echo-the-spirit-crow', card: card229 },
+  { file: 'echoes-of-the-pile', card: card230 },
+  { file: 'eclipse-assassin', card: card231 },
+  { file: 'eclipse-sigil', card: card232 },
+  { file: 'eclipse-witch', card: card233 },
+  { file: 'electric-glitch', card: card234 },
+  { file: 'electric-mech', card: card235 },
+  { file: 'elk-of-the-wilds', card: card236 },
+  { file: 'ember-gargoyle', card: card237 },
+  { file: 'ember-of-the-rift', card: card238 },
+  { file: 'emergency-reboot', card: card239 },
+  { file: 'empowerment-of-the-dawnbell', card: card240 },
+  { file: 'empowerment-of-the-last-stand', card: card241 },
+  { file: 'empowerment-of-the-warlord', card: card242 },
+  { file: 'enchanted-cryomancer', card: card243 },
+  { file: 'enchanted-shot', card: card244 },
+  { file: 'enchanted-wyvern', card: card245 },
+  { file: 'enchantress-of-runes', card: card246 },
+  { file: 'enchantress-of-the-archmage', card: card247 },
+  { file: 'enchantress-of-the-tower', card: card248 },
+  { file: 'encrypted-mech', card: card249 },
+  { file: 'encrypted-monolith', card: card250 },
+  { file: 'encrypted-street-samurai', card: card251 },
+  { file: 'encrypted-thug', card: card252 },
+  { file: 'endless-plan', card: card253 },
+  { file: 'endless-tentacle', card: card254 },
+  { file: 'endless-voidcaller', card: card255 },
+  { file: 'eternal-haruspex', card: card256 },
+  { file: 'ethereal-apprentice', card: card257 },
+  { file: 'ethereal-basilisk', card: card258 },
+  { file: 'ethereal-beacon', card: card259 },
+  { file: 'ethereal-cockatrice', card: card260 },
+  { file: 'ethereal-runecarver', card: card261 },
+  { file: 'ethereal-terminal', card: card262 },
+  { file: 'executioners-gauntlets', card: card263 },
+  { file: 'experimental-aeronaut', card: card264 },
+  { file: 'fae-channeler', card: card265 },
+  { file: 'faithful-amulet', card: card266 },
+  { file: 'faithful-bomb', card: card267 },
+  { file: 'faithful-cartographer', card: card268 },
+  { file: 'faithful-moment', card: card269 },
+  { file: 'faithful-wanderer', card: card270 },
+  { file: 'fang-the-sabertooth', card: card271 },
+  { file: 'feral-healer', card: card272 },
+  { file: 'firedrake-of-the-arcanum', card: card273 },
+  { file: 'firedrake-of-the-moon', card: card274 },
+  { file: 'firedrake-of-the-tower', card: card275 },
+  { file: 'firewall-implant', card: card276 },
+  { file: 'firmware-update', card: card277 },
+  { file: 'fixer-of-the-datastream', card: card278 },
+  { file: 'fixer-of-the-mainframe', card: card279 },
+  { file: 'fixer-of-the-undercity', card: card280 },
+  { file: 'flail-of-the-vanguard', card: card281 },
+  { file: 'flaming-oil', card: card282 },
+  { file: 'flask-of-dawn', card: card283 },
+  { file: 'flask-of-dusk', card: card284 },
+  { file: 'flask-of-the-wanderer', card: card285 },
+  { file: 'flickering-bolt', card: card286 },
+  { file: 'flickering-daze', card: card287 },
+  { file: 'flickering-frost-wyrm', card: card288 },
+  { file: 'flickering-mantle', card: card289 },
+  { file: 'flickering-mist', card: card290 },
+  { file: 'flickering-muster', card: card291 },
+  { file: 'flickering-rust', card: card292 },
+  { file: 'flickering-stance', card: card293 },
+  { file: 'flickering-ward', card: card294 },
+  { file: 'focus-of-lightning', card: card295 },
+  { file: 'forbidden-lands-map', card: card296 },
+  { file: 'foreman-of-gears', card: card297 },
+  { file: 'forest-wrath-mantle', card: card298 },
+  { file: 'forgotten-king-crypt', card: card299 },
+  { file: 'forked-lightning', card: card300 },
+  { file: 'form-ranks', card: card301 },
+  { file: 'forsaken-resurrection', card: card302 },
+  { file: 'forsaken-zombie', card: card303 },
+  { file: 'frost-circlet', card: card304 },
+  { file: 'frost-of-grace', card: card305 },
+  { file: 'frost-of-ruin', card: card306 },
+  { file: 'frost-of-the-arcanum', card: card307 },
+  { file: 'frost-of-the-hawk', card: card308 },
+  { file: 'frost-of-the-oracle', card: card309 },
+  { file: 'frost-of-the-pack', card: card310 },
+  { file: 'frost-storm', card: card311 },
+  { file: 'frozen-bolt', card: card312 },
+  { file: 'frozen-wand', card: card313 },
+  { file: 'frozen-ward', card: card314 },
+  { file: 'furious-banner', card: card315 },
+  { file: 'furious-chrononaut', card: card316 },
+  { file: 'furious-sabotage', card: card317 },
+  { file: 'gadgeteer-of-steam', card: card318 },
+  { file: 'gathering-of-flame', card: card319 },
+  { file: 'gathering-of-lightning', card: card320 },
+  { file: 'gear-reliquary', card: card321 },
+  { file: 'gearwright-artisan', card: card322 },
+  { file: 'gentle-balm', card: card323 },
+  { file: 'gentle-banner', card: card324 },
+  { file: 'gentle-bard', card: card325 },
+  { file: 'gentle-return', card: card326 },
+  { file: 'gentle-ward', card: card327 },
+  { file: 'ghost-of-the-mainframe', card: card328 },
+  { file: 'ghoul-of-mercy', card: card329 },
+  { file: 'gideons-hammer', card: card330 },
+  { file: 'gleaming-wyvern', card: card331 },
+  { file: 'glitched-glitch', card: card332 },
+  { file: 'glitched-plan', card: card333 },
+  { file: 'glyptodon-of-the-volcano', card: card334 },
+  { file: 'gorraks-cave-bear', card: card335 },
+  { file: 'gorraks-recurve-bow', card: card336 },
+  { file: 'grave-hound-of-grace', card: card337 },
+  { file: 'grave-pact', card: card338 },
+  { file: 'grave-tyrant', card: card339 },
+  { file: 'great-cog', card: card340 },
+  { file: 'griffin-of-the-last-stand', card: card341 },
+  { file: 'grim-collector', card: card342 },
+  { file: 'grim-shot', card: card343 },
+  { file: 'grim-skeleton', card: card344 },
+  { file: 'grimoire-of-curses', card: card345 },
+  { file: 'guard-of-the-ancestors', card: card346 },
+  { file: 'guard-of-the-warlord', card: card347 },
+  { file: 'guardian-spirit', card: card348 },
+  { file: 'halberd-of-valor', card: card349 },
+  { file: 'hallowed-battle-cry', card: card350 },
+  { file: 'hallowed-deserter', card: card351 },
+  { file: 'hallowed-dream-reader', card: card352 },
+  { file: 'hallowed-revenant', card: card353 },
+  { file: 'harpoon-of-the-ambush', card: card354 },
+  { file: 'harpoon-of-the-quarry', card: card355 },
+  { file: 'hatchet-of-dawn', card: card356 },
+  { file: 'healing-amulet', card: card357 },
+  { file: 'healing-muster', card: card358 },
+  { file: 'healing-prayer', card: card359 },
+  { file: 'heart-of-the-volcano', card: card360 },
+  { file: 'herald-of-first-light', card: card361 },
+  { file: 'heros-laurel', card: card362 },
+  { file: 'hex-of-dawn', card: card363 },
+  { file: 'hex-of-lightning', card: card364 },
+  { file: 'hex-of-runes', card: card365 },
+  { file: 'hex-of-steel', card: card366 },
+  { file: 'hex-of-the-enchanted-wood', card: card367 },
+  { file: 'hex-of-the-hunt', card: card368 },
+  { file: 'hex-of-the-oracle', card: card369 },
+  { file: 'hex-of-thorns', card: card370 },
+  { file: 'hex-of-weakness', card: card371 },
+  { file: 'hollow-vision', card: card372 },
+  { file: 'hollow-void-spawn', card: card373 },
+  { file: 'holo-decoy', card: card374 },
+  { file: 'holo-mech', card: card375 },
+  { file: 'holo-secret', card: card376 },
+  { file: 'hoplite-conscript', card: card377 },
+  { file: 'hostile-firmware', card: card378 },
+  { file: 'hostile-takeover', card: card379 },
+  { file: 'hour-hand-hammer', card: card380 },
+  { file: 'hourglass-of-ice', card: card381 },
+  { file: 'hourglass-of-storms', card: card382 },
+  { file: 'hourglass-shard-of-borrowed-hours', card: card383 },
+  { file: 'hungry-banner', card: card384 },
+  { file: 'hungry-blessing', card: card385 },
+  { file: 'hungry-cave-painter', card: card386 },
+  { file: 'hunters-snare', card: card387 },
+  { file: 'huntmistress', card: card388 },
+  { file: 'hydra-of-the-senate', card: card389 },
+  { file: 'ilyra-starweaver', card: card390 },
+  { file: 'ilyras-slash', card: card391 },
+  { file: 'imperial-arsenal', card: card392 },
+  { file: 'imperial-charioteer', card: card393 },
+  { file: 'imperial-haruspex', card: card394 },
+  { file: 'imperial-horn', card: card395 },
+  { file: 'implant-clinic', card: card396 },
+  { file: 'implant-of-spirits', card: card397 },
+  { file: 'implant-of-the-quarry', card: card398 },
+  { file: 'infiltrator-of-midnight', card: card399 },
+  { file: 'infiltrator-of-static', card: card400 },
+  { file: 'infiltrator-of-the-ambush', card: card401 },
+  { file: 'infiltrator-of-the-silent-trail', card: card402 },
+  { file: 'insight-of-still-waters', card: card403 },
+  { file: 'insight-of-the-warlord', card: card404 },
+  { file: 'iris-shadehunter', card: card405 },
+  { file: 'iron-gorgon', card: card406 },
+  { file: 'iron-mark', card: card407 },
+  { file: 'iron-terminal', card: card408 },
+  { file: 'ironsteam-exosuit', card: card409 },
+  { file: 'javelin-of-the-wilds', card: card410 },
+  { file: 'jetpack-courier', card: card411 },
+  { file: 'kades-cleaver', card: card412 },
+  { file: 'kades-courier', card: card413 },
+  { file: 'kazhuls-brontosaur', card: card414 },
+  { file: 'kazhuls-longbow', card: card415 },
+  { file: 'keen-eyed-blight', card: card416 },
+  { file: 'keen-eyed-crossbow', card: card417 },
+  { file: 'keen-eyed-daze', card: card418 },
+  { file: 'keen-eyed-hide', card: card419 },
+  { file: 'keen-eyed-secret', card: card420 },
+  { file: 'kill-switch', card: card421 },
+  { file: 'kite-shield-of-iron', card: card422 },
+  { file: 'kite-shield-of-rage', card: card423 },
+  { file: 'kora-wildfang', card: card424 },
+  { file: 'koras-blowgun', card: card425 },
+  { file: 'koras-hunting-call', card: card426 },
+  { file: 'labrys-of-the-labyrinth', card: card427 },
+  { file: 'lamplighter-of-the-crossroads', card: card428 },
+  { file: 'lamplighter-of-the-dawnbell', card: card429 },
+  { file: 'lamplighter-of-the-wanderer', card: card430 },
+  { file: 'lamplighter-of-thorns', card: card431 },
+  { file: 'lance-of-mana', card: card432 },
+  { file: 'lance-of-runes', card: card433 },
+  { file: 'lance-of-the-wilds', card: card434 },
+  { file: 'lantern-of-flame', card: card435 },
+  { file: 'lantern-of-the-foundry', card: card436 },
+  { file: 'lantern-of-the-wanderer', card: card437 },
+  { file: 'lantern-staff-of-mercy', card: card438 },
+  { file: 'lantern-staff-of-renewal', card: card439 },
+  { file: 'lantern-staff-of-the-dawnbell', card: card440 },
+  { file: 'laureled-dream-reader', card: card441 },
+  { file: 'laureled-sentinel', card: card442 },
+  { file: 'lava-jackal', card: card443 },
+  { file: 'learned-cryomancer', card: card444 },
+  { file: 'learned-mist', card: card445 },
+  { file: 'learned-wyvern', card: card446 },
+  { file: 'leech-of-lost-time', card: card447 },
+  { file: 'leech-of-mercy', card: card448 },
+  { file: 'leech-of-runes', card: card449 },
+  { file: 'leech-of-the-quarry', card: card450 },
+  { file: 'legate-varro', card: card451 },
+  { file: 'legion-shield', card: card452 },
+  { file: 'legion-smith', card: card453 },
+  { file: 'legion-war-banner', card: card454 },
+  { file: 'leviathan-of-frozen-time', card: card455 },
+  { file: 'lich-apprentice', card: card456 },
+  { file: 'lich-of-the-hollow-bell', card: card457 },
+  { file: 'lightbringer-squire', card: card458 },
+  { file: 'lone-wolf-pelt', card: card459 },
+  { file: 'lonely-howl', card: card460 },
+  { file: 'longbow-of-the-hawk', card: card461 },
+  { file: 'longbow-of-the-silent-trail', card: card462 },
+  { file: 'lost-chrononaut', card: card463 },
+  { file: 'lost-stance', card: card464 },
+  { file: 'lost-vision', card: card465 },
+  { file: 'loyal-charioteer', card: card466 },
+  { file: 'loyal-gorgon', card: card467 },
+  { file: 'lucky-blessing', card: card468 },
+  { file: 'lucky-shrine', card: card469 },
+  { file: 'lucky-stasis', card: card470 },
+  { file: 'luminous-resurrection', card: card471 },
+  { file: 'luminous-squire', card: card472 },
+  { file: 'machinist-of-brass', card: card473 },
+  { file: 'machinist-of-the-foundry', card: card474 },
+  { file: 'magma-brute-of-mana', card: card475 },
+  { file: 'magma-brute-of-the-long-road', card: card476 },
+  { file: 'malachar-the-unmade', card: card477 },
+  { file: 'malachars-blast', card: card478 },
+  { file: 'mammoth-of-the-hunt', card: card479 },
+  { file: 'mana-bound-mine', card: card480 },
+  { file: 'mana-bound-pyromancer', card: card481 },
+  { file: 'manacle-of-the-hawk', card: card482 },
+  { file: 'map-of-the-long-road', card: card483 },
+  { file: 'map-of-the-wanderer', card: card484 },
+  { file: 'marble-fury', card: card485 },
+  { file: 'mark-of-the-doomed', card: card486 },
+  { file: 'master-forger', card: card487 },
+  { file: 'matriarch-of-the-last-herd', card: card488 },
+  { file: 'maw-of-the-endless-night', card: card489 },
+  { file: 'maw-the-elder-rex', card: card490 },
+  { file: 'memory-core', card: card491 },
+  { file: 'mending-of-light', card: card492 },
+  { file: 'mending-of-mercy', card: card493 },
+  { file: 'mercenary-of-borrowed-hours', card: card494 },
+  { file: 'mercenary-of-the-crossroads', card: card495 },
+  { file: 'mercenary-of-the-wanderer', card: card496 },
+  { file: 'midnight-bargain', card: card497 },
+  { file: 'midnight-chrome-brawler', card: card498 },
+  { file: 'midnight-countermeasure', card: card499 },
+  { file: 'midnight-daze', card: card500 },
+  { file: 'midnight-insignia', card: card501 },
+  { file: 'midnight-mech', card: card502 },
+  { file: 'might-of-iron', card: card503 },
+  { file: 'might-of-light', card: card504 },
+  { file: 'might-of-lost-time', card: card505 },
+  { file: 'might-of-the-long-road', card: card506 },
+  { file: 'might-of-the-tar-pits', card: card507 },
+  { file: 'might-of-the-vanguard', card: card508 },
+  { file: 'might-of-the-warlord', card: card509 },
+  { file: 'might-of-valor', card: card510 },
+  { file: 'molten-slag-automaton', card: card511 },
+  { file: 'moonlit-basilisk', card: card512 },
+  { file: 'moonlit-battlemage', card: card513 },
+  { file: 'moonlit-wisp', card: card514 },
+  { file: 'morgrath-lich-abbot', card: card515 },
+  { file: 'morgraths-blast', card: card516 },
+  { file: 'morgraths-satyr', card: card517 },
+  { file: 'morning-star-pilgrim', card: card518 },
+  { file: 'nameless-saddle', card: card519 },
+  { file: 'nanite-swarm', card: card520 },
+  { file: 'neon-mech', card: card521 },
+  { file: 'neon-thug', card: card522 },
+  { file: 'net-of-ice', card: card523 },
+  { file: 'net-of-the-pack', card: card524 },
+  { file: 'net-of-the-quarry', card: card525 },
+  { file: 'net-of-the-volcano', card: card526 },
+  { file: 'netrunner-of-the-grid', card: card527 },
+  { file: 'netrunner-of-the-pack', card: card528 },
+  { file: 'neural-hijack', card: card529 },
+  { file: 'neural-implant', card: card530 },
+  { file: 'night-ambusher', card: card531 },
+  { file: 'night-prowler-suit', card: card532 },
+  { file: 'nightmare-of-the-abyss', card: card533 },
+  { file: 'nightmare-of-the-void', card: card534 },
+  { file: 'nightwire-net', card: card535 },
+  { file: 'nocturnal-call', card: card536 },
+  { file: 'nocturnal-idol', card: card537 },
+  { file: 'nocturnal-shot', card: card538 },
+  { file: 'nocturnal-vest', card: card539 },
+  { file: 'null-edge', card: card540 },
+  { file: 'nymph-of-grace', card: card541 },
+  { file: 'nymph-of-the-ancestors', card: card542 },
+  { file: 'nymph-of-the-tower', card: card543 },
+  { file: 'nysas-bow', card: card544 },
+  { file: 'nyx-hollowsong', card: card545 },
+  { file: 'nyxs-idol', card: card546 },
+  { file: 'nyxs-lantern-of-return', card: card547 },
+  { file: 'oath-of-the-dawn', card: card548 },
+  { file: 'obelisk-of-flame', card: card549 },
+  { file: 'obelisk-of-the-grave', card: card550 },
+  { file: 'offering-lamb', card: card551 },
+  { file: 'oiled-clockmaker', card: card552 },
+  { file: 'oiled-monolith', card: card553 },
+  { file: 'old-blessing', card: card554 },
+  { file: 'old-cartographer', card: card555 },
+  { file: 'old-chrononaut', card: card556 },
+  { file: 'old-potion', card: card557 },
+  { file: 'old-tusk', card: card558 },
+  { file: 'omnigears-gyrocopter', card: card559 },
+  { file: 'omnigears-hammer', card: card560 },
+  { file: 'ooma-bonewhisper', card: card561 },
+  { file: 'oomas-banner', card: card562 },
+  { file: 'oomas-spirit-snare', card: card563 },
+  { file: 'open-grimoire', card: card564 },
+  { file: 'optic-implant', card: card565 },
+  { file: 'orb-of-flame', card: card566 },
+  { file: 'orb-of-storms', card: card567 },
+  { file: 'ossuary-altar', card: card568 },
+  { file: 'ossuary-knight', card: card569 },
+  { file: 'overclock-chip', card: card570 },
+  { file: 'overclock-gadget', card: card571 },
+  { file: 'overclock-hacker', card: card572 },
+  { file: 'overclocked-piston-titan', card: card573 },
+  { file: 'overdriven-sentry-bot', card: card574 },
+  { file: 'pain-for-power', card: card575 },
+  { file: 'pale-voidcaller', card: card576 },
+  { file: 'pale-zealot', card: card577 },
+  { file: 'panopticon-feed', card: card578 },
+  { file: 'parasite-code', card: card579 },
+  { file: 'patchwork-armor-of-lost-time', card: card580 },
+  { file: 'patented-tick', card: card581 },
+  { file: 'patented-tripwire', card: card582 },
+  { file: 'patient-bard', card: card583 },
+  { file: 'patient-sabertooth', card: card584 },
+  { file: 'patient-sabotage', card: card585 },
+  { file: 'patient-vest', card: card586 },
+  { file: 'pegasus-of-still-waters', card: card587 },
+  { file: 'pegasus-of-the-tower', card: card588 },
+  { file: 'phalanx-oath', card: card589 },
+  { file: 'phalanx-of-bronze', card: card590 },
+  { file: 'phalanx-of-steel', card: card591 },
+  { file: 'phalanx-of-the-legion', card: card592 },
+  { file: 'phalanx-of-the-warlord', card: card593 },
+  { file: 'pickaxe-of-borrowed-hours', card: card594 },
+  { file: 'pickaxe-of-lost-time', card: card595 },
+  { file: 'pilgrim-of-dawn', card: card596 },
+  { file: 'pilgrim-of-dusk', card: card597 },
+  { file: 'pilgrim-of-ice', card: card598 },
+  { file: 'pilgrim-of-the-crossroads', card: card599 },
+  { file: 'pit-of-iron', card: card600 },
+  { file: 'pit-of-spirits', card: card601 },
+  { file: 'pixie-of-spirits', card: card602 },
+  { file: 'pixie-of-the-ancestors', card: card603 },
+  { file: 'plague-bearer', card: card604 },
+  { file: 'plasma-arm', card: card605 },
+  { file: 'plasma-colossus', card: card606 },
+  { file: 'plate-of-rage', card: card607 },
+  { file: 'plate-of-steel', card: card608 },
+  { file: 'plate-of-the-last-stand', card: card609 },
+  { file: 'plating-of-mana', card: card610 },
+  { file: 'poisoned-gift', card: card611 },
+  { file: 'portable-workshop', card: card612 },
+  { file: 'praetor-sabina', card: card613 },
+  { file: 'prayer-of-renewal', card: card614 },
+  { file: 'precise-clockmaker', card: card615 },
+  { file: 'pressure-valve', card: card616 },
+  { file: 'prismatic-battlemage', card: card617 },
+  { file: 'prophet-of-the-labyrinth', card: card618 },
+  { file: 'prototype-zero', card: card619 },
+  { file: 'proud-gorgon', card: card620 },
+  { file: 'pulse-blaster', card: card621 },
+  { file: 'purge-protocol-bot', card: card622 },
+  { file: 'queen-static', card: card623 },
+  { file: 'queen-statics-blowgun', card: card624 },
+  { file: 'queen-statics-gunslinger', card: card625 },
+  { file: 'radiant-fury', card: card626 },
+  { file: 'radiant-halo', card: card627 },
+  { file: 'radiant-insignia', card: card628 },
+  { file: 'radiant-stance', card: card629 },
+  { file: 'radiant-zombie', card: card630 },
+  { file: 'rally-of-grace', card: card631 },
+  { file: 'rally-of-light', card: card632 },
+  { file: 'rally-of-lost-time', card: card633 },
+  { file: 'rally-of-steel', card: card634 },
+  { file: 'rally-of-the-arcanum', card: card635 },
+  { file: 'rally-of-the-hawk', card: card636 },
+  { file: 'rally-of-the-hunt-moon', card: card637 },
+  { file: 'rally-of-the-labyrinth', card: card638 },
+  { file: 'rally-of-the-volcano', card: card639 },
+  { file: 'rally-of-valor', card: card640 },
+  { file: 'raptor-hatchling', card: card641 },
+  { file: 'recirculation-core', card: card642 },
+  { file: 'reckless-berserker', card: card643 },
+  { file: 'recruit-of-the-warlord', card: card644 },
+  { file: 'reflex-booster', card: card645 },
+  { file: 'rejuvenation-pod', card: card646 },
+  { file: 'rekindled-hope', card: card647 },
+  { file: 'relentless-fury', card: card648 },
+  { file: 'relentless-hitman', card: card649 },
+  { file: 'relentless-rune', card: card650 },
+  { file: 'relic-of-the-ancestors', card: card651 },
+  { file: 'repair-bay', card: card652 },
+  { file: 'respite-of-mercy', card: card653 },
+  { file: 'respite-of-renewal', card: card654 },
+  { file: 'respite-of-the-crossroads', card: card655 },
+  { file: 'restless-banner', card: card656 },
+  { file: 'restless-deserter', card: card657 },
+  { file: 'restless-icicle', card: card658 },
+  { file: 'restless-ration', card: card659 },
+  { file: 'restless-wanderer', card: card660 },
+  { file: 'retreat-order', card: card661 },
+  { file: 'ridge-render', card: card662 },
+  { file: 'rift-spark', card: card663 },
+  { file: 'rift-titan', card: card664 },
+  { file: 'rift-touched-idol', card: card665 },
+  { file: 'rift-touched-squire', card: card666 },
+  { file: 'rift-touched-wanderer', card: card667 },
+  { file: 'risen-skeleton', card: card668 },
+  { file: 'rite-of-ashes', card: card669 },
+  { file: 'ritual-dagger', card: card670 },
+  { file: 'ritualist-of-ash', card: card671 },
+  { file: 'riveted-blessing', card: card672 },
+  { file: 'riveted-tick', card: card673 },
+  { file: 'rod-of-ruin', card: card674 },
+  { file: 'rot-wave', card: card675 },
+  { file: 'rotting-eye-of-nothing', card: card676 },
+  { file: 'rotting-hierophant', card: card677 },
+  { file: 'rotting-zombie', card: card678 },
+  { file: 'runic-pyromancer', card: card679 },
+  { file: 'rusty-sabotage', card: card680 },
+  { file: 'ryns-mace', card: card681 },
+  { file: 'sabertooth-cub', card: card682 },
+  { file: 'salve-of-the-wanderer', card: card683 },
+  { file: 'sanctuary-bell', card: card684 },
+  { file: 'sandstorm-of-dawn', card: card685 },
+  { file: 'satyr-of-embers', card: card686 },
+  { file: 'satyr-of-renewal', card: card687 },
+  { file: 'saurian-bone-bow', card: card688 },
+  { file: 'scarred-cave-painter', card: card689 },
+  { file: 'scarred-raptor', card: card690 },
+  { file: 'scarred-spearman', card: card691 },
+  { file: 'scavenger-of-borrowed-hours', card: card692 },
+  { file: 'scavenger-of-storms', card: card693 },
+  { file: 'scavenger-of-the-ambush', card: card694 },
+  { file: 'scavenger-of-the-crossroads', card: card695 },
+  { file: 'scavenger-of-the-rift', card: card696 },
+  { file: 'scepter-of-flame', card: card697 },
+  { file: 'scepter-of-storms', card: card698 },
+  { file: 'scholarly-daze', card: card699 },
+  { file: 'scholarly-pyromancer', card: card700 },
+  { file: 'scholarly-rust', card: card701 },
+  { file: 'scholarly-stasis', card: card702 },
+  { file: 'scrap-automaton', card: card703 },
+  { file: 'scrap-collector', card: card704 },
+  { file: 'scrap-down', card: card705 },
+  { file: 'scrap-plate-of-the-rift', card: card706 },
+  { file: 'scythe-of-the-last-dusk', card: card707 },
+  { file: 'senate-archive', card: card708 },
+  { file: 'serene-prayer-staff', card: card709 },
+  { file: 'serene-return', card: card710 },
+  { file: 'serene-rune', card: card711 },
+  { file: 'serene-saddle', card: card712 },
+  { file: 'serene-stance', card: card713 },
+  { file: 'servo-legs', card: card714 },
+  { file: 'shackle-of-dawn', card: card715 },
+  { file: 'shackle-of-the-pack', card: card716 },
+  { file: 'shade-of-dying-stars', card: card717 },
+  { file: 'shadow-stalker', card: card718 },
+  { file: 'shadow-tithe', card: card719 },
+  { file: 'shadow-well', card: card720 },
+  { file: 'sharp-blessing', card: card721 },
+  { file: 'sharp-boar', card: card722 },
+  { file: 'sharp-crossbow', card: card723 },
+  { file: 'sharp-jerkin', card: card724 },
+  { file: 'sharp-raptor', card: card725 },
+  { file: 'shatter-of-the-long-road', card: card726 },
+  { file: 'shock-gauntlet', card: card727 },
+  { file: 'shroud-of-the-final-bell', card: card728 },
+  { file: 'shroud-of-the-thousand', card: card729 },
+  { file: 'signal-wraith', card: card730 },
+  { file: 'signifer-lucius', card: card731 },
+  { file: 'silent-contract', card: card732 },
+  { file: 'silent-monolith', card: card733 },
+  { file: 'silent-winter-scepter', card: card734 },
+  { file: 'silk-wrap-of-ruin', card: card735 },
+  { file: 'silver-sprite', card: card736 },
+  { file: 'silver-wisp', card: card737 },
+  { file: 'sky-tinker', card: card738 },
+  { file: 'skyrend-quetzal', card: card739 },
+  { file: 'slash-of-rot', card: card740 },
+  { file: 'slash-of-the-last-stand', card: card741 },
+  { file: 'slash-of-the-long-road', card: card742 },
+  { file: 'sling-of-thorns', card: card743 },
+  { file: 'slinger-of-bronze', card: card744 },
+  { file: 'slinger-of-the-sun-temple', card: card745 },
+  { file: 'snare-of-dusk', card: card746 },
+  { file: 'snare-of-embers', card: card747 },
+  { file: 'snare-of-rage', card: card748 },
+  { file: 'snare-of-the-ambush', card: card749 },
+  { file: 'snare-of-the-rift', card: card750 },
+  { file: 'snare-of-the-wilds', card: card751 },
+  { file: 'solar-archer', card: card752 },
+  { file: 'solar-idol', card: card753 },
+  { file: 'solar-muster', card: card754 },
+  { file: 'soul-harvester', card: card755 },
+  { file: 'soul-leech', card: card756 },
+  { file: 'soul-tithe', card: card757 },
+  { file: 'soulreaper-scythe', card: card758 },
+  { file: 'soulseeker-bow', card: card759 },
+  { file: 'spark-of-dusk', card: card760 },
+  { file: 'spark-of-the-crossroads', card: card761 },
+  { file: 'spider-engine-of-the-foundry', card: card762 },
+  { file: 'spike-of-storms', card: card763 },
+  { file: 'spike-of-the-ambush', card: card764 },
+  { file: 'spike-of-the-comet', card: card765 },
+  { file: 'spike-of-the-hawk', card: card766 },
+  { file: 'spike-of-the-hunt', card: card767 },
+  { file: 'spike-of-the-oracle', card: card768 },
+  { file: 'spike-of-the-wanderer', card: card769 },
+  { file: 'spike-pit', card: card770 },
+  { file: 'spinosaur-of-the-hunt', card: card771 },
+  { file: 'spinosaur-of-the-tar-pits', card: card772 },
+  { file: 'spirit-bound-bell', card: card773 },
+  { file: 'spirit-bound-disarm', card: card774 },
+  { file: 'spirit-bound-shroud', card: card775 },
+  { file: 'spiteful-skeleton', card: card776 },
+  { file: 'staff-of-the-long-winter', card: card777 },
+  { file: 'stalkers-eye', card: card778 },
+  { file: 'stalking-blight', card: card779 },
+  { file: 'stalking-fortune-teller', card: card780 },
+  { file: 'stalwart-battle-cry', card: card781 },
+  { file: 'stalwart-saddle', card: card782 },
+  { file: 'stalwart-street-samurai', card: card783 },
+  { file: 'standard-bearer-of-the-last-stand', card: card784 },
+  { file: 'standard-bearer-of-the-laurel', card: card785 },
+  { file: 'stardust-drill', card: card786 },
+  { file: 'starlit-dragon', card: card787 },
+  { file: 'starving-spawn', card: card788 },
+  { file: 'starweavers-astrolabe', card: card789 },
+  { file: 'steam-exosuit', card: card790 },
+  { file: 'steam-turret', card: card791 },
+  { file: 'stegosaur-of-the-first-fire', card: card792 },
+  { file: 'stegosaur-of-the-hunt', card: card793 },
+  { file: 'sting-of-the-silent-trail', card: card794 },
+  { file: 'stole-of-light', card: card795 },
+  { file: 'stole-of-renewal', card: card796 },
+  { file: 'stone-golem-of-dawn', card: card797 },
+  { file: 'stone-golem-of-lightning', card: card798 },
+  { file: 'stone-golem-of-mana', card: card799 },
+  { file: 'stonehide-wolf', card: card800 },
+  { file: 'storm-called-cartographer', card: card801 },
+  { file: 'storm-called-strike', card: card802 },
+  { file: 'storm-plate', card: card803 },
+  { file: 'stray-cartographer', card: card804 },
+  { file: 'stray-fury', card: card805 },
+  { file: 'stray-leather-coat', card: card806 },
+  { file: 'stray-strike', card: card807 },
+  { file: 'street-surgeon', card: card808 },
+  { file: 'study-of-dawn', card: card809 },
+  { file: 'study-of-flame', card: card810 },
+  { file: 'subdermal-mesh', card: card811 },
+  { file: 'sudden-sprout', card: card812 },
+  { file: 'summons-of-steam', card: card813 },
+  { file: 'summons-of-the-wilds', card: card814 },
+  { file: 'sundial-of-borrowed-hours', card: card815 },
+  { file: 'sundial-of-the-last-hour', card: card816 },
+  { file: 'sunlit-chaplain', card: card817 },
+  { file: 'sure-bite', card: card818 },
+  { file: 'swift-pterodon', card: card819 },
+  { file: 'swift-stonethrower', card: card820 },
+  { file: 'talos-of-the-laurel', card: card821 },
+  { file: 'tar-pit-trapper', card: card822 },
+  { file: 'tar-soaked-ankylosaur', card: card823 },
+  { file: 'tar-soaked-pterodon', card: card824 },
+  { file: 'tar-soaked-sabertooth', card: card825 },
+  { file: 'targeting-chip', card: card826 },
+  { file: 'taurons-halberd', card: card827 },
+  { file: 'taurons-prophet', card: card828 },
+  { file: 'temper-the-steel', card: card829 },
+  { file: 'tempest-of-the-arcanum', card: card830 },
+  { file: 'temple-keeper-of-the-laurel', card: card831 },
+  { file: 'temple-keeper-of-the-sun-temple', card: card832 },
+  { file: 'the-astronomers-dryad', card: card833 },
+  { file: 'the-astronomers-lance', card: card834 },
+  { file: 'the-copperwick-engine', card: card835 },
+  { file: 'the-dawn-angel', card: card836 },
+  { file: 'the-dying-star', card: card837 },
+  { file: 'thief-of-dusk', card: card838 },
+  { file: 'thunderhead-of-dawn', card: card839 },
+  { file: 'thunderhead-of-dusk', card: card840 },
+  { file: 'thunderhead-of-the-comet', card: card841 },
+  { file: 'thundering-gatherer', card: card842 },
+  { file: 'thundering-raptor', card: card843 },
+  { file: 'thundering-sabertooth', card: card844 },
+  { file: 'tide-of-souls', card: card845 },
+  { file: 'time-plague', card: card846 },
+  { file: 'timeless-fortune-teller', card: card847 },
+  { file: 'timeless-gust', card: card848 },
+  { file: 'timeless-icicle', card: card849 },
+  { file: 'timeless-rune', card: card850 },
+  { file: 'timeless-tick', card: card851 },
+  { file: 'timeless-tide', card: card852 },
+  { file: 'timeless-wanderer', card: card853 },
+  { file: 'tin-scout', card: card854 },
+  { file: 'tireless-zeppelin', card: card855 },
+  { file: 'titan-of-valor', card: card856 },
+  { file: 'tome-of-endings', card: card857 },
+  { file: 'tonic-of-the-wanderer', card: card858 },
+  { file: 'torque-wrench', card: card859 },
+  { file: 'totem-of-coal', card: card860 },
+  { file: 'totem-of-the-herd', card: card861 },
+  { file: 'tower-apprentice', card: card862 },
+  { file: 'towering-boss', card: card863 },
+  { file: 'towering-disarm', card: card864 },
+  { file: 'towering-mace', card: card865 },
+  { file: 'toxic-cloud', card: card866 },
+  { file: 'toxin-of-midnight', card: card867 },
+  { file: 'toxin-of-pistons', card: card868 },
+  { file: 'tracking-countermeasure', card: card869 },
+  { file: 'tracking-dagger', card: card870 },
+  { file: 'tracking-horn', card: card871 },
+  { file: 'tracking-stasis', card: card872 },
+  { file: 'tracking-vest', card: card873 },
+  { file: 'tracking-woolly-rhino', card: card874 },
+  { file: 'triceratops-of-the-herd', card: card875 },
+  { file: 'trojan-virus', card: card876 },
+  { file: 'twilight-cryomancer', card: card877 },
+  { file: 'unbound-hierophant', card: card878 },
+  { file: 'unbound-ruin', card: card879 },
+  { file: 'unbroken-bond', card: card880 },
+  { file: 'unbroken-hitman', card: card881 },
+  { file: 'unbroken-merchant', card: card882 },
+  { file: 'unbroken-plan', card: card883 },
+  { file: 'unstable-shard', card: card884 },
+  { file: 'unyielding-charioteer', card: card885 },
+  { file: 'unyielding-trap', card: card886 },
+  { file: 'upgrade-broker', card: card887 },
+  { file: 'uprooting-dagger', card: card888 },
+  { file: 'varros-glaive', card: card889 },
+  { file: 'varros-legion-standard', card: card890 },
+  { file: 'venom-dart-blowgun', card: card891 },
+  { file: 'venom-of-the-hunt', card: card892 },
+  { file: 'venom-peddler', card: card893 },
+  { file: 'venomous-data-thief', card: card894 },
+  { file: 'venomous-jerkin', card: card895 },
+  { file: 'venomous-tripwire', card: card896 },
+  { file: 'vestments-of-renewal', card: card897 },
+  { file: 'veteran-of-a-thousand-battles', card: card898 },
+  { file: 'veteran-of-the-shieldwall', card: card899 },
+  { file: 'vex-nightwire', card: card900 },
+  { file: 'vexs-neural-crown', card: card901 },
+  { file: 'vexs-sling', card: card902 },
+  { file: 'victorious-bronze-giant', card: card903 },
+  { file: 'victorious-minotaur', card: card904 },
+  { file: 'victors-rampage', card: card905 },
+  { file: 'vigor-of-dusk', card: card906 },
+  { file: 'vigor-of-the-ancestors', card: card907 },
+  { file: 'vigor-of-the-archmage', card: card908 },
+  { file: 'vigor-of-the-jungle', card: card909 },
+  { file: 'vigor-of-the-shieldwall', card: card910 },
+  { file: 'virus-of-dusk', card: card911 },
+  { file: 'virus-of-neon', card: card912 },
+  { file: 'virus-of-the-silent-trail', card: card913 },
+  { file: 'void-high-priest', card: card914 },
+  { file: 'volatile-fortune-teller', card: card915 },
+  { file: 'volatile-mark', card: card916 },
+  { file: 'volatile-runecarver', card: card917 },
+  { file: 'vorhals-flagellant', card: card918 },
+  { file: 'vorhals-spike', card: card919 },
+  { file: 'vow-of-the-dawn', card: card920 },
+  { file: 'wandering-ferryman', card: card921 },
+  { file: 'wandering-gust', card: card922 },
+  { file: 'wandering-mist', card: card923 },
+  { file: 'wandering-monolith', card: card924 },
+  { file: 'wandering-plan', card: card925 },
+  { file: 'wandering-rune', card: card926 },
+  { file: 'wandering-sage-staff', card: card927 },
+  { file: 'wandering-stasis', card: card928 },
+  { file: 'wandering-wanderer', card: card929 },
+  { file: 'war-fang-tiger', card: card930 },
+  { file: 'warpick-of-iron', card: card931 },
+  { file: 'warpick-of-rage', card: card932 },
+  { file: 'warpick-of-the-last-stand', card: card933 },
+  { file: 'warpick-of-the-warlord', card: card934 },
+  { file: 'weary-merchant', card: card935 },
+  { file: 'weary-plan', card: card936 },
+  { file: 'weary-stasis', card: card937 },
+  { file: 'whisper-of-the-pit', card: card938 },
+  { file: 'whispering-void-spawn', card: card939 },
+  { file: 'wild-boar', card: card940 },
+  { file: 'wild-crossbow', card: card941 },
+  { file: 'wild-shot', card: card942 },
+  { file: 'wild-tyrant', card: card943 },
+  { file: 'wind-up-mechanic', card: card944 },
+  { file: 'wind-up-soldier-of-pistons', card: card945 },
+  { file: 'wind-up-tin-sentry', card: card946 },
+  { file: 'wired-tripwire', card: card947 },
+  { file: 'wise-stasis', card: card948 },
+  { file: 'xulthars-crystal', card: card949 },
+  { file: 'xulthars-void-spawn', card: card950 },
+  { file: 'young-stonethrower', card: card951 },
+  { file: 'young-tyrant', card: card952 }
 ]

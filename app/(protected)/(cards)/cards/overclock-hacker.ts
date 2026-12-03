@@ -1,5 +1,5 @@
 import { defineCard } from '@/app/(protected)/(cards)/utils/defineCard'
-import { isEnhanced } from '@/app/(protected)/(engine)/effects'
+import { grantKeyword, isEnhanced, unitAt } from '@/app/(protected)/(engine)/effects'
 
 export default defineCard({
   id: 'overclock-hacker',
@@ -16,6 +16,20 @@ export default defineCard({
   health: 2,
   auraKeywords(ctx, unit) {
     return isEnhanced(unit) && !unit.hasAttacked ? ['stealth'] : []
+  },
+  ability: {
+    name: 'Cloak',
+    text: 'An ally of yours gains Stealth.',
+    cost: 2,
+    targets: ['friendlyAlly'],
+    activate(ctx) {
+      const unit = unitAt(ctx, ctx.targets[0])
+
+      if (unit) {
+        grantKeyword(ctx, unit, 'stealth')
+      }
+    },
+    ai: { tags: [] }
   },
   ai: { value: 4 },
   art: {

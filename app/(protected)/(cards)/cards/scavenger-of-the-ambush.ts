@@ -13,9 +13,18 @@ export default defineCard({
   price: 60,
   cost: 3,
   attack: 2,
-  health: 4,
+  health: 3,
   onAttack(ctx) {
     damageEnemyHero(ctx, 2)
+  },
+  ability: {
+    name: 'Ambush',
+    text: 'Deal 2 damage to the enemy hero.',
+    cost: 1,
+    activate(ctx) {
+      damageEnemyHero(ctx, 2)
+    },
+    ai: { tags: [] }
   },
   ai: { value: 3, tags: ['aggro'] },
   art: {

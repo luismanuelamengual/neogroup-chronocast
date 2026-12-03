@@ -1,5 +1,5 @@
 import { defineCard } from '@/app/(protected)/(cards)/utils/defineCard'
-import { grantKeyword, isTribe } from '@/app/(protected)/(engine)/effects'
+import { grantKeyword, isTribe, self } from '@/app/(protected)/(engine)/effects'
 
 export default defineCard({
   id: 'bodyguard-of-the-vanguard',
@@ -15,11 +15,24 @@ export default defineCard({
   tribe: 'enforcer',
   keywords: ['retaliate'],
   attack: 2,
-  health: 6,
+  health: 4,
   onAllyEnter(ctx, ally) {
     if (isTribe(ally, 'enforcer')) {
       grantKeyword(ctx, ally, 'guardian')
     }
+  },
+  ability: {
+    name: 'Shield Up',
+    text: 'It gains Guardian.',
+    cost: 1,
+    activate(ctx) {
+      const unit = self(ctx)
+
+      if (unit) {
+        grantKeyword(ctx, unit, 'guardian')
+      }
+    },
+    ai: { tags: [] }
   },
   ai: { value: 5, tags: ['heal'] },
   art: {

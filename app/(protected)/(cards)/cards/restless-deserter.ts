@@ -18,6 +18,15 @@ export default defineCard({
   onEnter(ctx) {
     gainEnergy(ctx, ctx.owner, 1)
   },
+  ability: {
+    name: 'Desert',
+    text: 'Your hero gains 1 energy.',
+    cost: 3,
+    activate(ctx) {
+      gainEnergy(ctx, ctx.owner, 1)
+    },
+    ai: { tags: [] }
+  },
   ai: { value: 4 },
   art: {
     subject:

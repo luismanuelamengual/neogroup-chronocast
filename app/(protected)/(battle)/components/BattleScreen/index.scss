@@ -304,18 +304,6 @@
         0 0 0 6px var(--color-violet);
       transform: translateY(-3px);
     }
-
-    // An artifact of the player with an ability ready to use this phase.
-    &.ability-ready::after {
-      content: '🔮';
-      position: absolute;
-      top: -6px;
-      right: -6px;
-      z-index: 2;
-      font-size: max(14px, calc(var(--support-w) * 0.28));
-      line-height: 1;
-      pointer-events: none;
-    }
   }
 
   // ─── Badges over the cards ──────────────────────────────────────────────
@@ -421,6 +409,49 @@
     background-color: rgba(255, 255, 255, 0.9);
     font-size: 9px;
     line-height: 14px;
+  }
+
+  // A card with an active ability (an ally's on its top right corner, an artifact's on its top left one, beside its
+  // uses): its cost. Lit and glowing when it can be used now, dim otherwise (used, can't act, or not affordable).
+  &__ability {
+    position: absolute;
+    top: -5px;
+    right: -5px;
+    z-index: 3;
+    padding: 0 4px;
+    border: 1.5px solid var(--color-outline);
+    border-radius: 999px;
+    background-color: #d9d4ea;
+    color: var(--color-outline);
+    font-family: var(--font-display);
+    font-size: 9px;
+    line-height: 14px;
+    white-space: nowrap;
+    opacity: 0.75;
+    pointer-events: none;
+
+    &.ready {
+      background-color: #fff3b0;
+      box-shadow: 0 0 0 2px rgba(255, 214, 64, 0.65);
+      opacity: 1;
+      animation: battle-screen-ability-glow 1.6s ease-in-out infinite;
+    }
+
+    &.support {
+      right: auto;
+      left: -5px;
+    }
+
+    @media (prefers-reduced-motion: reduce) {
+      &.ready {
+        animation: none;
+      }
+    }
+  }
+
+  &__counter-spent {
+    margin-left: 2px;
+    color: var(--color-magenta-dark);
   }
 
   // An ally under contract (an enemy hero controls it for now): bottom center, between the attack and health.
@@ -671,6 +702,10 @@
     small {
       font-size: 10px;
       opacity: 0.7;
+    }
+
+    .battle-screen__counter-spent {
+      opacity: 1;
     }
   }
 
@@ -965,5 +1000,16 @@
   .battle-screen__board.shake-odd,
   .battle-screen__board.shake-even {
     animation: none;
+  }
+}
+
+@keyframes battle-screen-ability-glow {
+  0%,
+  100% {
+    box-shadow: 0 0 0 2px rgba(255, 214, 64, 0.65);
+  }
+
+  50% {
+    box-shadow: 0 0 0 4px rgba(255, 214, 64, 0.25);
   }
 }

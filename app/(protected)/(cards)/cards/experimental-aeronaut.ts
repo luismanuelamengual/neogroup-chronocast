@@ -11,13 +11,22 @@ export default defineCard({
   rarity: 'common',
   weak: ['wind'],
   price: 60,
-  cost: 2,
+  cost: 3,
   tribe: 'skyship',
   keywords: ['shield'],
   attack: 1,
   health: 1,
   onEnter(ctx) {
     summonCard(ctx, ctx.owner, 'cog-drone')
+  },
+  ability: {
+    name: 'Assemble',
+    text: 'Summon a Cog Drone.',
+    cost: 3,
+    activate(ctx) {
+      summonCard(ctx, ctx.owner, 'cog-drone')
+    },
+    ai: { tags: ['summon'] }
   },
   ai: { value: 3, tags: ['summon'] },
   art: {

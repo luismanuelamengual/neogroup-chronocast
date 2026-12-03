@@ -19,6 +19,15 @@ export default defineCard({
   onAttack(ctx) {
     drainEnergy(ctx, ctx.opponent, 1)
   },
+  ability: {
+    name: 'Ram',
+    text: 'The enemy hero loses 1 energy.',
+    cost: 2,
+    activate(ctx) {
+      drainEnergy(ctx, ctx.opponent, 1)
+    },
+    ai: { tags: [] }
+  },
   ai: { value: 3, tags: ['aggro'] },
   art: {
     subject:

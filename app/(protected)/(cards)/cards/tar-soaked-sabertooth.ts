@@ -1,5 +1,5 @@
 import { defineCard } from '@/app/(protected)/(cards)/utils/defineCard'
-import { heal, isPrey, self, slotOf, unitAt } from '@/app/(protected)/(engine)/effects'
+import { buffSelf, heal, isPrey, self, slotOf, unitAt } from '@/app/(protected)/(engine)/effects'
 
 export default defineCard({
   id: 'tar-soaked-sabertooth',
@@ -16,7 +16,7 @@ export default defineCard({
   tribe: 'beast',
   keywords: ['guardian', 'retaliate'],
   attack: 2,
-  health: 7,
+  health: 5,
   onAttack(ctx, target) {
     const unit = unitAt(ctx, target)
     const me = self(ctx)
@@ -25,6 +25,15 @@ export default defineCard({
     if (ref && unit && isPrey(ctx, unit)) {
       heal(ctx, ref, 4)
     }
+  },
+  ability: {
+    name: 'Grow',
+    text: 'It gains +2 attack and +2 health.',
+    cost: 4,
+    activate(ctx) {
+      buffSelf(ctx, 2, 2)
+    },
+    ai: { tags: ['buff'] }
   },
   ai: { value: 3, tags: ['heal'] },
   art: {

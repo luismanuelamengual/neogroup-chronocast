@@ -23,6 +23,10 @@ function effectOf(card: CardDefinition): string {
 }
 
 const isPlain = (card: CardDefinition) => !card.text?.trim() && !card.ability
+/** Pairs allowed to share an effect on purpose (a design call): the mythic Hammer is the Pickaxe made bigger. */
+const ALLOWED_TWINS = [['hour-hand-hammer', 'pickaxe-of-borrowed-hours']]
+const isAllowedTwin = (ids: string[]) =>
+  ALLOWED_TWINS.some((twin) => twin.length === ids.length && twin.every((id) => ids.includes(id)))
 
 describe('the pool of each hero (docs/PLAN.md, section 4.3)', () => {
   it(`every hero can use between ${HERO_POOL_SIZE.min} and ${HERO_POOL_SIZE.max} cards`, () => {
@@ -58,7 +62,7 @@ describe('the effects of the cards (docs/PLAN.md, section 4.4)', () => {
       byEffect.set(effect, [...(byEffect.get(effect) ?? []), card.id])
     }
 
-    const repeated = [...byEffect.values()].filter((ids) => ids.length > 1)
+    const repeated = [...byEffect.values()].filter((ids) => ids.length > 1 && !isAllowedTwin(ids))
 
     expect(repeated).toEqual([])
   })

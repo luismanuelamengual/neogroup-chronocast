@@ -24,6 +24,16 @@ export default defineCard({
       }
     }
   },
+  ability: {
+    name: 'Bandage',
+    text: 'An ally of yours heals 4.',
+    cost: 2,
+    targets: ['friendlyAlly'],
+    activate(ctx) {
+      heal(ctx, ctx.targets[0], 4)
+    },
+    ai: { tags: [] }
+  },
   ai: { value: 4, tags: ['defense', 'tribe'] },
   art: {
     subject:

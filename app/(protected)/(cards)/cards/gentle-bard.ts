@@ -1,5 +1,5 @@
 import { defineCard } from '@/app/(protected)/(cards)/utils/defineCard'
-import { healAllAllies } from '@/app/(protected)/(engine)/effects'
+import { buffThisPhaseAt, healAllAllies } from '@/app/(protected)/(engine)/effects'
 
 export default defineCard({
   id: 'gentle-bard',
@@ -13,9 +13,19 @@ export default defineCard({
   price: 410,
   cost: 5,
   attack: 5,
-  health: 8,
+  health: 6,
   onPhaseEnd(ctx) {
     healAllAllies(ctx, ctx.owner, 2)
+  },
+  ability: {
+    name: 'War Song',
+    text: 'An ally of yours gains +2 attack this phase.',
+    cost: 0,
+    targets: ['friendlyAlly'],
+    activate(ctx) {
+      buffThisPhaseAt(ctx, ctx.targets[0], 2)
+    },
+    ai: { tags: ['buff'] }
   },
   ai: { value: 3, tags: ['defense'] },
   art: {

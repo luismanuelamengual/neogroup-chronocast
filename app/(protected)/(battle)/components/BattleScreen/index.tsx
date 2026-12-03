@@ -55,8 +55,9 @@ import { SlotRef } from '@/app/(protected)/(engine)/models/SlotRef'
 import { aimsAtAttached, SUPPORT_TARGETS, TargetKind } from '@/app/(protected)/(engine)/models/TargetKind'
 import { MatchEngine } from '@/app/(protected)/(engine)/utils/engine'
 import { getCard } from '@/app/(protected)/(engine)/utils/registry'
+import { CARD_TRANSLATIONS } from '@/app/i18n/cards'
 import { useCardName } from '@/app/i18n/cards/useCardName'
-import { useT } from '@/app/i18n/I18nProvider'
+import { useI18n } from '@/app/i18n/I18nProvider'
 import type { MessageKey } from '@/app/i18n/messages'
 
 const SLOTS = Array.from({ length: ALLY_SLOTS }, (_, slot) => slot)
@@ -156,7 +157,7 @@ export default function BattleScreen({
   /** A screen of its own for the end of the match (a campaign battle). */
   renderEnd?: (state: MatchState) => ReactNode
 }) {
-  const t = useT()
+  const { t, locale } = useI18n()
   const cardName = useCardName()
   const store = useBattleStore()
   const { state, view, timeline, selection, mode, frame, failures, fast, deck, rivalHeroId, me, rival, cardBacks } =
@@ -221,6 +222,8 @@ export default function BattleScreen({
   const board: MatchState | null = view ?? projection?.board ?? state
   const chronosLeft =
     projection && timeline.length > 0 ? projection.steps[timeline.length - 1].chronos : board?.players[me].chronos
+  const energyLeft =
+    projection && timeline.length > 0 ? projection.steps[timeline.length - 1].energy : (board?.players[me].energy ?? 0)
   /**
    * What tapping `ref` does for the current selection: the action to program,
    * or the selection with one more target (the action needs more than one).
@@ -336,9 +339,10 @@ export default function BattleScreen({
 
       case 'ally': {
         if (selection.ability) {
-          const kind = allyAbility(board, me, selection.uid)?.targets?.[selection.ability.length]
+          const ability = allyAbility(board, me, selection.uid)
+          const kind = ability?.targets?.[selection.ability.length]
 
-          return kind ? valid('target', refsFor(board, me, kind)) : NO_HIGHLIGHTS
+          return kind && ability ? valid('target', abilityRefs(board, me, ability, kind)) : NO_HIGHLIGHTS
         }
 
         return selection.mode === 'move'
@@ -358,9 +362,10 @@ export default function BattleScreen({
       }
 
       case 'artifact': {
-        const kind = artifactAbility(board, me, selection.uid)?.targets?.[selection.ability.length]
+        const ability = artifactAbility(board, me, selection.uid)
+        const kind = ability?.targets?.[selection.ability.length]
 
-        return kind ? valid('target', refsFor(board, me, kind)) : NO_HIGHLIGHTS
+        return kind && ability ? valid('target', abilityRefs(board, me, ability, kind)) : NO_HIGHLIGHTS
       }
 
       default:
@@ -453,10 +458,11 @@ export default function BattleScreen({
       : t('battle.statusNotes.untilEnd')
   /**
    * An ally that already acted this phase (attacked as many times as it can, or
-   * used its ability): it can't attack again until the next phase. Drawn translucent.
+   * used an ability that spends its attack): it can't attack again until the next phase. Drawn translucent.
    */
   const allyExhausted = (unit: Unit) =>
-    unit.abilityUsedThisPhase || unit.attacksThisPhase >= (new MatchEngine(board).hasKeyword(unit, 'frenzy') ? 2 : 1)
+    (unit.abilityUsedThisPhase && !getCard(unit.cardId).ability?.keepsAttack) ||
+    unit.attacksThisPhase >= (new MatchEngine(board).hasKeyword(unit, 'frenzy') ? 2 : 1)
   /** An ally summoned this phase without `charge`: it can't attack until the next one. */
   const allyNotReady = (unit: Unit) =>
     unit.enteredPhase === board.phase && !new MatchEngine(board).hasKeyword(unit, 'charge')
@@ -620,11 +626,32 @@ export default function BattleScreen({
     return notes.join('\n')
   }
 
-  /** The button of an ability, with its cost in Chronos or in energy (a hero's is always energy). */
-  const abilityLabel = (ability: ActiveAbility, hero: boolean) =>
-    hero || ability.resource === 'energy'
-      ? t('battle.buttons.abilityEnergy', { cost: ability.cost })
-      : t('battle.buttons.ability', { cost: ability.cost })
+  /** The button of an ability: its name and its cost in Chronos or in energy (a hero's is always energy). */
+  const abilityLabel = (ability: ActiveAbility, hero: boolean, cardId: string) => {
+    const name = CARD_TRANSLATIONS[locale]?.[cardId]?.ability?.name ?? ability.name
+
+    return hero || ability.resource === 'energy'
+      ? t('battle.buttons.abilityEnergy', { name, cost: ability.cost })
+      : t('battle.buttons.ability', { name, cost: ability.cost })
+  }
+
+  /**
+   * The badge of an ability over its card on the board (an ally's, an artifact's): its cost, lit when the player
+   * can use it now (planning, not used yet, the card can act and the Chronos or energy are there).
+   */
+  const abilityBadge = (ability: ActiveAbility | undefined, player: PlayerId, canAct: boolean) => {
+    if (!ability) {
+      return undefined
+    }
+
+    const energy = ability.resource === 'energy'
+    const left = energy ? energyLeft : (chronosLeft ?? 0)
+
+    return {
+      cost: `${ability.cost}${energy ? '⚡' : '⌛'}`,
+      ready: planning && player === me && canAct && left >= ability.cost
+    }
+  }
 
   const onSlotClick = (ref: SlotRef) => {
     const highlight = highlightOf(ref)
@@ -879,12 +906,17 @@ export default function BattleScreen({
         const direct: PlannedAction = { kind: 'allyAbility', allyUid: unit.uid, targets: [] }
 
         spotActions.push({
-          label: abilityLabel(ability, false),
+          label: abilityLabel(ability, false, unit.cardId),
           color: 'secondary',
           disabledReason: reason(
             energyShort(ability, false) ??
               (ability.targets?.length
-                ? firstWorking(aim, refsFor(board, me, ability.targets[0]), 'target', noTarget(ability.targets[0]))
+                ? firstWorking(
+                    aim,
+                    abilityRefs(board, me, ability, ability.targets[0]),
+                    'target',
+                    noTarget(ability.targets[0])
+                  )
                 : store.check(direct))
           ),
           onClick: () => (ability.targets?.length ? choose(aim) : choose(null, direct))
@@ -915,7 +947,7 @@ export default function BattleScreen({
         const first = deckChoices[0]?.cardId
 
         spotActions.push({
-          label: abilityLabel(ability, true),
+          label: abilityLabel(ability, true, hero.cardId),
           color: 'secondary',
           disabledReason: reason(
             energyShort(ability, true) ??
@@ -931,7 +963,7 @@ export default function BattleScreen({
         const direct: PlannedAction = { kind: 'heroAbility', targets: [] }
 
         spotActions.push({
-          label: abilityLabel(ability, true),
+          label: abilityLabel(ability, true, hero.cardId),
           color: 'secondary',
           disabledReason: reason(
             energyShort(ability, true) ??
@@ -962,7 +994,7 @@ export default function BattleScreen({
         const direct: PlannedAction = { kind: 'artifactAbility', artifactUid: gear.uid, targets: [] }
 
         spotActions.push({
-          label: `${cardName(gear.cardId)} · ${abilityLabel(gearAbility, false)}`,
+          label: abilityLabel(gearAbility, false, gear.cardId),
           color: 'secondary',
           disabledReason: reason(
             gear.abilityUsedThisPhase
@@ -971,7 +1003,7 @@ export default function BattleScreen({
                   (gearAbility.targets?.length
                     ? firstWorking(
                         aim,
-                        refsFor(board, me, gearAbility.targets[0]),
+                        abilityRefs(board, me, gearAbility, gearAbility.targets[0]),
                         'target',
                         noTarget(gearAbility.targets[0])
                       )
@@ -993,12 +1025,17 @@ export default function BattleScreen({
 
       spotActions = [
         {
-          label: abilityLabel(ability, false),
+          label: abilityLabel(ability, false, artifact.cardId),
           color: 'secondary',
           disabledReason: reason(
             energyShort(ability, false) ??
               (ability.targets?.length
-                ? firstWorking(aim, refsFor(board, me, ability.targets[0]), 'target', noTarget(ability.targets[0]))
+                ? firstWorking(
+                    aim,
+                    abilityRefs(board, me, ability, ability.targets[0]),
+                    'target',
+                    noTarget(ability.targets[0])
+                  )
                 : store.check(direct))
           ),
           onClick: () => (ability.targets?.length ? choose(aim) : choose(null, direct))
@@ -1101,7 +1138,16 @@ export default function BattleScreen({
           >
             {unit && (
               <CardStack under={stackOf(allyAttachments(unit))} width={metrics.ally}>
-                <UnitCard unit={unit} width={metrics.ally} phase={board.phase} />
+                <UnitCard
+                  unit={unit}
+                  width={metrics.ally}
+                  phase={board.phase}
+                  ability={abilityBadge(
+                    getCard(unit.cardId).ability,
+                    player,
+                    !unit.abilityUsedThisPhase && !allyNotReady(unit) && !allyExhausted(unit)
+                  )}
+                />
               </CardStack>
             )}
           </BoardSlot>
@@ -1132,14 +1178,7 @@ export default function BattleScreen({
                 empty: !entry,
                 // An artifact whose ability was already used this phase.
                 exhausted: !!entry && !entry.faceDown && !!entry.card.abilityUsedThisPhase,
-                selected: !!entry && selection?.kind === 'artifact' && selection.uid === entry.card.uid,
-                'ability-ready':
-                  planning &&
-                  player === me &&
-                  !!entry &&
-                  !entry.faceDown &&
-                  !!getCard(entry.card.cardId).ability &&
-                  !entry.card.abilityUsedThisPhase
+                selected: !!entry && selection?.kind === 'artifact' && selection.uid === entry.card.uid
               })}
               disabled={!entry || entry.faceDown}
               onClick={() => entry && !entry.faceDown && onSupportClick(player, entry.card)}
@@ -1155,6 +1194,16 @@ export default function BattleScreen({
               )}
               {entry?.card.charges !== undefined && (
                 <span className="battle-screen__attached-badge">⏳{entry.card.charges}</span>
+              )}
+              {entry && !entry.faceDown && (
+                <AbilityBadge
+                  badge={abilityBadge(
+                    getCard(entry.card.cardId).ability,
+                    player,
+                    !entry.card.abilityUsedThisPhase && (entry.card.disabledUntilPhase ?? 0) < board.phase
+                  )}
+                  className="support"
+                />
               )}
               {entry && (entry.card.disabledUntilPhase ?? 0) >= board.phase && (
                 <span className="battle-screen__status" title={t('battle.statusNotes.disabled')}>
@@ -1298,7 +1347,13 @@ export default function BattleScreen({
             ⚡
           </span>
           <span className="battle-screen__counter-body">
-            <strong className="battle-screen__counter-value">{side.energy ?? 0}</strong>
+            <strong className="battle-screen__counter-value">
+              {player === me ? energyLeft : (side.energy ?? 0)}
+              {/* The energy the programmed abilities spend (the board shows the projection). */}
+              {player === me && planning && (state?.players[me].energy ?? 0) > energyLeft && (
+                <small className="battle-screen__counter-spent">−{(state?.players[me].energy ?? 0) - energyLeft}</small>
+              )}
+            </strong>
             <span className="battle-screen__counter-name">{t('battle.zones.energy')}</span>
           </span>
         </div>
@@ -1552,7 +1607,17 @@ export default function BattleScreen({
 }
 
 /** An ally on the board: its whole card, with its live attack and health, keywords and state. */
-function UnitCard({ unit, width, phase }: { unit: Unit; width: number; phase: number }) {
+function UnitCard({
+  unit,
+  width,
+  phase,
+  ability
+}: {
+  unit: Unit
+  width: number
+  phase: number
+  ability?: AbilityBadgeInfo
+}) {
   const attack = unit.attack + unit.tempAttack + (unit.veil?.attack ?? 0)
   // A shield that already blocked a hit is gone, though the keyword stays on the card.
   const keywords = unit.keywords.filter((keyword) => KEYWORD_ICONS[keyword] && (keyword !== 'shield' || unit.shield))
@@ -1578,7 +1643,27 @@ function UnitCard({ unit, width, phase }: { unit: Unit; width: number; phase: nu
       {(stunned || fresh) && !frozen && <span className="battle-screen__status">{stunned ? '💫' : '💤'}</span>}
       <StatusBadges subject={unit} phase={phase} prey={!!unit.prey && unit.prey.untilPhase >= phase} />
       {unit.contract && <span className="battle-screen__contract">📜</span>}
+      <AbilityBadge badge={ability} />
     </MiniCard>
+  )
+}
+
+/** An ability over its card on the board: its cost, and whether it can be used now. */
+interface AbilityBadgeInfo {
+  cost: string
+  ready: boolean
+}
+
+/** The ✨ badge of a card with an active ability, with its cost: lit when it can be used now, dim otherwise. */
+function AbilityBadge({ badge, className }: { badge?: AbilityBadgeInfo; className?: string }) {
+  if (!badge) {
+    return null
+  }
+
+  return (
+    <span className={classNames('battle-screen__ability', className, { ready: badge.ready })} aria-hidden="true">
+      ✨{badge.cost}
+    </span>
   )
 }
 

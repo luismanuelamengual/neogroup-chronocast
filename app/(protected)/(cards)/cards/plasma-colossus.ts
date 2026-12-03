@@ -15,11 +15,11 @@ export default defineCard({
   tribe: 'enforcer',
   element: 'fire',
   attack: 4,
-  health: 8,
+  health: 7,
   ability: {
     name: 'Plasma Cannon',
     text: 'Deal 8 fire damage to an enemy slot.',
-    cost: 3,
+    cost: 2,
     resource: 'energy',
     targets: ['enemySlot'],
     ai: { tags: ['removal'] },

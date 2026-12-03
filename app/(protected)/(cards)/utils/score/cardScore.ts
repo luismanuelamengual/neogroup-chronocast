@@ -75,6 +75,7 @@ export function cardScore(card: CardDefinition, findToken?: TokenLookup): CardSc
       if (card.effortlessRetaliate) {
         add('Retaliate without wear', attack * W.EFFORTLESS_RETALIATE * W.WEAPON_DAMAGE)
       }
+
       break
     }
 
@@ -160,9 +161,18 @@ export function cardScore(card: CardDefinition, findToken?: TokenLookup): CardSc
 
   if (card.ability) {
     const ability = card.ability
-    const kind = card.type === 'hero' ? 'hero' : 'ally'
+    const kind = card.type === 'hero' ? 'hero' : card.type === 'ally' ? 'ally' : 'artifact'
     const resource = kind === 'hero' ? 'energy' : (ability.resource ?? 'chronos')
     const effect = sentencesOf(ability.text).reduce((total, sentence) => {
+      // Reminders of the flags valued below (`heroCost`, `spendsUse`, `keepsAttack`).
+      if (
+        (ability.heroCost && /^your hero takes \d+ shadow damage/i.test(sentence)) ||
+        (ability.spendsUse && /^it spends 1 use/i.test(sentence)) ||
+        (ability.keepsAttack && /^it can still attack/i.test(sentence))
+      ) {
+        return total
+      }
+
       const value = sentenceValue(sentence, { ...context, ability: true })
 
       if (value == null) {
@@ -174,10 +184,29 @@ export function cardScore(card: CardDefinition, findToken?: TokenLookup): CardSc
       return total + value
     }, 0)
     const costShare = Math.max(0.3, 1 - ability.cost * W.ABILITY_COST[resource])
+    let perUse = effect * costShare - (ability.heroCost ?? 0) * W.ABILITY_HERO_COST
+
+    // An ally that uses it doesn't attack: it is worth what it does beyond its attack (never below a share of it).
+    if (kind === 'ally' && !ability.keepsAttack && attack > 0) {
+      const hit = sentenceValue(`Deal ${attack} damage to an enemy slot.`, context) ?? 0
+
+      perUse = Math.max(perUse - hit * W.ABILITY_LOST_ATTACK, perUse * W.ABILITY_MIN_SHARE)
+    }
+
+    // Energy: one that costs more than ENERGY_PER_USE can't be used every phase.
+    const frequency =
+      kind !== 'hero' && resource === 'energy' ? Math.min(1, W.ENERGY_PER_USE / Math.max(ability.cost, 1)) : 1
+    // Spend Use: it is used as many times as the artifact has uses, not for good.
+    const spent = ability.spendsUse && card.charges ? Math.min(1, card.charges * W.ABILITY_SPENT_USE) : 1
+    const extras = [
+      ability.heroCost ? `${ability.heroCost} health` : '',
+      ability.spendsUse ? 'spends a use' : '',
+      ability.keepsAttack ? 'keeps the attack' : ''
+    ].filter(Boolean)
 
     add(
-      `Ability ${ability.name} (${ability.cost}${resource === 'energy' ? '⚡' : ' Chronos'})`,
-      effect * W.ABILITY_USES[kind] * costShare
+      `Ability ${ability.name} (${ability.cost}${resource === 'energy' ? '⚡' : ' Chronos'}${extras.length ? `, ${extras.join(', ')}` : ''})`,
+      perUse * W.ABILITY_USES[kind] * frequency * spent
     )
   }
 

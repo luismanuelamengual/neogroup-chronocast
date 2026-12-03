@@ -1,11 +1,11 @@
 import { defineCard } from '@/app/(protected)/(cards)/utils/defineCard'
-import { seekType } from '@/app/(protected)/(engine)/effects'
+import { seek, seekType } from '@/app/(protected)/(engine)/effects'
 
 export default defineCard({
   id: 'old-cartographer',
   type: 'ally',
   name: 'Old Cartographer',
-  text: 'When it dies: put the first ally of your deck on top of it.',
+  text: 'When it dies: put the first ally of your deck on top of it. Its ability is paid with energy (⚡).',
   flavor: 'He drew the Rift before it opened.',
   faction: 'neutral',
   restriction: {},
@@ -13,9 +13,19 @@ export default defineCard({
   price: 60,
   cost: 3,
   attack: 4,
-  health: 6,
+  health: 4,
   onDeath(ctx) {
     seekType(ctx, ctx.owner, 'ally', 'top')
+  },
+  ability: {
+    name: 'Map',
+    text: 'Draw the first ally of your deck.',
+    cost: 2,
+    resource: 'energy',
+    activate(ctx) {
+      seek(ctx, ctx.owner, (card) => card.type === 'ally')
+    },
+    ai: { tags: ['draw'] }
   },
   ai: { value: 4, tags: ['summon'] },
   art: {

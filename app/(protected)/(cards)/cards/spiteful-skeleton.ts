@@ -5,17 +5,17 @@ export default defineCard({
   id: 'spiteful-skeleton',
   type: 'ally',
   name: 'Spiteful Skeleton',
-  text: 'When it dies: deal 3 shadow damage to whoever killed it.',
+  text: 'When it dies: deal 3 shadow damage to whoever killed it. Its ability is paid with energy (⚡).',
   flavor: 'It holds a grudge longer than it held a life.',
   faction: 'void',
   restriction: { sides: ['eclipse'] },
   rarity: 'common',
   price: 60,
-  cost: 3,
+  cost: 4,
   tribe: 'undead',
   element: 'shadow',
   attack: 3,
-  health: 3,
+  health: 2,
   onDeath(ctx, unit) {
     const killer = killerOf(unit)
 
@@ -30,6 +30,17 @@ export default defineCard({
     } else if (found) {
       damage(ctx, { player: found.player, slot: found.slot }, 3)
     }
+  },
+  ability: {
+    name: 'Spite',
+    text: 'Deal 3 shadow damage to an enemy slot.',
+    cost: 2,
+    resource: 'energy',
+    targets: ['enemySlot'],
+    activate(ctx) {
+      damage(ctx, ctx.targets[0], 3, 'shadow')
+    },
+    ai: { tags: [] }
   },
   ai: { value: 3 },
   art: {

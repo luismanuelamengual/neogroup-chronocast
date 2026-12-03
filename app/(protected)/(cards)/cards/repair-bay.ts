@@ -1,5 +1,5 @@
 import { defineCard } from '@/app/(protected)/(cards)/utils/defineCard'
-import { healAllAllies, spendCharge } from '@/app/(protected)/(engine)/effects'
+import { heal, healAllAllies, spendCharge } from '@/app/(protected)/(engine)/effects'
 
 export default defineCard({
   id: 'repair-bay',
@@ -15,6 +15,16 @@ export default defineCard({
   onPhaseStart(ctx) {
     healAllAllies(ctx, ctx.owner, 2)
     spendCharge(ctx)
+  },
+  ability: {
+    name: 'Repair',
+    text: 'An ally of yours heals 5.',
+    cost: 2,
+    targets: ['friendlyAlly'],
+    activate(ctx) {
+      heal(ctx, ctx.targets[0], 5)
+    },
+    ai: { tags: [] }
   },
   ai: { value: 2, tags: ['heal'] },
   art: {

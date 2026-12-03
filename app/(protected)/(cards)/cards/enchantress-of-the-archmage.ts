@@ -1,11 +1,11 @@
 import { defineCard } from '@/app/(protected)/(cards)/utils/defineCard'
-import { alliesOf, freezeAlly } from '@/app/(protected)/(engine)/effects'
+import { alliesOf, freeze, freezeAlly } from '@/app/(protected)/(engine)/effects'
 
 export default defineCard({
   id: 'enchantress-of-the-archmage',
   type: 'ally',
   name: 'Enchantress of the Archmage',
-  text: 'When it dies: freeze every enemy ally.',
+  text: 'When it dies: freeze every enemy ally. Its ability is paid with energy (⚡).',
   faction: 'arcane',
   restriction: { factions: ['arcane'], sides: ['dawn'] },
   rarity: 'rare',
@@ -14,11 +14,22 @@ export default defineCard({
   cost: 5,
   tribe: 'magus',
   attack: 3,
-  health: 8,
+  health: 5,
   onDeath(ctx) {
     for (const unit of alliesOf(ctx, ctx.opponent)) {
       freezeAlly(ctx, unit)
     }
+  },
+  ability: {
+    name: 'Frost',
+    text: 'Freeze an enemy ally.',
+    cost: 2,
+    resource: 'energy',
+    targets: ['enemyAlly'],
+    activate(ctx) {
+      freeze(ctx, ctx.targets[0])
+    },
+    ai: { tags: ['control'] }
   },
   ai: { value: 3, tags: ['removal'] },
   art: {

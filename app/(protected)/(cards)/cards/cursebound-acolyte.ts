@@ -1,5 +1,5 @@
 import { defineCard } from '@/app/(protected)/(cards)/utils/defineCard'
-import { seekSubtype } from '@/app/(protected)/(engine)/effects'
+import { draw, seekSubtype } from '@/app/(protected)/(engine)/effects'
 
 export default defineCard({
   id: 'cursebound-acolyte',
@@ -13,9 +13,19 @@ export default defineCard({
   cost: 2,
   tribe: 'cultist',
   attack: 2,
-  health: 4,
+  health: 3,
   onEnter(ctx) {
     seekSubtype(ctx, ctx.owner, 'curse', 'top')
+  },
+  ability: {
+    name: 'Dark Pact',
+    text: 'Your hero takes 3 shadow damage. Draw a card.',
+    cost: 3,
+    heroCost: 3,
+    activate(ctx) {
+      draw(ctx, ctx.owner, 1)
+    },
+    ai: { tags: ['draw'] }
   },
   ai: { value: 3 },
   art: {

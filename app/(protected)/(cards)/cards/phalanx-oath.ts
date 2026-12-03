@@ -1,5 +1,5 @@
 import { defineCard } from '@/app/(protected)/(cards)/utils/defineCard'
-import { healAllAllies } from '@/app/(protected)/(engine)/effects'
+import { grantKeyword, healAllAllies, unitAt } from '@/app/(protected)/(engine)/effects'
 
 export default defineCard({
   id: 'phalanx-oath',
@@ -14,6 +14,20 @@ export default defineCard({
   cost: 2,
   onPhaseStart(ctx) {
     healAllAllies(ctx, ctx.owner, 1)
+  },
+  ability: {
+    name: 'Oath',
+    text: 'An ally of yours gains Guardian.',
+    cost: 4,
+    targets: ['friendlyAlly'],
+    activate(ctx) {
+      const unit = unitAt(ctx, ctx.targets[0])
+
+      if (unit) {
+        grantKeyword(ctx, unit, 'guardian')
+      }
+    },
+    ai: { tags: [] }
   },
   ai: { value: 3, tags: ['defense'] },
   art: {

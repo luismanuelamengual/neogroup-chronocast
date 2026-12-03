@@ -17,6 +17,15 @@ export default defineCard({
   onEnter(ctx) {
     gainEnergy(ctx, ctx.owner, drainEnergy(ctx, ctx.opponent, 1))
   },
+  ability: {
+    name: 'Dark Whisper',
+    text: 'Take 1 energy from the enemy hero.',
+    cost: 4,
+    activate(ctx) {
+      gainEnergy(ctx, ctx.owner, drainEnergy(ctx, ctx.opponent, 1))
+    },
+    ai: { tags: [] }
+  },
   ai: { value: 3 },
   art: {
     subject:

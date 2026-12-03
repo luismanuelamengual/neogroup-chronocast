@@ -110,6 +110,8 @@ Cada una de las 6 acciones de la línea de tiempo es una de estas:
 | **Mover un aliado**        | **Para todas las facciones.** A un slot vacío, o intercambio con un aliado vecino. Es la forma de esquivar ataques.                                             | —                                          |
 | **Esperar**                | Nada. Algunas cartas premian esperar.                                                                                                                           | —                                          |
 
+**Activas de aliados y artefactos** (`ActiveAbility`): una vez por fase cada una. Un aliado que la usa no ataca esa fase (y uno que atacó no la puede usar), salvo que la habilidad tenga `keepsAttack`. Los artefactos (y el arma o la armadura con activa) la usan sin perder nada. Además de Cronos o energía, el costo puede pedir `heroCost` (el héroe recibe ese daño de sombra; no se puede usar si lo mataría), `spendsUse` (el artefacto gasta 1 uso y se descarta al llegar a 0) o `consume`. `canActivate` y `allyFilter` valen igual que en la habilidad del héroe.
+
 Con la capacidad permanente y 1 descarte por fase, en la fase _n_ se tienen hasta _n_ Cronos: la partida tiene curva y las cartas caras llegan más tarde.
 
 Al programar, solo se usan las cartas que están en la mano al empezar la fase. Las que se roban durante la resolución quedan para la fase siguiente.
@@ -334,7 +336,7 @@ Cada bando tiene su personalidad en las cartas que solo piden bando: el **Alba**
 
 ### 4.4 Cada carta tiene un efecto propio
 
-Dos cartas no pueden hacer lo mismo: si sus textos (y el de su habilidad) solo cambian en los números o en el elemento, son la misma carta. Las resistencias y debilidades no cuentan como efecto. Cambiar solo el disparador de un efecto genérico ("al entrar" contra "al atacar") tampoco alcanza: tiene que haber una condición o un giro que las haga jugar distinto. Se permiten como mucho 12 cartas sin efecto, todas neutrales (las cartas base). Lo controla `tests/unit/heroPools.test.ts`.
+Dos cartas no pueden hacer lo mismo: si sus textos (y el de su habilidad) solo cambian en los números o en el elemento, son la misma carta. Las resistencias y debilidades no cuentan como efecto. Cambiar solo el disparador de un efecto genérico ("al entrar" contra "al atacar") tampoco alcanza: tiene que haber una condición o un giro que las haga jugar distinto. Se permiten como mucho 12 cartas sin efecto, todas neutrales (las cartas base). Lo controla `tests/unit/heroPools.test.ts`. Única excepción, decidida a propósito: el Martillo de la Aguja Horaria (mítica) es el Pico de las Horas Prestadas en grande.
 
 ---
 

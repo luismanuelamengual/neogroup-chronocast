@@ -1,5 +1,5 @@
 import { defineCard } from '@/app/(protected)/(cards)/utils/defineCard'
-import { damage, spendCharge } from '@/app/(protected)/(engine)/effects'
+import { damage, draw, spendCharge } from '@/app/(protected)/(engine)/effects'
 
 export default defineCard({
   id: 'lucky-shrine',
@@ -16,6 +16,16 @@ export default defineCard({
     damage(ctx, { player: ctx.opponent, slot: 'hero' }, 3, 'shadow')
     damage(ctx, { player: ctx.owner, slot: 'hero' }, 1, 'shadow')
     spendCharge(ctx)
+  },
+  ability: {
+    name: 'Tempt Fate',
+    text: 'Your hero takes 3 shadow damage. Draw a card.',
+    cost: 3,
+    heroCost: 3,
+    activate(ctx) {
+      draw(ctx, ctx.owner, 1)
+    },
+    ai: { tags: ['draw'] }
   },
   ai: { value: 5, tags: ['removal'] },
   art: {

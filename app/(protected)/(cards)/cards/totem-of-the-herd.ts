@@ -1,5 +1,5 @@
 import { defineCard } from '@/app/(protected)/(cards)/utils/defineCard'
-import { heal, slotOf, tribeAllies } from '@/app/(protected)/(engine)/effects'
+import { heal, markPrey, slotOf, tribeAllies } from '@/app/(protected)/(engine)/effects'
 
 export default defineCard({
   id: 'totem-of-the-herd',
@@ -20,6 +20,16 @@ export default defineCard({
         heal(ctx, ref, 2)
       }
     }
+  },
+  ability: {
+    name: 'Mark',
+    text: 'An enemy ally becomes your Prey.',
+    cost: 2,
+    targets: ['enemyAlly'],
+    activate(ctx) {
+      markPrey(ctx, ctx.targets[0])
+    },
+    ai: { tags: [] }
   },
   ai: { value: 3, tags: ['heal'] },
   art: {

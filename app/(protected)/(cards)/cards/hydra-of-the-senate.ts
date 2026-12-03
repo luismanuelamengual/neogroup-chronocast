@@ -21,6 +21,15 @@ export default defineCard({
     summonCard(ctx, ctx.owner, 'hoplite-conscript')
     summonCard(ctx, ctx.owner, 'hoplite-conscript')
   },
+  ability: {
+    name: 'To Arms',
+    text: 'Summon a Hoplite Conscript.',
+    cost: 3,
+    activate(ctx) {
+      summonCard(ctx, ctx.owner, 'hoplite-conscript')
+    },
+    ai: { tags: ['summon'] }
+  },
   ai: { value: 3, tags: ['defense'] },
   art: {
     subject:

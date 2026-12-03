@@ -1,4 +1,5 @@
 import { defineCard } from '@/app/(protected)/(cards)/utils/defineCard'
+import { healHero } from '@/app/(protected)/(engine)/effects'
 
 export default defineCard({
   id: 'wandering-wanderer',
@@ -14,6 +15,15 @@ export default defineCard({
   keywords: ['agile'],
   attack: 4,
   health: 8,
+  ability: {
+    name: 'Rest',
+    text: 'Your hero heals 3.',
+    cost: 2,
+    activate(ctx) {
+      healHero(ctx, 3)
+    },
+    ai: { tags: ['heal'] }
+  },
   ai: { value: 4 },
   art: {
     subject:

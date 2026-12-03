@@ -1,5 +1,5 @@
 import { defineCard } from '@/app/(protected)/(cards)/utils/defineCard'
-import { buffSelf, isPrey, unitAt } from '@/app/(protected)/(engine)/effects'
+import { buffSelf, buffThisPhase, isPrey, self, unitAt } from '@/app/(protected)/(engine)/effects'
 
 export default defineCard({
   id: 'stegosaur-of-the-first-fire',
@@ -16,13 +16,27 @@ export default defineCard({
   tribe: 'saurian',
   keywords: ['charge'],
   attack: 3,
-  health: 9,
+  health: 6,
   onAttack(ctx, target) {
     const unit = unitAt(ctx, target)
 
     if (unit && isPrey(ctx, unit)) {
       buffSelf(ctx, 2, 2)
     }
+  },
+  ability: {
+    name: 'Fire Charge',
+    text: 'It gains +4 attack this phase. It can still attack this phase.',
+    cost: 3,
+    keepsAttack: true,
+    activate(ctx) {
+      const unit = self(ctx)
+
+      if (unit) {
+        buffThisPhase(ctx, unit, 4)
+      }
+    },
+    ai: { tags: ['buff'] }
   },
   ai: { value: 5, tags: ['buff'] },
   art: {

@@ -679,8 +679,8 @@ export const en: Messages = {
       weaponAttack: 'Attack with weapon',
       play: 'Play',
       sacrifice: 'Generate Chronos',
-      ability: 'Ability ({cost})',
-      abilityEnergy: 'Ability (⚡{cost})',
+      ability: '✨ {name} · {cost}⌛',
+      abilityEnergy: '✨ {name} · {cost}⚡',
       cancel: 'Cancel'
     },
     actions: {
@@ -721,6 +721,7 @@ export const en: Messages = {
       supportFull: 'The 5 support slots are taken',
       cancelled: 'Cancelled by a trap',
       notEnoughEnergy: 'Not enough energy',
+      notEnoughHealth: "Your hero doesn't have enough health",
       cantAttack: 'An attachment keeps it from attacking',
       silenced: 'An attachment keeps it from using its ability',
       frozen: 'It is frozen',

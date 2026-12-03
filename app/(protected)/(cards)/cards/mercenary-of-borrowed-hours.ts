@@ -19,7 +19,7 @@ export default defineCard({
   ability: {
     name: 'Strike',
     text: 'Deal 6 time damage to an enemy slot.',
-    cost: 3,
+    cost: 2,
     resource: 'energy',
     targets: ['enemySlot'],
     activate(ctx) {

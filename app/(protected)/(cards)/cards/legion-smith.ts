@@ -17,6 +17,15 @@ export default defineCard({
   onEnter(ctx) {
     repairGear(ctx, ctx.owner, 1)
   },
+  ability: {
+    name: 'Forge',
+    text: 'Your weapon and armor gain +1 durability each.',
+    cost: 3,
+    activate(ctx) {
+      repairGear(ctx, ctx.owner, 1)
+    },
+    ai: { tags: ['repair'] }
+  },
   ai: { value: 2 },
   art: {
     subject:

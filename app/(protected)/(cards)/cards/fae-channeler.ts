@@ -1,5 +1,5 @@
 import { defineCard } from '@/app/(protected)/(cards)/utils/defineCard'
-import { buffSelf, isSpell } from '@/app/(protected)/(engine)/effects'
+import { buffAt, buffSelf, isSpell } from '@/app/(protected)/(engine)/effects'
 
 export default defineCard({
   id: 'fae-channeler',
@@ -19,6 +19,16 @@ export default defineCard({
     if (isSpell(card)) {
       buffSelf(ctx, 1, 1)
     }
+  },
+  ability: {
+    name: 'Enchant',
+    text: 'An ally of yours gains +1 attack and +1 health.',
+    cost: 3,
+    targets: ['friendlyAlly'],
+    activate(ctx) {
+      buffAt(ctx, ctx.targets[0], 1, 1)
+    },
+    ai: { tags: ['buff'] }
   },
   ai: { value: 3 },
   art: {

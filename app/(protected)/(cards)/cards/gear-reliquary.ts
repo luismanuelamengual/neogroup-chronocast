@@ -18,6 +18,16 @@ export default defineCard({
       spendCharge(ctx)
     }
   },
+  ability: {
+    name: 'Relic',
+    text: 'Draw a card. It spends 1 use.',
+    cost: 3,
+    spendsUse: true,
+    activate(ctx) {
+      draw(ctx, ctx.owner, 1)
+    },
+    ai: { tags: ['draw'] }
+  },
   ai: { value: 3, tags: ['draw'] },
   art: {
     subject:

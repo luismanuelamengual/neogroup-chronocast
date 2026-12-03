@@ -1,5 +1,5 @@
 import { defineCard } from '@/app/(protected)/(cards)/utils/defineCard'
-import { buffAllies } from '@/app/(protected)/(engine)/effects'
+import { buffAllies, damageEnemyHero } from '@/app/(protected)/(engine)/effects'
 
 export default defineCard({
   id: 'slinger-of-bronze',
@@ -15,9 +15,18 @@ export default defineCard({
   tribe: 'legionnaire',
   keywords: ['guardian'],
   attack: 3,
-  health: 9,
+  health: 7,
   onDeath(ctx) {
     buffAllies(ctx, ctx.owner, 1, 0, true)
+  },
+  ability: {
+    name: 'Javelin',
+    text: 'Deal 3 light damage to the enemy hero.',
+    cost: 2,
+    activate(ctx) {
+      damageEnemyHero(ctx, 3, 'light')
+    },
+    ai: { tags: [] }
   },
   ai: { value: 4, tags: ['buff'] },
   art: {

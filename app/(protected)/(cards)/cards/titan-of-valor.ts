@@ -12,12 +12,21 @@ export default defineCard({
   resist: ['earth'],
   weak: ['acid'],
   price: 50,
-  cost: 3,
+  cost: 4,
   tribe: 'colossus',
   attack: 3,
-  health: 3,
+  health: 2,
   onAttack(ctx) {
     buffSelf(ctx, 1, 0)
+  },
+  ability: {
+    name: 'Grow',
+    text: 'It gains +2 attack and +1 health.',
+    cost: 2,
+    activate(ctx) {
+      buffSelf(ctx, 2, 1)
+    },
+    ai: { tags: ['buff'] }
   },
   ai: { value: 2, tags: ['aggro', 'buff'] },
   art: {

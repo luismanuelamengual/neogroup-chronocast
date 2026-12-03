@@ -1,5 +1,5 @@
 import { defineCard } from '@/app/(protected)/(cards)/utils/defineCard'
-import { markPrey } from '@/app/(protected)/(engine)/effects'
+import { heal, markPrey } from '@/app/(protected)/(engine)/effects'
 
 export default defineCard({
   id: 'feral-healer',
@@ -18,6 +18,16 @@ export default defineCard({
   health: 5,
   onAttack(ctx, target) {
     markPrey(ctx, target)
+  },
+  ability: {
+    name: 'Herbs',
+    text: 'An ally of yours heals 4.',
+    cost: 2,
+    targets: ['friendlyAlly'],
+    activate(ctx) {
+      heal(ctx, ctx.targets[0], 4)
+    },
+    ai: { tags: [] }
   },
   ai: { value: 3, tags: ['heal'] },
   art: {

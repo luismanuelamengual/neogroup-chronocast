@@ -1,5 +1,5 @@
 import { defineCard } from '@/app/(protected)/(cards)/utils/defineCard'
-import { gainChronos, spendCharge } from '@/app/(protected)/(engine)/effects'
+import { damage, gainChronos, spendCharge } from '@/app/(protected)/(engine)/effects'
 
 export default defineCard({
   id: 'ethereal-terminal',
@@ -11,11 +11,21 @@ export default defineCard({
   restriction: { factions: ['clockwork', 'neon'] },
   rarity: 'uncommon',
   price: 140,
-  cost: 3,
+  cost: 4,
   charges: 2,
   onPhaseStart(ctx) {
     gainChronos(ctx, ctx.owner, 1)
     spendCharge(ctx)
+  },
+  ability: {
+    name: 'Discharge',
+    text: 'Deal 3 damage to an enemy slot.',
+    cost: 2,
+    targets: ['enemySlot'],
+    activate(ctx) {
+      damage(ctx, ctx.targets[0], 3)
+    },
+    ai: { tags: [] }
   },
   ai: { value: 2, tags: ['ramp'] },
   art: {

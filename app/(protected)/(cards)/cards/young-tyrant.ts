@@ -12,7 +12,7 @@ export default defineCard({
   rarity: 'common',
   weak: ['ice'],
   price: 40,
-  cost: 2,
+  cost: 3,
   tribe: 'saurian',
   attack: 1,
   health: 2,
@@ -22,6 +22,15 @@ export default defineCard({
     if (unit && isPrey(ctx, unit)) {
       buffSelf(ctx, 1, 0)
     }
+  },
+  ability: {
+    name: 'Grow',
+    text: 'It gains +1 attack and +1 health.',
+    cost: 1,
+    activate(ctx) {
+      buffSelf(ctx, 1, 1)
+    },
+    ai: { tags: ['buff'] }
   },
   ai: { value: 1, tags: ['aggro'] },
   art: {

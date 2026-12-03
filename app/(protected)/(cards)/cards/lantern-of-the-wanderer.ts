@@ -16,6 +16,15 @@ export default defineCard({
     repairWeapon(ctx, ctx.owner, 1)
     spendCharge(ctx)
   },
+  ability: {
+    name: 'Stoke',
+    text: 'Your weapon gains +1 durability.',
+    cost: 1,
+    activate(ctx) {
+      repairWeapon(ctx, ctx.owner, 1)
+    },
+    ai: { tags: ['repair'] }
+  },
   ai: { value: 3, tags: ['defense'] },
   art: {
     subject:

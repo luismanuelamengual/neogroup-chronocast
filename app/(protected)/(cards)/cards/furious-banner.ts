@@ -1,5 +1,5 @@
 import { defineCard } from '@/app/(protected)/(cards)/utils/defineCard'
-import { alliesOf, buff, spendCharge } from '@/app/(protected)/(engine)/effects'
+import { alliesOf, buff, buffThisPhaseAt, spendCharge } from '@/app/(protected)/(engine)/effects'
 
 export default defineCard({
   id: 'furious-banner',
@@ -20,6 +20,16 @@ export default defineCard({
     }
 
     spendCharge(ctx)
+  },
+  ability: {
+    name: 'Rally',
+    text: 'An ally of yours gains +2 attack this phase.',
+    cost: 3,
+    targets: ['friendlyAlly'],
+    activate(ctx) {
+      buffThisPhaseAt(ctx, ctx.targets[0], 2)
+    },
+    ai: { tags: ['buff'] }
   },
   ai: { value: 4, tags: ['aggro'] },
   art: {

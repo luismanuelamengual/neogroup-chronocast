@@ -11,7 +11,7 @@ export default defineCard({
   restriction: { sides: ['dawn'] },
   rarity: 'uncommon',
   price: 180,
-  cost: 3,
+  cost: 4,
   tribe: 'legionnaire',
   keywords: ['guardian', 'retaliate'],
   attack: 2,
@@ -23,6 +23,16 @@ export default defineCard({
     if (ref) {
       heal(ctx, ref, 3)
     }
+  },
+  ability: {
+    name: 'First Aid',
+    text: 'An ally of yours heals 4.',
+    cost: 0,
+    targets: ['friendlyAlly'],
+    activate(ctx) {
+      heal(ctx, ctx.targets[0], 4)
+    },
+    ai: { tags: [] }
   },
   ai: { value: 4, tags: ['buff'] },
   art: {

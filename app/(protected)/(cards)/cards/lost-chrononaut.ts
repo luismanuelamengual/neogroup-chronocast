@@ -1,4 +1,5 @@
 import { defineCard } from '@/app/(protected)/(cards)/utils/defineCard'
+import { alliesToDeck } from '@/app/(protected)/(engine)/effects'
 
 export default defineCard({
   id: 'lost-chrononaut',
@@ -13,6 +14,15 @@ export default defineCard({
   cost: 3,
   attack: 4,
   health: 8,
+  ability: {
+    name: 'Remember',
+    text: 'Shuffle the last ally of your discard pile into your deck.',
+    cost: 2,
+    activate(ctx) {
+      alliesToDeck(ctx, ctx.owner, 1, 'shuffle')
+    },
+    ai: { tags: ['revive'] }
+  },
   ai: { value: 7 },
   art: {
     subject:

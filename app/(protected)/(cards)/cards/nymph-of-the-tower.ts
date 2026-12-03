@@ -26,6 +26,16 @@ export default defineCard({
       heal(ctx, ref, 3)
     }
   },
+  ability: {
+    name: 'Dew',
+    text: 'An ally of yours heals 5.',
+    cost: 2,
+    targets: ['friendlyAlly'],
+    activate(ctx) {
+      heal(ctx, ctx.targets[0], 5)
+    },
+    ai: { tags: [] }
+  },
   ai: { value: 7 },
   art: {
     subject:

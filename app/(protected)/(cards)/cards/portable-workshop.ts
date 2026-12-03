@@ -1,5 +1,5 @@
 import { defineCard } from '@/app/(protected)/(cards)/utils/defineCard'
-import { seekType, spendCharge } from '@/app/(protected)/(engine)/effects'
+import { seekType, spendCharge, summonCard } from '@/app/(protected)/(engine)/effects'
 
 export default defineCard({
   id: 'portable-workshop',
@@ -15,6 +15,16 @@ export default defineCard({
   onPhaseStart(ctx) {
     seekType(ctx, ctx.owner, 'artifact', 'top')
     spendCharge(ctx)
+  },
+  ability: {
+    name: 'Assemble',
+    text: 'Summon a Cog Drone. It spends 1 use.',
+    cost: 4,
+    spendsUse: true,
+    activate(ctx) {
+      summonCard(ctx, ctx.owner, 'cog-drone')
+    },
+    ai: { tags: ['summon'] }
   },
   ai: { value: 2 },
   art: {

@@ -1,5 +1,5 @@
 import { defineCard } from '@/app/(protected)/(cards)/utils/defineCard'
-import { buffTribe } from '@/app/(protected)/(engine)/effects'
+import { buffTribe, markPrey } from '@/app/(protected)/(engine)/effects'
 
 export default defineCard({
   id: 'dire-wolf-of-amber',
@@ -17,6 +17,16 @@ export default defineCard({
   health: 4,
   onDeath(ctx) {
     buffTribe(ctx, ctx.owner, 'beast', 1, 1)
+  },
+  ability: {
+    name: 'Scent',
+    text: 'An enemy ally becomes your Prey.',
+    cost: 1,
+    targets: ['enemyAlly'],
+    activate(ctx) {
+      markPrey(ctx, ctx.targets[0])
+    },
+    ai: { tags: [] }
   },
   ai: { value: 3, tags: ['buff', 'tribe'] },
   art: {

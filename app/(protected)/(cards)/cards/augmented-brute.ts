@@ -1,5 +1,5 @@
 import { defineCard } from '@/app/(protected)/(cards)/utils/defineCard'
-import { isEnhanced, self, unitAt } from '@/app/(protected)/(engine)/effects'
+import { buffThisPhase, isEnhanced, self, unitAt } from '@/app/(protected)/(engine)/effects'
 
 export default defineCard({
   id: 'augmented-brute',
@@ -10,7 +10,7 @@ export default defineCard({
   restriction: { factions: ['neon'] },
   rarity: 'common',
   price: 60,
-  cost: 3,
+  cost: 4,
   tribe: 'cyborg',
   attack: 3,
   health: 6,
@@ -18,6 +18,20 @@ export default defineCard({
     const unit = self(ctx)
 
     return unit && isEnhanced(unit) && unitAt(ctx, attacker)?.uid === unit.uid ? 3 : 0
+  },
+  ability: {
+    name: 'Overdrive',
+    text: 'It gains +3 attack this phase. It can still attack this phase.',
+    cost: 2,
+    keepsAttack: true,
+    activate(ctx) {
+      const unit = self(ctx)
+
+      if (unit) {
+        buffThisPhase(ctx, unit, 3)
+      }
+    },
+    ai: { tags: ['buff'] }
   },
   ai: { value: 4, tags: ['aggro'] },
   art: {

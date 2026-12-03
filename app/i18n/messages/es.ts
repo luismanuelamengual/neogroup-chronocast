@@ -684,8 +684,8 @@ export const es = {
       weaponAttack: 'Atacar con el arma',
       play: 'Jugar',
       sacrifice: 'Generar Cronos',
-      ability: 'Habilidad ({cost})',
-      abilityEnergy: 'Habilidad (⚡{cost})',
+      ability: '✨ {name} · {cost}⌛',
+      abilityEnergy: '✨ {name} · {cost}⚡',
       cancel: 'Cancelar'
     },
     actions: {
@@ -726,6 +726,7 @@ export const es = {
       supportFull: 'Los 5 slots de soporte están ocupados',
       cancelled: 'Cancelada por una trampa',
       notEnoughEnergy: 'No alcanza la energía',
+      notEnoughHealth: 'No alcanza la vida del héroe',
       cantAttack: 'Un adjunto no lo deja atacar',
       silenced: 'Un adjunto no lo deja usar su habilidad',
       frozen: 'Está congelado',

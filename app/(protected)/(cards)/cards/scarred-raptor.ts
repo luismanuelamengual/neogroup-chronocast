@@ -1,5 +1,5 @@
 import { defineCard } from '@/app/(protected)/(cards)/utils/defineCard'
-import { markPreyAlly, randomAlly } from '@/app/(protected)/(engine)/effects'
+import { markPrey, markPreyAlly, randomAlly } from '@/app/(protected)/(engine)/effects'
 
 export default defineCard({
   id: 'scarred-raptor',
@@ -15,13 +15,23 @@ export default defineCard({
   cost: 1,
   tribe: 'saurian',
   attack: 1,
-  health: 3,
+  health: 2,
   onDeath(ctx) {
     const prey = randomAlly(ctx, ctx.opponent)
 
     if (prey) {
       markPreyAlly(ctx, prey)
     }
+  },
+  ability: {
+    name: 'Stalk',
+    text: 'An enemy ally becomes your Prey.',
+    cost: 3,
+    targets: ['enemyAlly'],
+    activate(ctx) {
+      markPrey(ctx, ctx.targets[0])
+    },
+    ai: { tags: [] }
   },
   ai: { value: 2 },
   art: {

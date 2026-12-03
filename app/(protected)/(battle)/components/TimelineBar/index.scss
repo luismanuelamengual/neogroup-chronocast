@@ -236,6 +236,15 @@
     font-weight: 800;
   }
 
+  &__energy {
+    position: absolute;
+    bottom: 0;
+    left: 3px;
+    color: #e09600;
+    font-size: calc(var(--slot) * 0.09);
+    font-weight: 800;
+  }
+
   &.empty &__chronos {
     position: static;
     margin: auto;

@@ -1,5 +1,5 @@
 import { defineCard } from '@/app/(protected)/(cards)/utils/defineCard'
-import { summonCard } from '@/app/(protected)/(engine)/effects'
+import { buffSelf, summonCard } from '@/app/(protected)/(engine)/effects'
 
 export default defineCard({
   id: 'thundering-raptor',
@@ -12,12 +12,21 @@ export default defineCard({
   rarity: 'common',
   weak: ['ice'],
   price: 60,
-  cost: 2,
+  cost: 3,
   tribe: 'saurian',
   attack: 2,
-  health: 5,
+  health: 4,
   onDeath(ctx) {
     summonCard(ctx, ctx.owner, 'raptor-hatchling')
+  },
+  ability: {
+    name: 'Grow',
+    text: 'It gains +1 attack and +2 health.',
+    cost: 2,
+    activate(ctx) {
+      buffSelf(ctx, 1, 2)
+    },
+    ai: { tags: ['buff'] }
   },
   ai: { value: 3, tags: ['summon'] },
   art: {

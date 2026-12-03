@@ -1,5 +1,5 @@
 import { defineCard } from '@/app/(protected)/(cards)/utils/defineCard'
-import { buff, tribeAllies } from '@/app/(protected)/(engine)/effects'
+import { buff, buffSelf, tribeAllies } from '@/app/(protected)/(engine)/effects'
 
 export default defineCard({
   id: 'victorious-minotaur',
@@ -13,7 +13,7 @@ export default defineCard({
   resist: ['earth'],
   weak: ['acid'],
   price: 140,
-  cost: 3,
+  cost: 4,
   tribe: 'colossus',
   keywords: ['guardian', 'retaliate'],
   attack: 1,
@@ -22,6 +22,15 @@ export default defineCard({
     for (const unit of tribeAllies(ctx, ctx.owner, 'colossus', true)) {
       buff(ctx, unit, 1, 0)
     }
+  },
+  ability: {
+    name: "Bull's Fury",
+    text: 'It gains +1 attack and +2 health.',
+    cost: 2,
+    activate(ctx) {
+      buffSelf(ctx, 1, 2)
+    },
+    ai: { tags: ['buff'] }
   },
   ai: { value: 2 },
   art: {

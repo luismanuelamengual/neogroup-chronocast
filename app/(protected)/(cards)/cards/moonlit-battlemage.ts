@@ -1,5 +1,5 @@
 import { defineCard } from '@/app/(protected)/(cards)/utils/defineCard'
-import { buffSelf, isTribe } from '@/app/(protected)/(engine)/effects'
+import { buffSelf, damage, isTribe } from '@/app/(protected)/(engine)/effects'
 
 export default defineCard({
   id: 'moonlit-battlemage',
@@ -19,6 +19,16 @@ export default defineCard({
     if (isTribe(ally, 'magus')) {
       buffSelf(ctx, 1, 0)
     }
+  },
+  ability: {
+    name: 'Spark',
+    text: 'Deal 2 arcane damage to an enemy slot.',
+    cost: 4,
+    targets: ['enemySlot'],
+    activate(ctx) {
+      damage(ctx, ctx.targets[0], 2, 'arcane')
+    },
+    ai: { tags: [] }
   },
   ai: { value: 1, tags: ['aggro', 'tribe'] },
   art: {

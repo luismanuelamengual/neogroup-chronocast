@@ -1,5 +1,5 @@
 import { defineCard } from '@/app/(protected)/(cards)/utils/defineCard'
-import { grantKeyword, neighbors } from '@/app/(protected)/(engine)/effects'
+import { grantKeyword, neighbors, unitAt } from '@/app/(protected)/(engine)/effects'
 
 export default defineCard({
   id: 'loyal-charioteer',
@@ -15,11 +15,25 @@ export default defineCard({
   tribe: 'legionnaire',
   keywords: ['guardian', 'retaliate'],
   attack: 1,
-  health: 3,
+  health: 2,
   onEnter(ctx) {
     for (const unit of neighbors(ctx)) {
       grantKeyword(ctx, unit, 'guardian')
     }
+  },
+  ability: {
+    name: 'Formation',
+    text: 'An ally of yours gains Guardian.',
+    cost: 2,
+    targets: ['friendlyAlly'],
+    activate(ctx) {
+      const unit = unitAt(ctx, ctx.targets[0])
+
+      if (unit) {
+        grantKeyword(ctx, unit, 'guardian')
+      }
+    },
+    ai: { tags: [] }
   },
   ai: { value: 2 },
   art: {

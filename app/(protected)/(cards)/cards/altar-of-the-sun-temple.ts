@@ -1,5 +1,5 @@
 import { defineCard } from '@/app/(protected)/(cards)/utils/defineCard'
-import { damageEnemyHero, spendCharge } from '@/app/(protected)/(engine)/effects'
+import { damageEnemyHero, healHero, spendCharge } from '@/app/(protected)/(engine)/effects'
 
 export default defineCard({
   id: 'altar-of-the-sun-temple',
@@ -16,6 +16,15 @@ export default defineCard({
   onPhaseStart(ctx) {
     damageEnemyHero(ctx, 2)
     spendCharge(ctx)
+  },
+  ability: {
+    name: 'Sunlight',
+    text: 'Your hero heals 4.',
+    cost: 4,
+    activate(ctx) {
+      healHero(ctx, 4)
+    },
+    ai: { tags: ['heal'] }
   },
   ai: { value: 4, tags: ['aggro'] },
   art: {
