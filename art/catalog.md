@@ -106,10 +106,6 @@ Collectible card game illustration, painted cartoon style, very vivid and satura
 
 Collectible card game illustration, painted cartoon style, very vivid and saturated colors, high contrast, clean thick outlines, dramatic lighting, one clear main subject in sharp focus filling most of the frame, simple soft-focus background with few objects, muted and darker than the subject, vertical framing, no text, no frame, no watermark. the Time Rift between eras, floating fragments of different centuries, turquoise rift light, hourglasses and clock motifs. the object or magical effect itself is the only subject, no people, no characters, no hands, no creatures holding it. Blood Pact: two hands clasped over a cracked hourglass, blood running into its sand, dark ritual mood
 
-**bloodclock.png** (1024×1280)
-
-Collectible card game illustration, painted cartoon style, very vivid and saturated colors, high contrast, clean thick outlines, dramatic lighting, one clear main subject in sharp focus filling most of the frame, simple soft-focus background with few objects, muted and darker than the subject, vertical framing, no text, no frame, no watermark. the Time Rift between eras, floating fragments of different centuries, turquoise rift light, hourglasses and clock motifs. the object or magical effect itself is the only subject, no people, no characters, no hands, no creatures holding it. Bloodclock: an ornate black iron pocket watch with dripping red liquid instead of hands, a thorny chain wrapped around it, floating over a dark altar, crimson glow
-
 **bloodied-hitman.png** (1024×1280)
 
 Collectible card game illustration, painted cartoon style, very vivid and saturated colors, high contrast, clean thick outlines, dramatic lighting, one clear main subject in sharp focus filling most of the frame, simple soft-focus background with few objects, muted and darker than the subject, vertical framing, no text, no frame, no watermark. the Time Rift between eras, floating fragments of different centuries, turquoise rift light, hourglasses and clock motifs. Bloodied Hitman: a hunched elderly man with light brown skin, a shaved head and a crooked broken nose, wearing a street hood, dressed in a leather duster with LED fringe, holding a silenced pistol, with a sly grin, saffron yellow accents, warrior style
@@ -189,10 +185,6 @@ Collectible card game illustration, painted cartoon style, very vivid and satura
 **courage-of-the-ancestors.png** (1024×1280)
 
 Collectible card game illustration, painted cartoon style, very vivid and saturated colors, high contrast, clean thick outlines, dramatic lighting, one clear main subject in sharp focus filling most of the frame, simple soft-focus background with few objects, muted and darker than the subject, vertical framing, no text, no frame, no watermark. the Time Rift between eras, floating fragments of different centuries, turquoise rift light, hourglasses and clock motifs. the object or magical effect itself is the only subject, no people, no characters, no hands, no creatures holding it. Courage of the Ancestors: a lion-head emblem blazing with golden light, over a stormy battlefield, seen from above, tangerine accents, mystic healer style
-
-**crimson-moon.png** (1024×1280)
-
-Collectible card game illustration, painted cartoon style, very vivid and saturated colors, high contrast, clean thick outlines, dramatic lighting, one clear main subject in sharp focus filling most of the frame, simple soft-focus background with few objects, muted and darker than the subject, vertical framing, no text, no frame, no watermark. the Time Rift between eras, floating fragments of different centuries, turquoise rift light, hourglasses and clock motifs. the object or magical effect itself is the only subject, no people, no characters, no hands, no creatures holding it. Crimson Moon: a huge blood-red full moon rising behind a ruined clock tower, crimson light spilling over the ground, bats against the moon, ominous night sky
 
 **cursed-idol.png** (1024×1280)
 
@@ -2008,6 +2000,10 @@ Collectible card game illustration, painted cartoon style, very vivid and satura
 
 Collectible card game illustration, painted cartoon style, very vivid and saturated colors, high contrast, clean thick outlines, dramatic lighting, one clear main subject in sharp focus filling most of the frame, simple soft-focus background with few objects, muted and darker than the subject, vertical framing, no text, no frame, no watermark. ancient Roman and Greek era, marble columns and dusty arenas, crimson, bronze and gold tones, polished metal shine. the object or magical effect itself is the only subject, no people, no characters, no hands, no creatures holding it. Blessed Halo: a single halo made of crystal and silver filigree, on a workbench with tools, dramatic backlight, indigo accents, mystic healer style
 
+**bloodclock.png** (1024×1280)
+
+Collectible card game illustration, painted cartoon style, very vivid and saturated colors, high contrast, clean thick outlines, dramatic lighting, one clear main subject in sharp focus filling most of the frame, simple soft-focus background with few objects, muted and darker than the subject, vertical framing, no text, no frame, no watermark. ancient Roman and Greek era, marble columns and dusty arenas, crimson, bronze and gold tones, polished metal shine. the object or magical effect itself is the only subject, no people, no characters, no hands, no creatures holding it. Bloodclock: an ornate bronze water clock (clepsydra) dripping red blood instead of water, laurel engravings and a Roman eagle on top, standing on a marble altar in a temple, crimson glow, ancient bronze-age empire style
+
 **bloodied-helm.png** (1024×1280)
 
 Collectible card game illustration, painted cartoon style, very vivid and saturated colors, high contrast, clean thick outlines, dramatic lighting, one clear main subject in sharp focus filling most of the frame, simple soft-focus background with few objects, muted and darker than the subject, vertical framing, no text, no frame, no watermark. ancient Roman and Greek era, marble columns and dusty arenas, crimson, bronze and gold tones, polished metal shine. the object or magical effect itself is the only subject, no people, no characters, no hands, no creatures holding it. Bloodied Helm: a single helm made of pale ash wood wrapped in red cloth, on a fur rug, centered and seen from slightly below, emerald accents, warrior style
@@ -3065,6 +3061,10 @@ Collectible card game illustration, painted cartoon style, very vivid and satura
 **cloak-of-the-quarry.png** (1024×1280)
 
 Collectible card game illustration, painted cartoon style, very vivid and saturated colors, high contrast, clean thick outlines, dramatic lighting, one clear main subject in sharp focus filling most of the frame, simple soft-focus background with few objects, muted and darker than the subject, vertical framing, no text, no frame, no watermark. prehistoric era, lush giant ferns and volcanoes, warm greens, amber and lava orange, tribal bone and leather details. the object or magical effect itself is the only subject, no people, no characters, no hands, no creatures holding it. Cloak of the Quarry: a single cloak made of dark yew wood and brass fittings, floating above a marble pedestal, swirling around the center, lime green accents, hunter style
+
+**crimson-moon.png** (1024×1280)
+
+Collectible card game illustration, painted cartoon style, very vivid and saturated colors, high contrast, clean thick outlines, dramatic lighting, one clear main subject in sharp focus filling most of the frame, simple soft-focus background with few objects, muted and darker than the subject, vertical framing, no text, no frame, no watermark. prehistoric era, lush giant ferns and volcanoes, warm greens, amber and lava orange, tribal bone and leather details. the object or magical effect itself is the only subject, no people, no characters, no hands, no creatures holding it. Crimson Moon: a huge blood-red full moon rising over a volcanic jungle, a carved bone and stone totem silhouetted on a cliff below it, crimson light spilling over giant ferns, pterosaurs against the moon, prehistoric jungle era style
 
 **crooked-moon-wolf.png** (1024×1280)
 

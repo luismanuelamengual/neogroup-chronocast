@@ -19,7 +19,8 @@ guardados (siguen en la colección).
 facciones tienen como mucho 1–2. Las recompensas ("cuando lanzás un hechizo...") solo existen
 en la facción dueña. Las cartas movidas CONSERVAN su bando (`sides`), p.ej.
 `{ factions: ['primal'], sides: ['eclipse'] }`. Las cartas de robo de bando (Dawn Almanac,
-Dawn's Hope, Crimson Moon, Bloodclock, Shadow Tithe) quedan neutrales de facción.
+Dawn's Hope, Shadow Tithe) quedan neutrales de facción; Crimson Moon es solo de primal y
+Bloodclock solo de bronze.
 
 ## Subtipos (`subtype` en CardDefinition, obligatorio en weapon/armor/ability/attachment)
 | Facción | Armas | Armaduras | Habilidades | Adjuntos |

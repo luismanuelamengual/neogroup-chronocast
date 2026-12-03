@@ -102,7 +102,7 @@ const HERO_DECK_LISTS: Record<string, [string, number][]> = {
     ['silk-wrap-of-ruin', 2],
     ['spirit-bound-shroud', 1],
     ['restless-ration', 1],
-    ['crimson-moon', 2],
+    ['hollow-vision', 2],
     ['obelisk-of-flame', 1],
     ['bloodied-echo', 2]
   ],
@@ -160,9 +160,9 @@ const HERO_DECK_LISTS: Record<string, [string, number][]> = {
     ['sharp-crossbow', 1],
     ['plate-of-steel', 2],
     ['battle-scarred-helm', 1],
-    ['crimson-moon', 2],
+    ['insight-of-still-waters', 2],
     ['obelisk-of-flame', 2],
-    ['bloodclock', 1],
+    ['shadow-tithe', 1],
     ['glitched-plan', 1]
   ],
   'vex-nightwire': [

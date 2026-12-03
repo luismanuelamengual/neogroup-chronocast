@@ -7,8 +7,8 @@ export default defineCard({
   name: 'Bloodclock',
   text: 'At the start of each phase: your hero takes 2 shadow damage and you draw a card.',
   flavor: 'Each tick costs a drop. Each drop buys a secret.',
-  faction: 'neutral',
-  restriction: {},
+  faction: 'bronze',
+  restriction: { factions: ['bronze'] },
   rarity: 'epic',
   price: 1150,
   cost: 3,
@@ -19,6 +19,6 @@ export default defineCard({
   ai: { value: 2, tags: ['draw'] },
   art: {
     subject:
-      'Bloodclock: an ornate black iron pocket watch with dripping red liquid instead of hands, a thorny chain wrapped around it, floating over a dark altar, crimson glow'
+      'Bloodclock: an ornate bronze water clock (clepsydra) dripping red blood instead of water, laurel engravings and a Roman eagle on top, standing on a marble altar in a temple, crimson glow, ancient bronze-age empire style'
   }
 })
