@@ -19,12 +19,12 @@ export default defineCard({
   },
   ability: {
     name: 'Rattle',
-    text: 'Poison an enemy ally (2).',
+    text: 'Poison an enemy ally (3).',
     cost: 1,
     resource: 'energy',
     targets: ['enemyAlly'],
     activate(ctx) {
-      poison(ctx, ctx.targets[0], 2)
+      poison(ctx, ctx.targets[0], 3)
     },
     ai: { tags: [] }
   },

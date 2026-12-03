@@ -17,7 +17,7 @@ export default defineCard({
   tribe: 'drake',
   keywords: ['flying', 'ranged'],
   attack: 4,
-  health: 5,
+  health: 6,
   onEnter(ctx) {
     const strongest = alliesOf(ctx, ctx.opponent).sort((a, b) => ctx.engine.attackOf(b) - ctx.engine.attackOf(a))[0]
 
@@ -28,7 +28,7 @@ export default defineCard({
   ability: {
     name: 'Frost Breath',
     text: 'Freeze an enemy ally.',
-    cost: 2,
+    cost: 1,
     resource: 'energy',
     targets: ['enemyAlly'],
     activate(ctx) {

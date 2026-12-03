@@ -15,7 +15,7 @@ export default defineCard({
   tribe: 'undead',
   element: 'shadow',
   attack: 3,
-  health: 2,
+  health: 4,
   onDeath(ctx, unit) {
     const killer = killerOf(unit)
 
@@ -33,12 +33,12 @@ export default defineCard({
   },
   ability: {
     name: 'Spite',
-    text: 'Deal 3 shadow damage to an enemy slot.',
+    text: 'Deal 5 shadow damage to an enemy slot.',
     cost: 2,
     resource: 'energy',
     targets: ['enemySlot'],
     activate(ctx) {
-      damage(ctx, ctx.targets[0], 3, 'shadow')
+      damage(ctx, ctx.targets[0], 5, 'shadow')
     },
     ai: { tags: [] }
   },

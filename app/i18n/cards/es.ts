@@ -454,7 +454,7 @@ export const CARDS_ES: Record<string, CardTranslation> = {
   'bone-rattler': {
     name: 'Sonajero de Huesos',
     text: 'Al morir: envenena al héroe enemigo (3).',
-    ability: { name: 'Traqueteo', text: 'Envenena a un aliado enemigo (2).' }
+    ability: { name: 'Traqueteo', text: 'Envenena a un aliado enemigo (3).' }
   },
   'bone-shards': {
     name: 'Esquirlas de Hueso',
@@ -3506,7 +3506,7 @@ export const CARDS_ES: Record<string, CardTranslation> = {
     name: 'Esqueleto Rencoroso',
     text: 'Al morir: hace 3 de daño de sombra a quien lo mató.',
     flavor: 'Guarda rencor más tiempo del que guardó una vida.',
-    ability: { name: 'Rencor', text: 'Hace 3 de daño de sombra a un slot enemigo.' }
+    ability: { name: 'Rencor', text: 'Hace 5 de daño de sombra a un slot enemigo.' }
   },
   'staff-of-the-long-winter': {
     name: 'Báculo del Largo Invierno',

@@ -17,7 +17,7 @@ export default defineCard({
   tribe: 'elemental',
   keywords: ['flying'],
   attack: 1,
-  health: 1,
+  health: 3,
   onEnter(ctx) {
     const count = tribeAllies(ctx, ctx.owner, 'elemental', true).length
 

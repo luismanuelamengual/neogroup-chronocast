@@ -19,7 +19,7 @@ export default defineCard({
   ability: {
     name: 'Daze',
     text: 'Stun an enemy ally.',
-    cost: 2,
+    cost: 1,
     resource: 'energy',
     targets: ['enemyAlly'],
     activate(ctx) {

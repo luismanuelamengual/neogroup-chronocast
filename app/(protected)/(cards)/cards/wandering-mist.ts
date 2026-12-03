@@ -16,8 +16,8 @@ export default defineCard({
   cost: 3,
   tribe: 'elemental',
   keywords: ['shield'],
-  attack: 1,
-  health: 1,
+  attack: 2,
+  health: 2,
   onAllyEnter(ctx, ally) {
     if (isTribe(ally, 'elemental')) {
       buff(ctx, ally, 1, 1)

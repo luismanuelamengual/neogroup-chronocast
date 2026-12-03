@@ -15,7 +15,7 @@ export default defineCard({
   tribe: 'beast',
   keywords: ['guardian', 'retaliate'],
   attack: 5,
-  health: 13,
+  health: 11,
   onPhaseStart(ctx) {
     for (const unit of tribeAllies(ctx, ctx.owner, 'beast', true)) {
       const ref = slotOf(ctx, unit)

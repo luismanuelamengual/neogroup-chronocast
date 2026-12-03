@@ -48,18 +48,18 @@ describe('the computer player by levels', () => {
 
   it('looking two phases ahead beats the greedy computer', () => {
     let wins = 0
-    const matches = 72
+    const matches = 144
 
     for (let seed = 1; seed <= matches; seed++) {
-      // Half of the matches on each side. 72 so that the luck of the draw evens out.
+      // Half of the matches on each side. 144 so that the luck of the draw evens out.
       const state = seed % 2 ? duel(5, 1, seed) : duel(1, 5, seed)
 
       wins += state.result?.winner === (seed % 2 ? 'a' : 'b') ? 1 : 0
     }
 
     expect(wins).toBeGreaterThan(matches * 0.6)
-    // 72 full matches with a two-phase search: ~8 s on a laptop, 2-3x that on the Vercel build machine.
-  }, 90_000)
+    // 144 full matches with a two-phase search: ~16 s on a laptop, 2-3x that on the Vercel build machine.
+  }, 180_000)
 })
 
 describe('the campaigns', () => {

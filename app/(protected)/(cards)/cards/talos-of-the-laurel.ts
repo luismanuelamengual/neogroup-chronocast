@@ -16,7 +16,7 @@ export default defineCard({
   tribe: 'colossus',
   keywords: ['shield'],
   attack: 1,
-  health: 1,
+  health: 2,
   onEnter(ctx) {
     buffTribe(ctx, ctx.owner, 'colossus', 1, 1, true)
   },

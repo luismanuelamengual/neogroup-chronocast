@@ -15,7 +15,7 @@ export default defineCard({
   tribe: 'legionnaire',
   keywords: ['guardian', 'retaliate'],
   attack: 2,
-  health: 4,
+  health: 5,
   onAttack(ctx) {
     const me = self(ctx)
     const ref = me ? slotOf(ctx, me) : null

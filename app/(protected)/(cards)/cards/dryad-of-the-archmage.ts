@@ -16,7 +16,7 @@ export default defineCard({
   tribe: 'fae',
   keywords: ['flying', 'shield'],
   attack: 4,
-  health: 9,
+  health: 8,
   onAllyEnter(ctx, ally) {
     if (isTribe(ally, 'fae')) {
       grantKeyword(ctx, ally, 'shield')

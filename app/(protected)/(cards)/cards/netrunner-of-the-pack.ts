@@ -15,7 +15,7 @@ export default defineCard({
   tribe: 'netrunner',
   keywords: ['quick'],
   attack: 5,
-  health: 10,
+  health: 8,
   onEnter(ctx) {
     drainEnergy(ctx, ctx.opponent, tribeAllies(ctx, ctx.owner, 'netrunner').length)
   },

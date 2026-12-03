@@ -14,7 +14,7 @@ export default defineCard({
   tribe: 'drifter',
   keywords: ['charge'],
   attack: 1,
-  health: 2,
+  health: 3,
   onEnter(ctx) {
     buffTribe(ctx, ctx.owner, 'drifter', 1, 1, true)
   },

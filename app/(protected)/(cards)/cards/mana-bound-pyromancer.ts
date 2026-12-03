@@ -15,7 +15,7 @@ export default defineCard({
   cost: 4,
   tribe: 'magus',
   attack: 4,
-  health: 10,
+  health: 8,
   onEnter(ctx) {
     seek(ctx, ctx.owner, (card) => card.type === 'ability', 'top')
   },

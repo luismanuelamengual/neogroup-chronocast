@@ -15,7 +15,7 @@ export default defineCard({
   tribe: 'legionnaire',
   keywords: ['guardian', 'unique'],
   attack: 4,
-  health: 8,
+  health: 9,
   onEnter(ctx) {
     buffAllies(ctx, ctx.owner, 2, 0, true)
   },

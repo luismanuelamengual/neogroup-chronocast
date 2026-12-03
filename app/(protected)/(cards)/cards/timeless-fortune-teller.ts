@@ -15,7 +15,7 @@ export default defineCard({
   tribe: 'drifter',
   keywords: ['ranged'],
   attack: 2,
-  health: 3,
+  health: 4,
   onEnter(ctx) {
     gainChronos(ctx, ctx.owner, alliesOf(ctx, ctx.owner).filter((unit) => unit.uid !== ctx.self.uid).length)
   },

@@ -13,8 +13,8 @@ export default defineCard({
   cost: 4,
   tribe: 'enforcer',
   keywords: ['ranged'],
-  attack: 2,
-  health: 2,
+  attack: 4,
+  health: 5,
   onAllyEnter(ctx, ally) {
     if (isTribe(ally, 'enforcer')) {
       damageRandomAlly(ctx, ctx.opponent, 2)

@@ -16,8 +16,8 @@ export default defineCard({
   price: 930,
   cost: 5,
   tribe: 'drake',
-  attack: 7,
-  health: 10,
+  attack: 5,
+  health: 8,
   onAttack(ctx, target) {
     if (target.slot !== 'hero') {
       freeze(ctx, target)
