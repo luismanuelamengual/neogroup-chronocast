@@ -2,7 +2,7 @@
 
 import './index.scss'
 import classNames from 'classnames'
-import { useEffect, useState } from 'react'
+import { useEffect, useRef, useState } from 'react'
 import { playSfx } from '@/app/(protected)/(art)/utils/sound'
 import { ACTION_ICONS } from '@/app/(protected)/(battle)/utils/icons'
 import { StepProjection } from '@/app/(protected)/(battle)/utils/projection'
@@ -123,8 +123,29 @@ function ActionBox({ action, state, player, hidden, projection, failure, active,
   )
 }
 
-function Clock({ deadline, running, onExpire }: { deadline: number; running: boolean; onExpire: () => void }) {
+/**
+ * The 90 s countdown. `onExpire` (pressing Ready) is called once when it reaches 0 and only while `armed`
+ * (still programming): online the clock keeps running while waiting for the rival, and calling it on every
+ * render there made a loop of updates that crashed the screen of both players when the time ran out.
+ */
+function Clock({
+  deadline,
+  running,
+  armed,
+  onExpire
+}: {
+  deadline: number
+  running: boolean
+  armed: boolean
+  onExpire: () => void
+}) {
   const [now, setNow] = useState(() => Date.now())
+  // The latest callback, without making the expiry effect run again each time the parent renders a new one.
+  const expire = useRef(onExpire)
+
+  useEffect(() => {
+    expire.current = onExpire
+  }, [onExpire])
 
   useEffect(() => {
     if (!running) {
@@ -137,12 +158,13 @@ function Clock({ deadline, running, onExpire }: { deadline: number; running: boo
   }, [running])
 
   const left = running ? Math.max(0, Math.ceil((deadline - now) / 1000)) : 0
+  const expired = armed && running && left === 0
 
   useEffect(() => {
-    if (running && left === 0) {
-      onExpire()
+    if (expired) {
+      expire.current()
     }
-  }, [running, left, onExpire])
+  }, [expired])
 
   useEffect(() => {
     if (running && left > 0 && left <= 10) {
@@ -238,7 +260,11 @@ export default function TimelineBar({
         <span className={classNames('timeline-bar__rival', { ready: rivalReady })}>
           {rivalLabel}: {rivalReady ? t('battle.rivalReady') : t('battle.rivalThinking')}
         </span>
-        {untimed ? <UntimedClock /> : <Clock deadline={deadline} running={planning || waiting} onExpire={onReady} />}
+        {untimed ? (
+          <UntimedClock />
+        ) : (
+          <Clock deadline={deadline} running={planning || waiting} armed={planning} onExpire={onReady} />
+        )}
       </div>
       <div className="timeline-bar__steps">
         {STEPS.map((index) => (

@@ -399,7 +399,12 @@ export const useBattleStore = create<BattleStore>()((set, get) => {
       beginPlanning()
     },
 
-    select: (selection) => set({ selection }),
+    select: (selection) => {
+      // Nothing to change: no update (each one renders the whole battle screen again).
+      if (get().selection !== selection) {
+        set({ selection })
+      }
+    },
 
     check: (action) => {
       const { state, timeline, mode, me, submitted } = get()
